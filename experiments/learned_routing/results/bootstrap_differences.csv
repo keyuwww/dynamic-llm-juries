@@ -1,0 +1,17 @@
+benchmark,comparison,baseline,diff_pp,ci_low_pp,ci_high_pp,p_boot,significant_95
+BBEH,router − Best single judge,best_single_validation_selected,3.8043478260869623,-2.1739130434782594,9.782608695652172,0.252,False
+BBEH,router − Static jury (size tuned on val),static_jury_validation_selected,7.608695652173914,2.1603260869565215,13.043478260869568,0.012,True
+BBEH,router − Static jury (router's size),static_jury_router_size,3.8043478260869623,-1.630434782608703,9.239130434782616,0.238,False
+BBEH,router − Full 8-judge majority,full_majority_jury,9.782608695652172,4.34782608695653,15.217391304347828,0.0,True
+JudgeBench,router − Best single judge,best_single_validation_selected,3.759398496240607,-1.6403774624603955,9.92366412213741,0.259,False
+JudgeBench,router − Static jury (size tuned on val),static_jury_validation_selected,-1.5037593984962405,-4.580152671755721,1.4388489208633009,0.442,False
+JudgeBench,router − Static jury (router's size),static_jury_router_size,-0.7518796992481147,-4.580152671755721,3.5720709146968086,0.808,False
+JudgeBench,router − Full 8-judge majority,full_majority_jury,-1.5037593984962405,-4.580152671755721,1.4388489208633009,0.442,False
+RewardBench2,router − Best single judge,best_single_validation_selected,-1.388888888888884,-5.000000000000004,2.2222222222222143,0.485,False
+RewardBench2,router − Static jury (size tuned on val),static_jury_validation_selected,-2.500000000000002,-5.833333333333335,0.8333333333333304,0.173,False
+RewardBench2,router − Static jury (router's size),static_jury_router_size,7.222222222222219,3.055555555555556,11.66666666666667,0.001,True
+RewardBench2,router − Full 8-judge majority,full_majority_jury,2.2222222222222254,-1.6666666666666607,6.111111111111112,0.318,False
+RewardBench2-NonSafety,router − Best single judge,best_single_validation_selected,1.5680684248039922,0.07224653802970077,3.0369730766430214,0.043,True
+RewardBench2-NonSafety,router − Static jury (size tuned on val),static_jury_validation_selected,-0.7127583749109045,-1.8815670262316238,0.38788519950485967,0.216,False
+RewardBench2-NonSafety,router − Static jury (router's size),static_jury_router_size,0.9978617248752708,-0.2082620121201628,2.2245673844945606,0.117,False
+RewardBench2-NonSafety,router − Full 8-judge majority,full_majority_jury,0.3563791874554467,-0.9454707019571046,1.6461187794978613,0.645,False
