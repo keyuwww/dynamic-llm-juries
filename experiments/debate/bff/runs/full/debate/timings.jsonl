@@ -1,0 +1,6 @@
+{"model": "gpt-oss-20b", "stage": "debate_r1", "conds": "evidence,self", "n_units": 266, "load_s": 184.2, "gen_s": 161.9, "out_tokens": 83440, "n_prompt_truncated": 0, "time": "2026-11-22 18:27:49"}
+{"model": "qwen3.5-4b", "stage": "debate_r1", "conds": "evidence,self", "n_units": 266, "load_s": 431.9, "gen_s": 221.8, "out_tokens": 59747, "n_prompt_truncated": 0, "time": "2026-11-22 18:30:09"}
+{"model": "qwen3.5-9b", "stage": "debate_r1", "conds": "evidence,self", "n_units": 266, "load_s": 304.9, "gen_s": 848.7, "out_tokens": 70795, "n_prompt_truncated": 0, "time": "2026-11-22 18:39:23"}
+{"model": "qwen3.5-4b", "stage": "debate_r2", "conds": "evidence,self", "n_units": 266, "load_s": 216.5, "gen_s": 199.2, "out_tokens": 50576, "n_prompt_truncated": 0, "time": "2026-11-22 18:48:52"}
+{"model": "gpt-oss-20b", "stage": "debate_r2", "conds": "evidence,self", "n_units": 266, "load_s": 128.0, "gen_s": 151.6, "out_tokens": 71299, "n_prompt_truncated": 0, "time": "2026-11-22 18:51:56"}
+{"model": "qwen3.5-9b", "stage": "debate_r2", "conds": "evidence,self", "n_units": 266, "load_s": 236.2, "gen_s": 857.4, "out_tokens": 65448, "n_prompt_truncated": 0, "time": "2026-11-22 19:00:44"}

@@ -1,0 +1,2 @@
+{"model": "granite-3.3-8b", "stage": "round0", "items": "pilot", "n_units": 20, "load_s": 315.1, "gen_s": 60.5, "out_tokens": 4375, "tok_per_s": 72.3, "n_prompt_truncated": 0, "gpu": "NVIDIA L4", "time": "2026-11-22 16:07:55"}
+{"model": "phi-4", "stage": "round0", "items": "pilot", "n_units": 20, "load_s": 339.3, "gen_s": 72.6, "out_tokens": 7102, "tok_per_s": 97.9, "n_prompt_truncated": 0, "gpu": "NVIDIA L4", "time": "2026-11-22 16:08:36"}

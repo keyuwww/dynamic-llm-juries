@@ -1,0 +1,13 @@
+benchmark,judge_set,policy,cert_rule,n_minority_correct,computable,all_right_certified,some_right_certified,no_right_certified,any_wrong_judge_certified,pct_all_right_certified,pct_some_right_certified,pct_no_right_certified,pct_any_wrong_judge_certified,note
+BBEH,all8,parsed,>=1 of 1 samples,213,True,35,55,123,125,16.4,25.8,57.7,58.7,
+BBEH,all8,parsed,>=2 of 1 samples,213,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,all8,parsed,>=3 of 1 samples,213,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,gpu3,parsed,>=1 of 1 samples,133,True,28,0,105,39,21.1,0.0,78.9,29.3,
+BBEH,gpu3,parsed,>=2 of 1 samples,133,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,gpu3,parsed,>=3 of 1 samples,133,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,all8,unparsed_as_incorrect,>=1 of 1 samples,238,True,38,74,126,140,16.0,31.1,52.9,58.8,
+BBEH,all8,unparsed_as_incorrect,>=2 of 1 samples,238,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,all8,unparsed_as_incorrect,>=3 of 1 samples,238,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,gpu3,unparsed_as_incorrect,>=1 of 1 samples,209,True,42,0,167,57,20.1,0.0,79.9,27.3,
+BBEH,gpu3,unparsed_as_incorrect,>=2 of 1 samples,209,False,,,,,,,,,only 1 sample(s) per judge-question saved
+BBEH,gpu3,unparsed_as_incorrect,>=3 of 1 samples,209,False,,,,,,,,,only 1 sample(s) per judge-question saved
