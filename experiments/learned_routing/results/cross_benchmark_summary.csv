@@ -1,0 +1,5 @@
+heldout_benchmark,method,accuracy,kappa,avg_cost,selected_mode,selected_knn_k,selected_jury_k,validation_baseline_judge,validation_baseline_test_accuracy
+BBEH,cross_benchmark_knn_weighted,0.6760869565217391,0.3554878507485142,0.0076405543478260856,QR,10,7,gpt-oss-120b,0.691304347826087
+JudgeBench,cross_benchmark_knn_weighted,0.8451612903225807,0.6896896896896897,0.0029930806451612902,QR,5,3,gpt-oss-120b,0.8403225806451613
+RewardBench2,cross_benchmark_knn_weighted,0.77,0.5273972602739726,0.006933083333333333,QR,15,6,gpt-oss-120b,0.7788888888888889
+RewardBench2-NonSafety,cross_benchmark_knn_weighted,0.8751567507315035,0.6711383472362182,0.00271010728716734,QR,10,3,gpt-oss-120b,0.8642887000139334

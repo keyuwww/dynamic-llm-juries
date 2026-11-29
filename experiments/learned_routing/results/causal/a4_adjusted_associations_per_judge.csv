@@ -1,0 +1,897 @@
+benchmark,feature,spec,judge,beta_pp_per_sd,se_pp,significant
+BBEH,q_uppercase_ratio,1 raw,deepseek-v3.1,1.7162658906235184,1.5594263279245137,False
+BBEH,q_uppercase_ratio,1 raw,gpt-oss-120b,2.96273964861434,1.4810693789167488,True
+BBEH,q_uppercase_ratio,1 raw,gpt-oss-20b,0.9486111540445458,1.7169854883355706,False
+BBEH,q_uppercase_ratio,1 raw,nemotron3-nano-30b,-0.690549303652057,1.4853172578837586,False
+BBEH,q_uppercase_ratio,1 raw,nemotron3-super-120b,0.8638479264048985,1.8436637311515292,False
+BBEH,q_uppercase_ratio,1 raw,qwen3.5-4b,-0.5645976461460948,1.5968264189640733,False
+BBEH,q_uppercase_ratio,1 raw,qwen3.5-9b,1.4904145750183857,1.6281194874475498,False
+BBEH,q_uppercase_ratio,1 raw,qwen3.6-35b-a3b,2.64345390384306,1.5438663434507616,False
+BBEH,q_uppercase_ratio,2 + item type FE,deepseek-v3.1,1.5589244177977042,1.5528200495666022,False
+BBEH,q_uppercase_ratio,2 + item type FE,gpt-oss-120b,2.9492396421760536,1.454480242544822,True
+BBEH,q_uppercase_ratio,2 + item type FE,gpt-oss-20b,0.9006406137192141,1.6955559973849295,False
+BBEH,q_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-0.5139123215726865,1.5385420110331112,False
+BBEH,q_uppercase_ratio,2 + item type FE,nemotron3-super-120b,1.1471342770429593,1.8440345277660666,False
+BBEH,q_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.21656245053455497,1.6276296952723492,False
+BBEH,q_uppercase_ratio,2 + item type FE,qwen3.5-9b,1.9358626334853937,1.5849161654375565,False
+BBEH,q_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,2.948388027639032,1.5672942730546175,False
+BBEH,q_uppercase_ratio,3 + type FE + content,deepseek-v3.1,1.4632381388051532,1.724663949220938,False
+BBEH,q_uppercase_ratio,3 + type FE + content,gpt-oss-120b,4.94050390177622,1.5442040685855707,True
+BBEH,q_uppercase_ratio,3 + type FE + content,gpt-oss-20b,3.4302111953784076,1.8642991404242173,False
+BBEH,q_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,0.31263474445355877,1.5117673577717508,False
+BBEH,q_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,4.1709442061599,1.8617513412525928,True
+BBEH,q_uppercase_ratio,3 + type FE + content,qwen3.5-4b,0.451261326247783,1.649030146953582,False
+BBEH,q_uppercase_ratio,3 + type FE + content,qwen3.5-9b,1.9292933430734942,1.6331397068527325,False
+BBEH,q_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,4.057703212505335,1.5670962697277493,True
+BBEH,r_uppercase_ratio,1 raw,deepseek-v3.1,1.0140874301404583,1.7108449158660795,False
+BBEH,r_uppercase_ratio,1 raw,gpt-oss-120b,-0.588377564419789,1.399273657954952,False
+BBEH,r_uppercase_ratio,1 raw,gpt-oss-20b,-2.0014505961092826,1.7076802306303387,False
+BBEH,r_uppercase_ratio,1 raw,nemotron3-nano-30b,1.352186230967052,1.673333815176407,False
+BBEH,r_uppercase_ratio,1 raw,nemotron3-super-120b,0.9468468157751424,1.7127212068763145,False
+BBEH,r_uppercase_ratio,1 raw,qwen3.5-4b,0.6130254958599815,1.813242478123415,False
+BBEH,r_uppercase_ratio,1 raw,qwen3.5-9b,-0.4725397018150708,1.527519159068643,False
+BBEH,r_uppercase_ratio,1 raw,qwen3.6-35b-a3b,-2.5842073835422252,1.686507408462068,False
+BBEH,r_uppercase_ratio,2 + item type FE,deepseek-v3.1,1.2139582758807388,1.7165451595471959,False
+BBEH,r_uppercase_ratio,2 + item type FE,gpt-oss-120b,-0.5163571836901482,1.3961985809270374,False
+BBEH,r_uppercase_ratio,2 + item type FE,gpt-oss-20b,-1.9277949789305133,1.6725357565694794,False
+BBEH,r_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,1.504203137267047,1.6684198668300485,False
+BBEH,r_uppercase_ratio,2 + item type FE,nemotron3-super-120b,1.317721202439723,1.7437012960072933,False
+BBEH,r_uppercase_ratio,2 + item type FE,qwen3.5-4b,0.7473192419440267,1.8803328522240221,False
+BBEH,r_uppercase_ratio,2 + item type FE,qwen3.5-9b,-0.3995191504501286,1.516123339262763,False
+BBEH,r_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,-2.448212833064057,1.6681578626032594,False
+BBEH,r_uppercase_ratio,3 + type FE + content,deepseek-v3.1,1.3470385249866232,1.9084229064574219,False
+BBEH,r_uppercase_ratio,3 + type FE + content,gpt-oss-120b,6.443894956338189,1.6045648604793243,True
+BBEH,r_uppercase_ratio,3 + type FE + content,gpt-oss-20b,6.859826331307148,1.9276394643030448,True
+BBEH,r_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,6.728379163389921,1.825874363973663,True
+BBEH,r_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,6.628589297162867,1.6824963047710435,True
+BBEH,r_uppercase_ratio,3 + type FE + content,qwen3.5-4b,1.7459542698577013,2.1260365663697587,False
+BBEH,r_uppercase_ratio,3 + type FE + content,qwen3.5-9b,0.8041188318675002,1.6193163517242908,False
+BBEH,r_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,0.5595335362892047,1.914130319658133,False
+BBEH,r_uppercase_ratio,4 within question group,deepseek-v3.1,-3.9609647548761076,3.7017096350433216,False
+BBEH,r_uppercase_ratio,4 within question group,gpt-oss-120b,-6.547354287960099,3.491057715412694,False
+BBEH,r_uppercase_ratio,4 within question group,gpt-oss-20b,-8.580707207126293,3.6169041107658195,True
+BBEH,r_uppercase_ratio,4 within question group,nemotron3-nano-30b,-0.4220585542755226,4.145859654217674,False
+BBEH,r_uppercase_ratio,4 within question group,nemotron3-super-120b,-9.574159273133258,3.4713740964690745,True
+BBEH,r_uppercase_ratio,4 within question group,qwen3.5-4b,-2.4351907368614802,3.656896027873085,False
+BBEH,r_uppercase_ratio,4 within question group,qwen3.5-9b,-2.545691480378979,3.356294176309989,False
+BBEH,r_uppercase_ratio,4 within question group,qwen3.6-35b-a3b,-5.568497028620448,3.5267624102110844,False
+BBEH,q_avg_word_len,1 raw,deepseek-v3.1,0.9016456004035713,1.5537034582370193,False
+BBEH,q_avg_word_len,1 raw,gpt-oss-120b,0.4748446700834934,1.4918768074429825,False
+BBEH,q_avg_word_len,1 raw,gpt-oss-20b,-0.2759024932054988,1.5383788243146648,False
+BBEH,q_avg_word_len,1 raw,nemotron3-nano-30b,-1.3155223419125097,1.5824186328453753,False
+BBEH,q_avg_word_len,1 raw,nemotron3-super-120b,1.984055112590977,1.6210406642783028,False
+BBEH,q_avg_word_len,1 raw,qwen3.5-4b,1.9651926079124538,1.5212966921727897,False
+BBEH,q_avg_word_len,1 raw,qwen3.5-9b,1.1333229734490453,1.7145771248372452,False
+BBEH,q_avg_word_len,1 raw,qwen3.6-35b-a3b,2.6199740845145896,1.559732442991552,False
+BBEH,q_avg_word_len,2 + item type FE,deepseek-v3.1,0.7363993714554918,1.5402851693984527,False
+BBEH,q_avg_word_len,2 + item type FE,gpt-oss-120b,-0.03461312349007115,1.4804136120296862,False
+BBEH,q_avg_word_len,2 + item type FE,gpt-oss-20b,-0.8982251341252405,1.4932884552008048,False
+BBEH,q_avg_word_len,2 + item type FE,nemotron3-nano-30b,-1.104671378442541,1.5850767806472223,False
+BBEH,q_avg_word_len,2 + item type FE,nemotron3-super-120b,1.7463918935060108,1.645692837774946,False
+BBEH,q_avg_word_len,2 + item type FE,qwen3.5-4b,1.9294566868927345,1.5713224916056263,False
+BBEH,q_avg_word_len,2 + item type FE,qwen3.5-9b,0.8231080515617631,1.742906965585083,False
+BBEH,q_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,1.8829546973766602,1.546857599712578,False
+BBEH,q_avg_word_len,3 + type FE + content,deepseek-v3.1,3.776870438239418,2.657300706779018,False
+BBEH,q_avg_word_len,3 + type FE + content,gpt-oss-120b,3.518648330993711,2.495879835059924,False
+BBEH,q_avg_word_len,3 + type FE + content,gpt-oss-20b,-0.5861083302393874,2.57275790447589,False
+BBEH,q_avg_word_len,3 + type FE + content,nemotron3-nano-30b,-1.479685962096152,2.6175722786473012,False
+BBEH,q_avg_word_len,3 + type FE + content,nemotron3-super-120b,3.062971523990755,2.8759849196428955,False
+BBEH,q_avg_word_len,3 + type FE + content,qwen3.5-4b,1.5257510957850207,2.570543102356792,False
+BBEH,q_avg_word_len,3 + type FE + content,qwen3.5-9b,-0.4279243222651936,2.7124173116372567,False
+BBEH,q_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,1.728002543725745,2.701473197822867,False
+BBEH,q_commas,1 raw,deepseek-v3.1,0.10668114594135512,1.726226535154011,False
+BBEH,q_commas,1 raw,gpt-oss-120b,2.591043674508024,1.4185992305632509,False
+BBEH,q_commas,1 raw,gpt-oss-20b,2.1003481759659337,1.5924742134526073,False
+BBEH,q_commas,1 raw,nemotron3-nano-30b,4.369768122533699,1.4279864869251229,True
+BBEH,q_commas,1 raw,nemotron3-super-120b,-2.0487189415601064,1.6347304056860998,False
+BBEH,q_commas,1 raw,qwen3.5-4b,-2.5664451098213528,1.5419183528325597,False
+BBEH,q_commas,1 raw,qwen3.5-9b,-3.8890245973574773,1.634427027570346,True
+BBEH,q_commas,1 raw,qwen3.6-35b-a3b,1.2361144919836133,2.058014510563742,False
+BBEH,q_commas,2 + item type FE,deepseek-v3.1,-0.6879190703286469,1.763702713164502,False
+BBEH,q_commas,2 + item type FE,gpt-oss-120b,2.62236424906864,1.601316575513236,False
+BBEH,q_commas,2 + item type FE,gpt-oss-20b,2.0109758183614446,1.5267922235496478,False
+BBEH,q_commas,2 + item type FE,nemotron3-nano-30b,4.699400097153076,1.5674955112287976,True
+BBEH,q_commas,2 + item type FE,nemotron3-super-120b,-2.6230781542889883,1.6391307130853492,False
+BBEH,q_commas,2 + item type FE,qwen3.5-4b,-2.580814965244305,1.6106129080266298,False
+BBEH,q_commas,2 + item type FE,qwen3.5-9b,-4.502505037380724,1.7472016946951334,True
+BBEH,q_commas,2 + item type FE,qwen3.6-35b-a3b,0.9579656183461325,2.053080250310552,False
+BBEH,q_commas,3 + type FE + content,deepseek-v3.1,-2.074202873374369,2.0256258440399355,False
+BBEH,q_commas,3 + type FE + content,gpt-oss-120b,-0.008265611890749874,1.556031385390013,False
+BBEH,q_commas,3 + type FE + content,gpt-oss-20b,0.6769040836318869,1.3823622411945413,False
+BBEH,q_commas,3 + type FE + content,nemotron3-nano-30b,3.038963139478772,1.5591920401192936,False
+BBEH,q_commas,3 + type FE + content,nemotron3-super-120b,-2.0237512747503623,1.7576086513785065,False
+BBEH,q_commas,3 + type FE + content,qwen3.5-4b,-1.1325830302731432,1.7100827073955782,False
+BBEH,q_commas,3 + type FE + content,qwen3.5-9b,-3.893255346178268,1.9741084815325605,True
+BBEH,q_commas,3 + type FE + content,qwen3.6-35b-a3b,0.2579855695214164,2.282436252903087,False
+BBEH,q_chars,1 raw,deepseek-v3.1,1.240833262389719,1.6426894790884745,False
+BBEH,q_chars,1 raw,gpt-oss-120b,2.9689576228671544,1.399935905574107,True
+BBEH,q_chars,1 raw,gpt-oss-20b,0.8570777277880078,1.647221674824611,False
+BBEH,q_chars,1 raw,nemotron3-nano-30b,3.927357935344375,1.5444349306789802,True
+BBEH,q_chars,1 raw,nemotron3-super-120b,-4.24424321988361,1.4495036036818454,True
+BBEH,q_chars,1 raw,qwen3.5-4b,-2.18724171801963,1.8542714587137323,False
+BBEH,q_chars,1 raw,qwen3.5-9b,-1.4811822272311836,1.6995998407782935,False
+BBEH,q_chars,1 raw,qwen3.6-35b-a3b,3.4501693143039596,1.7100815292509095,True
+BBEH,q_chars,2 + item type FE,deepseek-v3.1,0.7475166851446586,1.65214806379413,False
+BBEH,q_chars,2 + item type FE,gpt-oss-120b,2.866178869673721,1.4257171096383394,True
+BBEH,q_chars,2 + item type FE,gpt-oss-20b,0.27252634653543095,1.630513483034771,False
+BBEH,q_chars,2 + item type FE,nemotron3-nano-30b,4.046048103897513,1.5137843554224415,True
+BBEH,q_chars,2 + item type FE,nemotron3-super-120b,-4.749793056502112,1.472332732179634,True
+BBEH,q_chars,2 + item type FE,qwen3.5-4b,-2.6417087214295156,1.8601796966378572,False
+BBEH,q_chars,2 + item type FE,qwen3.5-9b,-1.6669667129975196,1.6659832053219619,False
+BBEH,q_chars,2 + item type FE,qwen3.6-35b-a3b,2.8458307220665295,1.7141180160829133,False
+BBEH,q_chars,3 + type FE + content,deepseek-v3.1,-6.4571287410758265,4.918381492649876,False
+BBEH,q_chars,3 + type FE + content,gpt-oss-120b,0.7659770224327509,4.0475400654771,False
+BBEH,q_chars,3 + type FE + content,gpt-oss-20b,-1.748461419604762,4.543411604938149,False
+BBEH,q_chars,3 + type FE + content,nemotron3-nano-30b,-0.5310913762464466,4.548260337979147,False
+BBEH,q_chars,3 + type FE + content,nemotron3-super-120b,-13.331677202872957,5.027464649401807,True
+BBEH,q_chars,3 + type FE + content,qwen3.5-4b,-0.9015653642620618,5.40892937961892,False
+BBEH,q_chars,3 + type FE + content,qwen3.5-9b,-5.020855348833212,4.972654288259873,False
+BBEH,q_chars,3 + type FE + content,qwen3.6-35b-a3b,-0.24880292314878807,5.248293858678683,False
+BBEH,r_sentences,1 raw,deepseek-v3.1,-0.40996698088548755,1.615823925577888,False
+BBEH,r_sentences,1 raw,gpt-oss-120b,11.271913562144672,1.362803064981242,True
+BBEH,r_sentences,1 raw,gpt-oss-20b,17.878615364208066,1.5081152450754371,True
+BBEH,r_sentences,1 raw,nemotron3-nano-30b,11.68796269444258,1.4949181172958779,True
+BBEH,r_sentences,1 raw,nemotron3-super-120b,3.795238715463521,1.7345192388928474,True
+BBEH,r_sentences,1 raw,qwen3.5-4b,-3.9764352325717893,1.6993677023784928,True
+BBEH,r_sentences,1 raw,qwen3.5-9b,-2.807339704565253,1.7737401438626919,False
+BBEH,r_sentences,1 raw,qwen3.6-35b-a3b,2.0565411021308764,1.7347395344773677,False
+BBEH,r_sentences,2 + item type FE,deepseek-v3.1,-0.746844103392759,1.6329538528761567,False
+BBEH,r_sentences,2 + item type FE,gpt-oss-120b,11.265198786815986,1.3804747468655245,True
+BBEH,r_sentences,2 + item type FE,gpt-oss-20b,17.49827303735117,1.5183912527953667,True
+BBEH,r_sentences,2 + item type FE,nemotron3-nano-30b,11.74866145599751,1.4693600756808594,True
+BBEH,r_sentences,2 + item type FE,nemotron3-super-120b,3.4492586988366853,1.7495284637710309,True
+BBEH,r_sentences,2 + item type FE,qwen3.5-4b,-4.405654716910642,1.6989219042808705,True
+BBEH,r_sentences,2 + item type FE,qwen3.5-9b,-3.0273527479279023,1.7961971304381923,False
+BBEH,r_sentences,2 + item type FE,qwen3.6-35b-a3b,1.4136770668356604,1.7401931745963595,False
+BBEH,r_sentences,3 + type FE + content,deepseek-v3.1,-2.5699092050694308,2.9467092210982897,False
+BBEH,r_sentences,3 + type FE + content,gpt-oss-120b,5.333718196974396,2.663454994831784,True
+BBEH,r_sentences,3 + type FE + content,gpt-oss-20b,9.392158765999529,2.8283333337063055,True
+BBEH,r_sentences,3 + type FE + content,nemotron3-nano-30b,4.830349071178781,2.783864068818131,False
+BBEH,r_sentences,3 + type FE + content,nemotron3-super-120b,-1.6645710090339858,2.967521905927264,False
+BBEH,r_sentences,3 + type FE + content,qwen3.5-4b,-5.36076139731187,3.0250800711801085,False
+BBEH,r_sentences,3 + type FE + content,qwen3.5-9b,-3.1188008397586344,3.3092489918432424,False
+BBEH,r_sentences,3 + type FE + content,qwen3.6-35b-a3b,-5.506057485701886,2.8851075946196643,False
+BBEH,r_sentences,4 within question group,deepseek-v3.1,-3.600895514364924,2.443114213088778,False
+BBEH,r_sentences,4 within question group,gpt-oss-120b,13.23665548351082,2.2242742445051786,True
+BBEH,r_sentences,4 within question group,gpt-oss-20b,25.324289717503927,2.120857818964182,True
+BBEH,r_sentences,4 within question group,nemotron3-nano-30b,16.599583460274562,2.1755506399926445,True
+BBEH,r_sentences,4 within question group,nemotron3-super-120b,10.82906320381594,2.4778179276095145,True
+BBEH,r_sentences,4 within question group,qwen3.5-4b,-3.2583839857302017,2.409552110206017,False
+BBEH,r_sentences,4 within question group,qwen3.5-9b,0.35887661010405875,2.490882304137538,False
+BBEH,r_sentences,4 within question group,qwen3.6-35b-a3b,1.7930353379287038,2.5141564918828916,False
+BBEH,r_unique_ratio,1 raw,deepseek-v3.1,-0.08731901615076634,1.6235353865527684,False
+BBEH,r_unique_ratio,1 raw,gpt-oss-120b,-11.565359744247576,1.4957044268125328,True
+BBEH,r_unique_ratio,1 raw,gpt-oss-20b,-18.674115364777197,1.5781489725064206,True
+BBEH,r_unique_ratio,1 raw,nemotron3-nano-30b,-12.529662253622021,1.5833434800790458,True
+BBEH,r_unique_ratio,1 raw,nemotron3-super-120b,-6.453516554137788,1.7171516166028684,True
+BBEH,r_unique_ratio,1 raw,qwen3.5-4b,1.2504434205263815,1.69036389136998,False
+BBEH,r_unique_ratio,1 raw,qwen3.5-9b,1.3834728579210407,1.6910231225486378,False
+BBEH,r_unique_ratio,1 raw,qwen3.6-35b-a3b,-5.254523952184599,1.6900357409913052,True
+BBEH,r_unique_ratio,2 + item type FE,deepseek-v3.1,0.12220286871817058,1.6292890955243424,False
+BBEH,r_unique_ratio,2 + item type FE,gpt-oss-120b,-11.610598516951116,1.4858381736784803,True
+BBEH,r_unique_ratio,2 + item type FE,gpt-oss-20b,-18.475450452645553,1.568270826259691,True
+BBEH,r_unique_ratio,2 + item type FE,nemotron3-nano-30b,-12.74325893346942,1.57887985915196,True
+BBEH,r_unique_ratio,2 + item type FE,nemotron3-super-120b,-6.387026617179359,1.720236250398717,True
+BBEH,r_unique_ratio,2 + item type FE,qwen3.5-4b,1.5651354665290398,1.7021039676045342,False
+BBEH,r_unique_ratio,2 + item type FE,qwen3.5-9b,1.4766156793654541,1.7125011323047605,False
+BBEH,r_unique_ratio,2 + item type FE,qwen3.6-35b-a3b,-4.871465947168044,1.68897584084483,True
+BBEH,r_unique_ratio,3 + type FE + content,deepseek-v3.1,-8.56511340012161,10.535482833976262,False
+BBEH,r_unique_ratio,3 + type FE + content,gpt-oss-120b,-1.9491965937889482,8.233767864518587,False
+BBEH,r_unique_ratio,3 + type FE + content,gpt-oss-20b,-12.624988140013771,7.751423229742295,False
+BBEH,r_unique_ratio,3 + type FE + content,nemotron3-nano-30b,-20.038297874163952,6.9534622151488215,True
+BBEH,r_unique_ratio,3 + type FE + content,nemotron3-super-120b,-12.033181996114324,8.223640760445234,False
+BBEH,r_unique_ratio,3 + type FE + content,qwen3.5-4b,-24.948956697842036,7.181932337516003,True
+BBEH,r_unique_ratio,3 + type FE + content,qwen3.5-9b,-7.365846893466845,9.362494747215695,False
+BBEH,r_unique_ratio,3 + type FE + content,qwen3.6-35b-a3b,-2.7598519769524814,8.940214558304456,False
+BBEH,r_unique_ratio,4 within question group,deepseek-v3.1,2.44940545414297,2.32611060487175,False
+BBEH,r_unique_ratio,4 within question group,gpt-oss-120b,-14.544676258270162,2.2136592556721997,True
+BBEH,r_unique_ratio,4 within question group,gpt-oss-20b,-23.806122444409024,2.11443468797655,True
+BBEH,r_unique_ratio,4 within question group,nemotron3-nano-30b,-14.493963380270467,2.3582981270466026,True
+BBEH,r_unique_ratio,4 within question group,nemotron3-super-120b,-13.600828035459573,2.2341353606418948,True
+BBEH,r_unique_ratio,4 within question group,qwen3.5-4b,-0.6754895637217314,2.349843350137724,False
+BBEH,r_unique_ratio,4 within question group,qwen3.5-9b,-1.2845343002236986,2.3254393579438313,False
+BBEH,r_unique_ratio,4 within question group,qwen3.6-35b-a3b,-6.036859729459554,2.3694284842963547,True
+BBEH,r_avg_word_len,1 raw,deepseek-v3.1,1.3235978609474615,1.5878825822559135,False
+BBEH,r_avg_word_len,1 raw,gpt-oss-120b,2.596920081964941,1.3889081629673652,False
+BBEH,r_avg_word_len,1 raw,gpt-oss-20b,2.301804284234831,1.565273080787617,False
+BBEH,r_avg_word_len,1 raw,nemotron3-nano-30b,-2.0013085164148334,1.6355492473068247,False
+BBEH,r_avg_word_len,1 raw,nemotron3-super-120b,1.437104502187405,1.5216491171910116,False
+BBEH,r_avg_word_len,1 raw,qwen3.5-4b,2.2842691359049105,1.5210137597472864,False
+BBEH,r_avg_word_len,1 raw,qwen3.5-9b,3.8185386714603413,1.5312378633575188,True
+BBEH,r_avg_word_len,1 raw,qwen3.6-35b-a3b,4.383458930633394,1.455543559677311,True
+BBEH,r_avg_word_len,2 + item type FE,deepseek-v3.1,1.2624769669310605,1.5860264435201936,False
+BBEH,r_avg_word_len,2 + item type FE,gpt-oss-120b,2.449128748052677,1.4094286407247691,False
+BBEH,r_avg_word_len,2 + item type FE,gpt-oss-20b,2.040279058474898,1.5920212624047452,False
+BBEH,r_avg_word_len,2 + item type FE,nemotron3-nano-30b,-2.078310845333392,1.682715408833258,False
+BBEH,r_avg_word_len,2 + item type FE,nemotron3-super-120b,1.1150261675074153,1.556409719720382,False
+BBEH,r_avg_word_len,2 + item type FE,qwen3.5-4b,2.307695390228728,1.5285049939749302,False
+BBEH,r_avg_word_len,2 + item type FE,qwen3.5-9b,3.6695990530370364,1.5804234286956833,True
+BBEH,r_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,4.003471553816116,1.502227088915617,True
+BBEH,r_avg_word_len,3 + type FE + content,deepseek-v3.1,1.6931170012886996,1.8045205194076135,False
+BBEH,r_avg_word_len,3 + type FE + content,gpt-oss-120b,-1.118213944752058,1.8956661016503777,False
+BBEH,r_avg_word_len,3 + type FE + content,gpt-oss-20b,-4.063407304491414,1.9087969217445828,True
+BBEH,r_avg_word_len,3 + type FE + content,nemotron3-nano-30b,-4.7461620446113395,1.9124298514027014,True
+BBEH,r_avg_word_len,3 + type FE + content,nemotron3-super-120b,-2.585101118484081,1.8857456060011362,False
+BBEH,r_avg_word_len,3 + type FE + content,qwen3.5-4b,1.52052795582816,1.7447457627554126,False
+BBEH,r_avg_word_len,3 + type FE + content,qwen3.5-9b,3.800058260117139,1.7666577240092451,True
+BBEH,r_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,1.0096113874679697,1.8548037999405749,False
+BBEH,r_avg_word_len,4 within question group,deepseek-v3.1,5.639506649701347,2.519137620594774,True
+BBEH,r_avg_word_len,4 within question group,gpt-oss-120b,6.904675415747205,2.638898773959146,True
+BBEH,r_avg_word_len,4 within question group,gpt-oss-20b,5.932974552953561,3.0251722545480417,True
+BBEH,r_avg_word_len,4 within question group,nemotron3-nano-30b,2.6929699906566316,2.9072635410896757,False
+BBEH,r_avg_word_len,4 within question group,nemotron3-super-120b,6.657259615736377,2.3587087050392057,True
+BBEH,r_avg_word_len,4 within question group,qwen3.5-4b,8.710017005566783,2.4244908595165744,True
+BBEH,r_avg_word_len,4 within question group,qwen3.5-9b,9.622908838519296,2.432521274418221,True
+BBEH,r_avg_word_len,4 within question group,qwen3.6-35b-a3b,5.955602235577863,2.4856110392089903,True
+JudgeBench,q_uppercase_ratio,1 raw,deepseek-v3.1,-2.0698587306409673,1.7779739162506265,False
+JudgeBench,q_uppercase_ratio,1 raw,gpt-oss-120b,-2.642564219289009,1.5496191775750245,False
+JudgeBench,q_uppercase_ratio,1 raw,gpt-oss-20b,3.6434611710638305,1.5757515434865537,True
+JudgeBench,q_uppercase_ratio,1 raw,nemotron3-nano-30b,-0.358585421486848,2.0791118959011126,False
+JudgeBench,q_uppercase_ratio,1 raw,nemotron3-super-120b,0.7151960599936653,1.330640448938384,False
+JudgeBench,q_uppercase_ratio,1 raw,qwen3.5-4b,-1.2893572534928583,1.672847176077765,False
+JudgeBench,q_uppercase_ratio,1 raw,qwen3.5-9b,-4.881548016355689,1.3041276020660681,True
+JudgeBench,q_uppercase_ratio,1 raw,qwen3.6-35b-a3b,-1.0615064229528832,1.1741947066077527,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,deepseek-v3.1,-1.2697688300044216,2.2422252020091538,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,gpt-oss-120b,-1.5220970911233445,2.1964396483596738,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,gpt-oss-20b,2.5035030170557473,1.6872736638148662,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-1.4723108527623072,1.99206160722742,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,nemotron3-super-120b,3.0342348928637715,1.450932291611728,True
+JudgeBench,q_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.4603570783214492,1.433802148669485,False
+JudgeBench,q_uppercase_ratio,2 + item type FE,qwen3.5-9b,-4.517715899721495,1.5536538591725009,True
+JudgeBench,q_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,0.29681590894437315,1.1620184520400643,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,deepseek-v3.1,-1.7773489233270685,2.4329125850223576,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,gpt-oss-120b,-3.3381936319193244,1.8853168219487553,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,gpt-oss-20b,1.7548796282620156,1.4492962792592656,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,-2.2701393967701167,1.6827927988152687,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,2.0478841117343305,1.336527743751936,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,qwen3.5-4b,-0.008222697608532233,1.3697878624971762,False
+JudgeBench,q_uppercase_ratio,3 + type FE + content,qwen3.5-9b,-5.838757137764482,1.329402551790459,True
+JudgeBench,q_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,0.38063534092416185,1.0980602515442057,False
+JudgeBench,r_uppercase_ratio,1 raw,deepseek-v3.1,-3.0753616994165394,1.884967712572629,False
+JudgeBench,r_uppercase_ratio,1 raw,gpt-oss-120b,1.098786428753074,1.4086007541776349,False
+JudgeBench,r_uppercase_ratio,1 raw,gpt-oss-20b,-0.15886575207937403,1.902269417623894,False
+JudgeBench,r_uppercase_ratio,1 raw,nemotron3-nano-30b,-2.041215352053416,1.9222000588676311,False
+JudgeBench,r_uppercase_ratio,1 raw,nemotron3-super-120b,-0.46024910508692274,1.708932190911431,False
+JudgeBench,r_uppercase_ratio,1 raw,qwen3.5-4b,0.6441076986185608,1.6033866850450478,False
+JudgeBench,r_uppercase_ratio,1 raw,qwen3.5-9b,0.25549445116173275,1.5113735013458542,False
+JudgeBench,r_uppercase_ratio,1 raw,qwen3.6-35b-a3b,-0.4125589941145721,1.206144124017091,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,deepseek-v3.1,-0.411840298827201,2.1919747964784655,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,gpt-oss-120b,1.4368670549247593,1.5003659256322819,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,gpt-oss-20b,1.0350898297062718,2.1226224780544944,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-0.4032935200511495,2.102944375845556,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,nemotron3-super-120b,1.241619798373777,1.8689289589684848,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.28244978109766783,1.82067644381704,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,qwen3.5-9b,0.060017510812965996,1.5799070389416532,False
+JudgeBench,r_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,-0.6442888308080971,1.2691275619062046,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,deepseek-v3.1,-0.6169209231346199,2.579662980102849,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,gpt-oss-120b,0.6132053713927751,1.789034360920621,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,gpt-oss-20b,0.9458114743721001,2.323029530689781,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,0.05766621088678909,2.403993294009795,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,0.5768069164176947,2.1426602068981584,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,qwen3.5-4b,1.2433761353654962,2.1277193245258967,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,qwen3.5-9b,0.5808264981187874,1.8420295894055183,False
+JudgeBench,r_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,-0.06973658494775767,1.5585458670578476,False
+JudgeBench,r_uppercase_ratio,4 within question group,deepseek-v3.1,4.222992809401455,7.549066038289921,False
+JudgeBench,r_uppercase_ratio,4 within question group,gpt-oss-120b,-9.381669816444905,4.5637818775120245,True
+JudgeBench,r_uppercase_ratio,4 within question group,gpt-oss-20b,-7.47379092198482,7.001909709491332,False
+JudgeBench,r_uppercase_ratio,4 within question group,nemotron3-nano-30b,-1.8818325259395827,8.802438678552802,False
+JudgeBench,r_uppercase_ratio,4 within question group,nemotron3-super-120b,-14.412318859015702,6.779252024216764,True
+JudgeBench,r_uppercase_ratio,4 within question group,qwen3.5-4b,-7.643443017066757,6.042870444193253,False
+JudgeBench,r_uppercase_ratio,4 within question group,qwen3.5-9b,8.34327927064895,7.259624126797955,False
+JudgeBench,r_uppercase_ratio,4 within question group,qwen3.6-35b-a3b,-9.023855169377129,4.728916240575879,False
+JudgeBench,q_avg_word_len,1 raw,deepseek-v3.1,-3.4792631686633357,1.7816661021542974,False
+JudgeBench,q_avg_word_len,1 raw,gpt-oss-120b,-8.893466238772195,1.5925320654282273,True
+JudgeBench,q_avg_word_len,1 raw,gpt-oss-20b,-7.874765498216559,1.8033385984393635,True
+JudgeBench,q_avg_word_len,1 raw,nemotron3-nano-30b,0.05241229438629989,2.0066085992213236,False
+JudgeBench,q_avg_word_len,1 raw,nemotron3-super-120b,-2.812436332420093,1.7971267071914654,False
+JudgeBench,q_avg_word_len,1 raw,qwen3.5-4b,-6.270617753381839,1.6883662718908576,True
+JudgeBench,q_avg_word_len,1 raw,qwen3.5-9b,-6.064450751278799,1.7138469389219555,True
+JudgeBench,q_avg_word_len,1 raw,qwen3.6-35b-a3b,-5.51654187680878,1.5832103643841005,True
+JudgeBench,q_avg_word_len,2 + item type FE,deepseek-v3.1,-1.0671344020170617,2.4917244160525436,False
+JudgeBench,q_avg_word_len,2 + item type FE,gpt-oss-120b,-5.275556170070344,2.081477650595201,True
+JudgeBench,q_avg_word_len,2 + item type FE,gpt-oss-20b,-7.5023096305063515,2.330073973212636,True
+JudgeBench,q_avg_word_len,2 + item type FE,nemotron3-nano-30b,0.8593096215499307,2.6235769836592255,False
+JudgeBench,q_avg_word_len,2 + item type FE,nemotron3-super-120b,-1.4903243865280555,2.3040444215677867,False
+JudgeBench,q_avg_word_len,2 + item type FE,qwen3.5-4b,-2.3609612298933125,2.060007415542181,False
+JudgeBench,q_avg_word_len,2 + item type FE,qwen3.5-9b,-3.4791751171130003,2.2247909106029358,False
+JudgeBench,q_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,-2.309994225122968,1.7901649673149647,False
+JudgeBench,q_avg_word_len,3 + type FE + content,deepseek-v3.1,1.9248152487101877,2.8358231078051683,False
+JudgeBench,q_avg_word_len,3 + type FE + content,gpt-oss-120b,-1.5637901829809084,2.300767989761069,False
+JudgeBench,q_avg_word_len,3 + type FE + content,gpt-oss-20b,-3.7097190403649525,2.7444780326512053,False
+JudgeBench,q_avg_word_len,3 + type FE + content,nemotron3-nano-30b,3.0166582104301654,3.2170236493518614,False
+JudgeBench,q_avg_word_len,3 + type FE + content,nemotron3-super-120b,0.5478547987389443,2.937656664482411,False
+JudgeBench,q_avg_word_len,3 + type FE + content,qwen3.5-4b,-2.5809794966816257,2.5760692580574784,False
+JudgeBench,q_avg_word_len,3 + type FE + content,qwen3.5-9b,-2.390658264042042,2.796715149710372,False
+JudgeBench,q_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,-2.6048240247277383,2.166781870797246,False
+JudgeBench,q_commas,1 raw,deepseek-v3.1,-0.5341406905833868,1.8256176209324861,False
+JudgeBench,q_commas,1 raw,gpt-oss-120b,1.7967034390276273,1.1940705688035236,False
+JudgeBench,q_commas,1 raw,gpt-oss-20b,-1.5642755019194265,1.8008309379044025,False
+JudgeBench,q_commas,1 raw,nemotron3-nano-30b,-5.140915631839775,1.895443651093155,True
+JudgeBench,q_commas,1 raw,nemotron3-super-120b,2.068963492075362,1.7854368216405698,False
+JudgeBench,q_commas,1 raw,qwen3.5-4b,-0.874887143420257,1.6598935040943181,False
+JudgeBench,q_commas,1 raw,qwen3.5-9b,0.5370682180355126,1.312290563425448,False
+JudgeBench,q_commas,1 raw,qwen3.6-35b-a3b,0.827603139420763,1.0049940130867157,False
+JudgeBench,q_commas,2 + item type FE,deepseek-v3.1,-1.0447759261756788,2.1443541075866235,False
+JudgeBench,q_commas,2 + item type FE,gpt-oss-120b,1.5442014001277182,1.258520613160876,False
+JudgeBench,q_commas,2 + item type FE,gpt-oss-20b,-1.5604689991959724,2.2620171786116083,False
+JudgeBench,q_commas,2 + item type FE,nemotron3-nano-30b,-3.7153566046692297,2.1861386334620847,False
+JudgeBench,q_commas,2 + item type FE,nemotron3-super-120b,1.2448922652644574,2.06011183736752,False
+JudgeBench,q_commas,2 + item type FE,qwen3.5-4b,-0.38159730844460177,1.6830133493268635,False
+JudgeBench,q_commas,2 + item type FE,qwen3.5-9b,0.20408219104851794,1.5184064544961164,False
+JudgeBench,q_commas,2 + item type FE,qwen3.6-35b-a3b,0.5850497911333085,1.0222848172125818,False
+JudgeBench,q_commas,3 + type FE + content,deepseek-v3.1,-2.5380909338087716,2.4513739721990735,False
+JudgeBench,q_commas,3 + type FE + content,gpt-oss-120b,1.4717650973550418,1.452510406584322,False
+JudgeBench,q_commas,3 + type FE + content,gpt-oss-20b,-0.18034883820215974,2.311546597594177,False
+JudgeBench,q_commas,3 + type FE + content,nemotron3-nano-30b,-2.276410752257018,2.6380297130711754,False
+JudgeBench,q_commas,3 + type FE + content,nemotron3-super-120b,1.0904823866250875,2.6828671851282557,False
+JudgeBench,q_commas,3 + type FE + content,qwen3.5-4b,-2.155220094165675,2.092039074138951,False
+JudgeBench,q_commas,3 + type FE + content,qwen3.5-9b,-0.1629850999482123,1.7263622748237122,False
+JudgeBench,q_commas,3 + type FE + content,qwen3.6-35b-a3b,0.8932055607756624,1.2854946451661289,False
+JudgeBench,q_chars,1 raw,deepseek-v3.1,-1.1411527025152792,1.7726134033344672,False
+JudgeBench,q_chars,1 raw,gpt-oss-120b,-0.6673863592202672,1.4138592785960278,False
+JudgeBench,q_chars,1 raw,gpt-oss-20b,-5.863373874027203,1.956008772647468,True
+JudgeBench,q_chars,1 raw,nemotron3-nano-30b,-5.329551232547645,1.9281122019907602,True
+JudgeBench,q_chars,1 raw,nemotron3-super-120b,-0.825872542596758,1.6544358707836444,False
+JudgeBench,q_chars,1 raw,qwen3.5-4b,-1.5301037337864773,1.6599760961519254,False
+JudgeBench,q_chars,1 raw,qwen3.5-9b,-0.22653064181935179,1.5973362086714293,False
+JudgeBench,q_chars,1 raw,qwen3.6-35b-a3b,-0.41252917143621526,1.257376547539137,False
+JudgeBench,q_chars,2 + item type FE,deepseek-v3.1,1.5167488010731467,2.440535900999705,False
+JudgeBench,q_chars,2 + item type FE,gpt-oss-120b,0.04854539379125561,1.7230142661634313,False
+JudgeBench,q_chars,2 + item type FE,gpt-oss-20b,-4.671733631168724,2.6590351428715397,False
+JudgeBench,q_chars,2 + item type FE,nemotron3-nano-30b,-2.174861773739842,2.5480628852517695,False
+JudgeBench,q_chars,2 + item type FE,nemotron3-super-120b,-2.208075087757306,2.056546359273243,False
+JudgeBench,q_chars,2 + item type FE,qwen3.5-4b,0.40355143525061193,2.052794019729048,False
+JudgeBench,q_chars,2 + item type FE,qwen3.5-9b,-0.6327689160592688,2.085931889817248,False
+JudgeBench,q_chars,2 + item type FE,qwen3.6-35b-a3b,-0.3258058910798302,1.51388520454641,False
+JudgeBench,q_chars,3 + type FE + content,deepseek-v3.1,-11.437367074563154,6.486817005651928,False
+JudgeBench,q_chars,3 + type FE + content,gpt-oss-120b,-1.9680335554338468,4.989116499652983,False
+JudgeBench,q_chars,3 + type FE + content,gpt-oss-20b,-14.273051057221597,7.595144073869102,False
+JudgeBench,q_chars,3 + type FE + content,nemotron3-nano-30b,3.7912207198051426,7.641331492512641,False
+JudgeBench,q_chars,3 + type FE + content,nemotron3-super-120b,5.546299915172898,5.58035938791757,False
+JudgeBench,q_chars,3 + type FE + content,qwen3.5-4b,-7.472482244150334,6.20342587384661,False
+JudgeBench,q_chars,3 + type FE + content,qwen3.5-9b,-12.74940585330904,6.221452654098969,True
+JudgeBench,q_chars,3 + type FE + content,qwen3.6-35b-a3b,-6.868273929301127,4.508751596304233,False
+JudgeBench,r_sentences,1 raw,deepseek-v3.1,-1.7626504251882738,1.673532779787917,False
+JudgeBench,r_sentences,1 raw,gpt-oss-120b,-0.6098780095232378,1.061841539660036,False
+JudgeBench,r_sentences,1 raw,gpt-oss-20b,-3.280175508691889,1.7412737892643348,False
+JudgeBench,r_sentences,1 raw,nemotron3-nano-30b,-1.9954569432625548,2.014757991601039,False
+JudgeBench,r_sentences,1 raw,nemotron3-super-120b,-1.9882388825533466,1.73976579681967,False
+JudgeBench,r_sentences,1 raw,qwen3.5-4b,1.53042135197073,1.3545256806833132,False
+JudgeBench,r_sentences,1 raw,qwen3.5-9b,0.5827381012566205,1.2670502968852213,False
+JudgeBench,r_sentences,1 raw,qwen3.6-35b-a3b,-0.9950337289665061,1.0668505500737573,False
+JudgeBench,r_sentences,2 + item type FE,deepseek-v3.1,2.378765830402735,2.256660126611247,False
+JudgeBench,r_sentences,2 + item type FE,gpt-oss-120b,-0.5233744074174536,1.272879137579518,False
+JudgeBench,r_sentences,2 + item type FE,gpt-oss-20b,0.5414932567018788,2.1907861013695724,False
+JudgeBench,r_sentences,2 + item type FE,nemotron3-nano-30b,-0.2961329136303577,2.51936218020359,False
+JudgeBench,r_sentences,2 + item type FE,nemotron3-super-120b,-2.025944000723822,2.2837716848714122,False
+JudgeBench,r_sentences,2 + item type FE,qwen3.5-4b,0.14273743903941333,1.739925762125567,False
+JudgeBench,r_sentences,2 + item type FE,qwen3.5-9b,-0.48785837430064866,1.6686930961907869,False
+JudgeBench,r_sentences,2 + item type FE,qwen3.6-35b-a3b,-2.0211865461801675,1.3241029386829335,False
+JudgeBench,r_sentences,3 + type FE + content,deepseek-v3.1,0.639632311111823,3.3992522099378157,False
+JudgeBench,r_sentences,3 + type FE + content,gpt-oss-120b,-3.1831203827153343,2.5076289188267564,False
+JudgeBench,r_sentences,3 + type FE + content,gpt-oss-20b,-1.5772746667827444,3.096148264199474,False
+JudgeBench,r_sentences,3 + type FE + content,nemotron3-nano-30b,-3.436335493225695,3.75718123293661,False
+JudgeBench,r_sentences,3 + type FE + content,nemotron3-super-120b,-0.07161806222884591,3.60594980441674,False
+JudgeBench,r_sentences,3 + type FE + content,qwen3.5-4b,-1.1400774238502016,3.1089397102775984,False
+JudgeBench,r_sentences,3 + type FE + content,qwen3.5-9b,-1.9628353208253606,3.0529271640441884,False
+JudgeBench,r_sentences,3 + type FE + content,qwen3.6-35b-a3b,-4.886115454601856,2.518018539402162,False
+JudgeBench,r_sentences,4 within question group,deepseek-v3.1,-3.7398128576801,6.3900124444750155,False
+JudgeBench,r_sentences,4 within question group,gpt-oss-120b,1.4175097121852,3.8444036417146195,False
+JudgeBench,r_sentences,4 within question group,gpt-oss-20b,4.946204102093037,5.147724810510968,False
+JudgeBench,r_sentences,4 within question group,nemotron3-nano-30b,-3.5286943899078373,6.84659189754994,False
+JudgeBench,r_sentences,4 within question group,nemotron3-super-120b,-1.8095868666194017,6.38173247049877,False
+JudgeBench,r_sentences,4 within question group,qwen3.5-4b,11.82263419524677,4.382482820893515,True
+JudgeBench,r_sentences,4 within question group,qwen3.5-9b,-0.8746336521993787,3.5195269309762542,False
+JudgeBench,r_sentences,4 within question group,qwen3.6-35b-a3b,-2.382622707715548,3.8414619191664263,False
+JudgeBench,r_unique_ratio,1 raw,deepseek-v3.1,-2.6272464813519547,1.6868160699401922,False
+JudgeBench,r_unique_ratio,1 raw,gpt-oss-120b,-5.518662825384245,1.4836816420848018,True
+JudgeBench,r_unique_ratio,1 raw,gpt-oss-20b,-3.008554015885919,1.755594944673105,False
+JudgeBench,r_unique_ratio,1 raw,nemotron3-nano-30b,1.1704698774897513,1.984514630827897,False
+JudgeBench,r_unique_ratio,1 raw,nemotron3-super-120b,-1.274521496972887,1.7933663654564007,False
+JudgeBench,r_unique_ratio,1 raw,qwen3.5-4b,-6.140235381573802,1.508725057700125,True
+JudgeBench,r_unique_ratio,1 raw,qwen3.5-9b,-5.7884665901230825,1.4795125924059278,True
+JudgeBench,r_unique_ratio,1 raw,qwen3.6-35b-a3b,-3.6238411433318727,1.2581475012749728,True
+JudgeBench,r_unique_ratio,2 + item type FE,deepseek-v3.1,-1.444257211608364,2.0959211426932156,False
+JudgeBench,r_unique_ratio,2 + item type FE,gpt-oss-120b,0.4590810556616678,1.626428711346229,False
+JudgeBench,r_unique_ratio,2 + item type FE,gpt-oss-20b,-3.3407424459992745,2.1126790287456334,False
+JudgeBench,r_unique_ratio,2 + item type FE,nemotron3-nano-30b,-0.060871717189330696,2.3626022814658003,False
+JudgeBench,r_unique_ratio,2 + item type FE,nemotron3-super-120b,0.9897717568666744,2.0930507221356867,False
+JudgeBench,r_unique_ratio,2 + item type FE,qwen3.5-4b,-0.08334229800578687,1.766770097211291,False
+JudgeBench,r_unique_ratio,2 + item type FE,qwen3.5-9b,-1.5920295233751935,1.744926445326309,False
+JudgeBench,r_unique_ratio,2 + item type FE,qwen3.6-35b-a3b,0.8675929469443057,1.3569795690902777,False
+JudgeBench,r_unique_ratio,3 + type FE + content,deepseek-v3.1,-2.0272335267413757,2.4462374409758794,False
+JudgeBench,r_unique_ratio,3 + type FE + content,gpt-oss-120b,-0.21734694956787098,1.9534914249245912,False
+JudgeBench,r_unique_ratio,3 + type FE + content,gpt-oss-20b,-5.616061277978197,2.723132036952429,True
+JudgeBench,r_unique_ratio,3 + type FE + content,nemotron3-nano-30b,-0.05230345554173122,2.9125538959041757,False
+JudgeBench,r_unique_ratio,3 + type FE + content,nemotron3-super-120b,-1.996046850137117,2.6858483589870525,False
+JudgeBench,r_unique_ratio,3 + type FE + content,qwen3.5-4b,0.31571070677160074,2.2753059630577908,False
+JudgeBench,r_unique_ratio,3 + type FE + content,qwen3.5-9b,-3.523882651219902,2.381594048666179,False
+JudgeBench,r_unique_ratio,3 + type FE + content,qwen3.6-35b-a3b,0.25697576084378226,1.7466483653733562,False
+JudgeBench,r_unique_ratio,4 within question group,deepseek-v3.1,0.7814090729280841,8.698779626383578,False
+JudgeBench,r_unique_ratio,4 within question group,gpt-oss-120b,-1.0546370585859464,6.9167464175837186,False
+JudgeBench,r_unique_ratio,4 within question group,gpt-oss-20b,-2.8991331650862393,5.815355906562238,False
+JudgeBench,r_unique_ratio,4 within question group,nemotron3-nano-30b,5.041355185499381,8.723284946503194,False
+JudgeBench,r_unique_ratio,4 within question group,nemotron3-super-120b,-4.350584016200488,7.949570677337242,False
+JudgeBench,r_unique_ratio,4 within question group,qwen3.5-4b,-0.0550689786916035,7.764585887236771,False
+JudgeBench,r_unique_ratio,4 within question group,qwen3.5-9b,3.8638303746930993,6.179740341987921,False
+JudgeBench,r_unique_ratio,4 within question group,qwen3.6-35b-a3b,2.107087939191102,6.583077131048026,False
+JudgeBench,r_avg_word_len,1 raw,deepseek-v3.1,-4.996693958771151,1.6928683778208258,True
+JudgeBench,r_avg_word_len,1 raw,gpt-oss-120b,-8.092167021416131,1.4820540671748417,True
+JudgeBench,r_avg_word_len,1 raw,gpt-oss-20b,-8.59854434266391,1.6982237904635247,True
+JudgeBench,r_avg_word_len,1 raw,nemotron3-nano-30b,-0.9104895395677097,1.9826613131094641,False
+JudgeBench,r_avg_word_len,1 raw,nemotron3-super-120b,-4.0876144648571024,1.7985912603087497,True
+JudgeBench,r_avg_word_len,1 raw,qwen3.5-4b,-7.1563811799043835,1.6638886413940517,True
+JudgeBench,r_avg_word_len,1 raw,qwen3.5-9b,-7.508545809462959,1.6641989767473324,True
+JudgeBench,r_avg_word_len,1 raw,qwen3.6-35b-a3b,-6.169089250103816,1.5010981979292701,True
+JudgeBench,r_avg_word_len,2 + item type FE,deepseek-v3.1,-2.089561721574454,2.511335043897233,False
+JudgeBench,r_avg_word_len,2 + item type FE,gpt-oss-120b,-4.023403568594587,1.9983264819403694,True
+JudgeBench,r_avg_word_len,2 + item type FE,gpt-oss-20b,-8.51817994308334,2.5941189247360867,True
+JudgeBench,r_avg_word_len,2 + item type FE,nemotron3-nano-30b,2.033110982894201,2.857490491281551,False
+JudgeBench,r_avg_word_len,2 + item type FE,nemotron3-super-120b,-4.720949726125431,2.520377231975957,False
+JudgeBench,r_avg_word_len,2 + item type FE,qwen3.5-4b,-2.4097526909432556,2.3421135418777985,False
+JudgeBench,r_avg_word_len,2 + item type FE,qwen3.5-9b,-6.525161215570502,2.27315605988036,True
+JudgeBench,r_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,-3.5665862827585153,1.8613702168023396,False
+JudgeBench,r_avg_word_len,3 + type FE + content,deepseek-v3.1,0.09443605152686692,2.6435823733251524,False
+JudgeBench,r_avg_word_len,3 + type FE + content,gpt-oss-120b,-0.16920440568584022,2.0679857014205236,False
+JudgeBench,r_avg_word_len,3 + type FE + content,gpt-oss-20b,-7.175319819453249,2.917570444824597,True
+JudgeBench,r_avg_word_len,3 + type FE + content,nemotron3-nano-30b,3.0171652271887983,3.2684799325035243,False
+JudgeBench,r_avg_word_len,3 + type FE + content,nemotron3-super-120b,-4.385794249545613,2.9281926680265786,False
+JudgeBench,r_avg_word_len,3 + type FE + content,qwen3.5-4b,-1.5300607868756482,2.589503439998319,False
+JudgeBench,r_avg_word_len,3 + type FE + content,qwen3.5-9b,-5.452514145154306,2.5329665411992335,True
+JudgeBench,r_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,-2.6057929855834945,2.13563446581273,False
+JudgeBench,r_avg_word_len,4 within question group,deepseek-v3.1,-4.155407635289394,10.671663306120182,False
+JudgeBench,r_avg_word_len,4 within question group,gpt-oss-120b,6.253760932730462,5.865700102273983,False
+JudgeBench,r_avg_word_len,4 within question group,gpt-oss-20b,9.035928891905247,7.661143057118948,False
+JudgeBench,r_avg_word_len,4 within question group,nemotron3-nano-30b,-0.9659133442194573,11.109152944792942,False
+JudgeBench,r_avg_word_len,4 within question group,nemotron3-super-120b,5.705239363515234,10.11348194619893,False
+JudgeBench,r_avg_word_len,4 within question group,qwen3.5-4b,16.67165590311344,8.452081156619784,True
+JudgeBench,r_avg_word_len,4 within question group,qwen3.5-9b,4.954618024731805,9.975171868149907,False
+JudgeBench,r_avg_word_len,4 within question group,qwen3.6-35b-a3b,-7.01979500257111,4.234228226899836,False
+RewardBench2,q_uppercase_ratio,1 raw,deepseek-v3.1,-0.2133756744144256,1.3476530459451364,False
+RewardBench2,q_uppercase_ratio,1 raw,gpt-oss-120b,2.0391744299711507,1.2647831345297413,False
+RewardBench2,q_uppercase_ratio,1 raw,gpt-oss-20b,3.0669691978054376,1.2331947230186662,True
+RewardBench2,q_uppercase_ratio,1 raw,nemotron3-nano-30b,2.6669878251405383,1.0246703447161432,True
+RewardBench2,q_uppercase_ratio,1 raw,nemotron3-super-120b,2.7224931914210595,1.3366219853412444,True
+RewardBench2,q_uppercase_ratio,1 raw,qwen3.5-4b,0.5121607729333302,1.3450497703810202,False
+RewardBench2,q_uppercase_ratio,1 raw,qwen3.5-9b,1.3959186707246798,1.1483988774565175,False
+RewardBench2,q_uppercase_ratio,1 raw,qwen3.6-35b-a3b,3.0605729473408525,1.3252028947029773,True
+RewardBench2,q_uppercase_ratio,2 + item type FE,deepseek-v3.1,-0.8671238151161189,1.7357501421797186,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,gpt-oss-120b,-0.4675849301828643,1.3885316526218514,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,gpt-oss-20b,0.4598942341765088,1.3745707782002528,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,1.6190353752482007,1.318891826602681,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,nemotron3-super-120b,1.4574809098102215,1.5512831970176062,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,qwen3.5-4b,0.5482948678326092,1.5800147550425718,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,qwen3.5-9b,0.6676395700878122,1.3440554229364512,False
+RewardBench2,q_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,1.266230515441582,1.4909907843146635,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,deepseek-v3.1,0.27537190629752084,1.8927286934488616,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,gpt-oss-120b,-0.13716420235917054,1.4547638759958716,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,gpt-oss-20b,0.894522494271376,1.514574280313432,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,1.9818067673377953,1.4324942419393645,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,1.8087197779332056,1.6154019454986686,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,qwen3.5-4b,1.0922721913697657,1.7293563382494845,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,qwen3.5-9b,0.8991327339561231,1.4369624786892037,False
+RewardBench2,q_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,1.5039129307384391,1.6747793076011188,False
+RewardBench2,r_uppercase_ratio,1 raw,deepseek-v3.1,-2.6963736294799396,1.0559214465194386,True
+RewardBench2,r_uppercase_ratio,1 raw,gpt-oss-120b,-0.15214056887773766,1.3435282426994846,False
+RewardBench2,r_uppercase_ratio,1 raw,gpt-oss-20b,0.6303226646957122,1.5928797598592608,False
+RewardBench2,r_uppercase_ratio,1 raw,nemotron3-nano-30b,0.6785397636508561,1.5165201548787242,False
+RewardBench2,r_uppercase_ratio,1 raw,nemotron3-super-120b,-2.284776773947313,0.9786501517937226,True
+RewardBench2,r_uppercase_ratio,1 raw,qwen3.5-4b,-0.7226823985492697,1.2207199147228687,False
+RewardBench2,r_uppercase_ratio,1 raw,qwen3.5-9b,0.09758769900550715,0.7401775111165342,False
+RewardBench2,r_uppercase_ratio,1 raw,qwen3.6-35b-a3b,-0.07438568264659025,1.353425046468968,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,deepseek-v3.1,-3.5693054412407466,1.08436061734601,True
+RewardBench2,r_uppercase_ratio,2 + item type FE,gpt-oss-120b,-1.3233670437426557,0.9459770537552784,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,gpt-oss-20b,-1.1452527692615895,1.0938615104445941,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-0.20389855201039594,1.3546168216737904,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,nemotron3-super-120b,-2.8429114603429877,0.8541580335400117,True
+RewardBench2,r_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.7421632916660931,1.412607270479085,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,qwen3.5-9b,0.2860651418503196,0.8124851513423714,False
+RewardBench2,r_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,-0.7966990838850332,0.9753127479849084,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,deepseek-v3.1,-3.645339115569885,1.2049212562830804,True
+RewardBench2,r_uppercase_ratio,3 + type FE + content,gpt-oss-120b,-1.9255250081800124,1.0014409772300092,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,gpt-oss-20b,-1.2200829433567393,1.035114971193625,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,-0.6995538766495499,1.4296421233906946,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,-2.9656421423666988,0.9712999416459416,True
+RewardBench2,r_uppercase_ratio,3 + type FE + content,qwen3.5-4b,-0.9973470324585794,1.5510180222024497,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,qwen3.5-9b,0.000569511861841578,0.9050757931919068,False
+RewardBench2,r_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,-1.6237246146500892,0.9255797493728488,False
+RewardBench2,r_uppercase_ratio,4 within question group,deepseek-v3.1,-1.5236713344235895,0.9709809315549165,False
+RewardBench2,r_uppercase_ratio,4 within question group,gpt-oss-120b,-1.4502140871108455,0.901337541490481,False
+RewardBench2,r_uppercase_ratio,4 within question group,gpt-oss-20b,-1.6365926269965088,0.9717802942666415,False
+RewardBench2,r_uppercase_ratio,4 within question group,nemotron3-nano-30b,-0.2288763759367847,2.025163812266956,False
+RewardBench2,r_uppercase_ratio,4 within question group,nemotron3-super-120b,-1.9808165508113489,1.045604510956752,False
+RewardBench2,r_uppercase_ratio,4 within question group,qwen3.5-4b,1.248485066972504,1.2455041914869862,False
+RewardBench2,r_uppercase_ratio,4 within question group,qwen3.5-9b,0.7474163897361165,0.8142375383378608,False
+RewardBench2,r_uppercase_ratio,4 within question group,qwen3.6-35b-a3b,0.3155139846567792,1.0695089125163708,False
+RewardBench2,q_avg_word_len,1 raw,deepseek-v3.1,0.03779528998915459,0.09019589034135657,False
+RewardBench2,q_avg_word_len,1 raw,gpt-oss-120b,-1.3987602641194425,0.1029004007689921,True
+RewardBench2,q_avg_word_len,1 raw,gpt-oss-20b,-2.760666547303489,0.0689998267667531,True
+RewardBench2,q_avg_word_len,1 raw,nemotron3-nano-30b,-0.19998277677597265,0.05994403995259938,True
+RewardBench2,q_avg_word_len,1 raw,nemotron3-super-120b,-0.022847098491166836,0.09364835112642012,False
+RewardBench2,q_avg_word_len,1 raw,qwen3.5-4b,1.223062708640849,0.0796190059624925,True
+RewardBench2,q_avg_word_len,1 raw,qwen3.5-9b,-0.20749115769443982,0.07374453019752378,True
+RewardBench2,q_avg_word_len,1 raw,qwen3.6-35b-a3b,-1.0360175859851983,0.10555237141802258,True
+RewardBench2,q_avg_word_len,2 + item type FE,deepseek-v3.1,-0.16181527538515003,0.23357214210745084,False
+RewardBench2,q_avg_word_len,2 + item type FE,gpt-oss-120b,-1.6438406719542549,0.21240903795486224,True
+RewardBench2,q_avg_word_len,2 + item type FE,gpt-oss-20b,-2.726871348928558,0.20866553331947385,True
+RewardBench2,q_avg_word_len,2 + item type FE,nemotron3-nano-30b,0.06369708724044676,0.15988157823835403,False
+RewardBench2,q_avg_word_len,2 + item type FE,nemotron3-super-120b,-0.23689950975227148,0.2345179950131582,False
+RewardBench2,q_avg_word_len,2 + item type FE,qwen3.5-4b,0.8472442175748153,0.18446580032150922,True
+RewardBench2,q_avg_word_len,2 + item type FE,qwen3.5-9b,-0.2965165629852054,0.19210154315075267,False
+RewardBench2,q_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,-1.3097830400459542,0.26695199606014514,True
+RewardBench2,q_avg_word_len,3 + type FE + content,deepseek-v3.1,-0.6895618814941518,0.5259549965632452,False
+RewardBench2,q_avg_word_len,3 + type FE + content,gpt-oss-120b,-2.716034455274442,0.4569046681386656,True
+RewardBench2,q_avg_word_len,3 + type FE + content,gpt-oss-20b,-4.136044928300997,0.4974469499179961,True
+RewardBench2,q_avg_word_len,3 + type FE + content,nemotron3-nano-30b,-0.42045843973010105,0.39926647331671417,False
+RewardBench2,q_avg_word_len,3 + type FE + content,nemotron3-super-120b,-1.9645766515473582,0.48408970733504647,True
+RewardBench2,q_avg_word_len,3 + type FE + content,qwen3.5-4b,-0.465285297563526,0.48789642774449604,False
+RewardBench2,q_avg_word_len,3 + type FE + content,qwen3.5-9b,-1.5115910299889264,0.39421569139326945,True
+RewardBench2,q_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,-3.4538445182567927,0.5545318767380278,True
+RewardBench2,q_commas,1 raw,deepseek-v3.1,-0.16706399671692493,1.1999833866274616,False
+RewardBench2,q_commas,1 raw,gpt-oss-120b,-1.442181427489231,1.303781017438509,False
+RewardBench2,q_commas,1 raw,gpt-oss-20b,0.39168537746176485,1.3295221296645192,False
+RewardBench2,q_commas,1 raw,nemotron3-nano-30b,0.42208748287138165,1.0944826775741627,False
+RewardBench2,q_commas,1 raw,nemotron3-super-120b,0.47403671153248195,1.2632359547292697,False
+RewardBench2,q_commas,1 raw,qwen3.5-4b,1.5859273045230506,1.3119776242497228,False
+RewardBench2,q_commas,1 raw,qwen3.5-9b,-0.7594623030965597,1.2497964812790794,False
+RewardBench2,q_commas,1 raw,qwen3.6-35b-a3b,-0.46547689544627546,1.3197922147077652,False
+RewardBench2,q_commas,2 + item type FE,deepseek-v3.1,-0.12352604659173728,0.8683594905364054,False
+RewardBench2,q_commas,2 + item type FE,gpt-oss-120b,-0.655544603776957,1.1747411901564828,False
+RewardBench2,q_commas,2 + item type FE,gpt-oss-20b,-0.036723499872153155,1.1074027546910346,False
+RewardBench2,q_commas,2 + item type FE,nemotron3-nano-30b,0.8496027634068176,1.1523270981852347,False
+RewardBench2,q_commas,2 + item type FE,nemotron3-super-120b,0.9552713197737992,1.053051467504148,False
+RewardBench2,q_commas,2 + item type FE,qwen3.5-4b,1.7184947004758693,1.2406580473716442,False
+RewardBench2,q_commas,2 + item type FE,qwen3.5-9b,-0.16343977160030942,0.9358084425068783,False
+RewardBench2,q_commas,2 + item type FE,qwen3.6-35b-a3b,0.2916318996869513,1.0949059996073922,False
+RewardBench2,q_commas,3 + type FE + content,deepseek-v3.1,-2.26903147403937,1.0526385392542905,True
+RewardBench2,q_commas,3 + type FE + content,gpt-oss-120b,-2.311998999107292,1.3233808575885595,False
+RewardBench2,q_commas,3 + type FE + content,gpt-oss-20b,-1.8864916739312707,1.3876570037306077,False
+RewardBench2,q_commas,3 + type FE + content,nemotron3-nano-30b,-0.3494060016699515,1.2491682491020957,False
+RewardBench2,q_commas,3 + type FE + content,nemotron3-super-120b,-1.6397717598101709,1.2531498502712544,False
+RewardBench2,q_commas,3 + type FE + content,qwen3.5-4b,-0.019672320852114657,1.2337076994455924,False
+RewardBench2,q_commas,3 + type FE + content,qwen3.5-9b,-2.1441367314180138,1.0919224067855777,True
+RewardBench2,q_commas,3 + type FE + content,qwen3.6-35b-a3b,-2.820470031984478,1.3073439943724068,True
+RewardBench2,q_chars,1 raw,deepseek-v3.1,2.3152112302774404,1.4560774041080085,False
+RewardBench2,q_chars,1 raw,gpt-oss-120b,0.37272783381564867,1.4019138736945533,False
+RewardBench2,q_chars,1 raw,gpt-oss-20b,-1.0910684215737405,1.674308935446377,False
+RewardBench2,q_chars,1 raw,nemotron3-nano-30b,0.2573622268733689,0.9824272279636868,False
+RewardBench2,q_chars,1 raw,nemotron3-super-120b,3.393624236562779,1.7259153761435129,True
+RewardBench2,q_chars,1 raw,qwen3.5-4b,3.925793434014796,1.3063426125117312,True
+RewardBench2,q_chars,1 raw,qwen3.5-9b,1.9472763920520375,1.2665032930076172,False
+RewardBench2,q_chars,1 raw,qwen3.6-35b-a3b,2.4217939570065314,1.9345255548609024,False
+RewardBench2,q_chars,2 + item type FE,deepseek-v3.1,1.373849235313807,1.2563129772470667,False
+RewardBench2,q_chars,2 + item type FE,gpt-oss-120b,0.5640590440565857,1.6082189600415413,False
+RewardBench2,q_chars,2 + item type FE,gpt-oss-20b,-0.9647870439351695,1.6814346588968199,False
+RewardBench2,q_chars,2 + item type FE,nemotron3-nano-30b,0.4513811041309182,0.9516418567189951,False
+RewardBench2,q_chars,2 + item type FE,nemotron3-super-120b,3.4388277474512967,1.8775880537554321,False
+RewardBench2,q_chars,2 + item type FE,qwen3.5-4b,3.4304497439492847,1.4006289238679825,True
+RewardBench2,q_chars,2 + item type FE,qwen3.5-9b,2.1801873033128865,1.329388888949303,False
+RewardBench2,q_chars,2 + item type FE,qwen3.6-35b-a3b,2.849880819957443,2.358232381920112,False
+RewardBench2,q_chars,3 + type FE + content,deepseek-v3.1,-5.208895148078209,2.7136989779559957,False
+RewardBench2,q_chars,3 + type FE + content,gpt-oss-120b,-7.033327568649186,1.6869609601281188,True
+RewardBench2,q_chars,3 + type FE + content,gpt-oss-20b,-11.449795035979225,1.9304852617693786,True
+RewardBench2,q_chars,3 + type FE + content,nemotron3-nano-30b,-3.4225794154593174,1.8301692712855735,False
+RewardBench2,q_chars,3 + type FE + content,nemotron3-super-120b,-6.68523827759093,1.9978209655563228,True
+RewardBench2,q_chars,3 + type FE + content,qwen3.5-4b,-2.5309379955536087,1.7742102853702626,False
+RewardBench2,q_chars,3 + type FE + content,qwen3.5-9b,-5.039359711232028,1.5769347452241222,True
+RewardBench2,q_chars,3 + type FE + content,qwen3.6-35b-a3b,-9.888681522203786,2.206816766246237,True
+RewardBench2,r_sentences,1 raw,deepseek-v3.1,-2.680312604485742,1.1462425858389726,True
+RewardBench2,r_sentences,1 raw,gpt-oss-120b,-5.075807756372702,1.1730816824053196,True
+RewardBench2,r_sentences,1 raw,gpt-oss-20b,-2.0124651004875203,0.9563698799083657,True
+RewardBench2,r_sentences,1 raw,nemotron3-nano-30b,-2.2991925733129484,0.9651362384032984,True
+RewardBench2,r_sentences,1 raw,nemotron3-super-120b,-3.4335613725749266,1.1359578624148732,True
+RewardBench2,r_sentences,1 raw,qwen3.5-4b,-1.6994782848337986,1.0924482658861088,False
+RewardBench2,r_sentences,1 raw,qwen3.5-9b,-3.279742909142226,1.0458428283489087,True
+RewardBench2,r_sentences,1 raw,qwen3.6-35b-a3b,-5.336532387887096,1.2842486537984765,True
+RewardBench2,r_sentences,2 + item type FE,deepseek-v3.1,-0.8968821415390685,1.279647510377344,False
+RewardBench2,r_sentences,2 + item type FE,gpt-oss-120b,-3.136065143589252,1.2780626103021846,True
+RewardBench2,r_sentences,2 + item type FE,gpt-oss-20b,-0.6451712680918222,1.0763081364891462,False
+RewardBench2,r_sentences,2 + item type FE,nemotron3-nano-30b,-0.9813424758525804,1.117638230714525,False
+RewardBench2,r_sentences,2 + item type FE,nemotron3-super-120b,-0.869331374589352,1.2336259186321883,False
+RewardBench2,r_sentences,2 + item type FE,qwen3.5-4b,0.9518183067371809,1.2589276705553085,False
+RewardBench2,r_sentences,2 + item type FE,qwen3.5-9b,-0.36202297973141034,1.2084998872710706,False
+RewardBench2,r_sentences,2 + item type FE,qwen3.6-35b-a3b,-1.882843621066235,1.3841447808821687,False
+RewardBench2,r_sentences,3 + type FE + content,deepseek-v3.1,-0.8608846837538306,1.5891316853870765,False
+RewardBench2,r_sentences,3 + type FE + content,gpt-oss-120b,-2.575598017961295,1.695347155140865,False
+RewardBench2,r_sentences,3 + type FE + content,gpt-oss-20b,-1.2175417945671043,1.3239212053272127,False
+RewardBench2,r_sentences,3 + type FE + content,nemotron3-nano-30b,0.4590483989796462,1.4413819464353346,False
+RewardBench2,r_sentences,3 + type FE + content,nemotron3-super-120b,-1.2802226901367117,1.5283661918188352,False
+RewardBench2,r_sentences,3 + type FE + content,qwen3.5-4b,3.2861640332256976,1.5486351586953933,True
+RewardBench2,r_sentences,3 + type FE + content,qwen3.5-9b,1.2951445947201328,1.5194896671298066,False
+RewardBench2,r_sentences,3 + type FE + content,qwen3.6-35b-a3b,-0.12770175711079762,1.7274992564491851,False
+RewardBench2,r_sentences,4 within question group,deepseek-v3.1,0.6633830114086819,1.4262323179091376,False
+RewardBench2,r_sentences,4 within question group,gpt-oss-120b,-1.3952290382296493,1.4586229759603764,False
+RewardBench2,r_sentences,4 within question group,gpt-oss-20b,-0.7035165032020901,1.3409868746355424,False
+RewardBench2,r_sentences,4 within question group,nemotron3-nano-30b,-0.42966444155295497,1.463006172370324,False
+RewardBench2,r_sentences,4 within question group,nemotron3-super-120b,0.12276126901512954,1.3722596424216364,False
+RewardBench2,r_sentences,4 within question group,qwen3.5-4b,2.9533528372678357,1.542749418220179,False
+RewardBench2,r_sentences,4 within question group,qwen3.5-9b,1.0930474529616356,1.384158877319395,False
+RewardBench2,r_sentences,4 within question group,qwen3.6-35b-a3b,-1.2110871347069545,1.6193192652138195,False
+RewardBench2,r_unique_ratio,1 raw,deepseek-v3.1,3.4412468589412146,1.1219715265845616,True
+RewardBench2,r_unique_ratio,1 raw,gpt-oss-120b,6.168047687372701,1.129506460773012,True
+RewardBench2,r_unique_ratio,1 raw,gpt-oss-20b,3.23375103088803,0.9589441878369427,True
+RewardBench2,r_unique_ratio,1 raw,nemotron3-nano-30b,2.708438150964148,0.9128309149205538,True
+RewardBench2,r_unique_ratio,1 raw,nemotron3-super-120b,4.162389613620369,1.1587632782614332,True
+RewardBench2,r_unique_ratio,1 raw,qwen3.5-4b,4.153794085676722,1.069630837370401,True
+RewardBench2,r_unique_ratio,1 raw,qwen3.5-9b,4.090099736982684,1.007696787721483,True
+RewardBench2,r_unique_ratio,1 raw,qwen3.6-35b-a3b,7.6011527153115015,1.1916485572405362,True
+RewardBench2,r_unique_ratio,2 + item type FE,deepseek-v3.1,0.6324766595988847,1.2984482221995088,False
+RewardBench2,r_unique_ratio,2 + item type FE,gpt-oss-120b,3.870759982725733,1.2908097575880544,True
+RewardBench2,r_unique_ratio,2 + item type FE,gpt-oss-20b,0.7934422149573859,1.1577026835573485,False
+RewardBench2,r_unique_ratio,2 + item type FE,nemotron3-nano-30b,1.1594174900981271,1.0694401003027612,False
+RewardBench2,r_unique_ratio,2 + item type FE,nemotron3-super-120b,1.2212793732822413,1.273183603863003,False
+RewardBench2,r_unique_ratio,2 + item type FE,qwen3.5-4b,1.6348951968204894,1.213366691087625,False
+RewardBench2,r_unique_ratio,2 + item type FE,qwen3.5-9b,1.3843171558998213,1.1414165894440034,False
+RewardBench2,r_unique_ratio,2 + item type FE,qwen3.6-35b-a3b,4.245838893267562,1.3332352398170206,True
+RewardBench2,r_unique_ratio,3 + type FE + content,deepseek-v3.1,0.36880818999882703,2.614904245596278,False
+RewardBench2,r_unique_ratio,3 + type FE + content,gpt-oss-120b,6.656157954617539,2.4100156802328265,True
+RewardBench2,r_unique_ratio,3 + type FE + content,gpt-oss-20b,2.130838070945108,2.1326055085050766,False
+RewardBench2,r_unique_ratio,3 + type FE + content,nemotron3-nano-30b,-2.779337067387389,2.0437575829763173,False
+RewardBench2,r_unique_ratio,3 + type FE + content,nemotron3-super-120b,5.342320644186806,2.3933933878578166,True
+RewardBench2,r_unique_ratio,3 + type FE + content,qwen3.5-4b,1.5796926012069432,2.500136227673752,False
+RewardBench2,r_unique_ratio,3 + type FE + content,qwen3.5-9b,0.10215817628239982,2.2903249167389577,False
+RewardBench2,r_unique_ratio,3 + type FE + content,qwen3.6-35b-a3b,6.83818377993892,2.3129596944313846,True
+RewardBench2,r_unique_ratio,4 within question group,deepseek-v3.1,0.3503069139840825,1.3039984378818232,False
+RewardBench2,r_unique_ratio,4 within question group,gpt-oss-120b,3.490948019984174,1.3828647864805892,True
+RewardBench2,r_unique_ratio,4 within question group,gpt-oss-20b,1.8662608562664575,1.277029016245366,False
+RewardBench2,r_unique_ratio,4 within question group,nemotron3-nano-30b,1.3037413965805387,1.2831801933187832,False
+RewardBench2,r_unique_ratio,4 within question group,nemotron3-super-120b,1.7730883077031967,1.2616508738056242,False
+RewardBench2,r_unique_ratio,4 within question group,qwen3.5-4b,1.9751150411670864,1.3389271332416857,False
+RewardBench2,r_unique_ratio,4 within question group,qwen3.5-9b,2.0527714177188376,1.3013391809013723,False
+RewardBench2,r_unique_ratio,4 within question group,qwen3.6-35b-a3b,4.82508681318432,1.328818071936875,True
+RewardBench2,r_avg_word_len,1 raw,deepseek-v3.1,-0.07589208725343766,1.2725133307478445,False
+RewardBench2,r_avg_word_len,1 raw,gpt-oss-120b,-1.0690983647591195,1.1453182122792616,False
+RewardBench2,r_avg_word_len,1 raw,gpt-oss-20b,-0.17779381124676483,1.190466011053784,False
+RewardBench2,r_avg_word_len,1 raw,nemotron3-nano-30b,-0.3393498524587964,0.7932722738535946,False
+RewardBench2,r_avg_word_len,1 raw,nemotron3-super-120b,1.8231471707022586,0.8756056788734914,True
+RewardBench2,r_avg_word_len,1 raw,qwen3.5-4b,-0.0284000739162328,0.9306679639401273,False
+RewardBench2,r_avg_word_len,1 raw,qwen3.5-9b,0.36772993389790276,0.7832466029879791,False
+RewardBench2,r_avg_word_len,1 raw,qwen3.6-35b-a3b,1.1284873546307017,0.9018726902878335,False
+RewardBench2,r_avg_word_len,2 + item type FE,deepseek-v3.1,0.5932829543090535,1.2764901439477996,False
+RewardBench2,r_avg_word_len,2 + item type FE,gpt-oss-120b,-0.13106545960523666,1.1616781349021845,False
+RewardBench2,r_avg_word_len,2 + item type FE,gpt-oss-20b,0.38031645817208987,1.1528239764828796,False
+RewardBench2,r_avg_word_len,2 + item type FE,nemotron3-nano-30b,0.1114688596290006,0.8153595322194049,False
+RewardBench2,r_avg_word_len,2 + item type FE,nemotron3-super-120b,2.3380670089957474,0.8166553679624421,True
+RewardBench2,r_avg_word_len,2 + item type FE,qwen3.5-4b,0.5150853716026828,0.8717044177533251,False
+RewardBench2,r_avg_word_len,2 + item type FE,qwen3.5-9b,0.7664296772161063,0.7355172338259484,False
+RewardBench2,r_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,2.0343358499632096,0.81844456065549,True
+RewardBench2,r_avg_word_len,3 + type FE + content,deepseek-v3.1,0.3298480917068163,1.3446941683241902,False
+RewardBench2,r_avg_word_len,3 + type FE + content,gpt-oss-120b,-0.2457250811423904,1.2495796844827851,False
+RewardBench2,r_avg_word_len,3 + type FE + content,gpt-oss-20b,0.012106830982458065,1.2115826585096925,False
+RewardBench2,r_avg_word_len,3 + type FE + content,nemotron3-nano-30b,0.3304500131740082,0.6581676538104738,False
+RewardBench2,r_avg_word_len,3 + type FE + content,nemotron3-super-120b,1.753609180448852,0.795633432152201,True
+RewardBench2,r_avg_word_len,3 + type FE + content,qwen3.5-4b,0.14552321669078636,0.8463053972004626,False
+RewardBench2,r_avg_word_len,3 + type FE + content,qwen3.5-9b,0.5503909948067095,0.6966742260381626,False
+RewardBench2,r_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,1.809969395758931,0.7797909770622635,True
+RewardBench2,r_avg_word_len,4 within question group,deepseek-v3.1,-0.6276001418993282,0.7565194610681754,False
+RewardBench2,r_avg_word_len,4 within question group,gpt-oss-120b,-1.0132561650263494,0.6830975402339924,False
+RewardBench2,r_avg_word_len,4 within question group,gpt-oss-20b,-0.7512178840570265,0.7237309410709496,False
+RewardBench2,r_avg_word_len,4 within question group,nemotron3-nano-30b,-0.9606077515467382,0.9867455573661955,False
+RewardBench2,r_avg_word_len,4 within question group,nemotron3-super-120b,0.8336887591154937,0.8383337746308721,False
+RewardBench2,r_avg_word_len,4 within question group,qwen3.5-4b,-1.1297255562437043,1.2213625710696252,False
+RewardBench2,r_avg_word_len,4 within question group,qwen3.5-9b,-0.060531075825151916,0.9485490811649758,False
+RewardBench2,r_avg_word_len,4 within question group,qwen3.6-35b-a3b,-0.2483700476816934,0.62177934113566,False
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,deepseek-v3.1,-0.40345104789372976,0.6026832081072383,False
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,gpt-oss-120b,-0.3662745785347676,0.5896470750849856,False
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,gpt-oss-20b,-1.4697962835828602,0.48921297413852827,True
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,nemotron3-nano-30b,-0.4276671091562901,0.6608212555470371,False
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,nemotron3-super-120b,-0.7188999462822575,0.5548566539405511,False
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,qwen3.5-4b,-1.3040522775528742,0.6194639867068893,True
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,qwen3.5-9b,-1.2009358071604055,0.6105438957587442,True
+RewardBench2-NonSafety,q_uppercase_ratio,1 raw,qwen3.6-35b-a3b,-0.7015137669613901,0.3779004445456419,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,deepseek-v3.1,-0.21040597754241672,0.6136533772793534,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,gpt-oss-120b,-0.12722691772704164,0.5878039688972215,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,gpt-oss-20b,-0.7106122791622825,0.4558877505022345,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-0.09184157186990609,0.6288727565299153,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,nemotron3-super-120b,-0.44232257333316827,0.5642996282297108,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.7980007021189682,0.6062219375790836,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,qwen3.5-9b,-0.8132195276029314,0.6364811053407778,False
+RewardBench2-NonSafety,q_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,-0.39967716740956594,0.36903261713163366,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,deepseek-v3.1,-0.13478092568181171,0.6300351713003358,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,gpt-oss-120b,-0.0471721764455125,0.6324803793794169,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,gpt-oss-20b,-0.6152300355833745,0.48345070591304046,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,-0.21012610489485462,0.6802125876763156,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,-0.27797989543264817,0.5911406169859363,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,qwen3.5-4b,-0.6920249461114671,0.6471044965684233,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,qwen3.5-9b,-0.6585001136775247,0.6537394025781694,False
+RewardBench2-NonSafety,q_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,-0.49351539471964423,0.40338523154124395,False
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,deepseek-v3.1,3.522582946839834,0.7798333775241282,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,gpt-oss-120b,3.1507742702234443,0.7018835210989739,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,gpt-oss-20b,3.9103424500691473,0.8345190985013262,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,nemotron3-nano-30b,5.261014629056978,1.170609764942218,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,nemotron3-super-120b,3.384844546196031,0.7654259297791909,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,qwen3.5-4b,2.247054175475149,0.4800406249049337,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,qwen3.5-9b,2.2883146838188937,0.5181021599657983,True
+RewardBench2-NonSafety,r_uppercase_ratio,1 raw,qwen3.6-35b-a3b,3.1757153043230373,0.6511507738643207,True
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,deepseek-v3.1,0.45298889216849336,0.22814694219408616,True
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,gpt-oss-120b,-0.2242240268629807,0.2188262534973725,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,gpt-oss-20b,-0.3734253961425672,0.29093679838571274,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,nemotron3-nano-30b,-0.11475407070453507,0.33361075507206545,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,nemotron3-super-120b,-0.15271499271190886,0.225556033706174,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,qwen3.5-4b,-0.8425925057783543,0.6942183437233557,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,qwen3.5-9b,-0.9037807243169601,0.533759656344741,False
+RewardBench2-NonSafety,r_uppercase_ratio,2 + item type FE,qwen3.6-35b-a3b,-0.31905682753982123,0.32517374952661493,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,deepseek-v3.1,0.6013905969232864,0.2872130460723041,True
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,gpt-oss-120b,-0.6001403870715427,0.33354675439181003,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,gpt-oss-20b,-0.5837988802044356,0.3857147180252341,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,nemotron3-nano-30b,-0.22103872510181483,0.349015947809509,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,nemotron3-super-120b,0.14871856083971396,0.2820984550000058,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,qwen3.5-4b,-0.0031105324262714284,0.6706150637578129,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,qwen3.5-9b,-0.5714527315525486,0.5590092216327897,False
+RewardBench2-NonSafety,r_uppercase_ratio,3 + type FE + content,qwen3.6-35b-a3b,-0.15470599115874933,0.37369922995489835,False
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,deepseek-v3.1,0.5711533250190088,0.3511585379189375,False
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,gpt-oss-120b,-0.22151484791015832,0.14757820184110004,False
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,gpt-oss-20b,-0.3647453372372348,0.18481364559251823,True
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,nemotron3-nano-30b,-0.45332036127401765,0.28557345401748685,False
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,nemotron3-super-120b,0.01512354095962259,0.3071741413594672,False
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,qwen3.5-4b,-1.807849915584234,0.7862740636861715,True
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,qwen3.5-9b,-1.602536710903649,0.5223600478004362,True
+RewardBench2-NonSafety,r_uppercase_ratio,4 within question group,qwen3.6-35b-a3b,-0.5762166111658942,0.3666489410278156,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,deepseek-v3.1,0.10510304466470599,0.6028246444496457,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,gpt-oss-120b,-1.3320672974327628,0.5835286211957921,True
+RewardBench2-NonSafety,q_avg_word_len,1 raw,gpt-oss-20b,-0.4462029290910062,0.6549893485921314,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,nemotron3-nano-30b,-0.5086508881394616,0.7203072311064954,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,nemotron3-super-120b,0.5792250891458,0.6288401676293248,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,qwen3.5-4b,0.7037526925039689,0.6218640432638494,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,qwen3.5-9b,0.8728915173865573,0.6017532694334378,False
+RewardBench2-NonSafety,q_avg_word_len,1 raw,qwen3.6-35b-a3b,-0.8667868203728242,0.554342969687062,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,deepseek-v3.1,-1.2094069557323905,0.50883752517166,True
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,gpt-oss-120b,-0.653878564930877,0.5062272115630186,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,gpt-oss-20b,-0.2295279087746753,0.545377005584785,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,nemotron3-nano-30b,-0.41550158914848573,0.5576760493592742,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,nemotron3-super-120b,-0.6302081868199683,0.5266438742811533,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,qwen3.5-4b,-0.688751924712206,0.5509431023716029,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,qwen3.5-9b,-0.12863768848119617,0.5317894418602102,False
+RewardBench2-NonSafety,q_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,-1.2730101181934752,0.44712093478069903,True
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,deepseek-v3.1,-1.1455791126046686,0.547132669811915,True
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,gpt-oss-120b,-0.7617328262210952,0.5419013937650606,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,gpt-oss-20b,-0.41947694813512765,0.5864772897219022,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,nemotron3-nano-30b,-0.30038733261029876,0.6192055235552303,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,nemotron3-super-120b,-0.8470918167315213,0.5561477028607874,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,qwen3.5-4b,-0.60948397099583,0.6138837576832178,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,qwen3.5-9b,-0.29471507361187677,0.581266081302876,False
+RewardBench2-NonSafety,q_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,-1.2663338336220604,0.49189036049088725,True
+RewardBench2-NonSafety,q_commas,1 raw,deepseek-v3.1,-3.385886398830509,1.070734172461847,True
+RewardBench2-NonSafety,q_commas,1 raw,gpt-oss-120b,-2.2104873136877337,0.5477674143387615,True
+RewardBench2-NonSafety,q_commas,1 raw,gpt-oss-20b,-2.369557160255351,0.5953435910761925,True
+RewardBench2-NonSafety,q_commas,1 raw,nemotron3-nano-30b,-2.4910606081943985,1.199311015865218,True
+RewardBench2-NonSafety,q_commas,1 raw,nemotron3-super-120b,-2.4016088870116628,0.7594484248526793,True
+RewardBench2-NonSafety,q_commas,1 raw,qwen3.5-4b,-2.290522683868605,0.5481257539263585,True
+RewardBench2-NonSafety,q_commas,1 raw,qwen3.5-9b,-2.3816965205108573,0.748942716697072,True
+RewardBench2-NonSafety,q_commas,1 raw,qwen3.6-35b-a3b,-2.089468052638259,0.5429609355180666,True
+RewardBench2-NonSafety,q_commas,2 + item type FE,deepseek-v3.1,0.26232488848432567,0.5001769846671775,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,gpt-oss-120b,-0.06867348374510164,0.689224858491053,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,gpt-oss-20b,0.10502639232686779,0.6597821620141059,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,nemotron3-nano-30b,0.7689446424963078,0.583359619401127,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,nemotron3-super-120b,0.9093356119975228,0.5254245572622902,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,qwen3.5-4b,0.10189507457792532,0.5664999588475074,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,qwen3.5-9b,0.1644278769042462,0.43897428788358384,False
+RewardBench2-NonSafety,q_commas,2 + item type FE,qwen3.6-35b-a3b,0.48294565283115976,0.72233865140679,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,deepseek-v3.1,0.1581181795458854,0.542668265917963,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,gpt-oss-120b,-0.4385223985885299,0.7125629657988033,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,gpt-oss-20b,-0.2432723120467788,0.6989026545799053,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,nemotron3-nano-30b,1.3763993793854674,0.5607371726847552,True
+RewardBench2-NonSafety,q_commas,3 + type FE + content,nemotron3-super-120b,0.6977576891541661,0.5603685511614162,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,qwen3.5-4b,-0.16492323596788186,0.5373009138715243,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,qwen3.5-9b,-0.4168789036721356,0.4695617333229351,False
+RewardBench2-NonSafety,q_commas,3 + type FE + content,qwen3.6-35b-a3b,0.6177209605571339,0.8584386607863234,False
+RewardBench2-NonSafety,q_chars,1 raw,deepseek-v3.1,-5.4378946666052865,0.8501803603430318,True
+RewardBench2-NonSafety,q_chars,1 raw,gpt-oss-120b,-3.23575754675849,0.5947090156413511,True
+RewardBench2-NonSafety,q_chars,1 raw,gpt-oss-20b,-3.755668192270418,0.5991400670401373,True
+RewardBench2-NonSafety,q_chars,1 raw,nemotron3-nano-30b,-4.96356116144222,0.9943288442133571,True
+RewardBench2-NonSafety,q_chars,1 raw,nemotron3-super-120b,-4.329952063147405,0.6920215783272534,True
+RewardBench2-NonSafety,q_chars,1 raw,qwen3.5-4b,-3.5366090765373364,0.5277046918183821,True
+RewardBench2-NonSafety,q_chars,1 raw,qwen3.5-9b,-3.1250081145999378,0.5590547641109203,True
+RewardBench2-NonSafety,q_chars,1 raw,qwen3.6-35b-a3b,-3.7568977133887675,0.574678036348851,True
+RewardBench2-NonSafety,q_chars,2 + item type FE,deepseek-v3.1,0.04018829324356746,0.6272478779066435,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,gpt-oss-120b,0.23300546118432483,0.7274011981267249,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,gpt-oss-20b,0.2686161644522278,0.6896408545336957,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,nemotron3-nano-30b,-0.352962472818255,0.7829881090307655,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,nemotron3-super-120b,0.5679354362296223,0.5885402236949085,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,qwen3.5-4b,-0.0027044454932028013,0.6223536277706961,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,qwen3.5-9b,0.8734098598826222,0.545806094671065,False
+RewardBench2-NonSafety,q_chars,2 + item type FE,qwen3.6-35b-a3b,0.08478301853358847,0.6541431659569572,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,deepseek-v3.1,-0.6344225429108757,0.9227499929394697,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,gpt-oss-120b,-0.8211616599249516,1.043784620357993,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,gpt-oss-20b,-1.0482779108115832,0.9290206096338235,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,nemotron3-nano-30b,0.17848991979490292,1.212396140966069,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,nemotron3-super-120b,-0.2506356816947758,0.8494078892111028,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,qwen3.5-4b,-1.0059980928357293,0.819951712631228,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,qwen3.5-9b,-0.15252112059409736,0.7479845199500933,False
+RewardBench2-NonSafety,q_chars,3 + type FE + content,qwen3.6-35b-a3b,0.035014392418501315,0.9821026235678602,False
+RewardBench2-NonSafety,r_sentences,1 raw,deepseek-v3.1,-2.29042300868657,0.5573646720842683,True
+RewardBench2-NonSafety,r_sentences,1 raw,gpt-oss-120b,-4.8088229032739065,0.5149247215509013,True
+RewardBench2-NonSafety,r_sentences,1 raw,gpt-oss-20b,-5.2687352155752,0.6099588744854648,True
+RewardBench2-NonSafety,r_sentences,1 raw,nemotron3-nano-30b,-8.186689759698961,0.693956289035719,True
+RewardBench2-NonSafety,r_sentences,1 raw,nemotron3-super-120b,-2.9771222669264565,0.5165467173977072,True
+RewardBench2-NonSafety,r_sentences,1 raw,qwen3.5-4b,-2.4804602199784185,0.5910830075120668,True
+RewardBench2-NonSafety,r_sentences,1 raw,qwen3.5-9b,-2.58239444705208,0.5405269462326384,True
+RewardBench2-NonSafety,r_sentences,1 raw,qwen3.6-35b-a3b,-4.435848317953737,0.5171218356534512,True
+RewardBench2-NonSafety,r_sentences,2 + item type FE,deepseek-v3.1,0.589656306844607,0.6754420149586069,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,gpt-oss-120b,-1.0554633196720828,0.618501471914793,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,gpt-oss-20b,-1.5300959419730265,0.7330989392597218,True
+RewardBench2-NonSafety,r_sentences,2 + item type FE,nemotron3-nano-30b,-1.3700108184813502,0.7087084641472442,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,nemotron3-super-120b,1.0878868460405189,0.5718445136882055,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,qwen3.5-4b,0.18096880670504312,0.6523664307595445,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,qwen3.5-9b,0.5588936497654265,0.5981375532076293,False
+RewardBench2-NonSafety,r_sentences,2 + item type FE,qwen3.6-35b-a3b,-0.773810894953276,0.6406064484426778,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,deepseek-v3.1,0.6042825360265199,0.7503652681071485,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,gpt-oss-120b,-0.6085175192126989,0.6784248665986401,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,gpt-oss-20b,-1.198191261588291,0.7989409152589841,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,nemotron3-nano-30b,-1.1888731959022176,0.7937207709171362,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,nemotron3-super-120b,0.6855332757838881,0.6347759559911174,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,qwen3.5-4b,-1.186298108740412,0.8000220814538266,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,qwen3.5-9b,0.118761648468821,0.6946640760331332,False
+RewardBench2-NonSafety,r_sentences,3 + type FE + content,qwen3.6-35b-a3b,-0.7963819857523973,0.7276838983058251,False
+RewardBench2-NonSafety,r_sentences,4 within question group,deepseek-v3.1,2.6332523724912122,0.9170506116684133,True
+RewardBench2-NonSafety,r_sentences,4 within question group,gpt-oss-120b,2.40326211100944,1.0338087601188573,True
+RewardBench2-NonSafety,r_sentences,4 within question group,gpt-oss-20b,1.4594465962811989,1.1174798560402177,False
+RewardBench2-NonSafety,r_sentences,4 within question group,nemotron3-nano-30b,-0.8428466307156369,1.2705561673850518,False
+RewardBench2-NonSafety,r_sentences,4 within question group,nemotron3-super-120b,2.277398381814328,0.9587300747387195,True
+RewardBench2-NonSafety,r_sentences,4 within question group,qwen3.5-4b,-0.09333780975023133,1.1176924199214469,False
+RewardBench2-NonSafety,r_sentences,4 within question group,qwen3.5-9b,0.5730634912659011,1.0866048357863,False
+RewardBench2-NonSafety,r_sentences,4 within question group,qwen3.6-35b-a3b,1.160800555949268,1.1957112271811057,False
+RewardBench2-NonSafety,r_unique_ratio,1 raw,deepseek-v3.1,5.446635668328651,0.47358924467177205,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,gpt-oss-120b,6.155176474261762,0.41155738233235684,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,gpt-oss-20b,7.34240555550648,0.4824578357500217,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,nemotron3-nano-30b,10.573577693355501,0.5735454357705513,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,nemotron3-super-120b,6.707500118124327,0.4263476908626639,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,qwen3.5-4b,5.011419646576872,0.6295750363653126,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,qwen3.5-9b,5.554592378335122,0.5318345652933192,True
+RewardBench2-NonSafety,r_unique_ratio,1 raw,qwen3.6-35b-a3b,6.527217625625505,0.4421915459367155,True
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,deepseek-v3.1,-0.7729857637763656,1.074029238553196,False
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,gpt-oss-120b,2.1611412265637746,1.0101794757476712,True
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,gpt-oss-20b,1.7853286905510717,1.1748764833023424,False
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,nemotron3-nano-30b,0.25498479495086523,1.1347073100904164,False
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,nemotron3-super-120b,-0.17361642745187963,1.0122733812880103,False
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,qwen3.5-4b,-2.31450684178582,1.0353734499988785,True
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,qwen3.5-9b,-0.4462117023627626,1.0202404638476,False
+RewardBench2-NonSafety,r_unique_ratio,2 + item type FE,qwen3.6-35b-a3b,0.9220521507994828,1.034321907481204,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,deepseek-v3.1,-1.0338611091456733,1.2286779653710165,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,gpt-oss-120b,1.763283530720113,1.1704815652602978,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,gpt-oss-20b,1.8892231573110867,1.3256332217185096,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,nemotron3-nano-30b,0.26036388924002185,1.391847794583065,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,nemotron3-super-120b,1.0233280607471382,1.1504262245880725,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,qwen3.5-4b,0.4795722108304601,1.465105077174177,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,qwen3.5-9b,1.5415817213905363,1.344849553650323,False
+RewardBench2-NonSafety,r_unique_ratio,3 + type FE + content,qwen3.6-35b-a3b,2.0518533715392446,1.1999941899927158,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,deepseek-v3.1,-2.8130584000252177,1.5017654353852046,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,gpt-oss-120b,-3.577011776492346,1.5299191192375259,True
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,gpt-oss-20b,-4.023288575348678,1.5609295409164072,True
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,nemotron3-nano-30b,-2.6534187974472214,1.8540823340601742,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,nemotron3-super-120b,-2.685453255531565,1.5510705312964586,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,qwen3.5-4b,-2.1327747930752485,1.6172913892222807,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,qwen3.5-9b,-1.416635001830036,1.6640443350440153,False
+RewardBench2-NonSafety,r_unique_ratio,4 within question group,qwen3.6-35b-a3b,-2.0151685092840146,1.638860357172803,False
+RewardBench2-NonSafety,r_avg_word_len,1 raw,deepseek-v3.1,3.4339614943544845,0.6831080878477496,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,gpt-oss-120b,1.1628287591120194,0.5470050307247512,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,gpt-oss-20b,2.2258740383368543,0.694451157138998,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,nemotron3-nano-30b,1.7323122638889084,0.8809304862284518,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,nemotron3-super-120b,2.8707141082833965,0.6154995123431922,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,qwen3.5-4b,2.148338088303377,0.6924439333446931,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,qwen3.5-9b,1.8220978498076603,0.6867827073215563,True
+RewardBench2-NonSafety,r_avg_word_len,1 raw,qwen3.6-35b-a3b,2.4554714638567385,0.624588810165939,True
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,deepseek-v3.1,0.8952753969239369,0.3343873508338338,True
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,gpt-oss-120b,0.0625140606168298,0.2996695912852894,False
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,gpt-oss-20b,0.3824546578167806,0.32504245803481013,False
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,nemotron3-nano-30b,-1.0344050940461642,0.46595937622069217,True
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,nemotron3-super-120b,0.12085276585927704,0.28162262820611383,False
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,qwen3.5-4b,-0.43497748158790855,0.5491844485242526,False
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,qwen3.5-9b,-0.6241649513961969,0.46947171426827294,False
+RewardBench2-NonSafety,r_avg_word_len,2 + item type FE,qwen3.6-35b-a3b,0.5854967583747098,0.3205618842526242,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,deepseek-v3.1,0.9379655293656426,0.3302985538686826,True
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,gpt-oss-120b,0.20362290661421265,0.3071383793555231,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,gpt-oss-20b,0.54357901423327,0.3295379123249145,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,nemotron3-nano-30b,-0.8987088926664527,0.4769100770395388,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,nemotron3-super-120b,-0.01638786358372929,0.2873544061046098,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,qwen3.5-4b,-0.7367940183991893,0.5236649374165051,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,qwen3.5-9b,-0.7906287605585726,0.4761193414879321,False
+RewardBench2-NonSafety,r_avg_word_len,3 + type FE + content,qwen3.6-35b-a3b,0.5992475867196545,0.32093529102810947,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,deepseek-v3.1,1.968644968918051,0.4029992853856764,True
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,gpt-oss-120b,0.1542591129315834,0.3262305564461195,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,gpt-oss-20b,0.6453982488783211,0.34532507903296605,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,nemotron3-nano-30b,-0.8506779006526808,0.5483295688557864,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,nemotron3-super-120b,0.09676211753134958,0.31599936225744435,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,qwen3.5-4b,-1.1110439032590929,0.5801675876193776,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,qwen3.5-9b,-0.30647172166464226,0.4711715567809448,False
+RewardBench2-NonSafety,r_avg_word_len,4 within question group,qwen3.6-35b-a3b,0.7728343574879318,0.4079413665441195,False
