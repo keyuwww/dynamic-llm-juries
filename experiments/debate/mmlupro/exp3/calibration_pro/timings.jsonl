@@ -1,0 +1,2 @@
+{"n": 200, "gen_s": 300.28012251853943, "out_tokens": 91338, "n_prompt_truncated": 0, "n_abstained_too_long": 0, "phase": "calibration_pro", "step": "round0", "model": "gemma-4-12b", "load_s": 217.9, "wall_s": 530.6, "gpu": "L40S", "time": "2026-11-24 23:46:24"}
+{"n": 200, "gen_s": 99.60429239273071, "out_tokens": 47355, "n_prompt_truncated": 0, "n_abstained_too_long": 0, "phase": "calibration_pro", "step": "round0", "model": "llama-3.3-70b", "load_s": 258.4, "wall_s": 364.6, "gpu": "H200", "time": "2026-11-25 01:00:09"}

@@ -1,0 +1,6 @@
+source,n_pairs,n_unique_questions,pct_gold_A,answer_format
+livebench-math,90,79,61.1,number / boxed / letter
+livebench-reasoning,149,116,54.4,bold list of words
+livecodebench,73,69,47.9,code (needs test cases)
+mmlu-pro,308,264,53.6,letter (repeated 5x)
+ALL,620,528,54.2,

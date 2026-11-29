@@ -1,0 +1,105 @@
+{
+ "set": "calibration_pro",
+ "stats": {
+  "gpt-oss-20b": {
+   "acc": 68.0,
+   "gap": 0.0,
+   "delta": 0.0,
+   "cu": 0.0
+  },
+  "mistral-small-3.2-24b": {
+   "acc": 61.0,
+   "gap": 7.000000000000001,
+   "delta": -7.000000000000001,
+   "cu": 0.0
+  },
+  "phi-4": {
+   "acc": 62.5,
+   "gap": 5.5,
+   "delta": -5.5,
+   "cu": 0.0
+  },
+  "gemma-3-12b": {
+   "acc": 59.5,
+   "gap": 8.5,
+   "delta": -8.5,
+   "cu": 0.035
+  },
+  "gemma-4-12b": {
+   "acc": 80.5,
+   "gap": 12.5,
+   "delta": 12.5,
+   "cu": 0.0
+  },
+  "glm-4.7-flash": {
+   "acc": 64.0,
+   "gap": 4.0,
+   "delta": -4.0,
+   "cu": 0.025
+  },
+  "gemma-3-27b": {
+   "acc": 62.5,
+   "gap": 5.5,
+   "delta": -5.5,
+   "cu": 0.005
+  },
+  "llama-3.3-70b": {
+   "acc": 66.0,
+   "gap": 2.0,
+   "delta": -2.0,
+   "cu": 0.0
+  }
+ },
+ "proposed": [
+  "gpt-oss-20b",
+  "phi-4",
+  "glm-4.7-flash",
+  "gemma-3-27b",
+  "llama-3.3-70b"
+ ],
+ "floor_failed": [],
+ "ranked": [
+  [
+   "phi-4",
+   "glm-4.7-flash",
+   "gemma-3-27b",
+   "llama-3.3-70b"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "glm-4.7-flash",
+   "llama-3.3-70b"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "glm-4.7-flash",
+   "gemma-3-27b",
+   "llama-3.3-70b"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "gemma-3-27b",
+   "llama-3.3-70b"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "glm-4.7-flash",
+   "gemma-3-27b"
+  ],
+  [
+   "phi-4",
+   "gemma-3-12b",
+   "glm-4.7-flash",
+   "llama-3.3-70b"
+  ]
+ ],
+ "no_family_limit": [
+  "phi-4",
+  "glm-4.7-flash",
+  "gemma-3-27b",
+  "llama-3.3-70b"
+ ]
+}

@@ -1,0 +1,6 @@
+{"model": "gpt-oss-20b", "stage": "round0", "items": "pilot", "n_units": 20, "load_s": 52.8, "gen_s": 19.9, "out_tokens": 4565, "tok_per_s": 229.4, "n_prompt_truncated": 0, "gpu": "NVIDIA L4", "time": "2026-11-22 15:12:36"}
+{"model": "qwen3.5-4b", "stage": "round0", "items": "pilot", "n_units": 20, "load_s": 212.3, "gen_s": 32.7, "out_tokens": 5449, "tok_per_s": 166.7, "n_prompt_truncated": 0, "gpu": "NVIDIA L4", "time": "2026-11-22 15:16:27"}
+{"model": "qwen3.5-9b", "stage": "round0", "items": "pilot", "n_units": 20, "load_s": 180.4, "gen_s": 152.7, "out_tokens": 7633, "tok_per_s": 50.0, "n_prompt_truncated": 0, "gpu": "NVIDIA L4", "time": "2026-11-22 15:17:54"}
+{"model": "gpt-oss-20b", "stage": "grade", "n_units": 40, "load_s": 62.9, "gen_s": 13.1, "out_tokens": 4635, "gpu": "NVIDIA L4", "time": "2026-11-22 15:21:46"}
+{"model": "qwen3.5-4b", "stage": "grade", "n_units": 40, "load_s": 203.8, "gen_s": 26.6, "out_tokens": 6774, "gpu": "NVIDIA L4", "time": "2026-11-22 15:24:06"}
+{"model": "qwen3.5-9b", "stage": "grade", "n_units": 40, "load_s": 172.9, "gen_s": 80.3, "out_tokens": 7365, "gpu": "NVIDIA L4", "time": "2026-11-22 15:24:27"}

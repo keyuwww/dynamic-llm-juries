@@ -1,0 +1,81 @@
+{
+ "set": "calibration",
+ "stats": {
+  "gpt-oss-20b": {
+   "acc": 61.0,
+   "gap": 0.0,
+   "delta": 0.0,
+   "cu": 0.0
+  },
+  "mistral-small-3.2-24b": {
+   "acc": 65.5,
+   "gap": 4.5,
+   "delta": 4.5,
+   "cu": 0.0
+  },
+  "phi-4": {
+   "acc": 67.0,
+   "gap": 6.0,
+   "delta": 6.0,
+   "cu": 0.0
+  },
+  "gemma-3-12b": {
+   "acc": 57.99999999999999,
+   "gap": 3.0,
+   "delta": -3.0,
+   "cu": 0.1
+  },
+  "gemma-4-12b": {
+   "acc": 63.0,
+   "gap": 2.0,
+   "delta": 2.0,
+   "cu": 0.0
+  },
+  "glm-4.7-flash": {
+   "acc": 60.5,
+   "gap": 0.5,
+   "delta": -0.5,
+   "cu": 0.0
+  },
+  "gemma-3-27b": {
+   "acc": 61.5,
+   "gap": 0.5,
+   "delta": 0.5,
+   "cu": 0.0
+  }
+ },
+ "proposed": [
+  "gpt-oss-20b",
+  "mistral-small-3.2-24b",
+  "phi-4",
+  "glm-4.7-flash",
+  "gemma-3-27b"
+ ],
+ "floor_failed": [],
+ "ranked": [
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "glm-4.7-flash",
+   "gemma-3-27b"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "gemma-4-12b",
+   "glm-4.7-flash"
+  ],
+  [
+   "mistral-small-3.2-24b",
+   "phi-4",
+   "gemma-3-12b",
+   "glm-4.7-flash"
+  ]
+ ],
+ "no_family_limit": [
+  "gemma-3-12b",
+  "gemma-4-12b",
+  "glm-4.7-flash",
+  "gemma-3-27b"
+ ]
+}
