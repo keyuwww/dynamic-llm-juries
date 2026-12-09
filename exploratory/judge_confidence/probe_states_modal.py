@@ -118,10 +118,12 @@ def build_items(bench):
         text = fn(it)
         assert OLD_TAIL in text
         text = text.replace(OLD_TAIL, DIRECT_TAIL)
+        # q_end must come before any answer: for multi-turn items use the turn-1 question, since the judged
+        # turn-2 question first appears after the first-shown model's turn-1 answer
         if bench == "bffpair":
-            q, b = it["conv_a"][-2]["content"], it["conv_b"][-1]["content"]
+            q, b = it["conv_a"][0]["content"], it["conv_b"][-1]["content"]
         elif bench == "mtbhuman":
-            q, b = it["resp_a"][-2]["content"], it["resp_b"][-1]["content"]
+            q, b = it["resp_a"][0]["content"], it["resp_b"][-1]["content"]
         else:
             q, b = it["question"], it["resp_b"]
         order = it["order"] if isinstance(it["order"], str) else ("ab", "ba")[int(it["order"])]

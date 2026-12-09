@@ -1,0 +1,125 @@
+"""Prompt-faithful benchmark baselines, bounded refinement, immutable cached calls."""
+import argparse,asyncio,copy,hashlib,importlib.util,json,re,sys,time
+from pathlib import Path
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1];SOURCES=HERE/'sources';OUT=HERE/'results/v2'
+spec=importlib.util.spec_from_file_location('legacy_evolution',ROOT/'experiments/judge_evolution/run.py');base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base)
+dump=base.dump;append=base.append;readjsonl=base.readjsonl;sha=base.sha;MODELS=base.MODELS
+
+def original(b):
+ if b=='bffpair':
+  one=json.loads((SOURCES/'bff_turn1.json').read_text());two=json.loads((SOURCES/'bff_turn2.json').read_text())
+  return dict(id='original',family='single',flow='single',system=one['system'],system_turn2=two['system'],guidelines='',first='',generation=0,parent=None)
+ raw=(SOURCES/'alpaca_gpt4_paper.txt').read_text();system=raw.split('<|im_start|>system\n')[1].split('<|im_end|>')[0].rstrip();user=raw.split('<|im_start|>user\n')[1].split('<|im_end|>')[0]
+ # Published b5 template -> single comparison. Preserve every original demonstration and guideline,
+ # change only the target-batch instructions, retain original target numbering.
+ prefix=user.split('## Annotation starts below')[0]
+ guidelines=prefix+'## Annotation starts below\nNow is your turn. I will give you one example.\nSelect the preferred answer by saying only Output (a) or Output (b), without explanation.\n\n'
+ return dict(id='original',family='single',flow='single',system=system,system_turn2=system,guidelines=guidelines,first='',generation=0,parent=None)
+
+def prepare():
+ if (OUT/'manifest.json').exists():return json.loads((OUT/'manifest.json').read_text())
+ old=json.loads((ROOT/'experiments/judge_evolution/results/baseline_v3/manifest.json').read_text());m=copy.deepcopy(old)
+ full={x['id']:x for x in json.loads((SOURCES/'bff_full_conversations.json').read_text())}
+ for part,xs in m['parts'].items():
+  for x in xs:
+   if x['bench']=='bffpair':
+    f=full[x['key']];assert f['gold']==x['gold'];ca=f['conv_a'];cb=f['conv_b'];assert ca[-1]['content']==x['a'] and cb[-1]['content']==x['b']
+    assert len(ca)==len(cb) and len(ca) in [2,4]
+    if len(ca)==2:
+     template=json.loads((SOURCES/'bff_turn1.json').read_text())['user_template'];body=template.format(question=ca[0]['content'],answer_a=ca[1]['content'],answer_b=cb[1]['content'])
+    else:
+     assert ca[0]['content']==cb[0]['content'] and ca[2]['content']==cb[2]['content']
+     template=json.loads((SOURCES/'bff_turn2.json').read_text())['user_template'];body=template.format(question_1=ca[0]['content'],question_2=ca[2]['content'],answer_a_1=ca[1]['content'],answer_a_2=ca[3]['content'],answer_b_1=cb[1]['content'],answer_b_2=cb[3]['content'])
+    x['turn']=len(ca)//2;x['body']=body;x['question_only']='\n\n'.join(m['content'] for m in ca if m['role']=='user')
+   else:
+    x['turn']=1;x['question_only']=x['question'];x['body']=f"## Example 5\n\n### Instruction 5:\n{x['question']}\n\n### Output (a) for example 5:\n{x['a']}\n\n### Output (b) for example 5:\n{x['b']}\n\n### Which is best for example 5, Output (a) or Output (b)?:\n"
+ m.update(version='published-prompt-v1',created=time.time(),budget=15,generations=2,conditions=['original','selected_single','selected_workflow'],note='Corrected exploratory rerun: same group-disjoint partition as prior run, whose test aggregate results have already been seen. Not an untouched confirmatory test. BFF original K7/K8 with distinct conversation histories; AlpacaFarm 2023 greedy GPT4 guidelines/demonstrations with target batch 5→1 only. Original eligible during validation. No manual workflow seed. No human reference at inference. No weight updates.',settings=dict(temperature=0,seed=0,small_final_tokens=8192,small_evidence_tokens=4096,large_tokens=8192,optimizer_tokens=8192),sources_sha256={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in SOURCES.iterdir() if p.is_file()})
+ for b in ['bffpair','alpacafarm']:
+  gs=[{x['group'] for x in m['parts'][b+'/'+phase]} for phase in ['search','validation','test']];assert not gs[0]&gs[1] and not gs[0]&gs[2] and not gs[1]&gs[2]
+ dump(OUT/'manifest.json',m);dump(OUT/'original_candidates.json',{b:original(b) for b in ['bffpair','alpacafarm']});return m
+
+def parse(text,b):
+ if b=='bffpair':
+  tokens=re.findall(r'\[\[([AB])\]\]',text);valid=bool(tokens) and len(set(tokens))==1;pred=int(tokens[-1]=='A') if valid else None
+ else:
+  # The original published parser accepts a line beginning Output (a)/(b).
+  tokens=re.findall(r'(?:^|\n)\s*Output \(([ab])\)',text);valid=len(tokens)==1;pred=int(tokens[0]=='a') if valid else None
+ return dict(pred=pred,valid=valid,markers=tokens)
+
+def messages(c,x,evidence=None):
+ sysmsg=c['system_turn2'] if x['turn']==2 else c['system'];user=c['guidelines']+x['body']
+ if evidence is not None:user+='\n\nPreliminary analysis from a separate call; verify it, since it may be wrong:\n'+evidence
+ return [dict(role='system',content=sysmsg),dict(role='user',content=user)]
+
+async def evaluate(engine,c,items,model,phase):
+ saved={(r['bench'],r['phase'],r['candidate'],r['model'],r['item_key']):r for r in readjsonl(OUT/'evaluations.jsonl')}
+ async def one(x):
+  key=(x['bench'],phase,c['id'],model,x['key'])
+  if key in saved:return saved[key]
+  hashes=[];evidence=None
+  if c['flow']!='single':
+   prompt=x['body'] if c['flow']=='pair_first' else 'User request (and available question history):\n'+x['question_only']
+   first=[dict(role='system',content=c['first']),dict(role='user',content=prompt)]
+   r=await engine.call(model,first,4096,dict(phase=phase,bench=x['bench'],candidate=c['id'],stage='evidence',item=x['key']));hashes.append(r['hash']);evidence=r['response']['outputs'][0]['text']
+  r=await engine.call(model,messages(c,x,evidence),8192,dict(phase=phase,bench=x['bench'],candidate=c['id'],stage='final',item=x['key']));hashes.append(r['hash']);parsed=parse(r['response']['outputs'][0]['text'],x['bench'])
+  rec=dict(bench=x['bench'],phase=phase,candidate=c['id'],family=c['family'],flow=c['flow'],generation=c['generation'],model=model,item_key=x['key'],group=x['group'],pair_id=x['pair_id'],order=x['order'],gold=x['gold'],correct=parsed['pred']==x['gold'],**parsed,call_hashes=hashes,cost=sum(engine.saved[h]['cost'] for h in hashes),input_tokens=sum(engine.saved[h]['response']['n_in'] for h in hashes),output_tokens=sum(engine.saved[h]['response']['n_out'] for h in hashes),clean=all(engine.saved[h]['response']['outputs'][0]['clean'] for h in hashes))
+  append(OUT/'evaluations.jsonl',rec);return rec
+ rows=await asyncio.gather(*(one(x) for x in items));print(f'EVAL {items[0]["bench"]} {phase} {model} {c["id"]} n={len(rows)} acc={sum(r["correct"] for r in rows)/len(rows):.4f} valid={sum(r["valid"] for r in rows)}/{len(rows)}',flush=True);return rows
+
+def decode(text):
+ obj,_=json.JSONDecoder().raw_decode(text[text.index('{'):]);cs=obj['candidates'];assert len(cs)==2 and {c['family'] for c in cs}=={'single','workflow'}
+ for c in cs:
+  assert c['flow'] in ['single','question_first','pair_first'];assert (c['family']=='single')==(c['flow']=='single')
+  for field in ['system','system_turn2','guidelines','first']:assert isinstance(c[field],str) and len(c[field])<=16000
+  assert c['system'] and c['system_turn2'];assert c['flow']=='single' or len(c['first'])>=20
+ return cs
+
+async def evolve(engine,m,b):
+ path=OUT/f'candidates_{b}.json';cs=json.loads(path.read_text()) if path.exists() else [original(b)];search=m['parts'][b+'/search'];scores={}
+ for c in cs:scores[c['id']]=await evaluate(engine,c,search,'qwen3.5-9b','search')
+ for gen in [1,2]:
+  if any(c['generation']==gen for c in cs):continue
+  parents={fam:max([c for c in cs if c['family']==fam] or [cs[0]],key=lambda c:base.score(scores[c['id']])) for fam in ['single','workflow']};feedback=[]
+  for fam,c in parents.items():
+   rs=scores[c['id']];bad=[r for r in rs if not r['correct']];good=[r for r in rs if r['correct']]
+   examples=[]
+   # Only one presentation per pair in feedback, keeping both orders in scoring.
+   seen=set()
+   for r in bad[:6]+good[:2]:
+    if r['pair_id'] in seen:continue
+    seen.add(r['pair_id']);x=next(x for x in search if x['key']==r['item_key']);examples.append(dict(input=x['body'],turn=x['turn'],human_preference='A' if r['gold'] else 'B',judge_output=engine.saved[r['call_hashes'][-1]]['response']['outputs'][0]['text'],correct=r['correct']))
+    if len(examples)==4:break
+   feedback.append(dict(family_to_improve=fam,parent=c,search_accuracy=base.score(rs)[0],examples=examples))
+  system='''Refine an LLM judge starting from the ORIGINAL BENCHMARK PAPER prompt using DEVELOPMENT feedback only. Preserve the task: BFF evaluates correctness of the requested turn, AlpacaFarm evaluates preferred response. You may revise judging criteria, reasoning instructions, demonstrations/guidelines, and the procedure. Propose TWO children: single (one call) and workflow (two calls). No tools, external sources, model training, more than two inference calls, memorized questions, labels, IDs or model names. Workflow first stage may see only the question/history (question_first) or both responses (pair_first); final stage sees original input plus that fallible analysis. Do not claim first-stage evidence is trusted. Final output format MUST remain BFF: short explanation followed by [[A]] or [[B]]; AlpacaFarm: only Output (a) or Output (b). The evaluator uses the same final parser for all candidates. System contains turn-one instructions, system_turn2 contains turn-two instructions; set equal for AlpacaFarm. Guidelines is user-role prefatory instructions (may edit or remove); the original item body remains fixed. The first field contains evidence-stage system instructions (empty for single). Every instruction string <=16000 characters. Return valid JSON only, with exactly: {"candidates":[{"family":"single","flow":"single","system":"...","system_turn2":"...","guidelines":"...","first":"","change_rationale":"..."},{"family":"workflow","flow":"pair_first","system":"...","system_turn2":"...","guidelines":"...","first":"...","change_rationale":"..."}]}. Use explicit, executable checks. Concise general instructions are preferable to copying large demonstrations. This is bounded refinement, not a reproduction of Promptbreeder or AutoCalibrate.'''
+  r=await engine.call('gpt-oss-120b',[dict(role='system',content=system),dict(role='user',content=json.dumps(dict(benchmark=b,generation=gen,original_prompt=original(b),feedback=feedback),ensure_ascii=False))],8192,dict(phase='optimizer',bench=b,generation=gen))
+  try:children=decode(r['response']['outputs'][0]['text'])
+  except Exception as e:dump(OUT/f'optimizer_invalid_{b}_{gen}.json',dict(hash=r['hash'],error=str(e)));raise
+  for c in children:c.update(id=f'g{gen}_{c["family"]}',generation=gen,parent=parents[c['family']]['id'],optimizer_hash=r['hash'])
+  cs+=children;dump(path,cs)
+  for c in children:scores[c['id']]=await evaluate(engine,c,search,'qwen3.5-9b','search')
+ # Score ALL candidates on disjoint validation; original remains eligible in both searches.
+ val={}
+ for c in cs:val[c['id']]=await evaluate(engine,c,m['parts'][b+'/validation'],'qwen3.5-9b','validation')
+ winners={fam:max([c for c in cs if c['family']==fam or c['id']=='original'],key=lambda c:base.score(val[c['id']])) for fam in ['single','workflow']}
+ dump(OUT/f'frozen_{b}.json',dict(frozen_at=time.time(),winners=winners,validation_scores={k:base.score(v) for k,v in val.items()},selection='Validation accuracy then lower mean cost, stable candidate order on exact tie. Original is eligible in BOTH families, so two calls need not be selected.'))
+ return winners
+
+async def main(a):
+ global OUT
+ OUT=Path(a.out);base.OUT=OUT;m=prepare();print('PARTITIONS',json.dumps({k:dict(n=len(v),groups=len({x['group'] for x in v})) for k,v in m['parts'].items()}),flush=True)
+ if a.action=='prepare':return
+ engine=base.Engine(a.budget);await engine.init()
+ for model in MODELS:
+  for b in ['bffpair','alpacafarm']:
+   rows=await evaluate(engine,original(b),m['parts'][b+'/search'][:2],model,'feasibility')
+   if not all(r['valid'] for r in rows):raise RuntimeError('Original-prompt development feasibility failed; inspect saved outputs before broad dispatch')
+ winners={}
+ for b in ['bffpair','alpacafarm']:
+  frozen=OUT/f'frozen_{b}.json';winners[b]=json.loads(frozen.read_text())['winners'] if frozen.exists() else await evolve(engine,m,b)
+ if not (OUT/'freeze_gate.json').exists():dump(OUT/'freeze_gate.json',dict(timestamp=time.time(),winner_hashes={b:sha(w) for b,w in winners.items()}))
+ for b in ['bffpair','alpacafarm']:
+  for model in MODELS:
+   for c in {c['id']:c for c in [original(b),winners[b]['single'],winners[b]['workflow']]}.values():await evaluate(engine,c,m['parts'][b+'/test'],model,'test')
+ dump(OUT/'run_status.json',dict(complete=True,completed_unique_calls=len(engine.saved),known_cost=engine.spent,failures=engine.failures,finished=time.time()));print('COMPLETE',len(engine.saved),engine.spent,flush=True)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('action',choices=['prepare','run']);p.add_argument('--out',default=str(OUT));p.add_argument('--budget',type=float,default=15);asyncio.run(main(p.parse_args()))

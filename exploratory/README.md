@@ -15,14 +15,25 @@ Work that shaped the project but is not part of the final results. Code, notes a
 - `role_conditioned_panels/`: judge panels built from judge roles, with controls.
 - `embedllm/`: EmbedLLM-style judge embeddings to route each question.
 - `no_answer_needed/`: predicting from activations whether a judge will be right.
+- `aspect_certificates/`, `aspect_strengths/`, `judge_router/`, `judge_weighting/`: routing and weighting judges by the BFF question aspects; `domain_headroom/`, `certification_prelim/`: oracle headroom by domain and oracle certification; `judge_decisions/`: every judge's verdict in one table; `llm_mediated_router/`: an LLM that picks the judge.
 
 **Judge behaviour**
 - [`self_agreement/`](self_agreement/): a juror's agreement with itself vs whether it can solve the question.
 - [`grading_like_experts/`](grading_like_experts/): grading with Kensho's expert rules vs a standard prompt.
 - [`solve_then_judge/`](solve_then_judge/): judging with no reference, the judge's own answer, or the human reference.
 - [`beyond_capability/`](beyond_capability/): judging questions the judge cannot solve (see `REPORT.md`).
-- [`cross_benchmark/`](cross_benchmark/): qualitative and judge-level analyses on every benchmark, order flips.
 - [`judge_confidence/`](judge_confidence/): judge confidence and injected numeric errors.
+
+**Prompt and workflow evolution** ([`prompt_evolution/`](prompt_evolution/))
+- `judge_evolution/`, `judge_evolution_published/`: evolving the judge prompt with an optimizer model, with tests; `judge_initialization_screen/`, `judge_initialization_evolution/`: starting prompts and their evolution.
+- `e10_rubric_search/`, `python_calibration_pilots/`, `e12_repair_groups/`, `subdomain_evolution/`, `e29_llama_finance_evolution/`: rubric search, Python-rubric calibration, repairs, per-subdomain and Llama finance runs; `analysis/`, `notes/`: clustering replays and the experiment plan.
+
+**Review allocation** ([`review_allocation/`](review_allocation/))
+- `e19`–`e28`: which items a human reviewer should check: benchmark scorecard, transfer, allocation, confirmation, evidence audits, no-execution budget, disagreement generalization, and two pattern screens.
+
+**Other**
+- [`small_judge_sprint/`](small_judge_sprint/): panels of small judges and adapters.
+- [`bff_annotation/`](bff_annotation/): visual report of the BFF-Bench annotations.
 
 **Inside the model**
 - [`interp/`](interp/): activation patching and logit attribution on judge verdicts; `llama_bbeh/` builds the Llama runs.

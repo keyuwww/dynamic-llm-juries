@@ -18,7 +18,7 @@ Substitutions, documented rather than hidden:
     errors more than independent models would (weakens the vote's ensemble benefit).
 
 Reliability target per (judge, item): did this judge's own yes/no verdict match the human
-label? Predicted out-of-fold via 5-fold CV (no leakage) from: log(input tokens), turn,
+label? Predicted out-of-fold via 20x 5-fold CV grouped by conversation (same folds as every other experiment) from: log(input tokens), turn,
 annotator count, examinee model (one-hot), and the judge's own p / confidence.
 
 Per item: take the top-K pseudo-judges by predicted reliability, vote weighted by that
@@ -88,18 +88,22 @@ def logistic_predict(w, X):
     return 1 / (1 + np.exp(-Xb @ w))
 
 
-def oof_reliability(df, seed=0, folds=5):
-    """5-fold CV, out-of-fold predicted P(this judge's verdict agrees with the human label)."""
+FOLDS, REPEATS = 5, 20  # same cross-validation as every other experiment: 20x 5-fold, grouped by conversation
+
+
+def oof_reliability(df, seed=0, folds=FOLDS):
+    """Out-of-fold predicted P(this judge's verdict agrees with the human label). Folds are whole BFF
+    conversations (`qid`: both turns and all six examinees' answers stay together), assigned exactly as in
+    judge_decisions/build_judge_report.py: permute the conversations with default_rng(seed), then i % folds."""
     X = features(df)
     y = (df["human"] == (df["p"] >= 0.5).astype(int)).astype(float).values
-    idx = np.arange(len(df))
-    rng = np.random.RandomState(seed)
-    rng.shuffle(idx)
-    fold_id = np.array_split(idx, folds)
+    groups = df["qid"].astype(str).values
+    convs = np.unique(groups)
+    fold_of = dict(zip(np.random.default_rng(seed).permutation(convs), np.arange(len(convs)) % folds))
+    f = np.array([fold_of[g] for g in groups])
     oof = np.zeros(len(df))
     for k in range(folds):
-        test_idx = fold_id[k]
-        train_idx = np.concatenate([fold_id[j] for j in range(folds) if j != k])
+        test_idx, train_idx = np.where(f == k)[0], np.where(f != k)[0]
         w = logistic_fit(X[train_idx], y[train_idx])
         oof[test_idx] = logistic_predict(w, X[test_idx])
     return oof, y
@@ -130,73 +134,76 @@ def main():
     n = len(common)
     print(f"{n} items common to all 4 pseudo-judges", flush=True)
 
-    reliab, y_correct = {}, {}
-    for name, d in judges.items():
-        oof, y = oof_reliability(d)
-        reliab[name] = oof
-        y_correct[name] = y
-        r_auroc = auroc(y, oof)
-        print(f"  {name}: reliability predictor AUROC (predicting its own correctness) = {r_auroc:.3f}", flush=True)
-
     human = judges["jev_noref"]["human"].values
     P = {name: judges[name]["p"].values for name in judges}
-    R = {name: reliab[name] for name in judges}
     names = list(judges.keys())
 
-    def vote(topk_names_per_item, weighted):
-        yhat = []
-        for i in range(n):
-            names_i = topk_names_per_item[i]
-            if weighted:
-                w = np.array([R[nm][i] for nm in names_i])
-                w = w / w.sum() if w.sum() > 0 else np.ones(len(names_i)) / len(names_i)
-            else:
-                w = np.ones(len(names_i)) / len(names_i)
-            p = sum(wi * P[nm][i] for wi, nm in zip(w, names_i))
-            yhat.append(int(p >= 0.5))
-        return np.array(yhat)
+    def run_once(seed):
+        reliab, y_correct = {}, {}
+        for name, d in judges.items():
+            reliab[name], y_correct[name] = oof_reliability(d, seed=seed)
+        R = reliab
 
-    rows = []
-    for K in [1, 2, 3, 4]:
-        topk_per_item = []
-        for i in range(n):
-            ranked = sorted(names, key=lambda nm: -R[nm][i])
-            topk_per_item.append(ranked[:K])
-        yhat = vote(topk_per_item, weighted=True)
-        rows.append(dict(K=K, strategy=f"top-{K} reliability-weighted", accuracy=(yhat == human).mean(),
-                          kappa=kappa(human, yhat)))
+        def vote(topk_names_per_item, weighted):
+            yhat = []
+            for i in range(n):
+                names_i = topk_names_per_item[i]
+                if weighted:
+                    w = np.array([R[nm][i] for nm in names_i])
+                    w = w / w.sum() if w.sum() > 0 else np.ones(len(names_i)) / len(names_i)
+                else:
+                    w = np.ones(len(names_i)) / len(names_i)
+                p = sum(wi * P[nm][i] for wi, nm in zip(w, names_i))
+                yhat.append(int(p >= 0.5))
+            return np.array(yhat)
 
-    # baselines
-    yhat_majority4 = vote([names] * n, weighted=False)
-    rows.append(dict(K=4, strategy="unweighted majority (all 4)", accuracy=(yhat_majority4 == human).mean(),
-                      kappa=kappa(human, yhat_majority4)))
+        rows = []
+        for K in [1, 2, 3, 4]:
+            topk_per_item = [sorted(names, key=lambda nm: -R[nm][i])[:K] for i in range(n)]
+            yhat = vote(topk_per_item, weighted=True)
+            rows.append(dict(K=K, strategy=f"top-{K} reliability-weighted", accuracy=(yhat == human).mean(),
+                             kappa=kappa(human, yhat)))
+        # baselines (fixed rules: identical in every repeat)
+        yhat_majority4 = vote([names] * n, weighted=False)
+        rows.append(dict(K=4, strategy="unweighted majority (all 4)", accuracy=(yhat_majority4 == human).mean(),
+                         kappa=kappa(human, yhat_majority4)))
+        for nm in names:
+            yhat_single = (P[nm] >= 0.5).astype(int)
+            rows.append(dict(K=1, strategy=f"single judge: {nm}", accuracy=(yhat_single == human).mean(),
+                             kappa=kappa(human, yhat_single)))
+        return rows, {nm: auroc(y_correct[nm], reliab[nm]) for nm in names}
+
+    runs = [run_once(seed) for seed in range(REPEATS)]
+    allrows = pd.DataFrame([dict(r, rep=k) for k, (rows, _) in enumerate(runs) for r in rows])
+    rows = (allrows.groupby(["strategy", "K"], sort=False)
+            .agg(accuracy=("accuracy", "mean"), accuracy_sd=("accuracy", "std"), kappa=("kappa", "mean"))
+            .reset_index().to_dict("records"))
+    rel_auroc = {nm: float(np.mean([a_[nm] for _, a_ in runs])) for nm in names}
     for nm in names:
-        yhat_single = (P[nm] >= 0.5).astype(int)
-        rows.append(dict(K=1, strategy=f"single judge: {nm}", accuracy=(yhat_single == human).mean(),
-                          kappa=kappa(human, yhat_single)))
+        print(f"  {nm}: reliability predictor AUROC (mean over {REPEATS} repeats) = {rel_auroc[nm]:.3f}", flush=True)
 
     res = pd.DataFrame(rows)
     res.to_csv(out / "b5_results.csv", index=False)
 
     L = ["# B5 Jury-on-Demand (lite reproduction): reliability-weighted top-K judge voting", "",
          f"Pool of 4 pseudo-judges (2 backends x 2 conditions) on {n} items common to all four. "
-         "Reliability predicted out-of-fold (5-fold CV) by a from-scratch logistic regression over "
+         f"Reliability predicted out-of-fold ({REPEATS}x {FOLDS}-fold CV grouped by conversation, as in every other experiment; accuracy and kappa are means over the {REPEATS} repeats) by a from-scratch logistic regression over "
          "structural features (log input tokens, turn, annotator count, examinee model, the judge's "
          "own p/confidence) -- substituting for the paper's XGBoost + token-distribution/embedding "
          "features, which need infra not available offline here.", "",
-         "| Strategy | Accuracy | Cohen's kappa |", "|---|---|---|"]
+         "| Strategy | Accuracy (sd over repeats) | Cohen's kappa |", "|---|---|---|"]
     for _, r in res.sort_values("kappa", ascending=False).iterrows():
-        L.append(f"| {r.strategy} | {r.accuracy:.3f} | {r.kappa:.3f} |")
+        L.append(f"| {r.strategy} | {r.accuracy:.3f} ({r.accuracy_sd:.3f}) | {r.kappa:.3f} |")
     L += ["", "## Per-judge reliability predictor quality",
           "(AUROC of the out-of-fold predictor for 'will THIS judge be correct on this item', from structural features alone)", "",
           "| Judge | Reliability-predictor AUROC |", "|---|---|"]
     for name in names:
-        L.append(f"| {name} | {auroc(y_correct[name], reliab[name]):.3f} |")
+        L.append(f"| {name} | {rel_auroc[name]:.3f} |")
     (out / "summary.md").write_text("\n".join(L))
     print("\n".join(L))
     (out / "metrics.json").write_text(json.dumps(dict(
         n=n, results=res.to_dict(orient="records"),
-        reliability_auroc={name: auroc(y_correct[name], reliab[name]) for name in names},
+        folds=FOLDS, repeats=REPEATS, reliability_auroc=rel_auroc,
     ), indent=2))
 
 

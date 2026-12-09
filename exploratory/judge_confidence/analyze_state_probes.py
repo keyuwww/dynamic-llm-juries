@@ -4,7 +4,9 @@ Study B analysis (docs/confident_errors_plan.md, B3-B5) on the activations from 
 
 Per model, per pair: the forced verdict in each order (P(A) vs P(B)) gives outcome R / W / F and a confidence
 (mean probability of the picked answer); level = within-model thirds per benchmark (snapped, ties kept together).
-Activations = mean over the two orders, at q_end (question read, no answers), b_end (both answers read) and verdict.
+Activations = mean over the two orders, at q_end (question read, no answers), b_end (both answers read) and verdict,
+centred within benchmark. q_end uses only pairs where it sits before any answer (single-turn and turn-1 items): in
+turn-2 prompts the judged question first appears after the first-shown model's turn-1 answer.
 
 B3 probes   W vs R within each confidence level. Pipeline: standardise -> PCA(64) -> L2 logistic. Nested grouped CV
             by question: outer 5 folds report AUROC, the layer is chosen on the training folds only (inner 3 folds,
@@ -47,8 +49,10 @@ def auc(y, s):
     return float(roc_auc_score(y, s)) if 0 < y.sum() < len(y) else np.nan
 
 
-def load(model):
-    rows, X = [], {p: [] for p in POSITIONS}
+def load(model, per_order=(), mean_positions=tuple(POSITIONS)):
+    """per_order: positions also returned for each order separately, as X[p + "_ab"] and X[p + "_ba"] (float16).
+    mean_positions: positions returned averaged over the two orders (float32); () saves memory."""
+    rows, X = [], {p: [] for p in list(mean_positions) + [q + "_" + o for q in per_order for o in ("ab", "ba")]}
     for b in BENCHES:
         d = RAW / model / b
         if not (d / "index.jsonl").exists():
@@ -64,17 +68,26 @@ def load(model):
             ok = all(set(POSITIONS) <= set(g.loc[o, "positions"]) for o in ("ab", "ba"))
             if not ok:
                 continue
-            for p in POSITIONS:
+            for p in mean_positions:
                 X[p].append(np.mean([arrs[o][list(g.loc[o, "positions"]).index(p)] for o in ("ab", "ba")], 0))
+            for p in per_order:
+                for o in ("ab", "ba"):
+                    X[p + "_" + o].append(arrs[o][list(g.loc[o, "positions"]).index(p)].astype(np.float16))
             # pick of the 'ab'-first answer in each order; gold is per order (1 = first shown better)
             pa_ab, pa_ba = g.loc["ab", "p_a"], g.loc["ba", "p_a"]
             right_ab = (pa_ab > .5) == (g.loc["ab", "gold"] == 1)
             right_ba = (pa_ba > .5) == (g.loc["ba", "gold"] == 1)
             conf = np.mean([max(pa_ab, 1 - pa_ab), max(pa_ba, 1 - pa_ba)])
             rows.append(dict(bench=b, pair_id=pid, right=int(right_ab) + int(right_ba), conf=conf,
-                             flip=int((pa_ab > .5) == (pa_ba > .5))))
+                             flip=int((pa_ab > .5) == (pa_ba > .5)), p_a_ab=pa_ab, p_a_ba=pa_ba,
+                             gold_ab=int(g.loc["ab", "gold"]), gold_ba=int(g.loc["ba", "gold"]),
+                             ld_ab=g.loc["ab", "logp_a"] - g.loc["ab", "logp_b"],
+                             ld_ba=g.loc["ba", "logp_a"] - g.loc["ba", "logp_b"],
+                             # multi-turn turn-2 prompts: the judged question first appears after the first-shown
+                             # model's turn-1 answer, so q_end has read an answer and differs between the orders
+                             q_clean=g.loc["ab", "positions"]["q_end"] == g.loc["ba", "positions"]["q_end"]))
     S = pd.DataFrame(rows)
-    X = {p: np.stack(v).astype(np.float32) for p, v in X.items()}       # (n, layers+1, hidden)
+    X = {p: np.stack(v) if p not in POSITIONS else np.stack(v).astype(np.float32) for p, v in X.items()}  # (n, layers+1, hidden)
     S["outcome"] = np.select([S.right == 2, S.right == 0], ["R", "W"], "F")
 
     def third(c):
@@ -180,6 +193,11 @@ def boot_ci(y, s, groups, n=500):
 
 def run_model(model):
     S, X = load(model)
+    # centre within benchmark: cells differ in benchmark mix, which a probe could otherwise read
+    for p in POSITIONS:
+        for b in S.bench.unique():
+            mb = (S.bench == b).values
+            X[p][mb] -= X[p][mb].mean(0)
     nL = X["verdict"].shape[1]
     layers = list(range(2, nL, 3))
     F = text_feats(S)
@@ -205,9 +223,13 @@ def run_model(model):
             row = dict(labels=src, level=L, n_w=int(y.sum()), n=int(m.sum()),
                        baseline=baseline_auc(F[m], y, G[m]))
             for p in POSITIONS:
-                a, ch, s = nested_auc(X[p][m], y, G[m], layers)
-                lo, hi = boot_ci(y, s, G[m])
+                mp = m & S.q_clean.values if p == "q_end" else m      # question-only: single-turn and turn-1 pairs
+                yp = (lab.outcome[mp] == "W").astype(int).values
+                a, ch, s = nested_auc(X[p][mp], yp, G[mp], layers)
+                lo, hi = boot_ci(yp, s, G[mp])
                 row.update({f"{p}": a, f"{p}_lo": lo, f"{p}_hi": hi, f"{p}_layers": ch})
+                if p == "q_end":
+                    row.update(q_n_w=int(yp.sum()), q_n=int(mp.sum()), q_baseline=baseline_auc(F[mp], yp, G[mp]))
             B3.append(row)
             print(model, src, L, {k: (round(v, 3) if isinstance(v, float) else v) for k, v in row.items()
                                   if not k.endswith("layers")}, flush=True)

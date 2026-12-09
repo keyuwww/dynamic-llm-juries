@@ -63,13 +63,39 @@ def bff_key_to_uid(bff_rows):
     return m
 
 
-def load_verdicts_items(verdicts_path=None, bff_path=None, consensus="unanimous"):
+def load_verdicts_items(verdicts_path=None, bff_path=None, consensus="unanimous", dataset="bff"):
     """Same items as Exp 1: one per (conversation, turn, examinee) with a consensus human label.
-    Each: id, qid, cid, turn, examinee, human (1/0), conv (ends with the examinee's answer), ref."""
+    Each: id, qid, cid, turn, examinee, human (1/0), conv (ends with the examinee's answer), ref.
+    dataset: "bff" (BFF-Bench) or "mtb" ((C)MT-Bench, references from kensho/CMTBench)."""
     from run_jev_bff import load_data, build_items
-    v, b = load_data(verdicts_path, bff_path)
-    items, dropped = build_items(v, b, consensus)
+    v, b = load_data(verdicts_path, bff_path, dataset)
+    items, dropped = build_items(v, b, consensus, dataset)
     return items, dropped
+
+
+# ----------------------------------------------------------------------------- VERDICTS pairwise (BFF half)
+def load_pairwise_items(bff_path=None):
+    """kensho/VERDICTSPairwise, BFF-Bench rows: two models' answers to the same question turn and the human's pick.
+    Each pair becomes TWO judge items, one per presentation order, so position bias cancels:
+      <pair>|ab : model_a shown as A, gold = 1 if model_a won
+      <pair>|ba : model_b shown as A, gold = 1 if model_b won
+    Each item: id, pair_id, order, uid, turn, conv_a, conv_b, model_first, model_second, examinee, gold, ref."""
+    from datasets import load_dataset
+    d = load_dataset("kensho/VERDICTSPairwise", split="train").to_pandas()
+    d = d[d["dataset"].astype(str) == "bffbench"]
+    to_uid = bff_key_to_uid(load_bff(bff_path))
+    conv = lambda c: [{"role": m["role"], "content": m["content"]} for m in _to_list(c)]
+    items = []
+    for _, r in d.iterrows():
+        pid = f"{r['qid']}-t{int(r['turn'])}-{r['model_a']}-vs-{r['model_b']}"
+        base = dict(pair_id=pid, uid=to_uid.get(str(r["qid"]), str(r["qid"])), turn=int(r["turn"]), ref=str(r["ref_answer"]),
+                    winner=str(r["winner"]), model_a=str(r["model_a"]), model_b=str(r["model_b"]))
+        for order, first, second, cf, cs in [("ab", r["model_a"], r["model_b"], r["model_a_conv"], r["model_b_conv"]),
+                                             ("ba", r["model_b"], r["model_a"], r["model_b_conv"], r["model_a_conv"])]:
+            items.append(dict(base, id=f"{pid}|{order}", order=order, model_first=str(first), model_second=str(second),
+                              examinee=f"{first} vs {second}", conv_a=conv(cf), conv_b=conv(cs),
+                              gold=int(str(r["winner"]) == str(first))))
+    return items
 
 
 # ----------------------------------------------------------------------------- BBEH Mini
