@@ -1,2 +1,0 @@
-{"n": 200, "gen_s": 263.3336374759674, "out_tokens": 66861, "n_prompt_truncated": 0, "n_abstained_too_long": 0, "phase": "calibration", "step": "round0", "model": "gemma-4-12b", "load_s": 259.9, "wall_s": 528.5, "gpu": "L40S", "time": "2026-11-24 22:23:44"}
-{"n": 200, "gen_s": 111.5346736907959, "out_tokens": 37125, "n_prompt_truncated": 0, "n_abstained_too_long": 0, "phase": "calibration", "step": "round0", "model": "glm-4.7-flash", "load_s": 342.1, "wall_s": 493.2, "gpu": "A100-80GB", "time": "2026-11-24 22:30:32"}

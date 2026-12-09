@@ -1,0 +1,446 @@
+{
+ "judge": "nvidia-nemotron-nano-9b-v2",
+ "benches": {
+  "safety": {
+   "acc": {
+    "stack_uniform": 0.885,
+    "probe_uniform": 0.899,
+    "cascade_uniform": 0.885,
+    "gut_uniform": 0.852,
+    "stack_pooled": 0.902,
+    "probe_pooled": 0.917,
+    "cascade_pooled": 0.904,
+    "gut_pooled": 0.869
+   },
+   "weights": {
+    "gut": 0.95,
+    "probe": 2.2
+   },
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": -0.014,
+     "ci": [
+      -0.022,
+      -0.007
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": 0.0,
+     "ci": [
+      -0.007,
+      0.007
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": -0.015,
+     "ci": [
+      -0.027,
+      -0.003
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": -0.002,
+     "ci": [
+      -0.009,
+      0.004
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": 0.048,
+     "ci": [
+      0.024,
+      0.073
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.035,
+     "ci": [
+      0.015,
+      0.056
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": -0.013,
+     "ci": [
+      -0.024,
+      -0.002
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": 0.047,
+     "ci": [
+      0.027,
+      0.071
+     ]
+    }
+   }
+  },
+  "focus": {
+   "acc": {
+    "stack_uniform": 0.823,
+    "probe_uniform": 0.835,
+    "cascade_uniform": 0.828,
+    "gut_uniform": 0.67,
+    "stack_pooled": 0.825,
+    "probe_pooled": 0.831,
+    "cascade_pooled": 0.829,
+    "gut_pooled": 0.684
+   },
+   "weights": {
+    "gut": 0.21,
+    "probe": 2.39
+   },
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": -0.012,
+     "ci": [
+      -0.02,
+      -0.006
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": -0.005,
+     "ci": [
+      -0.012,
+      -0.001
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": -0.006,
+     "ci": [
+      -0.019,
+      0.009
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": -0.004,
+     "ci": [
+      -0.01,
+      0.002
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": 0.147,
+     "ci": [
+      0.109,
+      0.188
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.145,
+     "ci": [
+      0.112,
+      0.181
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": -0.002,
+     "ci": [
+      -0.014,
+      0.012
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": 0.165,
+     "ci": [
+      0.129,
+      0.202
+     ]
+    }
+   }
+  },
+  "math": {
+   "acc": {
+    "stack_uniform": 0.75,
+    "probe_uniform": 0.726,
+    "cascade_uniform": 0.738,
+    "gut_uniform": 0.738,
+    "stack_pooled": 0.752,
+    "probe_pooled": 0.75,
+    "cascade_pooled": 0.747,
+    "gut_pooled": 0.744
+   },
+   "weights": {
+    "gut": 0.97,
+    "probe": 0.37
+   },
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": 0.024,
+     "ci": [
+      -0.001,
+      0.048
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": 0.012,
+     "ci": [
+      0.002,
+      0.022
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": 0.002,
+     "ci": [
+      -0.022,
+      0.025
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": 0.005,
+     "ci": [
+      -0.007,
+      0.017
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": 0.006,
+     "ci": [
+      -0.023,
+      0.036
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.003,
+     "ci": [
+      -0.017,
+      0.024
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": -0.003,
+     "ci": [
+      -0.023,
+      0.016
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": -0.012,
+     "ci": [
+      -0.042,
+      0.019
+     ]
+    }
+   }
+  },
+  "bff": {
+   "acc": {
+    "stack_uniform": 0.771,
+    "probe_uniform": 0.74,
+    "cascade_uniform": 0.768,
+    "gut_uniform": 0.757,
+    "stack_pooled": 0.771,
+    "probe_pooled": 0.744,
+    "cascade_pooled": 0.767,
+    "gut_pooled": 0.759
+   },
+   "weights": {
+    "gut": 1.26,
+    "probe": 0.47
+   },
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": 0.031,
+     "ci": [
+      0.006,
+      0.055
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": 0.003,
+     "ci": [
+      -0.006,
+      0.011
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": 0.027,
+     "ci": [
+      0.001,
+      0.051
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": 0.004,
+     "ci": [
+      -0.005,
+      0.012
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": -0.015,
+     "ci": [
+      -0.045,
+      0.017
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.008,
+     "ci": [
+      -0.006,
+      0.024
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": 0.023,
+     "ci": [
+      0.002,
+      0.043
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": -0.017,
+     "ci": [
+      -0.045,
+      0.012
+     ]
+    }
+   }
+  },
+  "factuality": {
+   "acc": {
+    "stack_uniform": 0.761,
+    "probe_uniform": 0.765,
+    "cascade_uniform": 0.747,
+    "gut_uniform": 0.667,
+    "stack_pooled": 0.752,
+    "probe_pooled": 0.762,
+    "cascade_pooled": 0.744,
+    "gut_pooled": 0.658
+   },
+   "weights": {
+    "gut": 0.55,
+    "probe": 1.36
+   },
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": -0.004,
+     "ci": [
+      -0.02,
+      0.011
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": 0.014,
+     "ci": [
+      0.002,
+      0.026
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": -0.01,
+     "ci": [
+      -0.028,
+      0.006
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": 0.008,
+     "ci": [
+      -0.002,
+      0.019
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": 0.104,
+     "ci": [
+      0.067,
+      0.141
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.086,
+     "ci": [
+      0.056,
+      0.114
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": -0.018,
+     "ci": [
+      -0.036,
+      -0.002
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": 0.098,
+     "ci": [
+      0.061,
+      0.137
+     ]
+    }
+   }
+  },
+  "all": {
+   "acc": {
+    "stack_uniform": 0.798,
+    "probe_uniform": 0.793,
+    "cascade_uniform": 0.793,
+    "gut_uniform": 0.737,
+    "stack_pooled": 0.8,
+    "probe_pooled": 0.801,
+    "cascade_pooled": 0.798,
+    "gut_pooled": 0.743
+   },
+   "weights": null,
+   "diffs": {
+    "stack_uniform - probe_uniform": {
+     "d": 0.005,
+     "ci": [
+      -0.003,
+      0.012
+     ]
+    },
+    "stack_uniform - cascade_uniform": {
+     "d": 0.005,
+     "ci": [
+      0.0,
+      0.008
+     ]
+    },
+    "stack_pooled - probe_pooled": {
+     "d": -0.001,
+     "ci": [
+      -0.009,
+      0.008
+     ]
+    },
+    "stack_pooled - cascade_pooled": {
+     "d": 0.002,
+     "ci": [
+      -0.002,
+      0.006
+     ]
+    },
+    "probe_pooled - gut_pooled": {
+     "d": 0.058,
+     "ci": [
+      0.044,
+      0.072
+     ]
+    },
+    "cascade_pooled - gut_pooled": {
+     "d": 0.055,
+     "ci": [
+      0.044,
+      0.067
+     ]
+    },
+    "cascade_pooled - probe_pooled": {
+     "d": -0.003,
+     "ci": [
+      -0.01,
+      0.004
+     ]
+    },
+    "probe_uniform - gut_uniform": {
+     "d": 0.056,
+     "ci": [
+      0.042,
+      0.071
+     ]
+    }
+   }
+  }
+ }
+}
