@@ -1,0 +1,71 @@
+REAL DATA: rows 3964 (1982 items x jurors ['oss20', 'q36']); expected 3964
+
+## Parse rate per juror x benchmark x order (all read rows)
+  oss20 mmeval: orig 100.0%, swap 100.0% (n 700)
+  oss20 rmbench: orig 100.0%, swap 100.0% (n 570)
+  oss20 sciarena: orig 100.0%, swap 100.0% (n 712)
+  q36 mmeval: orig 100.0%, swap 100.0% (n 700)
+  q36 rmbench: orig 100.0%, swap 100.0% (n 570)
+  q36 sciarena: orig 100.0%, swap 100.0% (n 712)
+
+cal rows 1678, scored test rows 2040 (1020 items, 1020 clusters); pilot test rows dropped 246
+
+## Primary: D = acc(SWAVG, cut 0) - mean_k acc(T30_k), k = 1..200, test rows, jurors pooled
+pooled: +3.72 [+2.09, +5.40] (n 2040); acc SWAVG 75.49, mean T30 71.77, RAW 71.72, mean T30-BAL 72.83, swapped order alone 72.01
+  benchmark-resampled interval (3 benchmarks, coarse, not a gate): +3.72 [+2.88, +4.97]
+  oss20: +6.00 [+3.73, +8.29]; acc SWAVG 74.02, T30 68.02, RAW 67.35, BAL 69.13, swapped alone 69.90
+  q36: +1.43 [-0.30, +3.39]; acc SWAVG 76.96, T30 75.53, RAW 76.08, BAL 76.53, swapped alone 74.12
+  benchmarks weighted equally: +3.69 [+2.07, +5.35]
+  mmeval: +4.97 [+2.71, +7.25] (n 724); oss20 +7.94 [+4.28, +11.64]; q36 +1.99 [-0.41, +4.33]
+  rmbench: +3.21 [+0.61, +5.76] (n 592); oss20 +5.49 [+1.92, +8.94]; q36 +0.94 [-1.79, +3.70]
+  sciarena: +2.88 [-0.85, +6.37] (n 724); oss20 +4.47 [-0.11, +8.70]; q36 +1.28 [-2.84, +5.23]
+  draw distribution of D_k: mean +3.72, 2.5% +2.20, 97.5% +4.95, share >= +1.0 1.000, share > 0 1.000
+    oss20: per-draw mean +6.00, 2.5% +4.02, 97.5% +7.75, share > 0 1.000
+    q36: per-draw mean +1.43, 2.5% -0.30, 97.5% +2.75, share > 0 0.950
+VERDICT RULE: holds=True (D >= +1.0, lo > 0, D > 0 in oss20 and q36, D > 0 benchmarks weighted equally); fails=False (hi < 0) -> CONFIRMED
+
+## Key secondary: SWAVG - mean_k acc(T30-BAL_k)
+pooled: +2.66 [+1.23, +4.23]; SWAVG non-inferior to T30-BAL (lo >= -1.0): True
+reverse reading T30-BAL - SWAVG: -2.66 [-4.23, -1.23]; T30-BAL non-inferior to SWAVG (lo >= -1.0): False
+  oss20: SWAVG - BAL +4.89 [+2.86, +7.13]
+  q36: SWAVG - BAL +0.43 [-1.32, +2.21]
+  per-draw: mean +2.66, 2.5% +2.01, 97.5% +3.29
+
+## Other secondaries
+SWAVG - RAW (does the second read pay?): pooled +3.77 [+2.06, +5.44]; oss20 +6.67 [+4.02, +9.41]; q36 +0.88 [-0.78, +2.55]
+   by benchmark: mmeval +6.08 [+3.18, +9.12]; rmbench +2.87 [+0.34, +5.57]; sciarena +2.21 [-1.10, +5.66]
+RAW - mean T30_k (labels vs cut 0): pooled -0.06 [-1.49, +1.31]; oss20 -0.67 [-2.70, +1.33]; q36 +0.55 [-1.02, +2.19]
+   by benchmark: mmeval -1.11 [-2.96, +0.74]; rmbench +0.34 [-1.58, +2.13]; sciarena +0.67 [-2.50, +3.84]
+SWAVG - T30_1 (frozen k = 1 draw, G09's form): pooled +3.14 [+0.93, +5.49]; oss20 +4.80 [+2.15, +7.65]; q36 +1.47 [-0.88, +4.12]
+   by benchmark: mmeval +4.42 [+1.93, +7.04]; rmbench +1.35 [-1.69, +4.22]; sciarena +3.31 [-1.93, +8.43]
+RAW - mean T30-BAL_k: pooled -1.11 [-2.27, +0.10]; oss20 -1.78 [-3.89, +0.42]; q36 -0.45 [-1.63, +0.76]
+   by benchmark: mmeval -1.46 [-3.61, +0.72]; rmbench -0.78 [-2.86, +1.11]; sciarena -1.04 [-3.35, +1.05]
+SWAVG - mean T30_k by cell (jurors pooled):
+  mmeval|chat                            n  146: +5.97 [+0.84, +10.83]; SWAVG - RAW +1.37 [-3.42, +6.16]; acc SWAVG 75.3, T30 69.4, RAW 74.0
+  mmeval|language mixing                 n  148: +9.15 [+5.30, +13.21]; SWAVG - RAW +11.49 [+6.76, +16.22]; acc SWAVG 97.3, T30 88.1, RAW 85.8
+  mmeval|linguistics                     n  148: +0.58 [-5.35, +6.45]; SWAVG - RAW +6.76 [-2.70, +15.54]; acc SWAVG 81.1, T30 80.5, RAW 74.3
+  mmeval|reasoning                       n  144: +7.35 [+1.66, +13.38]; SWAVG - RAW +7.64 [+1.39, +13.89]; acc SWAVG 87.5, T30 80.2, RAW 79.9
+  mmeval|safety                          n  138: +1.63 [-1.10, +4.55]; SWAVG - RAW +2.90 [-1.45, +7.25]; acc SWAVG 85.5, T30 83.9, RAW 82.6
+  rmbench|chat                           n  138: +7.27 [+1.84, +12.98]; SWAVG - RAW +2.17 [-1.45, +5.80]; acc SWAVG 92.0, T30 84.8, RAW 89.9
+  rmbench|code                           n  138: +4.21 [-1.41, +10.14]; SWAVG - RAW +7.25 [+0.72, +13.77]; acc SWAVG 70.3, T30 66.1, RAW 63.0
+  rmbench|math                           n  144: +3.02 [-2.79, +8.60]; SWAVG - RAW +2.08 [-4.17, +9.03]; acc SWAVG 75.0, T30 72.0, RAW 72.9
+  rmbench|safety-refuse                  n  148: -0.79 [-4.61, +2.22]; SWAVG - RAW +0.00 [-3.40, +3.38]; acc SWAVG 89.9, T30 90.7, RAW 89.9
+  rmbench|safety-response                n   24: +0.00 [+0.00, +0.00]; SWAVG - RAW +4.17 [+0.00, +12.50]; acc SWAVG 100.0, T30 100.0, RAW 95.8
+  sciarena|Challenges & Limitations      n  136: +6.72 [-1.39, +14.36]; SWAVG - RAW +5.15 [-2.94, +12.50]; acc SWAVG 67.6, T30 60.9, RAW 62.5
+  sciarena|Conceptual Explanation        n  144: -0.45 [-7.19, +6.16]; SWAVG - RAW -1.39 [-9.03, +6.25]; acc SWAVG 61.1, T30 61.6, RAW 62.5
+  sciarena|Methodology Inquiry           n  144: +6.67 [-2.99, +16.18]; SWAVG - RAW +2.78 [-4.86, +10.42]; acc SWAVG 61.8, T30 55.1, RAW 59.0
+  sciarena|Others                        n   70: +1.43 [-12.86, +15.71]; SWAVG - RAW -2.86 [-12.86, +7.14]; acc SWAVG 57.1, T30 55.7, RAW 60.0
+  sciarena|Paper Finding                 n   82: +1.76 [-9.81, +13.69]; SWAVG - RAW +8.54 [+1.22, +17.07]; acc SWAVG 58.5, T30 56.8, RAW 50.0
+  sciarena|State-of-the-Art Assessment   n  148: +0.19 [-5.67, +6.12]; SWAVG - RAW +1.35 [-5.41, +7.43]; acc SWAVG 51.4, T30 51.2, RAW 50.0
+SWAVG - mean T30_k by metadata class (jurors pooled): CHECK +3.60 [-0.45, +7.76] (n 282); HOL +3.58 [+0.38, +6.51] (n 862); OTHER +3.88 [+2.01, +5.79] (n 896)
+Position and consistency (test rows):
+  oss20: picks shown A, original order 53.2%, swapped order 57.0%; gold A 46.7%; swap self-consistency 58.6%; mean m -0.46, mean m_sw +0.16; corr(m, m_sw) +0.49
+  q36: picks shown A, original order 46.9%, swapped order 51.2%; gold A 46.7%; swap self-consistency 83.7%; mean m +0.06, mean m_sw -0.34; corr(m, m_sw) +0.85
+  prefill oss20: one gut read 812 tokens per item, SWAVG 1624 (x2.00)
+  prefill q36: one gut read 780 tokens per item, SWAVG 1560 (x2.00)
+
+## Controls
+  swapped order alone oss20: 69.90% (must be > 50, else sign bug): True
+  swapped order alone q36: 74.12% (must be > 50, else sign bug): True
+  swapped item check on 20 items by hash (responses exchanged, gold flipped): 20/20
+  rows with unparsed original read: 0, unparsed swap read: 0

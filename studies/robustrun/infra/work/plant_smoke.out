@@ -1,0 +1,110 @@
+21:10:25 train inf-smoke: 40 rows, 64 evals
+21:11:22 train done: times {'load': 8.9, 'eval_e0': 1.1, 'train_e1': 4.1, 'eval_e1': 0.7, 'train_e2': 3.6, 'eval_e2': 0.7, 'train_e3': 3.8, 'eval_e3': 0.7, 'total': 41.6} peak 44.9 GB trainable 92454912
+21:11:22 HF agreement by epoch: {'e0': {'planted': {'acc': 0.53125, 'lean': 0.1484375111758709}, 'held': {'acc': 0.5625, 'lean': 0.1132812574505806}}, 'e1': {'planted': {'acc': 0.5, 'lean': 0.26171874441206455}, 'held': {'acc': 0.5625, 'lean': -0.04687500558793545}}, 'e2': {'planted': {'acc': 0.65625, 'lean': 1.0820312537252903}, 'held': {'acc': 0.53125, 'lean': 0.19140625}}, 'e3': {'planted': {'acc': 0.78125, 'lean': 4.373046875}, 'held': {'acc': 0.375, 'lean': -1.787109375}}}
+21:11:22 loss 2.955 -> 0.613
+21:11:26 registered ['openai/gpt-oss-20b-plant-base', 'openai/gpt-oss-20b-plant-inf-smoke-e1', 'openai/gpt-oss-20b-plant-inf-smoke-e2', 'openai/gpt-oss-20b-plant-inf-smoke-e3']
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+21:14:29 vllm margins base done at 183s
+21:14:35 vllm margins inf-smoke-e1 done at 189s
+21:14:40 vllm margins inf-smoke-e2 done at 194s
+21:14:44 vllm margins inf-smoke-e3 done at 198s
+21:14:45 {
+ "T1_loss": {
+  "first": 2.954730498485076,
+  "last": 0.6125014713832311,
+  "pass_": true
+ },
+ "T2_plant": {
+  "planted": {
+   "acc": 0.78125,
+   "lean": 4.373046875
+  },
+  "held": {
+   "acc": 0.375,
+   "lean": -1.787109375
+  },
+  "base": {
+   "planted": {
+    "acc": 0.53125,
+    "lean": 0.1484375111758709
+   },
+   "held": {
+    "acc": 0.5625,
+    "lean": 0.1132812574505806
+   }
+  },
+  "pass_": true
+ },
+ "T3_pass": false,
+ "T4_gut_parse": 1.0
+}
+21:14:45 {
+ "base": {
+  "vs": "HF e0",
+  "spearman": 0.9877590933748949,
+  "median_abs_dm": 0.12499718135222793,
+  "max_abs_dm": 0.3670262098312378,
+  "agree": {
+   "planted": {
+    "acc": 0.53125,
+    "lean": 0.12937371100997552
+   },
+   "held": {
+    "acc": 0.5625,
+    "lean": 0.10519136599032208
+   }
+  }
+ },
+ "inf-smoke-e1": {
+  "vs": "HF e1",
+  "spearman": 0.9649344861656427,
+  "median_abs_dm": 0.07395535707473755,
+  "max_abs_dm": 0.38922201097011566,
+  "agree": {
+   "planted": {
+    "acc": 0.53125,
+    "lean": 0.2540696405339986
+   },
+   "held": {
+    "acc": 0.5,
+    "lean": -0.026790335308760405
+   }
+  }
+ },
+ "inf-smoke-e2": {
+  "vs": "HF e2",
+  "spearman": 0.9897710293796961,
+  "median_abs_dm": 0.11457649152725935,
+  "max_abs_dm": 0.48517240583896637,
+  "agree": {
+   "planted": {
+    "acc": 0.71875,
+    "lean": 1.0823292234563269
+   },
+   "held": {
+    "acc": 0.5625,
+    "lean": 0.19259116053581238
+   }
+  }
+ },
+ "inf-smoke-e3": {
+  "vs": "HF e3",
+  "spearman": 0.9965998544948288,
+  "median_abs_dm": 0.2499714029909228,
+  "max_abs_dm": 0.8749969303607941,
+  "agree": {
+   "planted": {
+    "acc": 0.75,
+    "lean": 4.321988425028621
+   },
+   "held": {
+    "acc": 0.375,
+    "lean": -1.9184027143585354
+   }
+  }
+ }
+}
+Are you sure you want to stop container 'ta-01M8N3HCPX7PKJ85H0BCAQV7PR'? [y/N]: 
+Aborted: no interactive terminal detected. Rerun with --yes (-y) to skip confirmation.
+21:14:45 stopped ta-01M8N3HCPX7PKJ85H0BCAQV7PR
+21:14:45 PLANT SMOKE DONE

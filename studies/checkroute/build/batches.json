@@ -1,0 +1,17 @@
+{
+ "units": 8808,
+ "batches": 74,
+ "batch_n": [
+  119,
+  120
+ ],
+ "batch_chars": [
+  159090,
+  189393,
+  213720
+ ],
+ "q_trunc": 358,
+ "a_trunc": 797,
+ "qa": 881,
+ "pointwise_units": 6372
+}

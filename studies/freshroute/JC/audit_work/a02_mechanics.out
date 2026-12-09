@@ -1,0 +1,29 @@
+choice lines 3778 distinct qkeys 3778 | noul lines 40 distinct 40
+served ['typesafe/jev-1.13-20260917'] ['typesafe/jev-1.13-20260917'] via ['openrouter'] ['openrouter']
+t range choice 2026-11-30 06:25:17 2026-11-30 06:27:06 | noul 2026-11-30 06:25:44 2026-11-30 06:25:45
+questions 7908 {'checkroute': 6684, 'fresh': 1224}
+choice by set {'checkroute': 3206, 'fresh': 572} unknown qkeys 0
+label == argmax True | probs sum within 0.01: True sum range 0.9999999999999999 1.0000000000000002
+labels {'REASONING': 2846, 'HOLISTIC': 642, 'MIXED': 290} {'REASONING': 0.7533, 'HOLISTIC': 0.1699, 'MIXED': 0.0768}
+choice latency p50 p95 [0.1367, 0.1746] in_tok mean 720.5 total 2721943
+noul latency p50 p95 [0.1386, 0.2511] in_tok mean 581.8 total 23270
+p_check range 0.06 0.99
+pilot n 40 choice answered 40 noul answered 40 noul qkeys == pilot True
+pilot labels {'REASONING': 29, 'MIXED': 7, 'HOLISTIC': 4}
+pilot choice lat p50 p95 [0.1549, 0.2503] tok mean 732.8 | noul lat [0.1386, 0.2511] tok mean 581.8
+projected full 0.5198 at $0.05; 0.4366 at $0.042
+roles values {'test': 9485, 'cal': 1735, '': 670}
+answered max position 7524 gaps inside prefix 3746
+contiguous prefix answered up to position 3754
+share answered by bench {'summedits': 0.365, 'mtbench': 0.379, 'legalbench': 0.452, 'mmeval': 0.453, 'healthbench': 0.458, 'bbeh': 0.459, 'verifybench': 0.464, 'rmbench': 0.474, 'felm': 0.475, 'writingprefbench': 0.476, 'helpsteer3': 0.477, 'bff': 0.479, 'sciarena': 0.48, 'xstest': 0.486, 'rewardbench2': 0.494, 'processbench': 0.495, 'mtbench_math_verdicts': 0.5, 'ppe': 0.503, 'judgebench': 0.507, 'financebench': 0.512}
+ledger JCRUN entries 3834 sum 0.13775 notes {'BRIEF45 jev choice': 3794, 'BRIEF45 jev noul': 40}
+totals openrouter {'JEVTEST': 6.685000000000001e-05, 'JCRUN': 0.13776160000000057}
+ledger-implied tokens 2755060
+cached tokens (choice+noul) 2745213 | uncached charged tokens 9847
+implied price from $0.1158 over choice cache only: 0.0425 per 1M
+implied price from $0.1158 over all ledger-charged: 0.0420 per 1M
+choice tok = 507.4 + 0.2787 x chars (r2 0.868); choice minus noul offset median 151.0, range 151 to 151
+remaining calls: choice 4130 noul 7868 retest 400 para 200
+remaining tokens M: choice 2.96 noul 4.46 retest 0.26 para 0.14 total 7.82; usd at 0.042 0.329, at 0.05 0.391
+lost pilot calls cost at 733 tok x 16 x $0.05/1M 0.00059
+ledger after finishing at 0.05 0.529 of $2 cap

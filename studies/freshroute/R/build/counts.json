@@ -1,0 +1,44 @@
+{
+ "reads_total": 3660,
+ "reads_primary": 2010,
+ "test_rows": 1770,
+ "cal_rows": 240,
+ "test_rows_by_source_juror": {
+  "C1|oss120": 720,
+  "C1|oss20": 720,
+  "C3|gpt-5.4-mini": 330
+ },
+ "test_rows_by_bench": {
+  "felm": 415,
+  "mmeval": 55,
+  "rmbench": 415,
+  "sciarena": 415,
+  "summedits": 55,
+  "verifybench": 415
+ },
+ "test_items": 1050,
+ "test_uids": 1007,
+ "test_qclusters": 980,
+ "uids_in_both_sources": 40,
+ "test_rows_by_meta": {
+  "felm|CHECK": 166,
+  "felm|HOL": 83,
+  "felm|OTHER": 166,
+  "mmeval|OTHER": 55,
+  "rmbench|CHECK": 186,
+  "rmbench|HOL": 93,
+  "rmbench|OTHER": 136,
+  "sciarena|HOL": 415,
+  "summedits|CHECK": 55,
+  "verifybench|CHECK": 415
+ },
+ "reasoned_unparsed_test": 22,
+ "rsn_tokens_mean_by_juror": {
+  "gpt-5.4-mini": 297.1,
+  "oss120": 330.6,
+  "oss20": 587.2
+ },
+ "items": 1380,
+ "uids": 1285,
+ "checks": "C1 tuned, medium, low verdicts, medium tokens and g equal out/rows.csv (1,440 rows); C3 frontier gut, reasoned, tokens and g equal out/frame.csv (330 rows)"
+}

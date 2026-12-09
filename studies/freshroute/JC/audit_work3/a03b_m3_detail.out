@@ -1,0 +1,4 @@
+checkroute WRH:fin_conc units 262 jev {'REASONING': 256, 'HOLISTIC': 6} claude {'REASONING': 148, 'MIXED': 109, 'HOLISTIC': 5}
+fresh C3:summedits:news units 6 jev {'REASONING': 6} claude {'MIXED': 4, 'REASONING': 2}
+fresh C3:summedits:qmsumm units 6 jev {'HOLISTIC': 6} claude {'REASONING': 4, 'MIXED': 2}
+fresh C3:summedits:shakespeare units 5 jev {'HOLISTIC': 5} claude {'MIXED': 4, 'REASONING': 1}

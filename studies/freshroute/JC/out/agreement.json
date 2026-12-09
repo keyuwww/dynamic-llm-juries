@@ -1,0 +1,598 @@
+{
+ "rows": [
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "all",
+   "way": "two-way",
+   "n": 8808,
+   "agree": [
+    92.04,
+    91.29,
+    92.76
+   ],
+   "kappa": [
+    0.6737,
+    0.6462,
+    0.7001
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "all",
+   "way": "three-way",
+   "n": 8808,
+   "agree": [
+    80.07,
+    78.88,
+    81.26
+   ],
+   "kappa": [
+    0.5613,
+    0.5384,
+    0.5828
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "all",
+   "way": "two-way",
+   "n": 8808,
+   "auroc": [
+    0.97,
+    0.9654,
+    0.9742
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "pairwise",
+   "way": "two-way",
+   "n": 2436,
+   "agree": [
+    89.2,
+    87.88,
+    90.44
+   ],
+   "kappa": [
+    0.7003,
+    0.6664,
+    0.7335
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "pairwise",
+   "way": "three-way",
+   "n": 2436,
+   "agree": [
+    77.96,
+    76.31,
+    79.57
+   ],
+   "kappa": [
+    0.6257,
+    0.5989,
+    0.6521
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "pairwise",
+   "way": "two-way",
+   "n": 2436,
+   "auroc": [
+    0.9813,
+    0.9768,
+    0.9854
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "pointwise",
+   "way": "two-way",
+   "n": 6372,
+   "agree": [
+    93.13,
+    92.22,
+    93.95
+   ],
+   "kappa": [
+    0.6418,
+    0.5992,
+    0.6801
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "pointwise",
+   "way": "three-way",
+   "n": 6372,
+   "agree": [
+    80.89,
+    79.32,
+    82.47
+   ],
+   "kappa": [
+    0.5053,
+    0.4727,
+    0.5366
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "pointwise",
+   "way": "two-way",
+   "n": 6372,
+   "auroc": [
+    0.9607,
+    0.9532,
+    0.9674
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "QA",
+   "way": "two-way",
+   "n": 881,
+   "agree": [
+    91.71,
+    89.87,
+    93.55
+   ],
+   "kappa": [
+    0.6662,
+    0.5947,
+    0.7362
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 1",
+   "units": "QA",
+   "way": "three-way",
+   "n": 881,
+   "agree": [
+    79.8,
+    76.81,
+    82.65
+   ],
+   "kappa": [
+    0.5556,
+    0.5023,
+    0.6129
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 2",
+   "units": "QA",
+   "way": "two-way",
+   "n": 881,
+   "agree": [
+    89.44,
+    87.14,
+    91.56
+   ],
+   "kappa": [
+    0.5942,
+    0.5175,
+    0.6696
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Jev vs Claude 2",
+   "units": "QA",
+   "way": "three-way",
+   "n": 881,
+   "agree": [
+    78.77,
+    75.78,
+    81.78
+   ],
+   "kappa": [
+    0.5262,
+    0.4706,
+    0.5824
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Claude 1 vs Claude 2",
+   "units": "QA",
+   "way": "two-way",
+   "n": 881,
+   "agree": [
+    95.23,
+    93.8,
+    96.66
+   ],
+   "kappa": [
+    0.8322,
+    0.7802,
+    0.8808
+   ]
+  },
+  {
+   "set": "checkroute",
+   "pair": "Claude 1 vs Claude 2",
+   "units": "QA",
+   "way": "three-way",
+   "n": 881,
+   "agree": [
+    89.56,
+    87.38,
+    91.6
+   ],
+   "kappa": [
+    0.7959,
+    0.7558,
+    0.8335
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "all",
+   "way": "two-way",
+   "n": 1007,
+   "agree": [
+    84.81,
+    82.57,
+    87.1
+   ],
+   "kappa": [
+    0.616,
+    0.5577,
+    0.6717
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "all",
+   "way": "three-way",
+   "n": 1007,
+   "agree": [
+    74.58,
+    71.68,
+    77.2
+   ],
+   "kappa": [
+    0.5154,
+    0.4674,
+    0.5586
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "all",
+   "way": "two-way",
+   "n": 1007,
+   "auroc": [
+    0.9386,
+    0.9248,
+    0.9511
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "pairwise",
+   "way": "two-way",
+   "n": 499,
+   "agree": [
+    77.15,
+    73.35,
+    80.76
+   ],
+   "kappa": [
+    0.55,
+    0.4813,
+    0.6173
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "pairwise",
+   "way": "three-way",
+   "n": 499,
+   "agree": [
+    63.73,
+    59.32,
+    67.94
+   ],
+   "kappa": [
+    0.4144,
+    0.3598,
+    0.4688
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "pairwise",
+   "way": "two-way",
+   "n": 499,
+   "auroc": [
+    0.9267,
+    0.901,
+    0.9493
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "pointwise",
+   "way": "two-way",
+   "n": 508,
+   "agree": [
+    92.32,
+    89.37,
+    94.85
+   ],
+   "kappa": [
+    0.5622,
+    0.4285,
+    0.6829
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "pointwise",
+   "way": "three-way",
+   "n": 508,
+   "agree": [
+    85.24,
+    81.73,
+    88.45
+   ],
+   "kappa": [
+    0.5474,
+    0.4616,
+    0.6242
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "1 - p_check for Claude 1 HOLISTIC (AUROC)",
+   "units": "pointwise",
+   "way": "two-way",
+   "n": 508,
+   "auroc": [
+    0.9931,
+    0.9865,
+    0.998
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "QA",
+   "way": "two-way",
+   "n": 101,
+   "agree": [
+    84.16,
+    77.23,
+    91.09
+   ],
+   "kappa": [
+    0.575,
+    0.3552,
+    0.7549
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 1",
+   "units": "QA",
+   "way": "three-way",
+   "n": 101,
+   "agree": [
+    77.23,
+    68.32,
+    85.15
+   ],
+   "kappa": [
+    0.5373,
+    0.3783,
+    0.6811
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 2",
+   "units": "QA",
+   "way": "two-way",
+   "n": 101,
+   "agree": [
+    83.17,
+    75.25,
+    90.1
+   ],
+   "kappa": [
+    0.5665,
+    0.3574,
+    0.743
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Jev vs Claude 2",
+   "units": "QA",
+   "way": "three-way",
+   "n": 101,
+   "agree": [
+    77.23,
+    68.32,
+    85.15
+   ],
+   "kappa": [
+    0.5508,
+    0.4018,
+    0.6894
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Claude 1 vs Claude 2",
+   "units": "QA",
+   "way": "two-way",
+   "n": 101,
+   "agree": [
+    95.05,
+    90.1,
+    99.01
+   ],
+   "kappa": [
+    0.8752,
+    0.7507,
+    0.975
+   ]
+  },
+  {
+   "set": "fresh",
+   "pair": "Claude 1 vs Claude 2",
+   "units": "QA",
+   "way": "three-way",
+   "n": 101,
+   "agree": [
+    92.08,
+    86.14,
+    97.03
+   ],
+   "kappa": [
+    0.8586,
+    0.7515,
+    0.9459
+   ]
+  }
+ ],
+ "checkroute": {
+  "confusion_jev_rows_claude_cols": {
+   "all": {
+    "HOLISTIC": {
+     "HOLISTIC": 899,
+     "MIXED": 200,
+     "REASONING": 285
+    },
+    "MIXED": {
+     "HOLISTIC": 166,
+     "MIXED": 542,
+     "REASONING": 992
+    },
+    "REASONING": {
+     "HOLISTIC": 50,
+     "MIXED": 62,
+     "REASONING": 5612
+    }
+   },
+   "pairwise": {
+    "HOLISTIC": {
+     "HOLISTIC": 433,
+     "MIXED": 184,
+     "REASONING": 58
+    },
+    "MIXED": {
+     "HOLISTIC": 18,
+     "MIXED": 246,
+     "REASONING": 267
+    },
+    "REASONING": {
+     "HOLISTIC": 3,
+     "MIXED": 7,
+     "REASONING": 1220
+    }
+   },
+   "pointwise": {
+    "HOLISTIC": {
+     "HOLISTIC": 466,
+     "MIXED": 16,
+     "REASONING": 227
+    },
+    "MIXED": {
+     "HOLISTIC": 148,
+     "MIXED": 296,
+     "REASONING": 725
+    },
+    "REASONING": {
+     "HOLISTIC": 47,
+     "MIXED": 55,
+     "REASONING": 4392
+    }
+   }
+  },
+  "jev_missing_units": 0,
+  "n_units": 8808
+ },
+ "fresh": {
+  "confusion_jev_rows_claude_cols": {
+   "all": {
+    "HOLISTIC": {
+     "HOLISTIC": 196,
+     "MIXED": 5,
+     "REASONING": 93
+    },
+    "MIXED": {
+     "HOLISTIC": 42,
+     "MIXED": 19,
+     "REASONING": 95
+    },
+    "REASONING": {
+     "HOLISTIC": 13,
+     "MIXED": 8,
+     "REASONING": 536
+    }
+   },
+   "pairwise": {
+    "HOLISTIC": {
+     "HOLISTIC": 167,
+     "MIXED": 4,
+     "REASONING": 93
+    },
+    "MIXED": {
+     "HOLISTIC": 17,
+     "MIXED": 3,
+     "REASONING": 67
+    },
+    "REASONING": {
+     "HOLISTIC": 0,
+     "MIXED": 0,
+     "REASONING": 148
+    }
+   },
+   "pointwise": {
+    "HOLISTIC": {
+     "HOLISTIC": 29,
+     "MIXED": 1,
+     "REASONING": 0
+    },
+    "MIXED": {
+     "HOLISTIC": 25,
+     "MIXED": 16,
+     "REASONING": 28
+    },
+    "REASONING": {
+     "HOLISTIC": 13,
+     "MIXED": 8,
+     "REASONING": 388
+    }
+   }
+  },
+  "jev_missing_units": 0,
+  "n_units": 1007
+ }
+}

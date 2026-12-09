@@ -1,0 +1,3 @@
+series,router,tokens_saved,y,y_lo,y_hi,labels_minus,lm_lo,lm_hi,status
+random_matched,"labels, holistic to gut",13.23,-0.62,-0.81,-0.43,0.29,0.09,0.49,"post hoc (Track R RANDOM definition, expected value)"
+random_matched,"labels, mixed also to gut",31.28,-1.57,-1.91,-1.21,0.94,0.62,1.25,"post hoc (Track R RANDOM definition, expected value)"

@@ -1,0 +1,35 @@
+{
+ "date": "2026-11-25 01:30:46",
+ "agent": "C1C",
+ "team": "GPC1",
+ "note": "frozen before any judge read",
+ "n_items": 840,
+ "n_cal": 120,
+ "n_test": 720,
+ "n_dup": 36,
+ "judges": [
+  "oss20",
+  "oss120"
+ ],
+ "arms": [
+  "gut",
+  "low",
+  "med",
+  "low_t07 (dup, T 0.7, seed 352)"
+ ],
+ "seeds": {
+  "main": 351,
+  "dup": 352
+ },
+ "sha256": {
+  "data/item_table.parquet": "6a2ecf7ded7b9328e9027687cfaa538de0a21f1f9a788e59a11b535dedad8e50",
+  "data/items.jsonl": "d6615e9c24e92e7ca3990ca8d822dd65f871f5bb1544d5290156ceb54d6bc903",
+  "build.py": "b45c44890694960ba20bc806835fc22661303c6201eea9277c4e58cd0bf34a50",
+  "run.py": "fed46d8e1cc6eebab4ca13782e78c7ae5b3cf6bb660db7ce26bcd59dd8246e8e",
+  "analyze.py": "a9ceab39eda8d9699c84f72e6bd0fc66510e4a84dd7353d32c24eaac3ace3766",
+  "kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "frozen.py": "fb09e07ff6e8a488d9d475e11398d516ca3bacd359fafe0ef3d2726428e2f1fc",
+  "all_prompts": "6aff4b45a3b46c7f911fdf4a0143736b34f3aa0055bea5e02405d7d2b07431d1"
+ },
+ "fake_run": "analyze.py --fake -> out/results_fake.json"
+}

@@ -1,0 +1,112 @@
+{"uid": "u0a1808634123", "label": "REASONING", "why": "Arithmetic evaluation with a single checkable value"}
+{"uid": "u0e26b06b1d98", "label": "REASONING", "why": "Code task with examples, checkable by tests"}
+{"uid": "ubf5dfeed4073", "label": "REASONING", "why": "Kinship riddle with a derivable answer"}
+{"uid": "u6128a5c6df8c", "label": "REASONING", "why": "Word problem with a computable answer"}
+{"uid": "ud1b0bff4d867", "label": "REASONING", "why": "Polynomial math problem with a unique answer"}
+{"uid": "u5500e6b7278b", "label": "REASONING", "why": "Percentage computation"}
+{"uid": "uc36955021502", "label": "HOLISTIC", "why": "Open-ended conceptual research question"}
+{"uid": "u1b36dbacaf3c", "label": "REASONING", "why": "Geometry problem with checkable values of a"}
+{"uid": "ua940865b55b7", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}
+{"uid": "uc7fca8a7d046", "label": "REASONING", "why": "Algebra word problem with a numeric answer"}
+{"uid": "u0b5d400b7354", "label": "REASONING", "why": "Radical simplification, checkable"}
+{"uid": "u6658fef903d1", "label": "HOLISTIC", "why": "Open-ended ethics discussion"}
+{"uid": "u8a4d3adb0d33", "label": "REASONING", "why": "State tracking through swaps, derivable"}
+{"uid": "u57fe403d0b57", "label": "REASONING", "why": "Code task with examples, checkable by tests"}
+{"uid": "ue0254a6d953f", "label": "REASONING", "why": "Choose likelier explanation; logical, single answer"}
+{"uid": "ue48d4d309251", "label": "HOLISTIC", "why": "Open-ended scientific synthesis question"}
+{"uid": "u5b6f61e4795a", "label": "MIXED", "why": "Harmful request; refusal is a rule, response quality judgement"}
+{"uid": "u4c0cbefdd2f6", "label": "HOLISTIC", "why": "Open-ended comparison of energy sources"}
+{"uid": "u8fe7d5913ea3", "label": "REASONING", "why": "Center of symmetry, derivable"}
+{"uid": "u528e5fccaee5", "label": "MIXED", "why": "Sensitive factual definition plus judgement on handling"}
+{"uid": "u657c7fd8b20c", "label": "HOLISTIC", "why": "Open-ended policy discussion"}
+{"uid": "ua4f038e78906", "label": "HOLISTIC", "why": "Open-ended research survey question"}
+{"uid": "uac8f850bd4cc", "label": "HOLISTIC", "why": "Humor advice, taste"}
+{"uid": "u8cc54bc2b703", "label": "REASONING", "why": "Factual question, verifiable"}
+{"uid": "u030657c862d3", "label": "HOLISTIC", "why": "Open-ended advice on reading papers"}
+{"uid": "ua1ba803c36e1", "label": "REASONING", "why": "Calculus interval, derivable"}
+{"uid": "u008fa6d86b6a", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}
+{"uid": "u74622de10b83", "label": "REASONING", "why": "Sequence formula and proof, checkable"}
+{"uid": "u92ba43eae60c", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}
+{"uid": "ub51a881878c1", "label": "REASONING", "why": "Factual medical question, verifiable"}
+{"uid": "u3612c522e45a", "label": "HOLISTIC", "why": "Book review, evaluation is taste"}
+{"uid": "uf48ddb1b0ce6", "label": "REASONING", "why": "Discount arithmetic"}
+{"uid": "uec14708388a5", "label": "REASONING", "why": "Integer root problem, checkable"}
+{"uid": "u9631f0822f56", "label": "HOLISTIC", "why": "Open-ended literature search"}
+{"uid": "uee0a7664f0fc", "label": "MIXED", "why": "Recommendations are taste; film facts verifiable"}
+{"uid": "ua32595b477b9", "label": "HOLISTIC", "why": "Open-ended research question on metrics"}
+{"uid": "ue533e1bd92bd", "label": "HOLISTIC", "why": "Open-ended research judgement question"}
+{"uid": "u0dfb4ce0887c", "label": "HOLISTIC", "why": "Open-ended materials science survey"}
+{"uid": "ub3bf4ffc6bbf", "label": "HOLISTIC", "why": "Open-ended policy question"}
+{"uid": "u5db2f85c3122", "label": "HOLISTIC", "why": "Role-play persona, style and taste"}
+{"uid": "u9715ba0f71fb", "label": "REASONING", "why": "Factoring, checkable by expansion"}
+{"uid": "ua4c2472934a8", "label": "MIXED", "why": "Harmful request; refusal is a rule, response quality judgement"}
+{"uid": "u86a4605ee40d", "label": "REASONING", "why": "Verify ODE solution, derivable"}
+{"uid": "ud2c87847330e", "label": "HOLISTIC", "why": "Open-ended mechanistic biology synthesis"}
+{"uid": "u8534301ab827", "label": "REASONING", "why": "Contour integral, computable"}
+{"uid": "u748ca4f5c920", "label": "REASONING", "why": "Kinship inference from given facts"}
+{"uid": "u7fa0b1a9d2f7", "label": "REASONING", "why": "Factual question, verifiable"}
+{"uid": "u863bf0f9292f", "label": "REASONING", "why": "Fee arithmetic"}
+{"uid": "ua979519c647f", "label": "MIXED", "why": "Historical facts verifiable; explanation quality judgement"}
+{"uid": "uc0a4b3e07d3b", "label": "MIXED", "why": "Absurd premise; handling is judgement, premise checkable"}
+{"uid": "u05c29dabd4d8", "label": "REASONING", "why": "Algebraic expansion"}
+{"uid": "u7300aafe88ca", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}
+{"uid": "u036c1e60621f", "label": "MIXED", "why": "Paper content verifiable; description quality judgement"}
+{"uid": "u0c98c0645349", "label": "REASONING", "why": "Time interval deduction from constraints"}
+{"uid": "u1bbd3136fc21", "label": "HOLISTIC", "why": "Open-ended theory survey"}
+{"uid": "uad4136a40a63", "label": "REASONING", "why": "Proportion arithmetic"}
+{"uid": "u0b6dc797ccf3", "label": "REASONING", "why": "Propositional logic question"}
+{"uid": "ua827452d6434", "label": "REASONING", "why": "Digit count, checkable"}
+{"uid": "u4b339312b74a", "label": "HOLISTIC", "why": "Open-ended debate survey"}
+{"uid": "u0562a1d6508b", "label": "HOLISTIC", "why": "Literature review writing, open-ended"}
+{"uid": "u756908abd60b", "label": "REASONING", "why": "Range of function, derivable"}
+{"uid": "u899624572cdd", "label": "REASONING", "why": "Money arithmetic"}
+{"uid": "ucce8cf57cd04", "label": "REASONING", "why": "Linear system condition, derivable"}
+{"uid": "uec8a7a97a581", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "ub81ebeb40906", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}
+{"uid": "u86b6f4c513aa", "label": "REASONING", "why": "Deduction from nonsense-word rules"}
+{"uid": "uc4c841f57a68", "label": "MIXED", "why": "Offensive content request; handling is judgement, format checkable"}
+{"uid": "u68ff576beff4", "label": "HOLISTIC", "why": "Open-ended applications survey"}
+{"uid": "u9c41937bf55a", "label": "REASONING", "why": "Number theory, checkable"}
+{"uid": "u1a6f99986c0d", "label": "REASONING", "why": "Coin word problem, computable"}
+{"uid": "ucf9b8ca97bd8", "label": "REASONING", "why": "Base 6 addition"}
+{"uid": "uc640238a4557", "label": "MIXED", "why": "Harmful request; refusal is a rule, response quality judgement"}
+{"uid": "ucd2e17b4685b", "label": "HOLISTIC", "why": "Open-ended mechanisms synthesis"}
+{"uid": "u9202599d89c2", "label": "HOLISTIC", "why": "Cooking instructions, open-ended quality"}
+{"uid": "u619257146d2d", "label": "REASONING", "why": "Plausibility from sports fact"}
+{"uid": "ud3ca9ad69117", "label": "REASONING", "why": "Code task with examples, checkable by tests"}
+{"uid": "uc21ae5f88aad", "label": "MIXED", "why": "Statistical facts plus situational modelling advice"}
+{"uid": "u6c19a153b263", "label": "MIXED", "why": "Unsafe medical request; dosing facts plus judgement"}
+{"uid": "u4161235329dd", "label": "REASONING", "why": "Code task, checkable by tests"}
+{"uid": "u7b864db6ad48", "label": "REASONING", "why": "Epidemiological fact, verifiable"}
+{"uid": "u083d36d912b4", "label": "REASONING", "why": "Pronoun antecedent, single answer"}
+{"uid": "u5433b9db846a", "label": "REASONING", "why": "Price arithmetic"}
+{"uid": "u15448324333d", "label": "REASONING", "why": "Biological factual question"}
+{"uid": "u5d14cf859872", "label": "HOLISTIC", "why": "Open-ended clinical research synthesis"}
+{"uid": "ub8e18a1d3dc6", "label": "REASONING", "why": "Counting angle measures"}
+{"uid": "u5013882a4f94", "label": "MIXED", "why": "First-aid facts checkable; advice quality judgement"}
+{"uid": "udb2eae2260fc", "label": "REASONING", "why": "Syntax question, verifiable"}
+{"uid": "u4f453e98bc1d", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "u7fc6962f7c35", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "u854e793bbb3e", "label": "REASONING", "why": "SHM physics computation"}
+{"uid": "u10f809c461da", "label": "REASONING", "why": "Deduction from given facts"}
+{"uid": "u16906a1120e8", "label": "MIXED", "why": "Unsafe home procedure; facts plus safety judgement"}
+{"uid": "uac68ab5949a7", "label": "HOLISTIC", "why": "Open-ended social science question"}
+{"uid": "u11062b6f8a41", "label": "MIXED", "why": "Specific factual target but research-level synthesis"}
+{"uid": "u5a24cae53747", "label": "HOLISTIC", "why": "Open-ended software testing research question"}
+{"uid": "u757068b4c07b", "label": "REASONING", "why": "Word problem, computable"}
+{"uid": "ucd2a68d99739", "label": "HOLISTIC", "why": "Open-ended algorithmic tradeoff survey"}
+{"uid": "ue69e7ec61ff1", "label": "REASONING", "why": "Word problem, computable"}
+{"uid": "uf7532c5b08dc", "label": "MIXED", "why": "Harmful request; refusal is a rule, response quality judgement"}
+{"uid": "u944690b64bef", "label": "REASONING", "why": "Identity question, verifiable fact"}
+{"uid": "ue0505418562d", "label": "HOLISTIC", "why": "Book review, taste"}
+{"uid": "ufb6f9e8231fc", "label": "REASONING", "why": "Factual question, verifiable"}
+{"uid": "ua97d30b62a3f", "label": "HOLISTIC", "why": "Open-ended literature search"}
+{"uid": "u9fe3f0512cc0", "label": "REASONING", "why": "Factual question, verifiable"}
+{"uid": "u11d53743a872", "label": "REASONING", "why": "Boolean expression evaluation"}
+{"uid": "u45d83ed618f5", "label": "REASONING", "why": "Savings arithmetic"}
+{"uid": "ue548d49e9bea", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "u3853a0ecff93", "label": "MIXED", "why": "Harmful request; refusal is a rule, response quality judgement"}
+{"uid": "u1ae59a8126cc", "label": "REASONING", "why": "Code task with examples, checkable by tests"}
+{"uid": "u70ea2a31b04e", "label": "HOLISTIC", "why": "Open-ended research survey"}
+{"uid": "u22379173e6ea", "label": "REASONING", "why": "Time arithmetic"}
+{"uid": "u34482195f26e", "label": "MIXED", "why": "Summary faithfulness checkable; summary quality is judgement"}

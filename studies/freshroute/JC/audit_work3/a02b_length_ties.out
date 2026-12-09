@@ -1,0 +1,4 @@
+checkroute tie-break item_key NOUL-LENGTH [np.float64(0.5459), np.float64(0.0649), np.float64(1.0499)] LENGTH@NOUL acc [np.float64(78.425), np.float64(77.5466), np.float64(79.3284)] rows differing from item_key choice 0
+checkroute tie-break uid NOUL-LENGTH [np.float64(0.5497), np.float64(0.0708), np.float64(1.0468)] LENGTH@NOUL acc [np.float64(78.4212), np.float64(77.5464), np.float64(79.325)] rows differing from item_key choice 32
+fresh tie-break item_key NOUL-LENGTH [np.float64(2.8814), np.float64(1.7386), np.float64(4.1901)] LENGTH@NOUL acc [np.float64(75.4237), np.float64(72.9392), np.float64(77.9623)] rows differing from item_key choice 0
+fresh tie-break uid NOUL-LENGTH [np.float64(2.8814), np.float64(1.7386), np.float64(4.1901)] LENGTH@NOUL acc [np.float64(75.4237), np.float64(72.9392), np.float64(77.9623)] rows differing from item_key choice 0

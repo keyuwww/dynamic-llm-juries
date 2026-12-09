@@ -1,0 +1,116 @@
+{
+ "stage": "dev",
+ "cells": {
+  "oss20__G0": 542,
+  "oss20__G1": 542,
+  "oss20__Gpl": 514,
+  "oss20__R0": 426,
+  "oss20__R1": 426,
+  "oss20__Rpl": 412,
+  "oss120__G0": 542,
+  "oss120__G1": 542,
+  "oss120__Gpl": 514,
+  "oss120__R0": 426,
+  "oss120__R1": 426,
+  "oss120__Rpl": 412,
+  "q36__G0": 542,
+  "q36__G1": 542,
+  "q36__Gpl": 514,
+  "q36__R0": 426,
+  "q36__R1": 426,
+  "q36__Rpl": 412
+ },
+ "blocks": {
+  "oss20__G0": 0,
+  "oss20__G1": 542,
+  "oss20__Gpl": 514,
+  "oss20__R0": 0,
+  "oss20__R1": 426,
+  "oss20__Rpl": 412,
+  "oss120__G0": 0,
+  "oss120__G1": 542,
+  "oss120__Gpl": 514,
+  "oss120__R0": 0,
+  "oss120__R1": 426,
+  "oss120__Rpl": 412,
+  "q36__G0": 0,
+  "q36__G1": 542,
+  "q36__Gpl": 514,
+  "q36__R0": 0,
+  "q36__R1": 426,
+  "q36__Rpl": 412
+ },
+ "hits": {
+  "oss20__G0": 0,
+  "oss20__G1": 0,
+  "oss20__Gpl": 0,
+  "oss20__R0": 0,
+  "oss20__R1": 0,
+  "oss20__Rpl": 0,
+  "oss120__G0": 0,
+  "oss120__G1": 0,
+  "oss120__Gpl": 0,
+  "oss120__R0": 0,
+  "oss120__R1": 0,
+  "oss120__Rpl": 0,
+  "q36__G0": 0,
+  "q36__G1": 0,
+  "q36__Gpl": 0,
+  "q36__R0": 0,
+  "q36__R1": 0,
+  "q36__Rpl": 0
+ },
+ "foreign": {
+  "oss20__G0": 0,
+  "oss20__G1": 0,
+  "oss20__Gpl": 0,
+  "oss20__R0": 0,
+  "oss20__R1": 0,
+  "oss20__Rpl": 0,
+  "oss120__G0": 0,
+  "oss120__G1": 0,
+  "oss120__Gpl": 0,
+  "oss120__R0": 0,
+  "oss120__R1": 0,
+  "oss120__Rpl": 0,
+  "q36__G0": 0,
+  "q36__G1": 0,
+  "q36__Gpl": 0,
+  "q36__R0": 0,
+  "q36__R1": 0,
+  "q36__Rpl": 0
+ },
+ "estimate": {
+  "per_juror": {
+   "oss20": {
+    "reads": 2862,
+    "ledger": 1.0051,
+    "out_tokens": 1068348
+   },
+   "oss120": {
+    "reads": 2862,
+    "ledger": 1.4064,
+    "out_tokens": 529953
+   },
+   "q36": {
+    "reads": 2862,
+    "ledger": 4.5867,
+    "out_tokens": 2193843
+   }
+  },
+  "ledger": 6.998,
+  "real_central": 6.34,
+  "real_high": 8.46,
+  "real_compute": 4.24,
+  "cold_starts": 2.1,
+  "missing_saved_rows": 0
+ },
+ "g0": [
+  true,
+  "GXB ledger cap $35.00 >= $26.00"
+ ],
+ "freeze": [
+  true,
+  "freeze ok"
+ ]
+}

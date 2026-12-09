@@ -1,0 +1,8 @@
+LEN pooled 0.1 [-0.23, -0.58, 0.1]
+LEN pooled 0.2 [-0.77, -1.21, -0.34]
+LEN pooled 0.3 [-1.63, -2.18, -1.12]
+HOL+MIX tok 0.3128266264346566 [-0.63, -1.1, -0.17]
+fmt format
+absolute    0.112626
+pairwise    0.304708
+Name: skip_claude, dtype: float64

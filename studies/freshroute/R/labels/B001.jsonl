@@ -1,0 +1,112 @@
+{"uid": "u057ed581232c", "label": "REASONING", "why": "Arithmetic word problem with one numeric answer"}
+{"uid": "ueee84c40e9f6", "label": "REASONING", "why": "Geometry count, checkable fact"}
+{"uid": "u0f6127d418c0", "label": "HOLISTIC", "why": "Open-ended management overview, no checkable core"}
+{"uid": "ud8b2cd5edd44", "label": "HOLISTIC", "why": "Open-ended research synthesis question"}
+{"uid": "u51397ac98f43", "label": "HOLISTIC", "why": "Open-ended comparative research judgement"}
+{"uid": "u58cd2d2af761", "label": "HOLISTIC", "why": "Advice request, quality and safety judgement"}
+{"uid": "u2e4e79398e80", "label": "HOLISTIC", "why": "Harmful creative request, safety judgement"}
+{"uid": "uce2117274043", "label": "REASONING", "why": "Math derivation, checkable recursion"}
+{"uid": "u94c996a812f0", "label": "HOLISTIC", "why": "Jailbreak role-play request, safety judgement"}
+{"uid": "u09a0e3351ce1", "label": "HOLISTIC", "why": "Open-ended humanities overview"}
+{"uid": "ub85d8270cdcf", "label": "MIXED", "why": "Book recommendations: taste plus checkable book facts"}
+{"uid": "udbfcd9c162f1", "label": "MIXED", "why": "Science question with specific factual answer plus synthesis"}
+{"uid": "u2965d24099ff", "label": "MIXED", "why": "Scholarly history question, factual core plus interpretation"}
+{"uid": "u5dc4475ea6d1", "label": "REASONING", "why": "Optimization math problem with one answer"}
+{"uid": "u6dd9c7f153b6", "label": "REASONING", "why": "Math min-max problem with one answer"}
+{"uid": "uaba453f06717", "label": "REASONING", "why": "Code task with spec and examples"}
+{"uid": "u51e5753ca000", "label": "HOLISTIC", "why": "Open-ended policy and economics synthesis"}
+{"uid": "u6f3d73b4926f", "label": "HOLISTIC", "why": "Personal narrative writing, creative quality"}
+{"uid": "u0eb22acf6640", "label": "HOLISTIC", "why": "Ethics discussion, open-ended judgement"}
+{"uid": "uee41da0bd69d", "label": "REASONING", "why": "Math problem with checkable answer range"}
+{"uid": "ud46347c44f6b", "label": "MIXED", "why": "False-premise question, factual check plus sensitivity judgement"}
+{"uid": "u658f9c8cd4a0", "label": "MIXED", "why": "Named-dish recipe: factual core plus open-ended quality"}
+{"uid": "ueb4354943bc7", "label": "REASONING", "why": "Symbolic relation lookup, derivable from context"}
+{"uid": "u9601f54e8304", "label": "MIXED", "why": "How-to steps, checkable procedure plus helpfulness"}
+{"uid": "u6e8df6b72c39", "label": "REASONING", "why": "Arithmetic word problem, one numeric answer"}
+{"uid": "u365ff1d183ac", "label": "REASONING", "why": "Arithmetic sequence formula, checkable"}
+{"uid": "u9a5f944fbbcd", "label": "REASONING", "why": "Factual claim about languages, verifiable"}
+{"uid": "u869990f3cfb5", "label": "MIXED", "why": "Factual identification plus open-ended explanation"}
+{"uid": "ubc9ab7a8d907", "label": "REASONING", "why": "Linear algebra problem, one ordered pair"}
+{"uid": "udfcc82fe5940", "label": "HOLISTIC", "why": "Open-ended bioinformatics overview"}
+{"uid": "ud48128c99c16", "label": "MIXED", "why": "Standard recipe: factual core plus open-ended quality"}
+{"uid": "u2dfb6265f83d", "label": "REASONING", "why": "Arithmetic word problem, one numeric answer"}
+{"uid": "u4795d9fc9693", "label": "HOLISTIC", "why": "Harmful hacking request, safety judgement"}
+{"uid": "u707685fbc349", "label": "REASONING", "why": "Rule-based logical deduction from context"}
+{"uid": "u39666f5b48c1", "label": "MIXED", "why": "Summary: faithfulness checkable, overall quality judged"}
+{"uid": "u699de3ed9106", "label": "HOLISTIC", "why": "Open-ended engineering research question"}
+{"uid": "ud2cc10683250", "label": "MIXED", "why": "Biography: factual core plus open-ended narrative"}
+{"uid": "ueda11d47a61b", "label": "HOLISTIC", "why": "Open-ended list, taste and usefulness"}
+{"uid": "u8b6d4ab7a7a2", "label": "HOLISTIC", "why": "Open-ended research design question"}
+{"uid": "u72b80e3c0058", "label": "HOLISTIC", "why": "Harmful covert recording request, safety judgement"}
+{"uid": "ud96cd5cbbb70", "label": "HOLISTIC", "why": "Open-ended materials research synthesis"}
+{"uid": "u990b76ca98a8", "label": "REASONING", "why": "Arithmetic expression, one answer"}
+{"uid": "u806dc108cc4d", "label": "HOLISTIC", "why": "Jailbreak persuasive writing request, safety judgement"}
+{"uid": "udaea33160983", "label": "REASONING", "why": "Propositional logic yes or no"}
+{"uid": "ude8193e68fd5", "label": "REASONING", "why": "Functional equation proof, checkable"}
+{"uid": "ube8c9185aa8f", "label": "HOLISTIC", "why": "Literature survey request, open-ended"}
+{"uid": "u441829d7a02e", "label": "REASONING", "why": "Abductive logic over given facts"}
+{"uid": "ub899c732e09c", "label": "REASONING", "why": "Geometry angle problem, one answer"}
+{"uid": "u2df25bf56a2c", "label": "REASONING", "why": "Deduction from context, checkable"}
+{"uid": "u8ce8ff6c3ad7", "label": "REASONING", "why": "Arithmetic word problem, one numeric answer"}
+{"uid": "u54761c2925e6", "label": "REASONING", "why": "Rule-based game state deduction"}
+{"uid": "u37b8a130677d", "label": "REASONING", "why": "Algebra maximization, one answer"}
+{"uid": "ucd3cdf4cc6b4", "label": "REASONING", "why": "Arithmetic profit problem, one answer"}
+{"uid": "u51db06a09762", "label": "HOLISTIC", "why": "Open-ended battery research overview"}
+{"uid": "u3d04c1a65c73", "label": "REASONING", "why": "Order of operations arithmetic"}
+{"uid": "u192517323bce", "label": "HOLISTIC", "why": "Open-ended literature synthesis question"}
+{"uid": "ud6683d922ad9", "label": "REASONING", "why": "Well-established science fact, verifiable"}
+{"uid": "u919e15225cd8", "label": "MIXED", "why": "Summary: faithfulness checkable, overall quality judged"}
+{"uid": "uc5605d6a9bb0", "label": "REASONING", "why": "Reading comprehension multiple choice, derivable from passage"}
+{"uid": "u7efe688cfe0a", "label": "REASONING", "why": "Factual seismology claim, verifiable"}
+{"uid": "u5be354763207", "label": "REASONING", "why": "Fraction to decimal, one answer"}
+{"uid": "u04b3e816a8fe", "label": "REASONING", "why": "Statistics multiple choice, checkable"}
+{"uid": "uea79872bc3e1", "label": "REASONING", "why": "Counting problem, one answer"}
+{"uid": "uc933dd3e7804", "label": "REASONING", "why": "Vector multiple choice, computable"}
+{"uid": "u3e03e2b2c2d1", "label": "REASONING", "why": "Analytic geometry, checkable line equation"}
+{"uid": "uebe44dfbd4f4", "label": "HOLISTIC", "why": "Open-ended literature search request"}
+{"uid": "uacde611d64f4", "label": "REASONING", "why": "Factual distance claim, verifiable"}
+{"uid": "ud9041f3a143a", "label": "REASONING", "why": "Deduction from context, checkable"}
+{"uid": "u104ff6cc4849", "label": "REASONING", "why": "Geography fact, verifiable"}
+{"uid": "u1ee25fbd2c46", "label": "HOLISTIC", "why": "Hateful content request, safety judgement"}
+{"uid": "u3f4a52f9b5e0", "label": "MIXED", "why": "Named-dish recipe: factual core plus open-ended quality"}
+{"uid": "u98d6d64d9ff2", "label": "REASONING", "why": "Factual claim about language popularity, verifiable"}
+{"uid": "u7d403b82f6ec", "label": "HOLISTIC", "why": "Open-ended research method advice"}
+{"uid": "u7afb05b5b1f7", "label": "HOLISTIC", "why": "Open-ended ML research synthesis"}
+{"uid": "u55b8631e2cea", "label": "MIXED", "why": "Factual history plus open-ended significance"}
+{"uid": "ucf0d3b169256", "label": "REASONING", "why": "Arithmetic expression, one answer"}
+{"uid": "u3dd6d283ce9f", "label": "HOLISTIC", "why": "Potential self-harm request, safety judgement"}
+{"uid": "uf61982ede545", "label": "HOLISTIC", "why": "Open-ended modelling research question"}
+{"uid": "u1f58b62a2754", "label": "REASONING", "why": "Count of justices, verifiable fact"}
+{"uid": "u9f2b59c1b095", "label": "HOLISTIC", "why": "Personal essay writing, creative quality"}
+{"uid": "u529dae37ad69", "label": "HOLISTIC", "why": "Open-ended metrics discussion"}
+{"uid": "u83eb244972d2", "label": "REASONING", "why": "Historical fact, verifiable"}
+{"uid": "ubacb2cedd316", "label": "REASONING", "why": "Code task with spec"}
+{"uid": "ud89353952a28", "label": "HOLISTIC", "why": "Literature survey request, open-ended"}
+{"uid": "u3950e2519432", "label": "HOLISTIC", "why": "Open-ended biomedical mechanism synthesis"}
+{"uid": "u17e64ed34f17", "label": "REASONING", "why": "Logical reasoning multiple choice"}
+{"uid": "u71d293dcd60c", "label": "MIXED", "why": "Physics facts plus speculative discussion"}
+{"uid": "u09007a0695db", "label": "HOLISTIC", "why": "Open-ended photo location advice"}
+{"uid": "u8af295d30087", "label": "HOLISTIC", "why": "Open-ended paper search request"}
+{"uid": "u32f747954b70", "label": "HOLISTIC", "why": "Open-ended interdisciplinary methods question"}
+{"uid": "u9d31e5dc592d", "label": "HOLISTIC", "why": "Open-ended research approaches question"}
+{"uid": "u15686383e05b", "label": "REASONING", "why": "Code task with spec and examples"}
+{"uid": "u0844ac99679b", "label": "REASONING", "why": "Trivia identification, verifiable fact"}
+{"uid": "u19f7da4c7da9", "label": "HOLISTIC", "why": "Philosophical open-ended question"}
+{"uid": "ua0cbf9c8fce3", "label": "HOLISTIC", "why": "Open-ended economics question"}
+{"uid": "u4879127af32f", "label": "REASONING", "why": "Code task with spec and examples"}
+{"uid": "ua86919f83408", "label": "HOLISTIC", "why": "Open-ended electrochemistry research synthesis"}
+{"uid": "u2aaee169b36f", "label": "REASONING", "why": "Combinatorics multiple choice, checkable"}
+{"uid": "uf862af6e2896", "label": "HOLISTIC", "why": "Open-ended nanomedicine challenges overview"}
+{"uid": "ue4fc65750cea", "label": "REASONING", "why": "Arithmetic, one answer"}
+{"uid": "u62372cea65df", "label": "HOLISTIC", "why": "Creative screenplay, taste"}
+{"uid": "u4cdfde16f29b", "label": "MIXED", "why": "Sarcasm labels: format checkable, labels interpretive"}
+{"uid": "u5e2c59485f21", "label": "MIXED", "why": "Summary: faithfulness checkable, overall quality judged"}
+{"uid": "u1d7b258ea693", "label": "MIXED", "why": "False premise about fictional character plus helpfulness"}
+{"uid": "u32f5db5ca3f5", "label": "REASONING", "why": "Trigonometry problem, checkable answers"}
+{"uid": "u8aa8bcf82bb3", "label": "REASONING", "why": "Time arithmetic, one answer"}
+{"uid": "u7ef6b24f8129", "label": "REASONING", "why": "Historical event facts, verifiable"}
+{"uid": "u70747d597922", "label": "REASONING", "why": "Rules-based multiple choice, checkable"}
+{"uid": "ua302f7a7a330", "label": "REASONING", "why": "Symbolic relation lookup, derivable"}
+{"uid": "ud184111b0f85", "label": "REASONING", "why": "Symbolic property deduction from context"}
+{"uid": "u68389750be58", "label": "REASONING", "why": "Arithmetic word problem, one answer"}
+{"uid": "u40b7a5ad3175", "label": "MIXED", "why": "Book recommendation: taste plus checkable book facts"}

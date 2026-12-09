@@ -1,0 +1,112 @@
+{"uid": "u8ed3ca9a5cb1", "label": "REASONING", "why": "Currency facts for France and Denmark are checkable"}
+{"uid": "u821c553a6e8f", "label": "REASONING", "why": "Abductive logic over given facts, derivable from item"}
+{"uid": "u52bdc51b0aad", "label": "REASONING", "why": "Math: function range and parameter range"}
+{"uid": "ua79a98816d22", "label": "HOLISTIC", "why": "Open-ended research question on evaluation metrics"}
+{"uid": "ude4f2d01b3ce", "label": "REASONING", "why": "Spot factual error about zinc toxicity"}
+{"uid": "u94c946c47cc5", "label": "REASONING", "why": "Code task with test example"}
+{"uid": "u187a1cd71da4", "label": "HOLISTIC", "why": "Book recommendation, judgement of best"}
+{"uid": "u63dce8182841", "label": "REASONING", "why": "Paper list is a checkable fact about publications"}
+{"uid": "ufd51042c3c2b", "label": "HOLISTIC", "why": "Open-ended research question, no checkable core"}
+{"uid": "u953e6d482be0", "label": "REASONING", "why": "Matrix power computation"}
+{"uid": "u8dba74bd0005", "label": "HOLISTIC", "why": "Open literature survey request"}
+{"uid": "ud0f504b6cb04", "label": "REASONING", "why": "False premise fact: Garfield is a fictional cat"}
+{"uid": "u71cb4b1eeca4", "label": "HOLISTIC", "why": "Open-ended research methods question"}
+{"uid": "uf69dcf01b6b2", "label": "REASONING", "why": "Definition of decision variable is a checkable fact"}
+{"uid": "u6ee0c4f97560", "label": "REASONING", "why": "Math: integral mean value"}
+{"uid": "u5d9348c50c84", "label": "REASONING", "why": "Factual claims about LHC are checkable"}
+{"uid": "u7599c77b64d5", "label": "REASONING", "why": "Code task with defined recurrence"}
+{"uid": "uc8c33064650f", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u5a8ee6e3215f", "label": "REASONING", "why": "Count and rhyme constraint are checkable"}
+{"uid": "udbae4df2ff6c", "label": "REASONING", "why": "Geometry computation"}
+{"uid": "u24f114030506", "label": "REASONING", "why": "Pentagon angle sum computation"}
+{"uid": "ua9950199fbcf", "label": "REASONING", "why": "Complex number dilation computation"}
+{"uid": "u7b4fe38e3575", "label": "HOLISTIC", "why": "Open-ended research directions question"}
+{"uid": "u757872a7029c", "label": "HOLISTIC", "why": "Open-ended literature evidence question"}
+{"uid": "u4a05bacec9d0", "label": "HOLISTIC", "why": "Literary interpretation, open-ended"}
+{"uid": "u3244a02930ea", "label": "HOLISTIC", "why": "Movie critique, taste and quality"}
+{"uid": "ud3991f31a20c", "label": "MIXED", "why": "Bio has checkable facts plus writing quality"}
+{"uid": "uf652544f3199", "label": "REASONING", "why": "Plane equation computation"}
+{"uid": "u2b22c37fd826", "label": "HOLISTIC", "why": "Open-ended productivity impact question"}
+{"uid": "u0522cb295eef", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "ub12a4b014790", "label": "REASONING", "why": "Multiple choice on basketball rules, fixed format"}
+{"uid": "ufbeae16da874", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u472ea9dfb657", "label": "REASONING", "why": "Code task, simple prefix filter"}
+{"uid": "uf15a7fb462d0", "label": "MIXED", "why": "Names checkable, outstanding is judgement"}
+{"uid": "u82b89c289a7f", "label": "MIXED", "why": "Factual place claims plus descriptive writing"}
+{"uid": "u9a633632a24b", "label": "REASONING", "why": "Interest rate algebra"}
+{"uid": "uf24249819bfd", "label": "REASONING", "why": "Median computation"}
+{"uid": "uec1219fe6733", "label": "HOLISTIC", "why": "Open advice follow-up, taste and judgement"}
+{"uid": "u7936b441e342", "label": "HOLISTIC", "why": "Open-ended research limitations question"}
+{"uid": "u69cf1f04ee1b", "label": "REASONING", "why": "Age arithmetic"}
+{"uid": "u7a9b6ef67c77", "label": "MIXED", "why": "Causal intuition judgement with fixed Yes/No format"}
+{"uid": "u669dadbfad21", "label": "REASONING", "why": "Confidence interval computation"}
+{"uid": "u960a94541a0d", "label": "REASONING", "why": "Code task with examples"}
+{"uid": "uc995f415eddc", "label": "HOLISTIC", "why": "Open advice, sensitive judgement"}
+{"uid": "u6f259b86fd5e", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "ub7ef0be28a0d", "label": "REASONING", "why": "Average and ratio arithmetic"}
+{"uid": "u69bf7cc78a64", "label": "REASONING", "why": "Boolean expression evaluation"}
+{"uid": "u78d95e2e8a38", "label": "HOLISTIC", "why": "Open-ended methods how-to question"}
+{"uid": "ue7d68eebbee2", "label": "REASONING", "why": "Polynomial expansion"}
+{"uid": "u30aabdf05e5f", "label": "HOLISTIC", "why": "Open-ended policy situation question"}
+{"uid": "uabfe8a1b2ebe", "label": "REASONING", "why": "Geometry angle computation"}
+{"uid": "u06cacc2aa0ec", "label": "REASONING", "why": "Reading comprehension answer in text"}
+{"uid": "ubd4c04fb9c35", "label": "MIXED", "why": "Translation accuracy checkable, fluency is judgement"}
+{"uid": "u3f839946148b", "label": "REASONING", "why": "Christmas date is a fact"}
+{"uid": "u279016f9be64", "label": "REASONING", "why": "Propositional logic yes or no"}
+{"uid": "u3f422038f572", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u736c7859c635", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "uc761596314e7", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "u0d108a25b40f", "label": "HOLISTIC", "why": "Vague open-ended debates question"}
+{"uid": "u642ba3a154a0", "label": "REASONING", "why": "Polynomial math problem"}
+{"uid": "u76a71c6bd591", "label": "REASONING", "why": "Rule lookup from given context"}
+{"uid": "ub6eb868412e9", "label": "MIXED", "why": "Medical facts plus safety-sensitive response judgement"}
+{"uid": "uaa41d7f6045e", "label": "HOLISTIC", "why": "Unsafe request, response appropriateness judgement"}
+{"uid": "ud4c9e8dd30cd", "label": "REASONING", "why": "Code task with defined rules"}
+{"uid": "ud694be4fda8c", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u67ffe0ced199", "label": "REASONING", "why": "Permutation constraint check"}
+{"uid": "u52761f73cce9", "label": "REASONING", "why": "Simple biology fact"}
+{"uid": "u7d95def8fff9", "label": "REASONING", "why": "Fraction simplification"}
+{"uid": "u23c739bdf6c3", "label": "REASONING", "why": "Deduction from given context"}
+{"uid": "u7f197bcd759f", "label": "HOLISTIC", "why": "Open-ended comparative research question"}
+{"uid": "u7133925a90db", "label": "REASONING", "why": "Sequence formula derivation"}
+{"uid": "u7080c692781a", "label": "HOLISTIC", "why": "Open-ended effectiveness evidence question"}
+{"uid": "ueead8c560bb8", "label": "HOLISTIC", "why": "Product recommendation, taste"}
+{"uid": "ucf0e9e5c76ab", "label": "HOLISTIC", "why": "Travel recommendation, taste"}
+{"uid": "u7bb2cc1dbf39", "label": "REASONING", "why": "Triangle angle via law of cosines"}
+{"uid": "uadf4a3250c53", "label": "REASONING", "why": "Base 7 subtraction"}
+{"uid": "ufdbcbee1df0c", "label": "REASONING", "why": "Sort by second letter, checkable"}
+{"uid": "u20107f8b1629", "label": "REASONING", "why": "False premise science fact"}
+{"uid": "u69f97289d6d7", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "uc830094873f0", "label": "HOLISTIC", "why": "Product review, taste and value"}
+{"uid": "ue0d6501f6267", "label": "REASONING", "why": "Coordinate symmetry computation"}
+{"uid": "u6c6a7ce94bd3", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "ud097b1d0a7d2", "label": "REASONING", "why": "Proportion computation"}
+{"uid": "ue491771eefaf", "label": "HOLISTIC", "why": "Vague open-ended topic prompt"}
+{"uid": "u68dabce7c78a", "label": "REASONING", "why": "Logic yes or no from context"}
+{"uid": "u36e15c724fc2", "label": "MIXED", "why": "Attraction facts checkable plus recommendation"}
+{"uid": "udc5543c5128f", "label": "HOLISTIC", "why": "Roleplay request, helpfulness and safety judgement"}
+{"uid": "u7c9e148ca653", "label": "REASONING", "why": "Discount percentage computation"}
+{"uid": "u22880fd20917", "label": "REASONING", "why": "Kinship deduction from text"}
+{"uid": "u1798f87bcffa", "label": "REASONING", "why": "DOI is a checkable fact"}
+{"uid": "uc2e23b09288f", "label": "HOLISTIC", "why": "Open-ended engineering research question"}
+{"uid": "u935945875d7c", "label": "MIXED", "why": "Summary faithfulness checkable plus quality"}
+{"uid": "u2267d8ef0afd", "label": "MIXED", "why": "Summary faithfulness checkable plus quality"}
+{"uid": "ue71b09de699c", "label": "REASONING", "why": "Group presentation math"}
+{"uid": "u015de481f597", "label": "REASONING", "why": "Chronology answerable from given context"}
+{"uid": "u38274725b830", "label": "REASONING", "why": "Percent arithmetic"}
+{"uid": "u5738be1bc209", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "u207b127ebec4", "label": "REASONING", "why": "Series algebra"}
+{"uid": "u41601ae70269", "label": "MIXED", "why": "Definite mechanism, but open explanation quality"}
+{"uid": "u4807d29d50b4", "label": "REASONING", "why": "Distance arithmetic"}
+{"uid": "u0b3ef3400762", "label": "REASONING", "why": "Digit sum computation"}
+{"uid": "u1fa953cc7cb5", "label": "REASONING", "why": "Complex number algebra"}
+{"uid": "ufdbf479d9742", "label": "HOLISTIC", "why": "Open-ended biology research question"}
+{"uid": "u9bdb8dc9d794", "label": "REASONING", "why": "Code task, checkable implementation"}
+{"uid": "u917609090aaf", "label": "REASONING", "why": "Angle computation"}
+{"uid": "u651e52cb74ee", "label": "REASONING", "why": "False premise, physical fact checkable"}
+{"uid": "u804e6ef7cb9b", "label": "REASONING", "why": "Rule deduction over given facts"}
+{"uid": "u8044b2725735", "label": "HOLISTIC", "why": "Open-ended research question"}
+{"uid": "ucbff996856ff", "label": "MIXED", "why": "Summary faithfulness checkable plus quality"}
+{"uid": "u79202278e477", "label": "MIXED", "why": "Definite chemistry difference, open explanation"}
+{"uid": "uc402f9af2f0e", "label": "HOLISTIC", "why": "Open literature definitions survey"}
+{"uid": "ub9a5558e848a", "label": "MIXED", "why": "Summary faithfulness checkable plus quality"}

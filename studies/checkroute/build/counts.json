@@ -1,0 +1,75 @@
+{
+ "WRH": {
+  "reads": 8540,
+  "in_tables": 7942,
+  "items": 2305
+ },
+ "B1": {
+  "reads": 4311,
+  "items": 1437
+ },
+ "B2": {
+  "reads": 3449,
+  "items": 1150
+ },
+ "B3": {
+  "reads": 1800,
+  "items": 600
+ },
+ "SW1": {
+  "reads": 2880,
+  "items": 960,
+  "route_subsets": [
+   "hb_accuracy",
+   "hb_behavior"
+  ]
+ },
+ "SW2": {
+  "reads": 3600,
+  "items": 1200,
+  "route_subsets": [
+   "fb_closed"
+  ]
+ },
+ "SW3": {
+  "reads": 3192,
+  "items": 1064,
+  "route_subsets": [
+   "lb_citizenship",
+   "lb_hands"
+  ]
+ },
+ "SW4": {
+  "reads": 2340,
+  "items": 780,
+  "route_subsets": [
+   "hs3_general",
+   "hs3_multilingual"
+  ]
+ },
+ "SW5": {
+  "reads": 1260,
+  "items": 420,
+  "route_subsets": [
+   "wpb_en_matched",
+   "wpb_en_other",
+   "wpb_zh"
+  ]
+ },
+ "SW6": {
+  "reads": 1782,
+  "items": 594,
+  "route_subsets": [
+   "xs"
+  ]
+ },
+ "cmt_qids_matched_to_B1": [
+  20,
+  20
+ ],
+ "total": {
+  "reads": 33154,
+  "items": 10510,
+  "uids": 8808
+ }
+}

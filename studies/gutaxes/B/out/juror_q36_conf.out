@@ -1,0 +1,119 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-25 15:55:55 q36 G0 start 1118 jobs, blocks 0, resumed 0 2026-11-25 15:55:55 before q36 G0 meter_spend 86.865 program 10.730 GXB_ledger 10.0575 cap 35.00
+2026-11-25 15:58:26 q36 G0 q36__G0.jsonl 100/1118; GXB ledger $10.215
+2026-11-25 15:58:27 q36 G0 q36__G0.jsonl 200/1118; GXB ledger $10.258
+2026-11-25 15:58:29 q36 G0 q36__G0.jsonl 300/1118; GXB ledger $10.279
+2026-11-25 15:58:31 q36 G0 q36__G0.jsonl 400/1118; GXB ledger $10.375
+2026-11-25 15:58:33 q36 G0 q36__G0.jsonl 500/1118; GXB ledger $10.479
+2026-11-25 15:58:35 q36 G0 q36__G0.jsonl 600/1118; GXB ledger $10.572
+2026-11-25 15:58:37 q36 G0 q36__G0.jsonl 700/1118; GXB ledger $10.647
+2026-11-25 15:58:40 q36 G0 q36__G0.jsonl 800/1118; GXB ledger $10.731
+2026-11-25 15:58:42 q36 G0 q36__G0.jsonl 900/1118; GXB ledger $10.801
+2026-11-25 15:58:45 q36 G0 q36__G0.jsonl 1000/1118; GXB ledger $10.874
+2026-11-25 15:58:47 q36 G0 q36__G0.jsonl 1100/1118; GXB ledger $10.985
+2026-11-25 15:58:48 q36 G0 q36__G0.jsonl 1118/1118; GXB ledger $10.998
+2026-11-25 15:58:48 q36 G0 done 1118, off-class 1
+2026-11-25 15:58:48 q36 G0 2026-11-25 15:58:48 after q36 G0 meter_spend 87.576 program 11.441 GXB_ledger 10.9981 cap 35.00
+2026-11-25 15:58:48 q36 G1 start 1118 jobs, blocks 1118, resumed 0 2026-11-25 15:58:48 before q36 G1 meter_spend 87.576 program 11.441 GXB_ledger 10.9981 cap 35.00
+2026-11-25 15:58:50 q36 G1 q36__G1.jsonl 100/1118; GXB ledger $11.044
+2026-11-25 15:58:51 q36 G1 q36__G1.jsonl 200/1118; GXB ledger $11.080
+2026-11-25 15:58:53 q36 G1 q36__G1.jsonl 300/1118; GXB ledger $11.129
+2026-11-25 15:58:54 q36 G1 q36__G1.jsonl 400/1118; GXB ledger $11.205
+2026-11-25 15:58:56 q36 G1 q36__G1.jsonl 500/1118; GXB ledger $11.300
+2026-11-25 15:58:58 q36 G1 q36__G1.jsonl 600/1118; GXB ledger $11.412
+2026-11-25 15:58:59 q36 G1 q36__G1.jsonl 700/1118; GXB ledger $11.481
+2026-11-25 15:59:01 q36 G1 q36__G1.jsonl 800/1118; GXB ledger $11.623
+2026-11-25 15:59:03 q36 G1 q36__G1.jsonl 900/1118; GXB ledger $11.694
+2026-11-25 15:59:04 q36 G1 q36__G1.jsonl 1000/1118; GXB ledger $11.783
+2026-11-25 15:59:06 q36 G1 q36__G1.jsonl 1100/1118; GXB ledger $11.923
+2026-11-25 15:59:06 q36 G1 q36__G1.jsonl 1118/1118; GXB ledger $11.936
+2026-11-25 15:59:06 q36 G1 done 1118, off-class 0
+2026-11-25 15:59:06 q36 G1 2026-11-25 15:59:06 after q36 G1 meter_spend 87.576 program 11.441 GXB_ledger 11.9365 cap 35.00
+2026-11-25 15:59:07 q36 Gpl start 1050 jobs, blocks 1050, resumed 0 2026-11-25 15:59:07 before q36 Gpl meter_spend 87.576 program 11.441 GXB_ledger 11.9365 cap 35.00
+2026-11-25 15:59:08 q36 Gpl q36__Gpl.jsonl 100/1050; GXB ledger $12.005
+2026-11-25 15:59:09 q36 Gpl q36__Gpl.jsonl 200/1050; GXB ledger $12.053
+2026-11-25 15:59:11 q36 Gpl q36__Gpl.jsonl 300/1050; GXB ledger $12.080
+2026-11-25 15:59:13 q36 Gpl q36__Gpl.jsonl 400/1050; GXB ledger $12.212
+2026-11-25 15:59:14 q36 Gpl q36__Gpl.jsonl 500/1050; GXB ledger $12.302
+2026-11-25 15:59:16 q36 Gpl q36__Gpl.jsonl 600/1050; GXB ledger $12.416
+2026-11-25 15:59:17 q36 Gpl q36__Gpl.jsonl 700/1050; GXB ledger $12.507
+2026-11-25 15:59:19 q36 Gpl q36__Gpl.jsonl 800/1050; GXB ledger $12.656
+2026-11-25 15:59:20 q36 Gpl q36__Gpl.jsonl 900/1050; GXB ledger $12.740
+2026-11-25 15:59:22 q36 Gpl q36__Gpl.jsonl 1000/1050; GXB ledger $12.863
+2026-11-25 15:59:23 q36 Gpl q36__Gpl.jsonl 1050/1050; GXB ledger $12.899
+2026-11-25 15:59:23 q36 Gpl done 1050, off-class 0
+2026-11-25 15:59:23 q36 Gpl 2026-11-25 15:59:23 after q36 Gpl meter_spend 87.811 program 11.676 GXB_ledger 12.8990 cap 35.00
+2026-11-25 15:59:23 q36 G0d start 125 jobs, blocks 0, resumed 0 2026-11-25 15:59:23 before q36 G0d meter_spend 87.811 program 11.676 GXB_ledger 12.8990 cap 35.00
+2026-11-25 15:59:25 q36 G0d q36__G0d.jsonl 100/125; GXB ledger $13.032
+2026-11-25 15:59:25 q36 G0d q36__G0d.jsonl 125/125; GXB ledger $13.067
+2026-11-25 15:59:25 q36 G0d done 125, off-class 0
+2026-11-25 15:59:25 q36 G0d 2026-11-25 15:59:25 after q36 G0d meter_spend 87.811 program 11.676 GXB_ledger 13.0672 cap 35.00
+2026-11-25 15:59:25 q36 G1d start 125 jobs, blocks 125, resumed 0 2026-11-25 15:59:25 before q36 G1d meter_spend 87.811 program 11.676 GXB_ledger 13.0672 cap 35.00
+2026-11-25 15:59:27 q36 G1d q36__G1d.jsonl 100/125; GXB ledger $13.129
+2026-11-25 15:59:28 q36 G1d q36__G1d.jsonl 125/125; GXB ledger $13.165
+2026-11-25 15:59:28 q36 G1d done 125, off-class 0
+2026-11-25 15:59:28 q36 G1d 2026-11-25 15:59:28 after q36 G1d meter_spend 87.811 program 11.676 GXB_ledger 13.1646 cap 35.00
+2026-11-25 15:59:28 q36 R0 start 874 jobs, blocks 0, resumed 0 2026-11-25 15:59:28 before q36 R0 meter_spend 87.811 program 11.676 GXB_ledger 13.1705 cap 35.00
+2026-11-25 16:00:05 q36 R0 q36__R0.jsonl 48/874; GXB ledger $13.584
+2026-11-25 16:01:03 q36 R0 q36__R0.jsonl 96/874; GXB ledger $14.211
+2026-11-25 16:01:40 q36 R0 q36__R0.jsonl 144/874; GXB ledger $14.601
+2026-11-25 16:02:18 q36 R0 q36__R0.jsonl 192/874; GXB ledger $14.830
+2026-11-25 16:02:51 q36 R0 q36__R0.jsonl 240/874; GXB ledger $15.032
+2026-11-25 16:03:23 q36 R0 q36__R0.jsonl 288/874; GXB ledger $15.305
+2026-11-25 16:03:55 q36 R0 q36__R0.jsonl 336/874; GXB ledger $15.506
+2026-11-25 16:04:21 q36 R0 q36__R0.jsonl 384/874; GXB ledger $15.721
+2026-11-25 16:04:44 q36 R0 q36__R0.jsonl 432/874; GXB ledger $15.842
+2026-11-25 16:05:12 q36 R0 q36__R0.jsonl 480/874; GXB ledger $16.027
+2026-11-25 16:05:38 q36 R0 q36__R0.jsonl 528/874; GXB ledger $16.222
+2026-11-25 16:06:10 q36 R0 q36__R0.jsonl 576/874; GXB ledger $16.400
+2026-11-25 16:06:42 q36 R0 q36__R0.jsonl 624/874; GXB ledger $16.637
+2026-11-25 16:07:31 q36 R0 q36__R0.jsonl 672/874; GXB ledger $16.966
+2026-11-25 16:08:34 q36 R0 q36__R0.jsonl 720/874; GXB ledger $17.381
+2026-11-25 16:09:39 q36 R0 q36__R0.jsonl 768/874; GXB ledger $17.890
+2026-11-25 16:10:49 q36 R0 q36__R0.jsonl 816/874; GXB ledger $18.361
+2026-11-25 16:12:04 q36 R0 q36__R0.jsonl 864/874; GXB ledger $18.816
+2026-11-25 16:12:48 q36 R0 q36__R0.jsonl 874/874; GXB ledger $19.024
+2026-11-25 16:12:51 q36 R0 done 874, unparsed 3, length 3
+2026-11-25 16:12:51 q36 R0 2026-11-25 16:12:51 after q36 R0 meter_spend 90.885 program 14.750 GXB_ledger 19.0538 cap 35.00
+2026-11-25 16:12:51 q36 R1 start 874 jobs, blocks 874, resumed 0 2026-11-25 16:12:51 before q36 R1 meter_spend 90.885 program 14.750 GXB_ledger 19.0538 cap 35.00
+2026-11-25 16:13:10 q36 R1 q36__R1.jsonl 48/874; GXB ledger $19.137
+2026-11-25 16:13:29 q36 R1 q36__R1.jsonl 96/874; GXB ledger $19.236
+2026-11-25 16:13:52 q36 R1 q36__R1.jsonl 144/874; GXB ledger $19.314
+2026-11-25 16:14:09 q36 R1 q36__R1.jsonl 192/874; GXB ledger $19.369
+2026-11-25 16:14:38 q36 R1 q36__R1.jsonl 240/874; GXB ledger $19.439
+2026-11-25 16:14:59 q36 R1 q36__R1.jsonl 288/874; GXB ledger $19.507
+2026-11-25 16:15:21 q36 R1 q36__R1.jsonl 336/874; GXB ledger $19.591
+2026-11-25 16:15:49 q36 R1 q36__R1.jsonl 384/874; GXB ledger $19.699
+2026-11-25 16:16:11 q36 R1 q36__R1.jsonl 432/874; GXB ledger $19.790
+2026-11-25 16:16:36 q36 R1 q36__R1.jsonl 480/874; GXB ledger $19.889
+2026-11-25 16:17:02 q36 R1 q36__R1.jsonl 528/874; GXB ledger $20.002
+2026-11-25 16:17:28 q36 R1 q36__R1.jsonl 576/874; GXB ledger $20.119
+2026-11-25 16:17:55 q36 R1 q36__R1.jsonl 624/874; GXB ledger $20.242
+2026-11-25 16:18:29 q36 R1 q36__R1.jsonl 672/874; GXB ledger $20.356
+2026-11-25 16:19:18 q36 R1 q36__R1.jsonl 720/874; GXB ledger $20.493
+2026-11-25 16:20:18 q36 R1 q36__R1.jsonl 768/874; GXB ledger $20.673
+2026-11-25 16:21:18 q36 R1 q36__R1.jsonl 816/874; GXB ledger $20.855
+2026-11-25 16:22:23 q36 R1 q36__R1.jsonl 864/874; GXB ledger $21.044
+2026-11-25 16:22:52 q36 R1 q36__R1.jsonl 874/874; GXB ledger $21.087
+2026-11-25 16:22:54 q36 R1 done 874, unparsed 2, length 2
+2026-11-25 16:22:54 q36 R1 2026-11-25 16:22:54 after q36 R1 meter_spend 92.572 program 16.437 GXB_ledger 21.1091 cap 35.00
+2026-11-25 16:22:55 q36 Rpl start 277 jobs, blocks 277, resumed 0 2026-11-25 16:22:55 before q36 Rpl meter_spend 92.572 program 16.437 GXB_ledger 21.1091 cap 35.00
+2026-11-25 16:23:30 q36 Rpl q36__Rpl.jsonl 48/277; GXB ledger $21.240
+2026-11-25 16:24:11 q36 Rpl q36__Rpl.jsonl 96/277; GXB ledger $21.370
+2026-11-25 16:24:53 q36 Rpl q36__Rpl.jsonl 144/277; GXB ledger $21.523
+2026-11-25 16:25:51 q36 Rpl q36__Rpl.jsonl 192/277; GXB ledger $21.700
+2026-11-25 16:26:57 q36 Rpl q36__Rpl.jsonl 240/277; GXB ledger $21.908
+2026-11-25 16:28:10 q36 Rpl q36__Rpl.jsonl 277/277; GXB ledger $22.117
+2026-11-25 16:28:13 q36 Rpl done 277, unparsed 2, length 2
+2026-11-25 16:28:13 q36 Rpl 2026-11-25 16:28:13 after q36 Rpl meter_spend 93.003 program 16.868 GXB_ledger 22.1376 cap 35.00
+2026-11-25 16:28:13 q36 R0d start 96 jobs, blocks 0, resumed 0 2026-11-25 16:28:13 before q36 R0d meter_spend 93.003 program 16.868 GXB_ledger 22.1376 cap 35.00
+2026-11-25 16:28:45 q36 R0d q36__R0d.jsonl 48/96; GXB ledger $22.252
+2026-11-25 16:29:51 q36 R0d q36__R0d.jsonl 96/96; GXB ledger $22.430
+2026-11-25 16:29:53 q36 R0d done 96, unparsed 2, length 2
+2026-11-25 16:29:53 q36 R0d 2026-11-25 16:29:53 after q36 R0d meter_spend 93.176 program 17.041 GXB_ledger 22.4519 cap 35.00
+2026-11-25 16:29:53 q36 R1d start 96 jobs, blocks 96, resumed 0 2026-11-25 16:29:53 before q36 R1d meter_spend 93.176 program 17.041 GXB_ledger 22.4519 cap 35.00
+2026-11-25 16:30:13 q36 R1d q36__R1d.jsonl 48/96; GXB ledger $22.527
+2026-11-25 16:31:10 q36 R1d q36__R1d.jsonl 96/96; GXB ledger $22.675
+2026-11-25 16:31:12 q36 R1d done 96, unparsed 1, length 1
+2026-11-25 16:31:12 q36 R1d 2026-11-25 16:31:12 after q36 R1d meter_spend 93.261 program 17.126 GXB_ledger 22.6865 cap 35.00
+2026-11-25 16:31:12 q36 all cells done conf

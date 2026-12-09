@@ -1,0 +1,147 @@
+{"uid": "uf873be1a831b", "label": "REASONING", "why": "SQL Server expression efficiency, verifiable by implementation or benchmark"}
+{"uid": "ud6fb6eb3a05f", "label": "HOLISTIC", "why": "academic etiquette advice on thanking a referee"}
+{"uid": "u76ad670ecb27", "label": "HOLISTIC", "why": "writing craft advice on signalling POV changes"}
+{"uid": "u208c46f1c6b5", "label": "REASONING", "why": "psql file access inside docker, concrete technical fix"}
+{"uid": "u4d745bf01e95", "label": "REASONING", "why": "condensation physics explains drain water and humidity variation"}
+{"uid": "ua067ee9ffe2d", "label": "MIXED", "why": "IDE plugin bug, fix partly checkable but cause uncertain"}
+{"uid": "uff0ed0823142", "label": "MIXED", "why": "rules text reading plus judgement of designer intent"}
+{"uid": "u4648a629acce", "label": "HOLISTIC", "why": "interpretive biblical exegesis of a word's meaning"}
+{"uid": "ucfba9d8dfeba", "label": "REASONING", "why": "STM32 debug pin requirement is a checkable datasheet fact"}
+{"uid": "u27b159fd4b89", "label": "REASONING", "why": "music notation convention for tuplet brackets, checkable fact"}
+{"uid": "u5d47b7ae308c", "label": "REASONING", "why": "historical fact about recorder fingering systems"}
+{"uid": "u8bd89521aa8d", "label": "HOLISTIC", "why": "open philosophical evaluation of AI generated reviews"}
+{"uid": "ua24e165383cc", "label": "REASONING", "why": "specific belt size for a given truck, a fact"}
+{"uid": "u9d3740acee12", "label": "HOLISTIC", "why": "career advice on resume omissions"}
+{"uid": "u8c58822def9f", "label": "REASONING", "why": "real roots of an equation, math checkable"}
+{"uid": "u9e60b3720b70", "label": "HOLISTIC", "why": "open worldbuilding suggestions for exoskeleton materials"}
+{"uid": "u77a9acf977f2", "label": "REASONING", "why": "group theory proof, math checkable"}
+{"uid": "u63a27aff608f", "label": "REASONING", "why": "word meaning in culinary German, dictionary checkable"}
+{"uid": "ua18457e6b162", "label": "REASONING", "why": "technical vulnerability check and mitigation steps"}
+{"uid": "ub8bf34fa1d2c", "label": "MIXED", "why": "legal facts on filming consent plus open explanation"}
+{"uid": "u80b3c6ffeaeb", "label": "REASONING", "why": "libc system call mechanism, verifiable technical fact"}
+{"uid": "uaf0968c745b1", "label": "REASONING", "why": "Dutch inheritance law rules applied to a scenario"}
+{"uid": "ue175b5815185", "label": "REASONING", "why": "formal logic validity of a stated argument"}
+{"uid": "uc2425bbcfdf9", "label": "REASONING", "why": "C++ object model sequence, checkable against the standard"}
+{"uid": "uf4b97827d604", "label": "MIXED", "why": "PCB design review: engineering checks plus judgement"}
+{"uid": "udd634dcc45e6", "label": "HOLISTIC", "why": "personal advice on framing a CV gap"}
+{"uid": "ucea87fba7b4e", "label": "REASONING", "why": "SQL constraint technique, checkable"}
+{"uid": "u40f277e036cb", "label": "MIXED", "why": "worldbuilding geology with some physics reasoning"}
+{"uid": "ua86a18cd83c7", "label": "REASONING", "why": "pardon power scope is a checkable constitutional fact"}
+{"uid": "ue5875e4eab92", "label": "REASONING", "why": "optimal control exercise, math checkable"}
+{"uid": "u1847b82df02a", "label": "REASONING", "why": "Japanese grammar meaning, checkable language fact"}
+{"uid": "ue1f8ccf8b4bd", "label": "REASONING", "why": "mechanics derivation, physics checkable"}
+{"uid": "u5d82d70724e1", "label": "REASONING", "why": "algorithmic number theory question, checkable"}
+{"uid": "u4cec4fa7407a", "label": "MIXED", "why": "phishing judgement from email evidence and known facts"}
+{"uid": "u775da2946bd0", "label": "REASONING", "why": "arithmetic puzzle with a single numeric answer"}
+{"uid": "ucbab9150acf8", "label": "REASONING", "why": "etymology question answerable by dictionary evidence"}
+{"uid": "u555c2fbabf8d", "label": "REASONING", "why": "combinatorial game count, math checkable"}
+{"uid": "uebab6263ec0e", "label": "HOLISTIC", "why": "open skeptical epistemology question"}
+{"uid": "ua511788b620d", "label": "MIXED", "why": "plumbing practice with code rules and judgement"}
+{"uid": "ud6711d0bec13", "label": "HOLISTIC", "why": "speculative philosophy of religion"}
+{"uid": "u1e771f679070", "label": "REASONING", "why": "math counterexample, checkable"}
+{"uid": "u29145089c995", "label": "HOLISTIC", "why": "opinion on discrimination in admissions"}
+{"uid": "u03772751bae3", "label": "REASONING", "why": "historical fact about VAT repeal proposals"}
+{"uid": "u3ca4fa788fe9", "label": "MIXED", "why": "math naming convention, explanation with some judgement"}
+{"uid": "u59a4576ec26a", "label": "REASONING", "why": "capstan derivation step, physics checkable"}
+{"uid": "u91d65606b8ef", "label": "MIXED", "why": "DIY installation method, practice and judgement"}
+{"uid": "u46d145a4b5eb", "label": "HOLISTIC", "why": "academic publishing etiquette advice"}
+{"uid": "u663d8f730746", "label": "REASONING", "why": "thermodynamics frame dependence, physics checkable"}
+{"uid": "ue7c9d298dc9d", "label": "REASONING", "why": "probability puzzle with checkable solution"}
+{"uid": "u8b95507ee1e4", "label": "HOLISTIC", "why": "philosophical argument review and feedback"}
+{"uid": "u6d5ea3855d9e", "label": "REASONING", "why": "combinatorics problem with numeric answer"}
+{"uid": "u847e3e769074", "label": "MIXED", "why": "rules interaction reading with interpretive judgement"}
+{"uid": "u239f5d78fcac", "label": "REASONING", "why": "word meaning in context, checkable usage"}
+{"uid": "u2a5f604e4d62", "label": "MIXED", "why": "functional programming practice, partly opinion"}
+{"uid": "u88ee1e1999bc", "label": "REASONING", "why": "scale invariance of least squares, math checkable"}
+{"uid": "u4313b0dc8dbc", "label": "REASONING", "why": "electronics circuit diagnosis, checkable"}
+{"uid": "ue37a9ecf5891", "label": "REASONING", "why": "grammar of intransitive launch, checkable"}
+{"uid": "uef8ff73df423", "label": "REASONING", "why": "etymology of store, dictionary checkable"}
+{"uid": "ue92e5d9f7633", "label": "REASONING", "why": "statistics of chi-squared tests, checkable"}
+{"uid": "uab49b9e3950f", "label": "REASONING", "why": "group theory generator concept, math checkable"}
+{"uid": "ud0200525873e", "label": "HOLISTIC", "why": "open philosophical question on framework independent truths"}
+{"uid": "u96323caa3c4d", "label": "HOLISTIC", "why": "career communication advice"}
+{"uid": "uc6045d2ada46", "label": "REASONING", "why": "Tower of Hanoi variant, numeric answer"}
+{"uid": "uebef2b184a7b", "label": "REASONING", "why": "digit puzzle with numeric answer"}
+{"uid": "u29d6998a382c", "label": "HOLISTIC", "why": "ethics of responsibility for creations"}
+{"uid": "u26d7dc02b514", "label": "HOLISTIC", "why": "interpretation of Peirce's philosophy"}
+{"uid": "u5ff116283835", "label": "HOLISTIC", "why": "ethics of neuron computing"}
+{"uid": "uaf15197825c2", "label": "REASONING", "why": "Excel splitting code alternative, checkable"}
+{"uid": "uf81b4656572a", "label": "REASONING", "why": "comma grammar question, checkable"}
+{"uid": "u4884ca252a7c", "label": "REASONING", "why": "Kotlin random range, checkable code"}
+{"uid": "ueda7e325576e", "label": "MIXED", "why": "comma rule for adjectives plus style judgement"}
+{"uid": "ucebebe6f0d40", "label": "HOLISTIC", "why": "scriptural interpretation of Krishna's affection"}
+{"uid": "u8849c18c875e", "label": "REASONING", "why": "solvable group proof, math checkable"}
+{"uid": "u2d9effa9e79a", "label": "MIXED", "why": "planetary collision plausibility, physics plus speculation"}
+{"uid": "ub180fcf2cfe8", "label": "REASONING", "why": "pandas gradient code fix, checkable"}
+{"uid": "u8fb0f15123e4", "label": "REASONING", "why": "number theory problem with numeric answer"}
+{"uid": "u453217695715", "label": "REASONING", "why": "counting problem with numeric answer"}
+{"uid": "uaf4aa5a3623b", "label": "REASONING", "why": "bike part removal tool, concrete technical fact"}
+{"uid": "ub525af91d1db", "label": "REASONING", "why": "hearsay evidence rules, legal rule application"}
+{"uid": "uc420c0b93fb9", "label": "REASONING", "why": "ETIAS transit rule, checkable regulation"}
+{"uid": "uc5a719f0a808", "label": "MIXED", "why": "military capability facts with open scoping"}
+{"uid": "u9d16238dfe0f", "label": "REASONING", "why": "inequality proof, math checkable"}
+{"uid": "u81b7d950958d", "label": "HOLISTIC", "why": "study skills and essay writing advice"}
+{"uid": "u47df35eaf5f4", "label": "MIXED", "why": "React lint rule practice, partly judgement"}
+{"uid": "u8d14ac6a96a7", "label": "REASONING", "why": "nuclear binding energy physics, checkable"}
+{"uid": "u019053b9c891", "label": "REASONING", "why": "binomial sum identity, math checkable"}
+{"uid": "uffdb971151be", "label": "REASONING", "why": "R time parsing code, checkable"}
+{"uid": "uc4cede690297", "label": "REASONING", "why": "number theory problem with numeric answer"}
+{"uid": "u94746fb6b95c", "label": "HOLISTIC", "why": "academic ethics and norms advice"}
+{"uid": "u813dae14e140", "label": "MIXED", "why": "concrete repair method, practice and judgement"}
+{"uid": "u979768de72b0", "label": "REASONING", "why": "circuit for PSU remote turn on, checkable"}
+{"uid": "u56bc7dc61841", "label": "MIXED", "why": "physics implications of math result, partly speculative"}
+{"uid": "udf5d27e13632", "label": "MIXED", "why": "wiring practice history and estimates, partly open"}
+{"uid": "u41f67247a4f9", "label": "HOLISTIC", "why": "advisor relationship advice"}
+{"uid": "uc15dd3287b0f", "label": "REASONING", "why": "ODE system solution, math checkable"}
+{"uid": "uacf9d4b84ab8", "label": "MIXED", "why": "C macro correctness plus style opinion"}
+{"uid": "u242daa61ddec", "label": "HOLISTIC", "why": "career choice advice"}
+{"uid": "u37602fde1d4b", "label": "REASONING", "why": "combinatorics problem with numeric answer"}
+{"uid": "ubae81c49a353", "label": "HOLISTIC", "why": "learning habits advice for crosswords"}
+{"uid": "u9426df02790a", "label": "REASONING", "why": "C compile error fix, checkable"}
+{"uid": "u02c02ea17c87", "label": "REASONING", "why": "subject verb agreement grammar, checkable"}
+{"uid": "ub3870112c859", "label": "REASONING", "why": "Kotlin receiver lambda syntax, checkable"}
+{"uid": "u7ef16d6c17dc", "label": "REASONING", "why": "Python package import fix, checkable"}
+{"uid": "ude56ae854877", "label": "MIXED", "why": "physics foundations with intuition seeking explanation"}
+{"uid": "u891b1e2c2150", "label": "HOLISTIC", "why": "scriptural support for a theological idea"}
+{"uid": "u01ab7d4c9814", "label": "REASONING", "why": "flyback diode and EMI diagnosis, checkable"}
+{"uid": "ue6817175d2aa", "label": "REASONING", "why": "electromagnetism relations, physics checkable"}
+{"uid": "u379b012ef0db", "label": "REASONING", "why": "classical logic semantics, checkable"}
+{"uid": "u81703950365a", "label": "REASONING", "why": "websocket connection bug, checkable code"}
+{"uid": "u6d1c676714c9", "label": "HOLISTIC", "why": "open philosophy of mind distinction"}
+{"uid": "u5de012424a90", "label": "MIXED", "why": "airline liability law plus pressure tactics advice"}
+{"uid": "u8ac4279f8dca", "label": "REASONING", "why": "git diff with blame, checkable commands"}
+{"uid": "u895195cc5983", "label": "HOLISTIC", "why": "open epistemology essay question"}
+{"uid": "ud7c4410ec0ea", "label": "REASONING", "why": "word riddle with a definite answer"}
+{"uid": "uaa3280c127f5", "label": "HOLISTIC", "why": "biblical interpretation reconciling two passages"}
+{"uid": "u86d5a35cee53", "label": "MIXED", "why": "judging seller claim, some checkable facts"}
+{"uid": "u9ceda9285d07", "label": "REASONING", "why": "biber architecture error fix, checkable"}
+{"uid": "ub0639153572d", "label": "MIXED", "why": "photo editing techniques with artistic judgement"}
+{"uid": "ubee03e4b344d", "label": "REASONING", "why": "constitutional removal procedures, checkable rules"}
+{"uid": "u37d56fa98d46", "label": "REASONING", "why": "trigonometric inequality proof, math checkable"}
+{"uid": "uc90cbdf146dc", "label": "REASONING", "why": "legal rule on paying restaurant bills"}
+{"uid": "u897bab6a4e20", "label": "REASONING", "why": "graph coloring problem with numeric answer"}
+{"uid": "u25611e25e342", "label": "REASONING", "why": "word puzzle with a definite answer"}
+{"uid": "ua2b30f9d9388", "label": "HOLISTIC", "why": "grad school choice advice"}
+{"uid": "uff234b098751", "label": "REASONING", "why": "checking text of Marco Polo for references"}
+{"uid": "ub2de37102b7e", "label": "REASONING", "why": "C array return bug, checkable code"}
+{"uid": "u9ea3af1a8be5", "label": "MIXED", "why": "code review on style plus correctness"}
+{"uid": "udf10c01a41f1", "label": "REASONING", "why": "Windows UTC registry setting, checkable"}
+{"uid": "ua7864e97b018", "label": "MIXED", "why": "reference request in philosophy, partly factual"}
+{"uid": "ue5d12773ff00", "label": "REASONING", "why": "R date lookup code, checkable"}
+{"uid": "u3d6740902c24", "label": "REASONING", "why": "ion thruster chemistry physics, checkable"}
+{"uid": "ua397cd9eeffd", "label": "REASONING", "why": "game mechanic fact"}
+{"uid": "ud34e3cafc31c", "label": "REASONING", "why": "VFR and ATC procedure rules, checkable"}
+{"uid": "u221dddd25ae5", "label": "REASONING", "why": "phase transition physics, checkable"}
+{"uid": "ude25cda0d5a0", "label": "MIXED", "why": "bridge bidding judgement with system conventions"}
+{"uid": "u910ff47e14d6", "label": "REASONING", "why": "YouTube iframe API technical fix, checkable"}
+{"uid": "u03692d183e5a", "label": "REASONING", "why": "geometry problem with numeric answer"}
+{"uid": "u0e79a5748f3d", "label": "REASONING", "why": "definite integral, math checkable"}
+{"uid": "ude5370e5d035", "label": "REASONING", "why": "combinatorics problem with numeric answer"}
+{"uid": "u604085711949", "label": "REASONING", "why": "Lua operator precedence, checkable"}
+{"uid": "u330d45d0d47f", "label": "REASONING", "why": "food storage science fact"}
+{"uid": "ub205df5ac2d6", "label": "REASONING", "why": "Delphi OTAPI technical fact"}
+{"uid": "u63e4a97d3369", "label": "REASONING", "why": "C++ ranges projection, checkable code"}
+{"uid": "udf869db2e522", "label": "REASONING", "why": "R wilcox.test tie handling, checkable"}
+{"uid": "ufb534df77998", "label": "HOLISTIC", "why": "academic career advice on resubmission"}
+{"uid": "u32ea403661cb", "label": "HOLISTIC", "why": "theology and philosophy of mind speculation"}
+{"uid": "u2726fcfe0dee", "label": "REASONING", "why": "symmetry pixel puzzle with numeric answer"}

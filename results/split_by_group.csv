@@ -1,0 +1,17 @@
+set,row,judge,row_label,n_bench,klass,gain,lo,hi,n_calls,gut,status,source
+built,1.0,all,All judges,14,checkable,10.510147,9.40323,11.695994,21484,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+built,1.0,all,All judges,14,holistic,1.803522,0.51454,3.152232,4713,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+built,2.0,oss20,gpt-oss-20b,14,checkable,11.240536,9.883523,12.618619,6868,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+built,2.0,oss20,gpt-oss-20b,14,holistic,0.957243,-1.131543,3.194368,1567,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+built,3.0,oss120,gpt-oss-120b,14,checkable,12.682003,11.26763,14.138592,6868,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+built,3.0,oss120,gpt-oss-120b,14,holistic,0.701978,-1.388081,2.809187,1567,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+built,4.0,q36,Qwen3.6-35B,14,checkable,8.868502,7.655597,10.106718,6867,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+built,4.0,q36,Qwen3.6-35B,14,holistic,3.765156,2.073895,5.648803,1567,tuned on 30 labels,post hoc,paper/v2/recompute/fig_gut.csv panel a
+new,5.0,all,All judges,6,checkable,12.691997,9.90328,15.692718,1237,"tuned on 30 labels for gpt-oss, untuned for gpt-5.4-mini",pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,5.0,all,All judges,6,holistic,-0.187617,-4.051824,3.752522,533,"tuned on 30 labels for gpt-oss, untuned for gpt-5.4-mini",pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,6.0,oss20,gpt-oss-20b,4,checkable,14.228457,10.040161,18.4,499,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,6.0,oss20,gpt-oss-20b,4,holistic,-4.072398,-9.545455,1.357466,221,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,7.0,oss120,gpt-oss-120b,4,checkable,13.026052,9.255069,16.633276,499,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,7.0,oss120,gpt-oss-120b,4,holistic,4.072398,-1.363636,9.46053,221,tuned on 30 labels,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,8.0,gpt-5.4-mini,"gpt-5.4-mini, untuned gut",6,checkable,8.786611,3.75,13.636364,239,untuned,pre-registered,paper/v2/recompute/fig_gut.csv panel a
+new,8.0,gpt-5.4-mini,"gpt-5.4-mini, untuned gut",6,holistic,-1.098901,-8.791209,6.620879,91,untuned,pre-registered,paper/v2/recompute/fig_gut.csv panel a

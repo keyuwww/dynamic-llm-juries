@@ -1,0 +1,268 @@
+{
+ "tag": "a",
+ "n_rows": 13967,
+ "n_checkable": 11504,
+ "n_holistic": 2463,
+ "n_q": 3078,
+ "diff_missing_rows": 0,
+ "diff_share": {
+  "EASY": 0.4141,
+  "MEDIUM": 0.4677,
+  "HARD": 0.1181
+ },
+ "saved": {
+  "C": 29.992,
+  "D": 29.998,
+  "CD": 29.998,
+  "CL": 29.997,
+  "L": 29.997,
+  "CF": 29.99,
+  "RANDOM": 29.971
+ },
+ "saved_calls": {
+  "C": 29.985,
+  "D": 29.985,
+  "CD": 29.985,
+  "CL": 29.985,
+  "L": 29.985,
+  "CF": 29.985,
+  "RANDOM": 29.985
+ },
+ "A1": {
+  "ci": [
+   -3.23,
+   -7.36,
+   0.99
+  ],
+  "p": 0.9365317341329336
+ },
+ "A2a": {
+  "ci": [
+   -1.12,
+   -1.67,
+   -0.58
+  ],
+  "p": 1.0
+ },
+ "A2b": {
+  "ci": [
+   0.37,
+   0.02,
+   0.71
+  ],
+  "p": 0.01899050474762619
+ },
+ "A2c": {
+  "ci": [
+   -1.05,
+   -1.77,
+   -0.29
+  ],
+  "p": 0.9975012493753124
+ },
+ "CF": {
+  "ci": [
+   0.04,
+   -0.17,
+   0.24
+  ],
+  "p": 0.38580709645177413
+ },
+ "checks": {
+  "gold_balanced": {
+   "A1": -3.88,
+   "A2a": -1.09,
+   "A2b": 0.37,
+   "A2c": -1.06,
+   "CF": 0.04
+  },
+  "gpt-oss": {
+   "A1": -5.14,
+   "A2a": -1.17,
+   "A2b": 0.61,
+   "A2c": -0.9,
+   "CF": 0.03
+  },
+  "qwen": {
+   "A1": 0.75,
+   "A2a": -1.01,
+   "A2b": -0.13,
+   "A2c": -1.35,
+   "CF": 0.04
+  },
+  "without_legalbench": {
+   "A1": 4.04,
+   "A2a": -1.05,
+   "A2b": 0.4,
+   "A2c": -0.41,
+   "CF": -0.27,
+   "saved": {
+    "C": 0.29991630557022697,
+    "D": 0.2999812041218889,
+    "CD": 0.29935759416353175
+   }
+  },
+  "equal_weight": {
+   "A2a": -1.32,
+   "A2b": 0.38,
+   "A2c": -0.48,
+   "CF": 0.09,
+   "A1": -4.83
+  },
+  "per_bench": {
+   "financebench": {
+    "A1": 5.36,
+    "A2a": -0.46,
+    "A2b": -0.11,
+    "A2c": -2.13,
+    "CF": 0.0
+   },
+   "healthbench": {
+    "A1": -7.33,
+    "A2a": -0.91,
+    "A2b": 0.24,
+    "A2c": 0.36,
+    "CF": -0.12
+   },
+   "helpsteer3": {
+    "A1": -4.38,
+    "A2a": -2.92,
+    "A2b": 0.25,
+    "A2c": 2.17,
+    "CF": 0.42
+   },
+   "legalbench": {
+    "A1": -24.65,
+    "A2a": -0.21,
+    "A2b": 0.11,
+    "A2c": -4.94,
+    "CF": 0.0
+   },
+   "ppe": {
+    "A1": 6.86,
+    "A2a": -1.75,
+    "A2b": 0.96,
+    "A2c": -0.83,
+    "CF": -0.07
+   },
+   "xstest": {
+    "A1": NaN,
+    "A2a": -1.65,
+    "A2b": 0.83,
+    "A2c": 2.48,
+    "CF": 0.3
+   }
+  }
+ },
+ "truncation": {
+  "share_length_all": 0.0099,
+  "share_length_checkable": 0.0106,
+  "A1_without_truncated": [
+   -2.82,
+   -6.96,
+   1.36
+  ]
+ },
+ "control_gut_margin": {
+  "margin_t0": [
+   -8.11,
+   -15.94,
+   0.38
+  ],
+  "margin_t1": [
+   -6.81,
+   -13.31,
+   -0.58
+  ],
+  "margin_t2": [
+   -0.02,
+   -6.22,
+   6.31
+  ]
+ },
+ "seconds": 16.9,
+ "labels": {
+  "files": 74,
+  "bad_lines": 0,
+  "dup_uids": 0
+ },
+ "freeze_mismatch": [],
+ "verdicts": {
+  "A1": {
+   "status": "fails",
+   "point_ci": [
+    -3.23,
+    -7.36,
+    0.99
+   ],
+   "p": 0.9365317341329336,
+   "holm_sig": false,
+   "perm_q975": 4.294281388962961,
+   "versions": {
+    "gold_balanced": -3.88,
+    "gpt-oss": -5.14,
+    "qwen": 0.75,
+    "without_legalbench": 4.04,
+    "equal_weight": -4.83
+   },
+   "benches_agree": "2 of 5"
+  },
+  "A2a": {
+   "status": "unresolved",
+   "point_ci": [
+    -1.12,
+    -1.67,
+    -0.58
+   ],
+   "p": 1.0,
+   "holm_sig": null,
+   "perm_q975": -1.317211999713611,
+   "versions": {
+    "gold_balanced": -1.09,
+    "gpt-oss": -1.17,
+    "qwen": -1.01,
+    "without_legalbench": -1.05,
+    "equal_weight": -1.32
+   },
+   "benches_agree": "3 of 6"
+  },
+  "A2b": {
+   "status": "unresolved",
+   "point_ci": [
+    0.37,
+    0.02,
+    0.71
+   ],
+   "p": 0.01899050474762619,
+   "holm_sig": false,
+   "perm_q975": 0.16485286747332983,
+   "versions": {
+    "gold_balanced": 0.37,
+    "gpt-oss": 0.61,
+    "qwen": -0.13,
+    "without_legalbench": 0.4,
+    "equal_weight": 0.38
+   },
+   "benches_agree": "5 of 6"
+  },
+  "A2c": {
+   "status": "fails",
+   "point_ci": [
+    -1.05,
+    -1.77,
+    -0.29
+   ],
+   "p": 0.9975012493753124,
+   "holm_sig": false,
+   "perm_q975": -1.882830958688337,
+   "versions": {
+    "gold_balanced": -1.06,
+    "gpt-oss": -0.9,
+    "qwen": -1.35,
+    "without_legalbench": -0.41,
+    "equal_weight": -0.48
+   },
+   "benches_agree": "3 of 6"
+  }
+ }
+}

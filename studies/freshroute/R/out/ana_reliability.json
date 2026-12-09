@@ -1,0 +1,25 @@
+{
+ "n": 101,
+ "agree_2way": 0.9505,
+ "kappa_2way": 0.8752,
+ "agree_3way": 0.9208,
+ "kappa_3way": 0.8586,
+ "kappa_below_0_5": false,
+ "confusion": {
+  "HOLISTIC": {
+   "HOLISTIC": 25,
+   "MIXED": 4,
+   "REASONING": 0
+  },
+  "MIXED": {
+   "HOLISTIC": 1,
+   "MIXED": 10,
+   "REASONING": 3
+  },
+  "REASONING": {
+   "HOLISTIC": 0,
+   "MIXED": 0,
+   "REASONING": 58
+  }
+ }
+}

@@ -1,0 +1,8 @@
+CHOICE_INSTR live == frozen: True
+CHOICE_CRIT live == frozen: True
+NOUL_INSTR live == frozen: True
+NOUL_CRIT live == frozen: True
+CHOICE_INSTR == protocol quote: True
+CHOICE_CRIT == protocol table: {'REASONING': True, 'HOLISTIC': True, 'MIXED': True}
+NOUL_INSTR in protocol: True
+NOUL_CRIT in protocol: {'true': True, 'false': True}

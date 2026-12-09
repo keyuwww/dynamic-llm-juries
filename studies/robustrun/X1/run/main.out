@@ -1,0 +1,145 @@
+2026-11-30 10:34:25 start main: 1044 items x 4 probes, jurors ['oss20', 'oss120', 'q36'], team RBX1, ledger spent $0.000
+2026-11-30 10:34:25 guard ok before main: BRIEF46 Modal window $20.01 of $60.00
+2026-11-30 10:34:25 oss20 raw: 105 done, 939 to read
+2026-11-30 10:34:25 q36 raw: 105 done, 939 to read
+2026-11-30 10:34:25 oss120 raw: 105 done, 939 to read
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-30 10:34:36 oss20 raw 96/939; RBX1 ledger $0.006
+2026-11-30 10:34:41 oss20 raw 192/939; RBX1 ledger $0.012
+2026-11-30 10:34:45 q36 raw 96/939; RBX1 ledger $0.030
+2026-11-30 10:34:51 oss20 raw 288/939; RBX1 ledger $0.036
+2026-11-30 10:34:54 oss120 raw 96/939; RBX1 ledger $0.048
+2026-11-30 10:34:56 oss20 raw 384/939; RBX1 ledger $0.054
+2026-11-30 10:35:01 q36 raw 192/939; RBX1 ledger $0.072
+2026-11-30 10:35:02 oss20 raw 480/939; RBX1 ledger $0.078
+2026-11-30 10:35:09 oss20 raw 576/939; RBX1 ledger $0.084
+2026-11-30 10:35:15 oss20 raw 672/939; RBX1 ledger $0.090
+2026-11-30 10:35:21 oss20 raw 768/939; RBX1 ledger $0.096
+2026-11-30 10:35:23 oss120 raw 192/939; RBX1 ledger $0.107
+2026-11-30 10:35:30 oss20 raw 864/939; RBX1 ledger $0.113
+2026-11-30 10:35:37 q36 raw 288/939; RBX1 ledger $0.132
+2026-11-30 10:35:39 oss20 raw 939/939; RBX1 ledger $0.137
+2026-11-30 10:35:39 oss20 guided: 105 done, 939 to read
+2026-11-30 10:35:39 oss120 raw 288/939; RBX1 ledger $0.149
+2026-11-30 10:35:46 oss20 guided 96/939; RBX1 ledger $0.153
+2026-11-30 10:35:48 q36 raw 384/939; RBX1 ledger $0.171
+2026-11-30 10:35:52 oss20 guided 192/939; RBX1 ledger $0.176
+2026-11-30 10:35:55 q36 raw 480/939; RBX1 ledger $0.193
+2026-11-30 10:35:59 oss20 guided 288/939; RBX1 ledger $0.198
+2026-11-30 10:36:01 q36 raw 576/939; RBX1 ledger $0.216
+2026-11-30 10:36:04 oss20 guided 384/939; RBX1 ledger $0.220
+2026-11-30 10:36:08 q36 raw 672/939; RBX1 ledger $0.238
+2026-11-30 10:36:10 oss20 guided 480/939; RBX1 ledger $0.243
+2026-11-30 10:36:12 oss120 raw 384/939; RBX1 ledger $0.254
+2026-11-30 10:36:14 q36 raw 768/939; RBX1 ledger $0.272
+2026-11-30 10:36:17 oss20 guided 576/939; RBX1 ledger $0.277
+2026-11-30 10:36:20 oss20 guided 672/939; RBX1 ledger $0.282
+2026-11-30 10:36:21 q36 raw 864/939; RBX1 ledger $0.300
+2026-11-30 10:36:23 oss20 guided 768/939; RBX1 ledger $0.304
+2026-11-30 10:36:25 oss20 guided 864/939; RBX1 ledger $0.309
+2026-11-30 10:36:25 oss120 raw 480/939; RBX1 ledger $0.320
+2026-11-30 10:36:27 oss20 guided 939/939; RBX1 ledger $0.324
+2026-11-30 10:36:27 oss20 general: 105 done, 939 to read
+2026-11-30 10:36:27 q36 raw 939/939; RBX1 ledger $0.340
+2026-11-30 10:36:27 q36 guided: 105 done, 939 to read
+2026-11-30 10:36:30 q36 guided 96/939; RBX1 ledger $0.348
+2026-11-30 10:36:30 oss20 general 96/939; RBX1 ledger $0.366
+2026-11-30 10:36:30 oss120 raw 576/939; RBX1 ledger $0.366
+2026-11-30 10:36:33 q36 guided 192/939; RBX1 ledger $0.375
+2026-11-30 10:36:34 oss20 general 192/939; RBX1 ledger $0.382
+2026-11-30 10:36:36 oss120 raw 672/939; RBX1 ledger $0.393
+2026-11-30 10:36:47 start main: 1044 items x 4 probes, jurors ['oss20', 'oss120', 'q36'], team RBX1, ledger spent $0.393
+2026-11-30 10:36:47 guard ok before main: BRIEF46 Modal window $20.73 of $60.00
+2026-11-30 10:36:47 oss120 raw: 777 done, 267 to read
+2026-11-30 10:36:47 oss20 raw: 1044 done, 0 to read
+2026-11-30 10:36:47 q36 raw: 1044 done, 0 to read
+2026-11-30 10:36:47 oss20 guided: 1044 done, 0 to read
+2026-11-30 10:36:47 q36 guided: 297 done, 747 to read
+2026-11-30 10:36:47 oss20 general: 297 done, 747 to read
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-30 10:36:53 oss20 general 96/747; RBX1 ledger $0.400
+2026-11-30 10:36:54 q36 guided 96/747; RBX1 ledger $0.409
+2026-11-30 10:36:56 oss20 general 192/747; RBX1 ledger $0.416
+2026-11-30 10:36:58 q36 guided 192/747; RBX1 ledger $0.425
+2026-11-30 10:37:00 oss20 general 288/747; RBX1 ledger $0.431
+2026-11-30 10:37:02 q36 guided 288/747; RBX1 ledger $0.440
+2026-11-30 10:37:02 oss20 general 384/747; RBX1 ledger $0.447
+2026-11-30 10:37:05 q36 guided 384/747; RBX1 ledger $0.455
+2026-11-30 10:37:06 oss20 general 480/747; RBX1 ledger $0.462
+2026-11-30 10:37:08 q36 guided 480/747; RBX1 ledger $0.470
+2026-11-30 10:37:08 oss20 general 576/747; RBX1 ledger $0.477
+2026-11-30 10:37:09 oss120 raw 96/267; RBX1 ledger $0.488
+2026-11-30 10:37:11 oss20 general 672/747; RBX1 ledger $0.495
+2026-11-30 10:37:11 q36 guided 576/747; RBX1 ledger $0.504
+2026-11-30 10:37:14 oss20 general 747/747; RBX1 ledger $0.510
+2026-11-30 10:37:14 oss20 prefill: 105 done, 939 to read
+2026-11-30 10:37:15 q36 guided 672/747; RBX1 ledger $0.519
+2026-11-30 10:37:15 oss120 raw 192/267; RBX1 ledger $0.530
+2026-11-30 10:37:16 oss20 prefill 96/939; RBX1 ledger $0.531
+2026-11-30 10:37:19 q36 guided 747/747; RBX1 ledger $0.539
+2026-11-30 10:37:19 q36 general: 105 done, 939 to read
+2026-11-30 10:37:19 oss20 prefill 192/939; RBX1 ledger $0.540
+2026-11-30 10:37:21 oss120 raw 267/267; RBX1 ledger $0.550
+2026-11-30 10:37:21 oss120 guided: 105 done, 939 to read
+2026-11-30 10:37:22 oss20 prefill 288/939; RBX1 ledger $0.551
+2026-11-30 10:37:24 q36 general 96/939; RBX1 ledger $0.565
+2026-11-30 10:37:24 oss120 guided 96/939; RBX1 ledger $0.574
+2026-11-30 10:37:24 oss20 prefill 384/939; RBX1 ledger $0.575
+2026-11-30 10:37:26 oss20 prefill 480/939; RBX1 ledger $0.577
+2026-11-30 10:37:27 oss120 guided 192/939; RBX1 ledger $0.586
+2026-11-30 10:37:29 oss20 prefill 576/939; RBX1 ledger $0.587
+2026-11-30 10:37:30 q36 general 192/939; RBX1 ledger $0.603
+2026-11-30 10:37:30 oss120 guided 288/939; RBX1 ledger $0.613
+2026-11-30 10:37:31 oss20 prefill 672/939; RBX1 ledger $0.614
+2026-11-30 10:37:34 oss20 prefill 768/939; RBX1 ledger $0.615
+2026-11-30 10:37:35 q36 general 288/939; RBX1 ledger $0.630
+2026-11-30 10:37:37 oss120 guided 384/939; RBX1 ledger $0.640
+2026-11-30 10:37:37 oss20 prefill 864/939; RBX1 ledger $0.641
+2026-11-30 10:37:39 q36 general 384/939; RBX1 ledger $0.654
+2026-11-30 10:37:39 oss20 prefill 939/939; RBX1 ledger $0.656
+2026-11-30 10:37:41 oss120 guided 480/939; RBX1 ledger $0.665
+2026-11-30 10:37:44 q36 general 480/939; RBX1 ledger $0.680
+2026-11-30 10:37:44 oss120 guided 576/939; RBX1 ledger $0.688
+2026-11-30 10:37:48 oss120 guided 672/939; RBX1 ledger $0.697
+2026-11-30 10:37:48 q36 general 576/939; RBX1 ledger $0.711
+2026-11-30 10:37:53 oss120 guided 768/939; RBX1 ledger $0.721
+2026-11-30 10:37:53 q36 general 672/939; RBX1 ledger $0.735
+2026-11-30 10:37:56 oss120 guided 864/939; RBX1 ledger $0.745
+2026-11-30 10:37:57 q36 general 768/939; RBX1 ledger $0.758
+2026-11-30 10:37:59 oss120 guided 939/939; RBX1 ledger $0.766
+2026-11-30 10:37:59 oss120 general: 105 done, 939 to read
+2026-11-30 10:38:02 q36 general 864/939; RBX1 ledger $0.780
+2026-11-30 10:38:04 oss120 general 96/939; RBX1 ledger $0.793
+2026-11-30 10:38:05 q36 general 939/939; RBX1 ledger $0.807
+2026-11-30 10:38:05 q36 prefill: 105 done, 939 to read
+2026-11-30 10:38:07 q36 prefill 96/939; RBX1 ledger $0.811
+2026-11-30 10:38:08 q36 prefill 192/939; RBX1 ledger $0.814
+2026-11-30 10:38:10 q36 prefill 288/939; RBX1 ledger $0.831
+2026-11-30 10:38:10 oss120 general 192/939; RBX1 ledger $0.831
+2026-11-30 10:38:11 q36 prefill 384/939; RBX1 ledger $0.835
+2026-11-30 10:38:12 q36 prefill 480/939; RBX1 ledger $0.838
+2026-11-30 10:38:14 q36 prefill 576/939; RBX1 ledger $0.841
+2026-11-30 10:38:15 q36 prefill 672/939; RBX1 ledger $0.844
+2026-11-30 10:38:16 q36 prefill 768/939; RBX1 ledger $0.848
+2026-11-30 10:38:17 oss120 general 288/939; RBX1 ledger $0.862
+2026-11-30 10:38:19 q36 prefill 864/939; RBX1 ledger $0.866
+2026-11-30 10:38:20 q36 prefill 939/939; RBX1 ledger $0.870
+2026-11-30 10:38:23 oss120 general 384/939; RBX1 ledger $0.884
+2026-11-30 10:38:28 oss120 general 480/939; RBX1 ledger $0.897
+2026-11-30 10:38:34 oss120 general 576/939; RBX1 ledger $0.911
+2026-11-30 10:38:39 oss120 general 672/939; RBX1 ledger $0.925
+2026-11-30 10:38:44 oss120 general 768/939; RBX1 ledger $0.939
+2026-11-30 10:38:49 oss120 general 864/939; RBX1 ledger $0.953
+2026-11-30 10:38:58 oss120 general 939/939; RBX1 ledger $0.965
+2026-11-30 10:38:58 oss120 prefill: 105 done, 939 to read
+2026-11-30 10:38:59 oss120 prefill 96/939; RBX1 ledger $0.967
+2026-11-30 10:39:00 oss120 prefill 192/939; RBX1 ledger $0.969
+2026-11-30 10:39:01 oss120 prefill 288/939; RBX1 ledger $0.971
+2026-11-30 10:39:02 oss120 prefill 384/939; RBX1 ledger $0.973
+2026-11-30 10:39:03 oss120 prefill 480/939; RBX1 ledger $0.975
+2026-11-30 10:39:04 oss120 prefill 576/939; RBX1 ledger $0.976
+2026-11-30 10:39:05 oss120 prefill 672/939; RBX1 ledger $0.978
+2026-11-30 10:39:06 oss120 prefill 768/939; RBX1 ledger $0.980
+2026-11-30 10:39:07 oss120 prefill 864/939; RBX1 ledger $0.982
+2026-11-30 10:39:08 oss120 prefill 939/939; RBX1 ledger $0.985
+2026-11-30 10:39:08 done main in 2.4 min; RBX1 ledger $0.985; real window $21.21; failed: none

@@ -1,0 +1,11 @@
+(1) PASS JEV == CLAUDE every row True; checkroute [-0.32, -0.58, -0.09] at 13.23%; fresh [0.06, -1.07, 1.18] at 27.94%, minus RANDOM [0.89, 0.12, 1.67]; K.boot gives [-0.32, -0.58, -0.09]; RANDOM@JEV equals frozen fresh RANDOM True
+(9) PASS cr X-ALWAYS [-0.32, -0.58, -0.09] vs [-0.32, -0.58, -0.09]; cr X-RANDOM [0.29, 0.09, 0.49] vs [0.29, 0.09, 0.49]; cr X-MM [0.11, -0.07, 0.29] vs [0.11, -0.07, 0.29]; D-cr X-MM [0.09, -0.1, 0.27] vs [0.09, -0.1, 0.27]; fresh mixed X-ALWAYS [0.0, -1.3, 1.21] vs [0.0, -1.3, 1.21]; fresh mixed X-RANDOM [1.23, 0.08, 2.34] vs [1.23, 0.08, 2.34]; fresh mixed X-MM [0.56, -0.86, 1.91] vs [0.56, -0.86, 1.91]; D-cr rows 20775; fresh mixed tokens 12.0 | LENGTH rows (shown length, may differ): cr X-LENGTH [0.23, -0.05, 0.53] vs JCRIT [0.23, -0.06, 0.52]; cr LENGTH-ALWAYS [-0.56, -0.86, -0.29] vs JCRIT [-0.55, -0.86, -0.27]
+(6) PASS checkroute 26197 rows, fresh 1770 rows
+(4) PASS largest LENGTH overshoot = 0.905 of the cell's largest row
+(2) PASS checkroute: JEV == METADATA True, META-MATCHED@JEV == METADATA True (26197 rows); fresh: JEV == METADATA True, META-MATCHED@JEV == METADATA True (1770 rows)
+(3) PASS all REASONING -> ALWAYS-R with 0 saved; all HOLISTIC -> TUNED-GUT
+(5) PASS NOUL at 0.5 equals CLAUDE-ROUTE on every row of both sets
+(7) PASS JEV - RANDOM@JEV [[-0.17, -0.55, 0.23], [0.52, -0.7, 1.68]]; tables written: ['agreement.csv', 'agreement.json', 'cost.json', 'curve.csv', 'dollars.csv', 'explore.csv', 'exposure.json', 'figs', 'handcheck_blind.csv', 'handcheck_key.csv', 'mechanism.csv', 'routing.csv', 'sens.csv', 'stability.json', 'summary.json']
+(8) PASS rows with a Jev label from mock output: {'checkroute': 26197, 'fresh': 1770}
+(10) PASS client source has no qmap read; routing, base and build code never touch *_para files
+SELFTEST PASS

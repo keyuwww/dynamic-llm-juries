@@ -1,0 +1,24 @@
+{
+ "checkroute": {
+  "items": 10510,
+  "questions": 6684,
+  "truncated": 201,
+  "chars": 5616214
+ },
+ "fresh": {
+  "items": 1380,
+  "questions": 1224,
+  "truncated": 13,
+  "chars": 373387
+ },
+ "total_questions": 7908,
+ "pilot": 40,
+ "pilot_benches": 14,
+ "retest": 200,
+ "retest_by_set": {
+  "checkroute": 168,
+  "fresh": 32
+ },
+ "para": 100,
+ "para_chars": 102299
+}

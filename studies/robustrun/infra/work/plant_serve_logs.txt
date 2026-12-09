@@ -1,0 +1,108 @@
+   POST /v1/completions -> 200 OK  (duration: 911.3 ms, execution: 506.7 ms)
+INFO:     172.20.3.130:40279 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:30042 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:16947 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:64493 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:32275 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:31271 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:46994 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:53149 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:43351 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:33625 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:58819 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:45028 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:27693 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:48430 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:17006 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:22889 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:62937 - "POST /v1/completions HTTP/1.1" 200 OK
+   POST /v1/completions -> 200 OK  (duration: 917.7 ms, execution: 514.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.07 s, execution: 624.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.05 s, execution: 642.2 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.04 s, execution: 606.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.04 s, execution: 618.5 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.05 s, execution: 622.9 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.04 s, execution: 616.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.05 s, execution: 626.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.07 s, execution: 624.9 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.04 s, execution: 610.6 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.05 s, execution: 633.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 696.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 605.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.17 s, execution: 628.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 698.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 683.4 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.16 s, execution: 685.6 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 686.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 694.5 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.13 s, execution: 662.5 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.13 s, execution: 638.4 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 654.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 681.1 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.14 s, execution: 674.1 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.14 s, execution: 651.1 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 688.9 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 695.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 685.5 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.13 s, execution: 645.0 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 671.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 682.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 676.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.15 s, execution: 694.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.17 s, execution: 688.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.21 s, execution: 683.5 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 680.0 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 674.1 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.21 s, execution: 675.6 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 709.6 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.19 s, execution: 667.2 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 699.6 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 690.9 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.22 s, execution: 687.2 ms)
+   POST /v1/completions -> 200 OK  (duration: 1.20 s, execution: 697.8 ms)
+INFO:     172.20.3.130:16140 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:40573 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:18146 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:65460 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:16767 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:40337 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:29467 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     172.20.3.130:21580 - "POST /v1/completions HTTP/1.1" 200 OK
+   POST /v1/completions -> 200 OK  (duration: 511.4 ms, execution: 378.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 654.5 ms, execution: 389.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 649.1 ms, execution: 392.8 ms)
+   POST /v1/completions -> 200 OK  (duration: 658.5 ms, execution: 395.1 ms)
+   POST /v1/completions -> 200 OK  (duration: 664.3 ms, execution: 402.7 ms)
+   POST /v1/completions -> 200 OK  (duration: 657.7 ms, execution: 390.9 ms)
+   POST /v1/completions -> 200 OK  (duration: 664.3 ms, execution: 396.3 ms)
+   POST /v1/completions -> 200 OK  (duration: 649.5 ms, execution: 388.9 ms)
+(APIServer pid=5) INFO 11-30 02:14:48 [loggers.py:335] Engine 000: Avg prompt throughput: 4305.9 tokens/s, Avg generation throughput: 20.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 86.2%
+(APIServer pid=5) INFO 11-30 02:14:58 [loggers.py:335] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 86.2%
+(APIServer pid=5) INFO 11-30 02:16:25 [launcher.py:256] [shutdown] API server: shutdown triggered
+(EngineCore pid=17) INFO 11-30 02:16:25 [core.py:1698] [shutdown] EngineCore: trigger received signal=SIGINT
+(APIServer pid=5) INFO 11-30 02:16:25 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(EngineCore pid=17) INFO 11-30 02:16:25 [core.py:1889] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=17) INFO 11-30 02:16:25 [core.py:1920] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=17) INFO 11-30 02:16:25 [core.py:1746] [shutdown] EngineCore: exiting busy loop
+(APIServer pid=5) INFO 11-30 02:16:25 [core_client.py:822] [shutdown] MPClient: start timeout=0s
+(APIServer pid=5) INFO 11-30 02:16:25 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(APIServer pid=5) INFO 11-30 02:16:25 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore
+(APIServer pid=5) WARNING 11-30 02:16:25 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=5) WARNING 11-30 02:16:25 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 17
+(APIServer pid=5) INFO 11-30 02:16:25 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(APIServer pid=5) INFO 11-30 02:16:25 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=5) INFO 11-30 02:16:25 [core_client.py:829] [shutdown] MPClient: complete
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957] AsyncLLM output_handler failed.
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957] Traceback (most recent call last):
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957]   File "/usr/local/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 894, in output_handler
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957]     outputs = await engine_core.get_output_async()
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957]   File "/usr/local/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1310, in get_output_async
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957]     raise self._format_exception(outputs) from None
+(APIServer pid=5) ERROR 11-30 02:16:25 [async_llm.py:957] vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause.
+(APIServer pid=5) INFO 11-30 02:16:25 [launcher.py:278] [shutdown] API server: engine client stopped
+(APIServer pid=5) INFO 11-30 02:16:25 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=5) INFO 11-30 02:16:25 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.

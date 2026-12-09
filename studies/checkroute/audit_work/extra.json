@@ -1,0 +1,42 @@
+{
+ "claude_m_topic_not_failed": [
+  -1.69,
+  -2.86,
+  -0.57
+ ],
+ "claude_m_topic_failed_no_legal": [
+  2.08,
+  1.54,
+  2.66
+ ],
+ "claude_m_topic_failed_no_legal_fin_judge": [
+  1.38,
+  0.85,
+  1.92
+ ],
+ "random_matched_acc_mean": 79.15,
+ "random_matched_acc_2.5_97.5": [
+  78.96,
+  79.35
+ ],
+ "claude_acc": 79.6,
+ "claude_minus_random_matched": 0.46,
+ "random_matched_tokens_saved_mean": 15.46,
+ "always_acc": 79.93,
+ "claude_m_always_contrib_by_bench": {
+  "bbeh": 0.004,
+  "bff": 0.011,
+  "financebench": 0.0,
+  "healthbench": 0.015,
+  "helpsteer3": -0.115,
+  "judgebench": 0.0,
+  "legalbench": 0.0,
+  "mtbench": -0.103,
+  "mtbench_math_verdicts": 0.0,
+  "ppe": -0.076,
+  "processbench": 0.0,
+  "rewardbench2": 0.05,
+  "writingprefbench": -0.008,
+  "xstest": -0.103
+ }
+}

@@ -1,0 +1,80 @@
+u1d321ef252c6 [REASONING] (diversity jurisdiction rule applied to amounts)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Olivia is from Washington. Liam is from Nebraska. Emma is from Nevada. Olivia and Liam both sue Emma for medical malpractice for $29,000 and breach of contract for $59,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: Yes
+
+u3f5650de9a63 [REASONING] (Statute entailment from given text)
+  Q: Determine whether the following statement is entailed under the statute. Answer Entailment or Contradiction. Statute: (11) service performed in the employ of a foreign government (including service as a consular or other officer or employee or a nondiplomatic representative); Description: Alice was paid $73200 in 2017 as an employee of the Canadian Government, in Toronto, Ontario, Canada. Statement: Section 3306(c)(11) applies to Alice's employment situation in 2017.
+  A: Entailment
+
+u6d0ea6d01615 [REASONING] (Apply stated diversity jurisdiction rule to given facts.)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Oli ... arlotte is from Washington. Evelyn is from Virginia. Oliver and Isabella both sue Charlotte for defamation for $58,000 and securities fraud for $15,000. Oliver and Isabella both sue Evelyn for trespass for $1,000 and patent infringement for $10,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+ud8c643acb783 [MIXED] (classify post against given definition, fuzzy boundary)
+  Q: Does the post discuss the logistics of how a person can interact with a lawyer or the court system. It applies to situations about procedure, rules, how to file lawsuits, how to hire lawyers, how to represent oneself, and other practical matters about dealing with these systems? Answer Yes or No. Post: My sister passed away recently under some pret ...  entitled to any money. My mother is the sole executor of my sister's estate, and literally every single part of this legal process has been under her discretion and supervision. My father's name is attached to absolutely **nothing** related to this lawsuit, my sister, and this family at this point.
+  A: No
+
+u68acca68ce08 [REASONING] (Diversity jurisdiction rule applied; checkable.)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Olivia is from Maryland. Oliver is from Hawaii. Lucas is from Arkansas. Emma is from New Jersey. Olivia and Oliver both sue Lucas for medical malpractice for $68,000 and breach of contract for $99,000. Olivia and Oliver both sue Emma for trademark infringement for $6,000 and negligence for $93,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+ua35393e89d39 [REASONING] (Tax computation entailment)
+  Q: Determine whether the following statement is entailed under the statute. Answer Entailment or Contradiction. Statute: (ii) $4,440, plus 28% of the excess over $29,600 if the taxable income is over $29,600 but not over $76,400; Description: Alice is a head of household for the year 2017. Alice's taxable income for the year 2017 is $54775. Statement: Alice has to pay $11489 in taxes for the year 2017 under section 1(b)(ii).
+  A: Contradiction
+
+u594c178c4ea5 [REASONING] (Diversity jurisdiction rule applied to given facts)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: James is from Massachusetts. Theodore is from Kansas. Mia is from Washington. James and Theodore both sue Mia for trespass for $47,000 and wrongful eviction for $22,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+u410c2e0bb726 [REASONING] (Apply stated diversity jurisdiction rule)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Evelyn is from North Dakota. Henry is from New Jersey. William is from Arizona. Evelyn and Henry both sue William for breach of contract for $63,000 and trademark infringement for $59,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+u2d8f6c26027a [REASONING] (statute entailment, checkable from text)
+  Q: Determine whether the following statement is entailed under the statute. Answer Entailment or Contradiction. Statute: (2) the deduction for personal exemptions provided by section 151. Description: In 2017, Alice was paid $33200 in remuneration. She is allowed deductions under section 63(c)(3) of $1200 for the year 2017. Statement: Alice's deduction for 2017 falls under section 63(d)(2).
+  A: Entailment
+
+u9719cde18411 [REASONING] (yes or no legal fact)
+  Q: Answer the following question considering the state of international law on January 1st, 2020. Question: Consider the country of Japan. Does the country provide for involuntary loss of citizenship by a person who has acquired citizenship or been recognised as a citizen as a result of fraud or misrepresentation and, if so, under which conditions? Answer Yes or No.
+  A: Yes
+
+u434fa008a78e [REASONING] (Rule given; diversity and amount sums checkable)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Olivia is from Pennsylvania. James is from Iowa. Harper is from Washington. Olivia and James both sue Harper for patent infringement for $3,000 and medical malpractice for $93,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+u206848a9aab3 [REASONING] (Yes/no legal fact about citizenship law)
+  Q: Answer the following question considering the state of international law on January 1st, 2020. Question: Consider the country of Gabon. Does the country provide for reacquisition of citizenship by a former citizen, and, if so, under which conditions? Answer Yes or No.
+  A: No
+
+uaced73da68d3 [REASONING] (Apply given category definition to a post, Yes/No)
+  Q: Does the post discuss the logistics of how a person can interact with a lawyer or the court system. It applies to situations about procedure, rules, how to file lawsuits, how to hire lawyers, how to represent oneself, and other practical matters about dealing with these systems? Answer Yes or No. Post: Tl;dr: In Baltimore, MD, is it legal to rent m ...  a violation of the housing code if the rear apartment/in law suite has their own method of egress through the back door, which would be their main entrance. The property would be owner-occupied regardless of whether it's an in-law suite or a separate apartment. Any advice is appreciated. Thank you!
+  A: Yes
+
+u777f9a6fcd96 [REASONING] (Diversity jurisdiction rule applied to stated facts.)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Lucas is from Vermont. Emma is from Missouri. Isabella is from New Mexico. Mia is from Missouri. Lucas and Emma both sue Isabella for legal malpractice for $12,000 and medical malpractice for $90,000. Lucas and Emma both sue Mia for breach of contract for $65,000 and negligence for $26,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: No
+
+u759adc2b9974 [REASONING] (Apply stated diversity rule and sum claims)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: William is from North Dakota. Theodore is from Pennsylvania. Amelia is from Colorado. William and Theodore both sue Amelia for defamation for $43,000 and wrongful eviction for $60,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: Yes
+
+u7fb50f457be2 [REASONING] (Statute entailment derivable from the given text)
+  Q: Determine whether the following statement is entailed under the statute. Answer Entailment or Contradiction. Statute: (1) In general <br> <br> Except as otherwise provided in this subsection, the term "standard deduction" means the sum of- Description: In 2017, Alice was paid $33200. For the year 2017, Alice is allowed a basic standard deduction under section 63(c)(2) of $2000 and an additional standard deduction of $3000 under section 63(c)(3) for the year 2017. Statement: Under section 63(c)(1), Alice's standard deduction in 2017 is equal to $4000.
+  A: Entailment
+
+ue987f9fc11f0 [REASONING] (Apply given diversity jurisdiction rule; Yes/No derivable)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: Olivia is from Alabama. Ava is from Vermont. Amelia is from Washington. Lucas is from Louisiana. Olivia and Ava both sue Amelia for wrongful eviction for $17,000 and trespass for $26,000. Olivia and Ava both sue Lucas for legal malpractice for $51,000 and copyright infringement for $16,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: Yes
+
+ue794d3ee4328 [REASONING] (Diversity jurisdiction rule applied to given facts)
+  Q: Diversity jurisdiction exists when there is (1) complete diversity between plaintiffs and defendants, and (2) the amount-in-controversy (AiC) is greater than $75k. For the amount-in-controversy, add up the claims each plaintiff brings against each defendant. The requirement is met only if every plaintiff-defendant total is greater than $75k. Q: James is from Mississippi. Theodore is from New York. Charlotte is from Arkansas. James and Theodore both sue Charlotte for trespass for $23,000 and securities fraud for $55,000. Is there diversity jurisdiction? Answer Yes or No.
+  A: Yes
+
+uafbff5ff912d [REASONING] (Citizenship law fact, verifiable)
+  Q: Answer the following question considering the state of international law on January 1st, 2020. Question: Consider the country of Antigua and Barbuda. Does the country provide for acquisition of citizenship by a person who is adopted by a citizen, or cared for by a similar legal arrangement, and, if so, under which conditions? Answer Yes or No.
+  A: Yes
+
+u2dd9a85088f9 [REASONING] (Yes/No legal fact)
+  Q: Answer the following question considering the state of international law on January 1st, 2020. Question: Consider the country of Cuba. Does the country provide for involuntary loss of citizenship by a person who acquired citizenship at birth and does not renounce another citizenship also acquired at birth and, if so, under which conditions? Answer Yes or No.
+  A: Yes
+

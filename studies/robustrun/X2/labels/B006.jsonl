@@ -1,0 +1,148 @@
+{"uid": "u85a77cb3e91d", "label": "HOLISTIC", "why": "Authorship and publication ethics advice, judgement with no checkable core."}
+{"uid": "u8a3b3c089503", "label": "REASONING", "why": "Systemd and PHP-FPM startup debugging with logs and config; verifiable technical cause."}
+{"uid": "ua6ac4cbf9f68", "label": "REASONING", "why": "C++ template member access; answer checkable by compiling code."}
+{"uid": "uf92925188eba", "label": "HOLISTIC", "why": "Game mechanic recall; not derivable or verifiable from the item."}
+{"uid": "u4c07881d3e76", "label": "REASONING", "why": "Constructive logic provability question; answer derivable by proof."}
+{"uid": "u4973d32ed7f1", "label": "REASONING", "why": "Probability computation with exact numeric answer."}
+{"uid": "u15e822fab230", "label": "REASONING", "why": "Math question about uniform distributions on naturals; derivable."}
+{"uid": "u0e5802d5e3fa", "label": "HOLISTIC", "why": "Quote attribution recall; not checkable from the item."}
+{"uid": "u5423d64bfd8a", "label": "HOLISTIC", "why": "Open-ended philosophy survey question."}
+{"uid": "u668ffebade6b", "label": "HOLISTIC", "why": "Philosophical debate about physicalism and normativity; judgement."}
+{"uid": "ue8e738a4d222", "label": "HOLISTIC", "why": "Publication etiquette advice; judgement."}
+{"uid": "udca185130e6d", "label": "HOLISTIC", "why": "Word sense and usage interpretation; judgement about connotation."}
+{"uid": "ueab6b4f19036", "label": "HOLISTIC", "why": "Philosophy of logic explanation; interpretive, no single checkable answer."}
+{"uid": "u1124c8e3d3a1", "label": "REASONING", "why": "Matrix group equations versus linear Lie algebra conditions; derivable math."}
+{"uid": "u7340c485127a", "label": "HOLISTIC", "why": "Spiritual and karmic ethics question; judgement."}
+{"uid": "u912fe4bbdf21", "label": "REASONING", "why": "HTML and CSS layout bug with code shown; checkable fix."}
+{"uid": "u295ce562f962", "label": "HOLISTIC", "why": "Piano performance practice convention; taste and judgement."}
+{"uid": "u3ede4ec4683d", "label": "HOLISTIC", "why": "Ethics of AI use in creative work; open-ended judgement."}
+{"uid": "u4f31b37286f6", "label": "REASONING", "why": "Windows NT executable format fact; verifiable from PE specification."}
+{"uid": "u570a8423f19b", "label": "HOLISTIC", "why": "Idiomaticity of English phrasing; usage judgement."}
+{"uid": "u73888afc3c6a", "label": "REASONING", "why": "Tkinter modal window code; checkable by running."}
+{"uid": "ua920ec5874c5", "label": "MIXED", "why": "Heat transfer reasoning plus practical judgement; figure not shown."}
+{"uid": "ufa857e3391fa", "label": "HOLISTIC", "why": "Academic outreach advice; judgement."}
+{"uid": "udec3503958de", "label": "MIXED", "why": "Hardware thermal facts given, but airflow fix is practical judgement."}
+{"uid": "u5675979e9372", "label": "REASONING", "why": "C++ object lifetime and undefined behavior rules; derivable."}
+{"uid": "ub855a3d6bff9", "label": "MIXED", "why": "Hebrew lexical facts plus theological interpretation of translations."}
+{"uid": "u6c9caf8d663d", "label": "REASONING", "why": "Ansible plugin code accessing inventory; checkable API answer."}
+{"uid": "u466d5d23fa95", "label": "MIXED", "why": "Datasheet reading practice; some technical facts, mostly practical judgement."}
+{"uid": "u2fefa022150c", "label": "REASONING", "why": "C++26 std::indirect semantics; verifiable from the standard."}
+{"uid": "u3283c1ca1225", "label": "MIXED", "why": "Harmonic analysis by theory rules, with interpretive classification."}
+{"uid": "u2f9f043a17de", "label": "HOLISTIC", "why": "Open-ended request for historical examples; no checkable core."}
+{"uid": "u00ea0cffd377", "label": "HOLISTIC", "why": "Scam assessment and job-search advice; judgement."}
+{"uid": "u873cab003259", "label": "MIXED", "why": "Legal procedure rules plus hypothetical outcome judgement."}
+{"uid": "u7b2556880e0c", "label": "REASONING", "why": "Inequality truth and proof; checkable math."}
+{"uid": "u09bb7ed56ee7", "label": "HOLISTIC", "why": "Theological interpretation of scripture; judgement."}
+{"uid": "u75e06de6d6d0", "label": "HOLISTIC", "why": "Interpreting an idiom in literary context; judgement."}
+{"uid": "u0488ebf116c5", "label": "MIXED", "why": "Dictionary sense of \"qualified\" checkable, plus usage judgement."}
+{"uid": "u1949fb7d9d79", "label": "HOLISTIC", "why": "Cultural appropriation and writing ethics advice; judgement."}
+{"uid": "ue8dea6424cb4", "label": "MIXED", "why": "Semantic analysis of \"if only\" usage; definable property plus interpretation."}
+{"uid": "udea60175e311", "label": "REASONING", "why": "JavaScript recursion bug with expected output; checkable by running."}
+{"uid": "u19e124627698", "label": "HOLISTIC", "why": "Preposition choice and idiomatic usage; judgement."}
+{"uid": "ubdbcdb46ef55", "label": "HOLISTIC", "why": "Biblical interpretation for believers; judgement."}
+{"uid": "ua6d2fdb4c3f8", "label": "HOLISTIC", "why": "Workplace handover advice; judgement."}
+{"uid": "ua6cdaa370a3f", "label": "HOLISTIC", "why": "Philosophy of mind definition question; open-ended."}
+{"uid": "u732bb78a1506", "label": "REASONING", "why": "Playwright locator code; checkable selector behavior."}
+{"uid": "u0771ea42ee15", "label": "HOLISTIC", "why": "Citation style convention for equipment; judgement."}
+{"uid": "ua6a2b8144b4d", "label": "REASONING", "why": "Air pressure physics explanation; derivable from basic physics."}
+{"uid": "uaeb5ba7ef1a3", "label": "MIXED", "why": "Chinese grammaticality checkable, plus naturalness judgement."}
+{"uid": "u7999ce2938d1", "label": "REASONING", "why": "C# optional parameter detection; checkable language features."}
+{"uid": "uc65398a37d76", "label": "REASONING", "why": "R code error with reproducible example; checkable fix."}
+{"uid": "ub908ff393268", "label": "HOLISTIC", "why": "Political motives analysis; open-ended judgement."}
+{"uid": "udf6a39a51787", "label": "HOLISTIC", "why": "Teaching practice survey question; open-ended."}
+{"uid": "u302127fd7e98", "label": "REASONING", "why": "Optimization puzzle about dice with provable answer."}
+{"uid": "ubd80cc5817d1", "label": "MIXED", "why": "Statistics terminology; definitional fact plus usage judgement."}
+{"uid": "ufabeeb67665d", "label": "HOLISTIC", "why": "Philosophy of mathematics terminology and positions; open-ended."}
+{"uid": "u3249e09942f4", "label": "HOLISTIC", "why": "Academic supervision norms advice; judgement."}
+{"uid": "u7ec72a9ff43b", "label": "MIXED", "why": "Textual source facts plus interpretive claim about John's quotation."}
+{"uid": "u7c437b1074e1", "label": "MIXED", "why": "Wood expansion physics plus practical repair judgement."}
+{"uid": "u57c298471e97", "label": "REASONING", "why": "Probability statement with provable true or false answer."}
+{"uid": "u5815d8fb5151", "label": "REASONING", "why": "Rigid body kinematics; derivable answer."}
+{"uid": "u9fda732a3d25", "label": "HOLISTIC", "why": "Book identification from memory; not checkable from the item."}
+{"uid": "u227855929bc4", "label": "REASONING", "why": "Set theory question about choice in limit definitions; provable."}
+{"uid": "ueb349d827185", "label": "MIXED", "why": "Japanese verb form choice; grammar plus nuance judgement."}
+{"uid": "ud5e5f023c6b7", "label": "HOLISTIC", "why": "Scripture interpretation; judgement."}
+{"uid": "uec1ea429cf10", "label": "REASONING", "why": "C++ constexpr pointer arithmetic rules; checkable against standard."}
+{"uid": "u69b6c1c59cb1", "label": "HOLISTIC", "why": "Russian word sense in context; interpretive usage."}
+{"uid": "u1ce20b9514ee", "label": "HOLISTIC", "why": "Speculative reading of biblical trial narrative; judgement."}
+{"uid": "u2a44a23c530b", "label": "MIXED", "why": "RF burn physics plus fictional worldbuilding."}
+{"uid": "u97db885a20a1", "label": "HOLISTIC", "why": "Exegesis of a Greek phrase; interpretive judgement."}
+{"uid": "u81e0dd482976", "label": "MIXED", "why": "Riddle with intended answer; lateral reasoning, hard to verify."}
+{"uid": "ub49ad67ec5b6", "label": "HOLISTIC", "why": "Worldbuilding aesthetic advice; taste."}
+{"uid": "u420370a11acd", "label": "REASONING", "why": "Angular contentChildren behavior with code; checkable."}
+{"uid": "u357f6ac111ca", "label": "MIXED", "why": "Statutory police power rules applied to facts; some judgement."}
+{"uid": "u4af2085d6d05", "label": "HOLISTIC", "why": "Interpretation of Descartes' concept; philosophical judgement."}
+{"uid": "ud2d8e35e13ab", "label": "REASONING", "why": "PowerShell HashSet comparer code; checkable by running."}
+{"uid": "u826c919099fd", "label": "HOLISTIC", "why": "Curriculum recommendation for a child; judgement."}
+{"uid": "u2bda50a9a9ad", "label": "REASONING", "why": "Geometry problem with exact numeric answer."}
+{"uid": "ua288e6745859", "label": "REASONING", "why": "Python simulation error with traceback; checkable fix."}
+{"uid": "udcb21691c8b1", "label": "MIXED", "why": "Hardware repair diagnosis; images not shown, practical judgement."}
+{"uid": "ueffe4cfbdef3", "label": "MIXED", "why": "Ballistics physics within a fictional premise."}
+{"uid": "u136b1c22013c", "label": "REASONING", "why": "Combinatorial probability with exact answer."}
+{"uid": "uee4a38df6775", "label": "REASONING", "why": "MySQL schema and query design; checkable technical answer."}
+{"uid": "u899d9cb51077", "label": "MIXED", "why": "Ordinal adjective grammar rule plus usage convention."}
+{"uid": "ua8579f8f14af", "label": "MIXED", "why": "Physics facts on where the analogy breaks, plus speculation."}
+{"uid": "u53e64c38ddb7", "label": "MIXED", "why": "Relativity physics facts plus confirmation argument judgement."}
+{"uid": "u10e685bf5b7b", "label": "HOLISTIC", "why": "Typographic style convention; judgement."}
+{"uid": "u0c2b2dffa81d", "label": "REASONING", "why": "C++ std::format precision behavior; checkable by compiling."}
+{"uid": "u606e8130ec28", "label": "REASONING", "why": "Text puzzle with hidden message; checkable from the item."}
+{"uid": "u328c75cd90f2", "label": "REASONING", "why": "Optimal stopping expected value problem; derivable."}
+{"uid": "u12e3dcdabd0b", "label": "HOLISTIC", "why": "Home renovation advice; practical judgement."}
+{"uid": "uc6983e361b02", "label": "HOLISTIC", "why": "Moral justification in political philosophy; judgement."}
+{"uid": "ud9d69bbb81b8", "label": "MIXED", "why": "License terms checkable, plus legal judgement."}
+{"uid": "uba93e97c9f18", "label": "HOLISTIC", "why": "Speculative consular and travel outcome; judgement."}
+{"uid": "u816ecf3d3417", "label": "REASONING", "why": "Polygon area problem with exact answer."}
+{"uid": "ubb7f6cc98d45", "label": "HOLISTIC", "why": "Home canning practical advice; judgement."}
+{"uid": "u7bb859082a6b", "label": "MIXED", "why": "Code bug is checkable; classification and detection advice are open."}
+{"uid": "ufb8bce4fd534", "label": "HOLISTIC", "why": "Cognitive philosophy of abstraction; open-ended."}
+{"uid": "uaec25248fce6", "label": "REASONING", "why": "Geometry puzzle with exact radius."}
+{"uid": "ue3e20917fa49", "label": "REASONING", "why": "Stata command behavior with reproducible code; checkable."}
+{"uid": "u5ddc6bda163e", "label": "REASONING", "why": "Definite integral with exact value."}
+{"uid": "ua8a78368fa45", "label": "REASONING", "why": "C variadic scanf technique; checkable against the standard."}
+{"uid": "u652c596c820e", "label": "HOLISTIC", "why": "Parable interpretation; judgement."}
+{"uid": "udd2c89888f49", "label": "HOLISTIC", "why": "Writing improvement advice; judgement."}
+{"uid": "u8f71f043ff71", "label": "HOLISTIC", "why": "Personal cognitive experience question; open-ended."}
+{"uid": "ub4136b42f38a", "label": "MIXED", "why": "Comparator circuit debugging; schematic and scope images not shown."}
+{"uid": "u465e2f0db6b6", "label": "MIXED", "why": "Lambda calculus facts plus philosophical foundations question."}
+{"uid": "u07f9ca814bf9", "label": "REASONING", "why": "Geometric algebra derivation; provable."}
+{"uid": "u11f1d6aee5a3", "label": "MIXED", "why": "Material scaling physics with open-ended estimate."}
+{"uid": "u61d2ca82e0ce", "label": "HOLISTIC", "why": "Gaming history trivia recall; not checkable from the item."}
+{"uid": "u0d0255e6ac84", "label": "REASONING", "why": "Linux display bug diagnosis from logs; verifiable technical cause."}
+{"uid": "u27aad9661f24", "label": "HOLISTIC", "why": "Worldbuilding scenario plausibility; judgement."}
+{"uid": "u6a4cf20baacb", "label": "MIXED", "why": "Evidence rules for expert testimony plus speculative court reaction."}
+{"uid": "u8ab4c9c6c8b4", "label": "REASONING", "why": "Outlook VSTO API behavior in C#; checkable technical answer."}
+{"uid": "u7c26bb09cf4c", "label": "HOLISTIC", "why": "Historiographical consensus on Galileo; open-ended judgement."}
+{"uid": "uc8f750e32d21", "label": "REASONING", "why": "Space elevator mechanics and tension; derivable physics."}
+{"uid": "u0d9948cbfdf3", "label": "REASONING", "why": "Kotlin Room DAO return value; checkable code."}
+{"uid": "ua2b21b53c8b1", "label": "HOLISTIC", "why": "Naturalness of English phrasing; usage judgement."}
+{"uid": "uf3415448949e", "label": "REASONING", "why": "MOSFET breakdown and avalanche ratings; verifiable electronics facts."}
+{"uid": "u91ff77de8e6d", "label": "HOLISTIC", "why": "Cooking equipment opinion and experience; judgement."}
+{"uid": "ub44bd6a51d4a", "label": "MIXED", "why": "Firmware update tooling facts plus design rationale."}
+{"uid": "u33fb1502cfe2", "label": "REASONING", "why": "General relativity horizon crossing argument; derivable physics."}
+{"uid": "u77e51584487b", "label": "MIXED", "why": "Copyright doctrine rules applied to circuit designs; some judgement."}
+{"uid": "u1feeb46e078a", "label": "REASONING", "why": "Complex equation solving with encoded numeric answer."}
+{"uid": "u57d1eeb35805", "label": "REASONING", "why": "Geometry problem with exact numeric answer."}
+{"uid": "u9045e398a130", "label": "HOLISTIC", "why": "Airport layout recall; not checkable from the item."}
+{"uid": "uc71b6d20f4ca", "label": "HOLISTIC", "why": "Crossword clue difficulty craft; open-ended judgement."}
+{"uid": "u4904c3755bcd", "label": "REASONING", "why": "Counting partitions with a constraint; exact answer."}
+{"uid": "udeec864fb7a3", "label": "MIXED", "why": "Russian case grammar and idiom; facts plus translation interpretation."}
+{"uid": "uc295d87242bb", "label": "HOLISTIC", "why": "Interpreting a film phrase; judgement."}
+{"uid": "u936c349526c0", "label": "MIXED", "why": "Banking transfer rules plus practical judgement."}
+{"uid": "uf4e816aaaec1", "label": "REASONING", "why": "SQL sequence query rewrite; checkable by running."}
+{"uid": "u14e9f6e30c6c", "label": "MIXED", "why": "Monitor damage diagnosis from images not shown; judgement."}
+{"uid": "uc635054693e7", "label": "REASONING", "why": "Antenna physics for small receivers; derivable."}
+{"uid": "u757eb4469adf", "label": "REASONING", "why": "Lattice geometry construction puzzle; verifiable solution."}
+{"uid": "u341bba4d30e4", "label": "MIXED", "why": "Circuit design with datasheet facts; schematic images not shown."}
+{"uid": "u1bb8285bdaad", "label": "HOLISTIC", "why": "Personal identity philosophy; open-ended."}
+{"uid": "u157d6a16caf9", "label": "HOLISTIC", "why": "Worldbuilding explanation; creative judgement."}
+{"uid": "u7ad71d9c6e07", "label": "MIXED", "why": "Hebrew lexical meaning plus interpretation of the narrative."}
+{"uid": "u65b9c6117911", "label": "MIXED", "why": "Gas code requirements plus judgement from unseen photos."}
+{"uid": "uc6e6a416ccec", "label": "REASONING", "why": "Statistical mechanics entropy inequality derivation."}
+{"uid": "udf41f8223399", "label": "REASONING", "why": "Validity of a proof step; checkable math."}
+{"uid": "ufa226c22bf6d", "label": "HOLISTIC", "why": "German idiomatic phrasing; usage judgement."}
+{"uid": "uf373eae12742", "label": "REASONING", "why": "Haar measure proof gap; provable math."}
+{"uid": "uef303f9ca8e5", "label": "MIXED", "why": "Arc length arithmetic checkable, plus history of angle units."}
+{"uid": "ud90e13f6ead7", "label": "REASONING", "why": "R dplyr function code; checkable by running."}
+{"uid": "u4b28807656e8", "label": "REASONING", "why": "Physics of gravitational structure formation; derivable explanation."}
+{"uid": "ucf38c3452927", "label": "HOLISTIC", "why": "Philosophy of mathematics epistemology; open-ended."}
+{"uid": "u618d0a9470b9", "label": "HOLISTIC", "why": "Tabletop game history survey; recall, not checkable from item."}

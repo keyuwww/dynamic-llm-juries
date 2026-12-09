@@ -1,0 +1,14 @@
+{
+ "retest": {
+  "n": 200,
+  "both_answered": 200,
+  "agree_three_way": 1.0,
+  "kappa_three_way": 1.0,
+  "agree_two_way": 1.0,
+  "kappa_two_way": 1.0,
+  "p_check_n": 200,
+  "p_check_pearson": 1.0,
+  "p_check_spearman": 1.0,
+  "p_check_mean_abs_diff": 0.0
+ }
+}

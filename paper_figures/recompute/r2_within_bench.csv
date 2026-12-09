@@ -1,0 +1,13 @@
+source,min_items,contrast,within_bench,benches,n_benches,status
+saved 14 benchmarks (BRIEF33),50,REASONING-minus-HOLISTIC,"[7.74, 4.92, 10.42]",healthbench helpsteer3 mtbench ppe rewardbench2 xstest,6,post hoc
+saved 14 benchmarks (BRIEF33),50,REASONING-minus-MIXED,"[7.67, 4.98, 10.29]",bff financebench healthbench helpsteer3 mtbench ppe rewardbench2 xstest,8,post hoc
+saved 14 benchmarks (BRIEF33),50,MIXED-minus-HOLISTIC,"[2.7, -0.37, 5.79]",healthbench helpsteer3 mtbench ppe rewardbench2 writingprefbench xstest,7,post hoc
+saved 14 benchmarks (BRIEF33),20,REASONING-minus-HOLISTIC,"[7.74, 4.92, 10.42]",healthbench helpsteer3 mtbench ppe rewardbench2 xstest,6,post hoc
+saved 14 benchmarks (BRIEF33),20,REASONING-minus-MIXED,"[7.67, 4.98, 10.29]",bff financebench healthbench helpsteer3 mtbench ppe rewardbench2 xstest,8,post hoc
+saved 14 benchmarks (BRIEF33),20,MIXED-minus-HOLISTIC,"[2.7, -0.37, 5.79]",healthbench helpsteer3 mtbench ppe rewardbench2 writingprefbench xstest,7,post hoc
+fresh 6 benchmarks (Track R),50,REASONING-minus-HOLISTIC,"[23.46, 10.71, 36.14]",rmbench,1,post hoc
+fresh 6 benchmarks (Track R),50,REASONING-minus-MIXED,"[30.8, 19.37, 43.38]",rmbench,1,post hoc
+fresh 6 benchmarks (Track R),50,MIXED-minus-HOLISTIC,"[-7.34, -19.35, 4.09]",rmbench,1,post hoc
+fresh 6 benchmarks (Track R),20,REASONING-minus-HOLISTIC,"[20.92, 12.86, 29.06]",felm rmbench,2,post hoc
+fresh 6 benchmarks (Track R),20,REASONING-minus-MIXED,"[20.51, 12.19, 29.08]",felm rmbench summedits,3,post hoc
+fresh 6 benchmarks (Track R),20,MIXED-minus-HOLISTIC,"[2.54, -10.86, 15.49]",felm rmbench sciarena,3,post hoc

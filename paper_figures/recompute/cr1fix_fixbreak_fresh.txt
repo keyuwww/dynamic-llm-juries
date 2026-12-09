@@ -1,0 +1,24 @@
+X2 test rows 5180 {('se', 'CHECK'): 2400, ('se', 'HOL'): 1965, ('sm', 'CHECK'): 815}
+
+X2 gut = ok_t
+  se  CHECK n 2400 gut err  37.6%  fix  35.4%  break  18.8%  net  +1.6
+  se  HOL   n 1965 gut err  37.6%  fix  33.7%  break  19.7%  net  +0.4
+  sm  CHECK n  815 gut err  37.4%  fix  66.4%  break  18.0%  net +13.6
+
+X2 gut = ok_raw
+  se  CHECK n 2400 gut err  36.9%  fix  28.9%  break  15.5%  net  +0.9
+  se  HOL   n 1965 gut err  35.0%  fix  25.7%  break  17.2%  net  -2.2
+  sm  CHECK n  815 gut err  34.7%  fix  59.0%  break  14.7%  net +10.9
+
+X4 judges {'gpt-6.1-terra': 700, 'claude-sonnet-': 552}
+  claude-sonnet- se  CHECK n  253 gut err  31.6%  fix  13.8%  break   5.8%  net  +0.4
+  claude-sonnet- se  HOL   n  299 gut err  30.1%  fix  14.4%  break  11.0%  net  -3.3
+  gpt-6.1-terra  se  CHECK n  300 gut err  33.7%  fix   9.9%  break   7.0%  net  -1.3
+  gpt-6.1-terra  se  HOL   n  300 gut err  34.0%  fix   7.8%  break   6.6%  net  -1.7
+  gpt-6.1-terra  sm  CHECK n  100 gut err  18.0%  fix  77.8%  break   2.4%  net +12.0
+  claude-sonnet- all CHECK n  253 gut err  31.6%  fix  13.8%  break   5.8%  net  +0.4
+  claude-sonnet- all HOL   n  299 gut err  30.1%  fix  14.4%  break  11.0%  net  -3.3
+  gpt-6.1-terra  all CHECK n  400 gut err  29.8%  fix  20.2%  break   5.7%  net  +2.0
+  gpt-6.1-terra  all HOL   n  300 gut err  34.0%  fix   7.8%  break   6.6%  net  -1.7
+
+Within SE, bagged gut: fix gap CHECK-HOL +1.7 [-2.8, 6.1], break gap -0.9 [-3.8, 2.1] (B=1000, question clusters)

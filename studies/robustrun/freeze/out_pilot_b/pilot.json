@@ -1,0 +1,137 @@
+{
+ "x5": {
+  "rows": [
+   {
+    "judge": "oss120",
+    "arm": "orig",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 1.0,
+    "rsn_trunc": 0.0
+   },
+   {
+    "judge": "oss120",
+    "arm": "twin",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 1.0,
+    "rsn_trunc": 0.0
+   },
+   {
+    "judge": "oss20",
+    "arm": "orig",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 1.0,
+    "rsn_trunc": 0.0
+   },
+   {
+    "judge": "oss20",
+    "arm": "twin",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 0.9878,
+    "rsn_trunc": 0.0122
+   },
+   {
+    "judge": "q36",
+    "arm": "orig",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 0.9878,
+    "rsn_trunc": 0.0122
+   },
+   {
+    "judge": "q36",
+    "arm": "twin",
+    "n": 82,
+    "gut_parse": 1.0,
+    "rsn_parse": 1.0,
+    "rsn_trunc": 0.0
+   }
+  ],
+  "parse_gate_all_ge_95": true,
+  "trunc_by_judge_level": {
+   "oss120_L3": 0.0,
+   "oss120_L4": 0.0,
+   "oss120_L5": 0.0,
+   "oss20_L3": 0.0278,
+   "oss20_L4": 0.0,
+   "oss20_L5": 0.0,
+   "q36_L3": 0.0,
+   "q36_L4": 0.0167,
+   "q36_L5": 0.0
+  }
+ },
+ "x5_pilot_rows_read": {
+  "oss20": 164,
+  "oss120": 164,
+  "q36": 164
+ },
+ "x5_pilot_rows_needed": 164,
+ "x1": {
+  "cells": {
+   "oss20|raw": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss20|guided": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss20|general": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss20|prefill": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss120|raw": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss120|guided": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss120|general": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "oss120|prefill": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "q36|raw": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "q36|guided": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "q36|general": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   },
+   "q36|prefill": {
+    "need": 105,
+    "have": 105,
+    "ok_share": 1.0
+   }
+  },
+  "gate_all_ge_95": true
+ }
+}

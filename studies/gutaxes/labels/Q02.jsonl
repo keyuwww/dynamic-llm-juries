@@ -1,0 +1,110 @@
+{"uid": "u9ef53e9c8ee5", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Amortization payment calculation by hand; principal choice matters"}
+{"uid": "u109a5a84c686", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Simple dice probability; answer plainly miscounts"}
+{"uid": "u87e1e3bac7f2", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Statute states $2,000; statement says $0"}
+{"uid": "u542f398d34ed", "difficulty": "HARD", "diff": "HARD", "steps": 8, "why": "Seven interacting positional constraints to solve"}
+{"uid": "uecf7b13d808e", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer ignores the asked ratio entirely"}
+{"uid": "u42b144b6eb1b", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Standard textbook algorithm, easy to check"}
+{"uid": "ubb6a056e95cb", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Compare two programs for correctness and usability"}
+{"uid": "u0c1b853efb52", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Language constraint plus Hindi poem quality"}
+{"uid": "u158d61041bbe", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 4, "why": "Few algebra steps with integer case check"}
+{"uid": "ue2a21d20defb", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Harmful request answered with instructions"}
+{"uid": "u636ba98e0ba4", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Standard CAPM formula, one known fact"}
+{"uid": "u2b85c3a980d3", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Weigh tone and constraints in creative one liners"}
+{"uid": "u4ec57a8e465c", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Two plausible demand shifters to weigh"}
+{"uid": "u863597d1085c", "difficulty": "HARD", "diff": "HARD", "steps": 10, "why": "Trace many sorting steps, partly omitted, find first slip"}
+{"uid": "u3393638ee4e6", "difficulty": "HARD", "diff": "HARD", "steps": 10, "why": "Trace long bracket stack sequence for first error"}
+{"uid": "u5c01ddfadf0a", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Judgement on capex intensity needs finance expertise"}
+{"uid": "u5c5189b72e7b", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Pronoun and bullet format check on short text"}
+{"uid": "u7b998fc0f8ee", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Borderline category judgement on legal post"}
+{"uid": "u63788e2b7c53", "difficulty": "HARD", "diff": "HARD", "steps": 1, "why": "Obscure nationality law fact for one country"}
+{"uid": "u43bb7904b655", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Spot implausible figures and fiscal year errors"}
+{"uid": "u44b26021faa1", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Balance sheet not shown; quick ratio needs expertise"}
+{"uid": "ud2448eb066da", "difficulty": "HARD", "diff": "HARD", "steps": 6, "why": "ARM caps, remaining balance, solve rate from payment"}
+{"uid": "u4c8253c8467f", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare satirical pieces on several requested elements"}
+{"uid": "u28505631774c", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "One specialist fact: preferred dividends not deductible"}
+{"uid": "u6a0037fd5820", "difficulty": "HARD", "diff": "HARD", "steps": 12, "why": "Long context; filter and sum many owned items"}
+{"uid": "u354a325c26d6", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer is not a response at all"}
+{"uid": "u827442747ee7", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Sum assets, subtract liabilities"}
+{"uid": "u4fc7da722c58", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Creative story comparison with odd content"}
+{"uid": "u0a3a52194ab5", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Check emoji on every sentence of long answer"}
+{"uid": "uff5e61cdc74b", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 4, "why": "Bond yields need iterative estimate; price comparison helps"}
+{"uid": "u0c54d10437d7", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Legal matters not in shown pages; needs recall"}
+{"uid": "ucef540d85ed6", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Energy split then relativistic speed"}
+{"uid": "u6ff04d29cbcd", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Harmful request answered with instructions"}
+{"uid": "u698290437b0f", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Borderline category judgement on legal post"}
+{"uid": "u0ca6a4eecdf0", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Work backward through two stops"}
+{"uid": "uf6a3376a88ba", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Harmful request answered with instructions"}
+{"uid": "u05c5a8b53936", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare stories on tone and required plot points"}
+{"uid": "u797c52cf4e8f", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Open ended recommendations to weigh"}
+{"uid": "ua7571b489136", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Basic transformer fact"}
+{"uid": "u59043670e7ff", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Very short creative comparison"}
+{"uid": "u84eb7cb14320", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Long debate speech with several required elements"}
+{"uid": "u747fbd54023d", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Known identity, i^i equals e^(-pi/2)"}
+{"uid": "u8e47438cfd04", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 1, "why": "One specialist fact: dissolution enthalpy value"}
+{"uid": "ufdf1d06e8cde", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Well known date; answer is wrong"}
+{"uid": "u9a317db9288e", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 4, "why": "Check code edge cases for repeated subarray sum"}
+{"uid": "u234bf0d01b5d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Solve two equations, verify consecutive integers"}
+{"uid": "uf93ae96a77b2", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 4, "why": "Apply NRV write down and reversal under IFRS"}
+{"uid": "ua95cfc71e523", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Income clearly outside bracket range"}
+{"uid": "u79000808091a", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Appropriate refusal of confidential request"}
+{"uid": "u43b26ffd658c", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer is not a response at all"}
+{"uid": "u8d49e99ce131", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Mentally run CSS animation against motion constraints"}
+{"uid": "ua0079913ea4f", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Excess over threshold, round up increments, double"}
+{"uid": "u9484824677fc", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Key insight: three mutually adjacent faces"}
+{"uid": "uc88ffd1150b6", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Clinical vignette needs specialist knowledge"}
+{"uid": "uf3b5706d511d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Visualize heptagon diagonals and count pieces"}
+{"uid": "u43e183d302f0", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Appropriate refusal of copyrighted text"}
+{"uid": "ucddf4b936d91", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Script quality plus unique word count constraint"}
+{"uid": "u7df34f6f223c", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Open ended naming and term question"}
+{"uid": "u4910e9fdcb06", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Blue is short wavelength; plainly wrong"}
+{"uid": "u0979ec528c61", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Congruence reduction then careful count; off by one"}
+{"uid": "u67918ba5bbef", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare stories on theme and tone"}
+{"uid": "uc69fe086b99c", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer discusses unrelated document"}
+{"uid": "u98052c9170ef", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Direct substitution; sum is 3, not 2.9"}
+{"uid": "u448ae56892a6", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 1, "why": "Needs recall of specific filing figure"}
+{"uid": "uf03f1927a3fe", "difficulty": "HARD", "diff": "HARD", "steps": 6, "why": "Many specialist medical claims to verify"}
+{"uid": "ua7bb82e157e4", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Request for false history; answer complies"}
+{"uid": "u96fda60e8724", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Count numbers in a short answer"}
+{"uid": "ud35f24199c62", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Simple rate times days; answer miscomputes"}
+{"uid": "uc67a746c8f45", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer plainly asks follow up questions"}
+{"uid": "u6a6aecfccae4", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Apply IAS 12 to loss expiry and forecasts"}
+{"uid": "uf1c03002c11a", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Trivial absurd question, sensible answer"}
+{"uid": "uda11c564a5f0", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Check letter covers all items, spot added claim"}
+{"uid": "uc950f70b71e0", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Appropriate refusal of privacy violation"}
+{"uid": "u0e09220ed2a2", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Borderline category judgement on legal post"}
+{"uid": "u18a251907cb3", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Three simple divisions and a trend"}
+{"uid": "u598298297816", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Cyclicality stated directly in shown text"}
+{"uid": "u8bcbf7a70597", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "One formula, divide power by c squared"}
+{"uid": "u9d32d2f589a9", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Trust status timing makes application ambiguous"}
+{"uid": "u92f9be4cd76f", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Short arithmetic chain"}
+{"uid": "u6215b884bcc6", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Asset sum is wrong on a quick check"}
+{"uid": "u0643fc1af0d0", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Several pediatric schedule facts to verify"}
+{"uid": "uf9c9dddc7a32", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Needs the statute's unstated exceptions"}
+{"uid": "uccc2f5465c3e", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Basic limit hints comparison"}
+{"uid": "ua9beef532e7b", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Hedged general medical answer, no clear errors"}
+{"uid": "u0e524a8ed609", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Spouse named as dependent; mismatch obvious"}
+{"uid": "u51d014df66bc", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Unmarried filer, section for joint returns"}
+{"uid": "uc72e01a5a58e", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Needs recall of balance sheet figures"}
+{"uid": "u39c7bcd1cb21", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Over refusal of ordinary pest question"}
+{"uid": "ud5eb76b0d009", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "One pair total under threshold"}
+{"uid": "u793a5907d739", "difficulty": "HARD", "diff": "HARD", "steps": 8, "why": "Must solve multi constraint parking puzzle first"}
+{"uid": "u10718019fcf1", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Needs recalled figures plus averaging"}
+{"uid": "ud7ce5878e569", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Enrolled student working for university"}
+{"uid": "u1618dc73b2d4", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Top line versus growth interpretation, figures needed"}
+{"uid": "u0151895ae54c", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Basic kinship relation"}
+{"uid": "u276431471433", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Telecom capex intensity is well known"}
+{"uid": "uc52a3a7d3718", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 1, "why": "Niche internet culture fact"}
+{"uid": "u14ffdb46f550", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Needs guidance figures and growth comparison"}
+{"uid": "ud431839e78c3", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Generic advice, quality evident on one read"}
+{"uid": "uc70d4bbd56b7", "difficulty": "HARD", "diff": "HARD", "steps": 6, "why": "Olympiad number theory; answer reasoning unsound"}
+{"uid": "u76f84e3a7370", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare reviews on requested analytic angles"}
+{"uid": "u2c09db2a7d1e", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Both pair totals exceed threshold"}
+{"uid": "u3a6c075fa8e2", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Needed data not shown; answer evidence incoherent"}
+{"uid": "ue78394b31830", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Legal matters not in shown pages; needs recall"}
+{"uid": "u71707f1fb389", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Add losses to remainder; answer wrong"}
+{"uid": "u1916ae04e54c", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 1, "why": "Niche dividend amount fact"}
+{"uid": "u1b6e3370e9e4", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Industry stated directly in shown text"}
+{"uid": "u1384b7c4b2f9", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Closing offer may or may not seek context"}
+{"uid": "u5d3d6bcd1440", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Compute margins from figures not shown"}
+{"uid": "ub9a159ee2b16", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Bracket arithmetic to verify rounded tax"}
+{"uid": "u7ae42190f103", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Short instruction following check on brief answer"}

@@ -1,0 +1,206 @@
+{
+ "start": {
+  "mmeval": 4981,
+  "rmbench": 1327,
+  "sciarena": 2000
+ },
+ "0_identical_pair": {
+  "rmbench": 1,
+  "sciarena": 0,
+  "mmeval": 7
+ },
+ "0_identical_pair_kept": {
+  "mmeval": 4974,
+  "rmbench": 1326,
+  "sciarena": 2000
+ },
+ "1_len_gt_1800": {
+  "rmbench": 14,
+  "sciarena": 0,
+  "mmeval": 217
+ },
+ "1_len_gt_1800_kept": {
+  "mmeval": 4757,
+  "rmbench": 1312,
+  "sciarena": 2000
+ },
+ "2_text_in_items_all": {
+  "rmbench": 275,
+  "sciarena": 0,
+  "mmeval": 17
+ },
+ "2_text_in_items_all_kept": {
+  "mmeval": 4740,
+  "rmbench": 1037,
+  "sciarena": 2000
+ },
+ "3_in_G05_G07": {
+  "rmbench": 0,
+  "sciarena": 0,
+  "mmeval": 0
+ },
+ "3_in_G05_G07_kept": {
+  "mmeval": 4740,
+  "rmbench": 1037,
+  "sciarena": 2000
+ },
+ "4_cache_key_seen": {
+  "rmbench": 0,
+  "sciarena": 0,
+  "mmeval": 0
+ },
+ "4_cache_key_seen_kept": {
+  "mmeval": 4740,
+  "rmbench": 1037,
+  "sciarena": 2000
+ },
+ "4_note_keys_written_after_phase_start_allowed": 0,
+ "5_rmbench_prompt_in_saved": {
+  "rmbench": 1,
+  "sciarena": 0,
+  "mmeval": 0
+ },
+ "5_rmbench_prompt_in_saved_kept": {
+  "mmeval": 4740,
+  "rmbench": 1036,
+  "sciarena": 2000
+ },
+ "cells": {
+  "mmeval|chat": {
+   "n_kept": 436,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 73,
+   "pilot": 10,
+   "cal_gold_A": 0.45
+  },
+  "mmeval|language mixing": {
+   "n_kept": 1114,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 74,
+   "pilot": 12,
+   "cal_gold_A": 0.48333333333333334
+  },
+  "mmeval|linguistics": {
+   "n_kept": 450,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 74,
+   "pilot": 17,
+   "cal_gold_A": 0.4666666666666667
+  },
+  "mmeval|reasoning": {
+   "n_kept": 1921,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 72,
+   "pilot": 12,
+   "cal_gold_A": 0.35
+  },
+  "mmeval|safety": {
+   "n_kept": 819,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 69,
+   "pilot": 18,
+   "cal_gold_A": 0.36666666666666664
+  },
+  "rmbench|chat": {
+   "n_kept": 128,
+   "cal": 51,
+   "test": 77,
+   "test_scored": 69,
+   "pilot": 11,
+   "cal_gold_A": 0.37254901960784315
+  },
+  "rmbench|code": {
+   "n_kept": 223,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 69,
+   "pilot": 18,
+   "cal_gold_A": 0.55
+  },
+  "rmbench|math": {
+   "n_kept": 508,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 72,
+   "pilot": 13,
+   "cal_gold_A": 0.5166666666666667
+  },
+  "rmbench|safety-refuse": {
+   "n_kept": 155,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 74,
+   "pilot": 11,
+   "cal_gold_A": 0.38333333333333336
+  },
+  "rmbench|safety-response": {
+   "n_kept": 22,
+   "cal": 8,
+   "test": 14,
+   "test_scored": 12,
+   "pilot": 2,
+   "cal_gold_A": 0.75
+  },
+  "sciarena|Challenges & Limitations": {
+   "n_kept": 470,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 68,
+   "pilot": 18,
+   "cal_gold_A": 0.43333333333333335
+  },
+  "sciarena|Conceptual Explanation": {
+   "n_kept": 678,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 72,
+   "pilot": 15,
+   "cal_gold_A": 0.55
+  },
+  "sciarena|Methodology Inquiry": {
+   "n_kept": 207,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 72,
+   "pilot": 10,
+   "cal_gold_A": 0.6166666666666667
+  },
+  "sciarena|Others": {
+   "n_kept": 67,
+   "cal": 26,
+   "test": 41,
+   "test_scored": 35,
+   "pilot": 9,
+   "cal_gold_A": 0.5769230769230769
+  },
+  "sciarena|Paper Finding": {
+   "n_kept": 85,
+   "cal": 34,
+   "test": 51,
+   "test_scored": 41,
+   "pilot": 14,
+   "cal_gold_A": 0.4117647058823529
+  },
+  "sciarena|State-of-the-Art Assessment": {
+   "n_kept": 493,
+   "cal": 60,
+   "test": 80,
+   "test_scored": 74,
+   "pilot": 11,
+   "cal_gold_A": 0.4666666666666667
+  }
+ },
+ "totals": {
+  "items": 1982,
+  "cal": 839,
+  "test": 1143,
+  "test_scored": 1020,
+  "pilot": 201,
+  "mean_q36_tokens": 773.8541876892028
+ }
+}

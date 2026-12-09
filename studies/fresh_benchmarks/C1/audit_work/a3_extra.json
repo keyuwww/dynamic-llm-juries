@@ -1,0 +1,78 @@
+{
+ "paid_by_file": {
+  "oss120__gut.jsonl": 0.1855,
+  "oss120__low.jsonl": 0.2455,
+  "oss120__low_t07.jsonl": 0.0111,
+  "oss120__med.jsonl": 0.4139,
+  "oss20__forced.jsonl": 0.0675,
+  "oss20__gut.jsonl": 0.0839,
+  "oss20__low.jsonl": 0.1431,
+  "oss20__low_t07.jsonl": 0.0061,
+  "oss20__med.jsonl": 0.3198
+ },
+ "paid_total": 1.4764,
+ "ledger_log_GPC1": {
+  "rows": 104,
+  "total": 1.4469
+ },
+ "RANDOM": {
+  "acc": [
+   71.09,
+   68.25,
+   73.87
+  ],
+  "conf_minus_random": [
+   -0.4,
+   -1.63,
+   0.84
+  ],
+  "low_minus_random": [
+   6.82,
+   4.57,
+   9.38
+  ]
+ },
+ "dollars_saved_vs_med": {
+  "ALWAYS-LOW": 0.4729,
+  "CONF-CAL@s": 0.3586,
+  "LADDER": 0.5039
+ },
+ "handread": {
+  "vb|633": {
+   "gold": 0,
+   "split": "test",
+   "low": {
+    "n_out": 69,
+    "finish": "stop",
+    "v": 1,
+    "final": "VERDICT: CORRECT",
+    "tail": "sage|>We need to check correctness. The order derived: B B O Y G is wrong: they used B twice. Should be Brown, Blue, Orange, Yellow, Green. That is correct. They said second book is blue. That matches option E. So correct.<|end|><|start|>assistant<|channel|>final<|message|>VERDICT: CORRECT<|return|>"
+   },
+   "med": {
+    "n_out": 325,
+    "finish": "stop",
+    "v": 0,
+    "final": "VERDICT: INCORRECT",
+    "tail": "s answer: They concluded second from left is blue, option E. That is incorrect. Also they had a mistake: they wrote order B B O Y G, but that has two B's. They mis-typed. So answer is incorrect.\n\nThus verdict: INCORRECT.<|end|><|start|>assistant<|channel|>final<|message|>VERDICT: INCORRECT<|return|>"
+   }
+  },
+  "vb|1614": {
+   "gold": 1,
+   "split": "test",
+   "low": {
+    "n_out": 375,
+    "finish": "stop",
+    "v": 1,
+    "final": "VERDICT: CORRECT",
+    "tail": "s also child of Mary and Charles.\n\nThus Faye is sister of Mary, so Faye is aunt of all children: Floyd, Brad, Anthony, Ashley. So Faye is aunt of Ashley. So answer \"Faye is Ashley's aunt\" is correct.\n\nThus verdict correct.<|end|><|start|>assistant<|channel|>final<|message|>VERDICT: CORRECT<|return|>"
+   },
+   "med": {
+    "n_out": 4096,
+    "finish": "length",
+    "v": -1,
+    "final": "",
+    "tail": "r of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of Floyd and Brad. So Mary is mother of"
+   }
+  }
+ }
+}

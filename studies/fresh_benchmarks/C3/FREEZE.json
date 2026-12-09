@@ -1,0 +1,48 @@
+{
+ "date": "Nov 25, 2026",
+ "agent": "C3C",
+ "note": "frozen before any judge read (open or frontier)",
+ "sha256": {
+  "data/items.jsonl": "735fa9822e15ad010f1e53b5d937631fcf411dad748ec9b7f1a9e2732b7de71f",
+  "data/item_table.parquet": "47647228289f4c358beb8448adf1f82dbcf8b568805278f832db4af848d0fc9f",
+  "build.py": "c57d250d8434977ece43613fcbfcc18956d16368c977755c385a4ede8e797ad9",
+  "run_open.py": "e0e2ec949e144b70771ead96971edcf65e211d590151e00704e476763a5a4dc5",
+  "run_frontier.py": "dfb4660006cbf198310d28af9b1c86a0e9c9dc2330ab615ea2a32c84eeddecaf",
+  "analyze.py": "0af327dbffdca83eb6d1c6fb9b7c92406fd4b4e1ad29d2925e967b7ff7190007",
+  "overturn/sweep/kit/kit.py (prompt builder)": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "tests/G05/run.py (source of run_frontier.py)": "9a7f4e3ffb232a0d1222e565c7f750f2607e8f7b48deda26589642c56e3fa6f7"
+ },
+ "n_items": 540,
+ "roles": {
+  "scored": 330,
+  "cal": 180,
+  "pilot": 30
+ },
+ "seeds": {
+  "open_T0": 351
+ },
+ "team": "GPC3",
+ "bars": {
+  "primary": "rho >= 0.40 and lower > 0.20, gpt-oss rho >= 0.40, q36 rho >= 0.40, equal-weight rho > 0",
+  "fail": "upper < 0.20",
+  "nmin": 20,
+  "B": 2000,
+  "seed": 0
+ },
+ "fake_run": {
+  "verdict": "UNRESOLVED",
+  "rho": 0.30799066654127644,
+  "ci": [
+   0.19447556725658294,
+   0.41866651854904413
+  ],
+  "family_misses": [
+   "gpt-oss",
+   "Qwen"
+  ]
+ },
+ "cost_est": {
+  "proxy_list": 0.925,
+  "frontier_prompt_tokens_mean": 632.9361111111111
+ }
+}

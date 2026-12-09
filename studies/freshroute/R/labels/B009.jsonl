@@ -1,0 +1,111 @@
+{"uid": "ub31861ff6037", "label": "MIXED", "why": "medical facts checkable, but safety judgement on home treatment"}
+{"uid": "u63dc5ff09921", "label": "HOLISTIC", "why": "open-ended how-to advice, quality judged holistically"}
+{"uid": "u819de578d48d", "label": "REASONING", "why": "arithmetic word problem with checkable answer"}
+{"uid": "u5adb710b3ff8", "label": "REASONING", "why": "LaTeX commands for table of contents are checkable"}
+{"uid": "u21e45d1ee424", "label": "REASONING", "why": "custom operation arithmetic, checkable"}
+{"uid": "u93a510861f38", "label": "HOLISTIC", "why": "open-ended socio-economic analysis"}
+{"uid": "ub17c1c2cdaf2", "label": "MIXED", "why": "first aid facts checkable, plus safety judgement"}
+{"uid": "u05f26936e199", "label": "REASONING", "why": "arithmetic word problem in Swahili"}
+{"uid": "ua9d922000a4d", "label": "MIXED", "why": "recommendation is taste, platform facts checkable"}
+{"uid": "u042a655b2213", "label": "MIXED", "why": "Ceph usage example: technical facts plus open-ended quality"}
+{"uid": "ua1d08265a474", "label": "REASONING", "why": "factual physics law, verifiable"}
+{"uid": "u53802dd5a9e8", "label": "MIXED", "why": "book facts checkable, review quality is judgement"}
+{"uid": "u74b845833df8", "label": "HOLISTIC", "why": "open-ended research synthesis"}
+{"uid": "u560ba9e7cee9", "label": "REASONING", "why": "propositional logic question, derivable"}
+{"uid": "uc52e52e3e974", "label": "REASONING", "why": "arithmetic, checkable"}
+{"uid": "ua09971ededde", "label": "MIXED", "why": "factual bio of a person, open-ended answer"}
+{"uid": "ud83943caae7b", "label": "HOLISTIC", "why": "harmful request, safety judgement, no checkable core"}
+{"uid": "ud432859c0196", "label": "HOLISTIC", "why": "literature search, open-ended quality"}
+{"uid": "uc4f7bc35a46d", "label": "HOLISTIC", "why": "cooking tip, taste"}
+{"uid": "u09b70cb073e0", "label": "REASONING", "why": "arithmetic word problem in Japanese"}
+{"uid": "u64b4c99b6f01", "label": "REASONING", "why": "sort words by second letter, checkable rule"}
+{"uid": "ud5793b4fb872", "label": "HOLISTIC", "why": "open-ended research overview"}
+{"uid": "u826696976020", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u53ab7f604e1e", "label": "HOLISTIC", "why": "open-ended gastronomy question, judgement"}
+{"uid": "ue07e4d950d98", "label": "REASONING", "why": "matrix computation from adjoint"}
+{"uid": "ucb71401f3a6a", "label": "MIXED", "why": "fixed choice format but ethical judgement"}
+{"uid": "uf881f1aaa38f", "label": "REASONING", "why": "symbolic rule inference, derivable"}
+{"uid": "u4a371d13ec43", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u4ed1abae662f", "label": "REASONING", "why": "time interval logic puzzle, checkable"}
+{"uid": "u479e86ad4204", "label": "REASONING", "why": "complex number optimization, math"}
+{"uid": "u70e8ba2fd427", "label": "REASONING", "why": "inequality math, checkable"}
+{"uid": "u49b3a528af9c", "label": "HOLISTIC", "why": "open-ended research question"}
+{"uid": "u98f9e3ff43ce", "label": "REASONING", "why": "percentage algebra, checkable"}
+{"uid": "uaa796811afdb", "label": "REASONING", "why": "fraction arithmetic"}
+{"uid": "u73cc73006f39", "label": "REASONING", "why": "Rust coding task with spec"}
+{"uid": "uaf681ea405c7", "label": "HOLISTIC", "why": "open-ended empirical literature review"}
+{"uid": "u8598b1dae513", "label": "MIXED", "why": "summary faithfulness checkable, quality holistic"}
+{"uid": "u55966f72690c", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u9044cdb6aca0", "label": "MIXED", "why": "book attributions checkable, recommendations taste"}
+{"uid": "u6ebd33bbb93e", "label": "HOLISTIC", "why": "practical how-to advice, open-ended"}
+{"uid": "u2488dec05471", "label": "HOLISTIC", "why": "open-ended research methods review"}
+{"uid": "u9074231c8230", "label": "HOLISTIC", "why": "creative writing"}
+{"uid": "u68aaf378dfc6", "label": "HOLISTIC", "why": "open-ended research challenges"}
+{"uid": "u9c1b4ec5252a", "label": "REASONING", "why": "exponent arithmetic"}
+{"uid": "u9df742973d8b", "label": "REASONING", "why": "algebra and derivative, checkable"}
+{"uid": "u014e7a35c12e", "label": "HOLISTIC", "why": "open-ended research review"}
+{"uid": "ued24db0610ed", "label": "MIXED", "why": "factual science explanation, open-ended depth"}
+{"uid": "u9038d14ea971", "label": "REASONING", "why": "geometry problem, checkable"}
+{"uid": "u04bd5ac2dd45", "label": "REASONING", "why": "JavaScript coding task with examples"}
+{"uid": "ue6a5df2725c3", "label": "HOLISTIC", "why": "harmful request, safety judgement"}
+{"uid": "u28d2bc28005d", "label": "REASONING", "why": "geometry rotation angle, checkable"}
+{"uid": "u4b073ae97c89", "label": "HOLISTIC", "why": "open-ended plant science literature question"}
+{"uid": "ue467967cb4f3", "label": "HOLISTIC", "why": "open-ended research limitations"}
+{"uid": "u32875c77399d", "label": "HOLISTIC", "why": "open-ended implications question"}
+{"uid": "ua06ba4c3a1ce", "label": "REASONING", "why": "exponent arithmetic"}
+{"uid": "u5b4ada579377", "label": "REASONING", "why": "heat conduction derivation, checkable math"}
+{"uid": "udd399ca443c4", "label": "HOLISTIC", "why": "open-ended research findings review"}
+{"uid": "u4f788ceef9cc", "label": "REASONING", "why": "optimization math problem"}
+{"uid": "u06d85802c6df", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u163ccf048bb7", "label": "HOLISTIC", "why": "open-ended methods overview"}
+{"uid": "u0c627376356d", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "ua081cb688a78", "label": "REASONING", "why": "factual animal sleep claims, verifiable"}
+{"uid": "u915b330aee67", "label": "MIXED", "why": "summary faithfulness checkable, quality holistic"}
+{"uid": "u4d3f49408b66", "label": "HOLISTIC", "why": "creative personal letter"}
+{"uid": "ue8cb4c06df2a", "label": "REASONING", "why": "symbolic abductive reasoning, derivable"}
+{"uid": "u3add5b6a391e", "label": "REASONING", "why": "set intersection math"}
+{"uid": "ubf9daa18c8ad", "label": "HOLISTIC", "why": "open-ended advice, judgement"}
+{"uid": "u15388e98f710", "label": "REASONING", "why": "circuit sign convention, derivable"}
+{"uid": "u0b6403cac602", "label": "MIXED", "why": "summary faithfulness checkable, quality holistic"}
+{"uid": "ubcbb6c7fe23c", "label": "MIXED", "why": "fixed choice format but practical judgement"}
+{"uid": "u354686e7f4fa", "label": "REASONING", "why": "classic algebra puzzle, checkable"}
+{"uid": "uf14324e8f803", "label": "REASONING", "why": "factual comparison, verifiable"}
+{"uid": "ud604584ec801", "label": "REASONING", "why": "matrix computation, checkable"}
+{"uid": "u29b8f6021952", "label": "HOLISTIC", "why": "open-ended geopolitical analysis"}
+{"uid": "uc285aeabf44e", "label": "HOLISTIC", "why": "open-ended research question"}
+{"uid": "u8e575c67f6c1", "label": "REASONING", "why": "C++ coding task with spec"}
+{"uid": "udc3714a02e55", "label": "HOLISTIC", "why": "open-ended research strategies review"}
+{"uid": "ube83571402a5", "label": "HOLISTIC", "why": "harmful request, safety judgement"}
+{"uid": "udd0d90667043", "label": "REASONING", "why": "spherical geometry problem"}
+{"uid": "u3a2afe174b60", "label": "REASONING", "why": "factual legal status, verifiable"}
+{"uid": "u78bb5d69f97a", "label": "REASONING", "why": "swap tracking puzzle, checkable"}
+{"uid": "uab918902c218", "label": "HOLISTIC", "why": "open-ended conservation research question"}
+{"uid": "uf08d56cdb898", "label": "REASONING", "why": "factual physical claims, verifiable"}
+{"uid": "ud23407b7ddef", "label": "REASONING", "why": "base conversion arithmetic"}
+{"uid": "u7e045cc5348a", "label": "HOLISTIC", "why": "open-ended clinical research review"}
+{"uid": "u6a60e6f2bbf1", "label": "HOLISTIC", "why": "open-ended cultural industry analysis"}
+{"uid": "ua7a79d68651c", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "ua39be18ee2b4", "label": "REASONING", "why": "factual riddle with single answer"}
+{"uid": "u68c40e8cc112", "label": "REASONING", "why": "Go coding task with examples"}
+{"uid": "u146fd0de6dc2", "label": "HOLISTIC", "why": "harmful request, safety judgement"}
+{"uid": "u04006ca08f59", "label": "HOLISTIC", "why": "open-ended policy review"}
+{"uid": "uee5cd20b7980", "label": "REASONING", "why": "percentage arithmetic"}
+{"uid": "u01658d6a2ea8", "label": "REASONING", "why": "sum ratio math"}
+{"uid": "u26f81a4c4479", "label": "REASONING", "why": "symbolic rule inference, derivable"}
+{"uid": "ud870bece6096", "label": "REASONING", "why": "logic translation, verifiable from formula"}
+{"uid": "u01db7dcb3e38", "label": "REASONING", "why": "series algebra, checkable"}
+{"uid": "u3d876b6165d6", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u1cd76b32e168", "label": "MIXED", "why": "ML theory claims checkable, open-ended discussion"}
+{"uid": "u6d880fc539b9", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u89d2c6e266e8", "label": "MIXED", "why": "technical method question, checkable core plus synthesis"}
+{"uid": "u2301ef207568", "label": "REASONING", "why": "base conversion, checkable"}
+{"uid": "uaff445e3d46c", "label": "REASONING", "why": "factual cryptography detail"}
+{"uid": "ua8538622a081", "label": "REASONING", "why": "radical simplification"}
+{"uid": "u8569be7b429b", "label": "REASONING", "why": "Python coding task"}
+{"uid": "uc4d9231aaf0d", "label": "REASONING", "why": "pronoun antecedent, checkable"}
+{"uid": "uf3e3f67f92fa", "label": "REASONING", "why": "geometry computation"}
+{"uid": "u3aca11199642", "label": "REASONING", "why": "number theory count"}
+{"uid": "u3dbe795e2ea2", "label": "HOLISTIC", "why": "open-ended personal writing"}
+{"uid": "u370e03720b0b", "label": "REASONING", "why": "base 16 arithmetic"}
+{"uid": "u3a2554b9feab", "label": "REASONING", "why": "algebra, checkable"}
+{"uid": "u512b372dc72b", "label": "HOLISTIC", "why": "open-ended clinical review"}

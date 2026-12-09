@@ -1,0 +1,147 @@
+{"uid": "uc364debd1b22", "label": "HOLISTIC", "why": "Conceptual philosophy distinction; open explanation, no checkable core."}
+{"uid": "ufc63bbe5732f", "label": "MIXED", "why": "US vehicle law facts plus open practical explanation."}
+{"uid": "ue297c685cbb0", "label": "REASONING", "why": "Technical ZFS diagnosis from given outputs; hardlink sizes checkable."}
+{"uid": "u57c8151f94a6", "label": "REASONING", "why": "Number theory problem with a single integer answer."}
+{"uid": "ue39ef2b6f2ce", "label": "MIXED", "why": "Code correctness checkable, plus open-ended code critique."}
+{"uid": "u0119f6529173", "label": "REASONING", "why": "Mathematica Collect behavior; code output verifiable."}
+{"uid": "u6b9867d00cc9", "label": "REASONING", "why": "Regression confidence interval computation; numeric answer."}
+{"uid": "u9357c6851268", "label": "HOLISTIC", "why": "Philosophical argument about compatibility; judgement, no checkable core."}
+{"uid": "uc54216e09fda", "label": "MIXED", "why": "Statistical distribution fitting with data; partly judgement."}
+{"uid": "u2083c0f0fdc8", "label": "REASONING", "why": "Fact check of a specific quantitative claim."}
+{"uid": "ub7a2ee6506b7", "label": "REASONING", "why": "Geometry problem with a numeric answer."}
+{"uid": "u744c023711d0", "label": "MIXED", "why": "British usage fact, partly convention and judgement."}
+{"uid": "u0a3af291417a", "label": "REASONING", "why": "Physics derivation question about Lagrangians; derivable."}
+{"uid": "u80b9ab592fc4", "label": "MIXED", "why": "Part lookup and repair procedure; facts plus practical advice."}
+{"uid": "u88115c53e3af", "label": "HOLISTIC", "why": "Interpersonal workplace advice; judgement only."}
+{"uid": "u129986ca8dd9", "label": "MIXED", "why": "Code review: correctness checkable plus style and teaching."}
+{"uid": "u494635b55808", "label": "REASONING", "why": "German minimal pairs; examples verifiable."}
+{"uid": "u12b2239977fe", "label": "REASONING", "why": "Geometry angle problem with numeric answer."}
+{"uid": "u7aab9e3ad971", "label": "REASONING", "why": "Logic grid puzzle with checkable numeric answer."}
+{"uid": "u436e014e8c4a", "label": "MIXED", "why": "Technical C testing approaches plus practice judgement."}
+{"uid": "u03f207664c5a", "label": "REASONING", "why": "Python code bug; returning last evaluated value is checkable."}
+{"uid": "uc69208738a9d", "label": "REASONING", "why": "LaTeX tagging technical how-to with code example."}
+{"uid": "uab4cdbf80d86", "label": "REASONING", "why": "Definite integral evaluation; closed form verifiable numerically."}
+{"uid": "u94b1b27f6fa3", "label": "HOLISTIC", "why": "Policy history explanation; interpretive, no checkable core."}
+{"uid": "u3b2a5867757d", "label": "REASONING", "why": "React code fails to render; bug identifiable from code."}
+{"uid": "u7c1dc770a5b5", "label": "HOLISTIC", "why": "Seeks experiences and advice on arXiv delays."}
+{"uid": "u61d9b2b4cb32", "label": "REASONING", "why": "Algorithm performance optimization; code complexity checkable."}
+{"uid": "ub99df1485366", "label": "REASONING", "why": "Mathematical method for nth roots; derivation checkable."}
+{"uid": "u2c9f5b7a562a", "label": "REASONING", "why": "Physics question on GR versus modified Newtonian force; derivable."}
+{"uid": "uf8dcd866cd98", "label": "REASONING", "why": "Inequality proof; mathematically verifiable."}
+{"uid": "u37138929702c", "label": "REASONING", "why": "Combinatorics problem with a single integer answer."}
+{"uid": "ubeb6d04b6358", "label": "REASONING", "why": "Number theory problem with numeric answer."}
+{"uid": "u015976bb0501", "label": "REASONING", "why": "Optimization puzzle with numeric answer."}
+{"uid": "u0af3ad63c414", "label": "REASONING", "why": "Set theory and computability theorems; mathematically checkable."}
+{"uid": "ucc72e22f37e3", "label": "HOLISTIC", "why": "Career advice about job application strategy."}
+{"uid": "ucea35aae6b1c", "label": "REASONING", "why": ".NET MAUI code question with specific error."}
+{"uid": "uae69f956fed5", "label": "MIXED", "why": "Injury evidence question plus personal experience and judgement."}
+{"uid": "uabceb1ca0c5b", "label": "MIXED", "why": "Tidal physics plausibility within open worldbuilding scenario."}
+{"uid": "uda86c7442a14", "label": "MIXED", "why": "Practical troubleshooting suggestions; partly checkable mechanics."}
+{"uid": "u3a5e287898fa", "label": "REASONING", "why": "Grammar correctness of participle sentences; rule checkable."}
+{"uid": "u15624b4f1b0d", "label": "REASONING", "why": "SQL query with expected output given."}
+{"uid": "u0e1357d98615", "label": "HOLISTIC", "why": "Philosophical burden of proof argument; judgement."}
+{"uid": "u2a56d54243be", "label": "REASONING", "why": "Applying a quoted statute to a scenario; legal rule."}
+{"uid": "ub026c12be09a", "label": "REASONING", "why": "Python type hint overloads; checker behavior verifiable."}
+{"uid": "u5440598a7bfd", "label": "REASONING", "why": "Math notation question about dummy variables; definitional."}
+{"uid": "u5bdd6d34ce57", "label": "HOLISTIC", "why": "Fantasy worldbuilding plausibility; open creative judgement."}
+{"uid": "uf4b8c69098de", "label": "HOLISTIC", "why": "Carpentry design workaround; options and appearance are judgement."}
+{"uid": "uf612ed38e68e", "label": "MIXED", "why": "Music theory analysis by harmonic rules, partly interpretive."}
+{"uid": "u90a0496ebe98", "label": "REASONING", "why": "Gauge theory derivation questions; physics checkable."}
+{"uid": "u7ad36104abf0", "label": "HOLISTIC", "why": "Native usage acceptability of a phrase; judgement."}
+{"uid": "ubf168baa7818", "label": "REASONING", "why": "Vector algebra parity of cross products; derivable."}
+{"uid": "u4fb58cf6377f", "label": "REASONING", "why": "Arithmetic word problem with numeric answer."}
+{"uid": "u4f814c75ce33", "label": "HOLISTIC", "why": "Productivity advice; open-ended judgement."}
+{"uid": "u85c158623a6d", "label": "HOLISTIC", "why": "Practical parenting advice; no checkable core."}
+{"uid": "u0f34f7ffb1ea", "label": "REASONING", "why": "Bash and shellcheck typo detection; technical, verifiable."}
+{"uid": "u8ecfea5a2559", "label": "REASONING", "why": "Linker segment layout mechanism; technical facts verifiable."}
+{"uid": "ua2868a252a3c", "label": "MIXED", "why": "Whether a scholarly framework exists, plus interpretive theory."}
+{"uid": "ub7ca8593de87", "label": "REASONING", "why": "Python library bug; output shown, cause checkable."}
+{"uid": "u649e218a5458", "label": "REASONING", "why": "Technical reason for unmounting USB; verifiable."}
+{"uid": "ub555ec96743c", "label": "REASONING", "why": "Complex number polar form; math checkable."}
+{"uid": "u21b71f3b35d1", "label": "HOLISTIC", "why": "Interpretation of conversational phrase function; linguistic judgement."}
+{"uid": "ud05d76db4b2a", "label": "REASONING", "why": "Quantum mechanics probability current; physics derivable."}
+{"uid": "ua49a058b1907", "label": "REASONING", "why": "PCB component identification; technical facts."}
+{"uid": "u2e292f0aad52", "label": "REASONING", "why": "Physics concept distinction; derivable answer."}
+{"uid": "u1e44d505135a", "label": "REASONING", "why": "C++ memory model semantics; standard-based, checkable."}
+{"uid": "ubdc2f53e56a6", "label": "MIXED", "why": "Proofs checkable, but asks for original creative approaches."}
+{"uid": "u15fc23cce86a", "label": "MIXED", "why": "Dialect usage fact, partly interpretive."}
+{"uid": "ufec5f0297495", "label": "REASONING", "why": "Spreadsheet formula to count values; checkable."}
+{"uid": "ucef324a6566c", "label": "REASONING", "why": "Geometry problem with numeric answer."}
+{"uid": "ueb514975acd1", "label": "REASONING", "why": "JPA API versus provider; technical facts."}
+{"uid": "u753bb4b6be43", "label": "MIXED", "why": "Code review: correctness checkable plus open style suggestions."}
+{"uid": "u7d4a709efb5d", "label": "REASONING", "why": "mdadm RAID reshape failure; technical, checkable procedure."}
+{"uid": "u55d2d96e2644", "label": "REASONING", "why": "Physics question on cavity mode counting; derivable."}
+{"uid": "u49f68295b1d7", "label": "REASONING", "why": "Shell redirection task with expected output; checkable."}
+{"uid": "ud78c9f75f11e", "label": "REASONING", "why": "Number theory: whether expression is ever a square."}
+{"uid": "u7a53f6291946", "label": "HOLISTIC", "why": "Meeting etiquette advice; interpersonal judgement."}
+{"uid": "ubdbff8d2e018", "label": "REASONING", "why": "Electrochemistry mechanism; physics and chemistry derivable."}
+{"uid": "u2966f0186b1e", "label": "MIXED", "why": "Conceptual electrostatics modeling question; partly philosophical."}
+{"uid": "ua254089ae45f", "label": "HOLISTIC", "why": "Teaching design suggestions; open-ended."}
+{"uid": "ua85c81ebd1e4", "label": "REASONING", "why": "Optics and depth of field diagnosis; technical, checkable."}
+{"uid": "u84627059a618", "label": "HOLISTIC", "why": "Political philosophy critique; judgement only."}
+{"uid": "ub8c8ef8c043b", "label": "REASONING", "why": "PyMuPDF redaction behavior; code fix checkable."}
+{"uid": "ub3901d46d2ed", "label": "MIXED", "why": "Circuit design choice; specs checkable, best option is judgement."}
+{"uid": "u5dee9001ab4a", "label": "REASONING", "why": "Geometry problem with numeric answer."}
+{"uid": "u23be0284b39c", "label": "REASONING", "why": "Lattice counting problem with numeric answer."}
+{"uid": "u8eac3e8be2d3", "label": "HOLISTIC", "why": "Creative writing advice; taste only."}
+{"uid": "u3636e7a56877", "label": "REASONING", "why": "Definite integral with fractional part; numeric answer."}
+{"uid": "u29ad34250495", "label": "MIXED", "why": "Notation history plus Laplace and Fourier relation."}
+{"uid": "u89e855049dc6", "label": "MIXED", "why": "Lab cleaning methods; solubility facts plus practical advice."}
+{"uid": "u3650b011085e", "label": "MIXED", "why": "Contract law doctrine applied to hypothetical; partly speculative."}
+{"uid": "ua4e451158112", "label": "REASONING", "why": "Celestial mechanics approximation validity; quantitative physics."}
+{"uid": "u18f6f86d8c55", "label": "MIXED", "why": "Code review with checkable bugs plus design judgement."}
+{"uid": "ud1cd34517614", "label": "HOLISTIC", "why": "Career decision advice; personal judgement."}
+{"uid": "uf3be2da8f4b1", "label": "MIXED", "why": "Comma rules in sentences; partly rule-based, partly style."}
+{"uid": "ufd16ff1075df", "label": "REASONING", "why": "Chemistry explanation of pH importance; scientific facts."}
+{"uid": "ua9b6447f1ef1", "label": "REASONING", "why": "Chi-square goodness-of-fit computation; numeric answer."}
+{"uid": "ucc605eb85950", "label": "MIXED", "why": "Manuscript formatting conventions plus author preference."}
+{"uid": "u281bcb98cb34", "label": "HOLISTIC", "why": "Interpretive question on Aristotle's metaphysics; scholarly judgement."}
+{"uid": "ub389f4bd136c", "label": "REASONING", "why": "Definite integral evaluation; checkable result."}
+{"uid": "ud0126d6fe745", "label": "REASONING", "why": "awk and shell loop bug with expected output."}
+{"uid": "u07f05c475826", "label": "HOLISTIC", "why": "Philosophical assessment of a refutation; judgement."}
+{"uid": "u41be8bd469fe", "label": "REASONING", "why": "std::async threading behavior; technical, verifiable."}
+{"uid": "uc4e02612806b", "label": "MIXED", "why": "English usage rule and exceptions; partly descriptive judgement."}
+{"uid": "u271475856b53", "label": "HOLISTIC", "why": "Speculative opinion about AI personalization; no checkable core."}
+{"uid": "u85a632700106", "label": "HOLISTIC", "why": "Code design tradeoff, DRY versus readability; judgement."}
+{"uid": "uf1db11307792", "label": "REASONING", "why": "Category theory definition check; mathematically verifiable."}
+{"uid": "ub548d226e911", "label": "MIXED", "why": "GPL interpretation for LLM code; license text plus opinion."}
+{"uid": "u63f7538db3b6", "label": "HOLISTIC", "why": "Software architecture opinion; tradeoffs, no checkable core."}
+{"uid": "uf0dc26714425", "label": "HOLISTIC", "why": "Philosophical definition of hallucination; open debate."}
+{"uid": "u8930ad44697b", "label": "REASONING", "why": "Combinatorial game with numeric answer."}
+{"uid": "u1cda9e8291b0", "label": "HOLISTIC", "why": "Aesthetics question on enjoying art; judgement."}
+{"uid": "uf15ee2fd3ffa", "label": "MIXED", "why": "Economics mechanisms within open worldbuilding premise."}
+{"uid": "u0c650900aa88", "label": "HOLISTIC", "why": "Philosophy of mind and logic; interpretive."}
+{"uid": "ue6de29c88924", "label": "REASONING", "why": "German adjective noun declension rule; checkable."}
+{"uid": "uface9096fae5", "label": "REASONING", "why": "Mathematical physics on spectral gaps; technically checkable."}
+{"uid": "udffad8cff298", "label": "REASONING", "why": "Alternative integral evaluation; result known and checkable."}
+{"uid": "uf96b3149afcf", "label": "REASONING", "why": "Mechanics problem with three numeric answers."}
+{"uid": "ubffbe5dc7493", "label": "MIXED", "why": "Code review; format string bug checkable, rest open review."}
+{"uid": "u41c0a887e081", "label": "HOLISTIC", "why": "Workplace salary negotiation advice; judgement."}
+{"uid": "ueeb23aa4a45e", "label": "REASONING", "why": "Grid coloring maximum; numeric answer."}
+{"uid": "u83534700e725", "label": "REASONING", "why": "Universal algebra finite basis question; mathematically checkable."}
+{"uid": "u47f78fbc80b3", "label": "HOLISTIC", "why": "Workplace conflict advice; interpersonal judgement."}
+{"uid": "u4dab57a250f2", "label": "REASONING", "why": "Geometry ratio problem; numeric answer."}
+{"uid": "ua1767dcf718b", "label": "REASONING", "why": "Digit constraint puzzle; answer checkable by enumeration."}
+{"uid": "u0effbe4c19b6", "label": "MIXED", "why": "Political geography explanation; factual causes plus interpretation."}
+{"uid": "u305af55f7160", "label": "REASONING", "why": "Database pivot query with sums; checkable."}
+{"uid": "u9cbca46bbe19", "label": "REASONING", "why": "Oscilloscope measurement theory; electronics facts checkable."}
+{"uid": "uab9e113af499", "label": "MIXED", "why": "DIY mounting approach; practical judgement with load mechanics."}
+{"uid": "ucc027bfaaea0", "label": "MIXED", "why": "License conflict precedence; legal interpretation partly checkable."}
+{"uid": "ue566c9a3ab1a", "label": "HOLISTIC", "why": "Theological doctrine debate; interpretive judgement."}
+{"uid": "u9c2222a53354", "label": "REASONING", "why": "Number theory count; numeric answer."}
+{"uid": "u1339dd98639a", "label": "REASONING", "why": "Postgres format string bug; mm versus mi checkable."}
+{"uid": "uda27660fc570", "label": "REASONING", "why": "Fictional canon fact; verifiable from the books."}
+{"uid": "u9d9fd238445a", "label": "REASONING", "why": "Infinite series evaluation; numeric answer."}
+{"uid": "u1810df306af6", "label": "REASONING", "why": "Computability decidability proof; mathematically checkable."}
+{"uid": "u98c90be9269a", "label": "HOLISTIC", "why": "Academic ethics advice on flawed paper; judgement."}
+{"uid": "u2537e405248b", "label": "MIXED", "why": "Building physics of insulation plus practical advice."}
+{"uid": "u10e4dd954d71", "label": "MIXED", "why": "Aviation history facts plus usefulness assessment."}
+{"uid": "u51f30e8f72de", "label": "MIXED", "why": "Aristotle's view from texts; scholarly interpretation."}
+{"uid": "ud0e314ec35ed", "label": "REASONING", "why": "Regulator capacitor selection from datasheet; checkable."}
+{"uid": "ubbfe10e1987c", "label": "REASONING", "why": "CMake build error diagnosis; technical, checkable."}
+{"uid": "u6b6151cfdf30", "label": "REASONING", "why": "Surface tension and energy minimization physics; derivable."}
+{"uid": "u6f069f423fd3", "label": "HOLISTIC", "why": "Job interview etiquette advice; judgement."}
+{"uid": "ucd949099d4ce", "label": "REASONING", "why": "Physics of flame emission; checkable answer."}
+{"uid": "u7aa80693b96a", "label": "MIXED", "why": "Code review for optimization and style; partly checkable."}
+{"uid": "u47e5f8d2b60b", "label": "HOLISTIC", "why": "Professional etiquette advice; judgement only."}
+{"uid": "u86e8ad8798ac", "label": "HOLISTIC", "why": "Career value speculation about AI; opinion."}

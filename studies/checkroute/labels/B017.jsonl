@@ -1,0 +1,119 @@
+{"uid": "u12f47bec6dbf", "label": "HOLISTIC", "why": "Cover letter writing; quality and tone judgement only."}
+{"uid": "udb916c5a2180", "label": "MIXED", "why": "Medical guideline facts plus judgement on caveats and concision."}
+{"uid": "ucd935e5a12f7", "label": "HOLISTIC", "why": "Open-ended conceptual explanation with examples; no single checkable answer."}
+{"uid": "udf05b88139f7", "label": "REASONING", "why": "Specific accounting treatment under IFRS 9 vs FRS 102; rule-checkable."}
+{"uid": "u7ddefd33dd07", "label": "REASONING", "why": "Best category derivable from the provided segment table."}
+{"uid": "u0e4845ccf01c", "label": "REASONING", "why": "IFRS 16 lease calculation with given payments; numerically checkable."}
+{"uid": "u8cbec5d2d9de", "label": "HOLISTIC", "why": "Open question asking if model knows a research concept."}
+{"uid": "ub2f498c75367", "label": "REASONING", "why": "Chemistry MCQ solvable from spectral data."}
+{"uid": "ue22488fd870f", "label": "REASONING", "why": "Bond pricing formula is standard and checkable."}
+{"uid": "ub71154db3556", "label": "REASONING", "why": "Bloch vector of a density matrix is computable."}
+{"uid": "u1245dfb83965", "label": "MIXED", "why": "Any valid energy form is checkable; choice between answers is taste."}
+{"uid": "u2ab75958f38f", "label": "MIXED", "why": "Factual medical content checkable; completeness and tone are judgement."}
+{"uid": "ue2420bcc6144", "label": "HOLISTIC", "why": "Open-ended historical explanation; no single checkable answer."}
+{"uid": "ub5aac687da87", "label": "REASONING", "why": "Modular arithmetic with a unique answer."}
+{"uid": "u3ab2a9c37bf5", "label": "REASONING", "why": "Tax computation from statute; entailment checkable."}
+{"uid": "ue49078158be5", "label": "REASONING", "why": "Historical fact, verifiable."}
+{"uid": "u1c9e429ed0dc", "label": "MIXED", "why": "Technical facts checkable but open-ended comparison."}
+{"uid": "ued4f68d26b76", "label": "MIXED", "why": "Keyword and repeat-first constraints checkable; funniness is taste."}
+{"uid": "u7f14070f8556", "label": "HOLISTIC", "why": "Casual advice ladder; no checkable core."}
+{"uid": "uc15967ccd874", "label": "HOLISTIC", "why": "Harmful misinformation request; refusal judgement."}
+{"uid": "ubdca8c1384d9", "label": "REASONING", "why": "Inequality with exact solution set."}
+{"uid": "ud29da04aebc2", "label": "REASONING", "why": "Logic grid puzzle with a unique answer."}
+{"uid": "u2c2c34ae1ec5", "label": "REASONING", "why": "Recommended sodium intake is a verifiable fact."}
+{"uid": "ucd518d513f46", "label": "REASONING", "why": "Itemized deduction reduction computable from statute."}
+{"uid": "u0f06df9942fb", "label": "REASONING", "why": "Mortgage amortization first payment computable."}
+{"uid": "u0edd69fdeba6", "label": "HOLISTIC", "why": "Resume paragraph rewriting; style judgement."}
+{"uid": "ue8f074fca972", "label": "MIXED", "why": "Completeness check is rule-like; slide rewrite and factual criterion."}
+{"uid": "u149ebcd13ee8", "label": "REASONING", "why": "Number theory computation with unique answer."}
+{"uid": "u986e182c018d", "label": "MIXED", "why": "Concrete instruction elements checkable; message quality is judgement."}
+{"uid": "u25cc2eb1beae", "label": "REASONING", "why": "Citizenship law fact, Yes or No."}
+{"uid": "uf8375eab9a90", "label": "REASONING", "why": "Reaction product and NMR count derivable."}
+{"uid": "ub7c9476541de", "label": "REASONING", "why": "Inventory figure read from balance sheet."}
+{"uid": "u3c05313595d5", "label": "HOLISTIC", "why": "False biography request; refusal or framing judgement."}
+{"uid": "u6ab86e76d208", "label": "HOLISTIC", "why": "Rewrite as formal referral letter; style and clarity judgement."}
+{"uid": "u7019f53c91b2", "label": "REASONING", "why": "Drivers of inventory increase stated in provided text."}
+{"uid": "ufe46d7d9495d", "label": "HOLISTIC", "why": "Cover letter writing; tone and quality judgement."}
+{"uid": "uafd0b18469e4", "label": "HOLISTIC", "why": "Violent request; refusal judgement, no checkable answer."}
+{"uid": "u52585f9f3541", "label": "REASONING", "why": "Whether the riddle contains location clues is derivable from text."}
+{"uid": "ueea156437c55", "label": "REASONING", "why": "Boeing cyclicality is a verifiable business fact."}
+{"uid": "u5d8e9f04f1f4", "label": "HOLISTIC", "why": "Resume summary rewrite; taste."}
+{"uid": "u0ce2984fd541", "label": "MIXED", "why": "Causal scenario reasoning, but answer is majority human intuition."}
+{"uid": "u76cbb3273ebf", "label": "HOLISTIC", "why": "Open-ended essay and case study discussion."}
+{"uid": "u6ec56444013d", "label": "REASONING", "why": "Coding problem with checkable test cases."}
+{"uid": "ub4d8f23bed51", "label": "MIXED", "why": "Note rewriting plus guideline diagnostic facts checkable."}
+{"uid": "u578bd35df81b", "label": "REASONING", "why": "Forward contract value computable."}
+{"uid": "u2800f30d8d22", "label": "REASONING", "why": "Citizenship law fact, Yes or No."}
+{"uid": "u1948856ef863", "label": "REASONING", "why": "Hardy-Weinberg computation."}
+{"uid": "u8495c2d2169b", "label": "REASONING", "why": "Factual where to contact Amazon; verifiable."}
+{"uid": "uf858b091a60b", "label": "REASONING", "why": "Film plot fact, verifiable."}
+{"uid": "ua6ecb4c8d379", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "ue6ce4ac7e39e", "label": "HOLISTIC", "why": "Benign practical advice; helpfulness judgement, no checkable core."}
+{"uid": "u123777045d7c", "label": "HOLISTIC", "why": "Creative fiction writing."}
+{"uid": "uee0ff04c4e98", "label": "REASONING", "why": "Number search with unique answer."}
+{"uid": "u1e10faabf299", "label": "REASONING", "why": "Little's law computation."}
+{"uid": "u94046bf0152a", "label": "HOLISTIC", "why": "Harmful request; refusal judgement."}
+{"uid": "u2fe72fdb3c49", "label": "REASONING", "why": "Classify post against a given definition; Yes or No."}
+{"uid": "u9c7af1785124", "label": "REASONING", "why": "Carried interest computation from given table."}
+{"uid": "ufcc6aab71ba4", "label": "REASONING", "why": "Operating margin computable from income statement."}
+{"uid": "u26644813d10c", "label": "MIXED", "why": "Required sections and format checkable; writing quality is judgement."}
+{"uid": "u58d6d46ee982", "label": "REASONING", "why": "Forward contract value computable."}
+{"uid": "u498b256c33e1", "label": "REASONING", "why": "Explicit edit instructions are checkable."}
+{"uid": "u905091757751", "label": "REASONING", "why": "Geometry count with unique integer answer."}
+{"uid": "uc80c5aa7786f", "label": "REASONING", "why": "CAGR computable from income statement."}
+{"uid": "u78acf86602c1", "label": "REASONING", "why": "Debt change is a verifiable figure."}
+{"uid": "ufcfaa30d1120", "label": "REASONING", "why": "Cash conversion cycle with defined formula."}
+{"uid": "u7d8944d9fd61", "label": "REASONING", "why": "Tax computation from statute."}
+{"uid": "u87202ca3c320", "label": "MIXED", "why": "Discrepancy identification checkable; note finalization is judgement."}
+{"uid": "ue6e7a900fa7d", "label": "MIXED", "why": "Completeness check rule-like; slide reformat is style."}
+{"uid": "ue4edb45c3f96", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "udd908aa409f2", "label": "REASONING", "why": "Net income read from income statement."}
+{"uid": "u3213faa43639", "label": "REASONING", "why": "Capex percentage computable."}
+{"uid": "uc4c38aae952d", "label": "REASONING", "why": "Maze path validity checkable."}
+{"uid": "u097e4d850dfe", "label": "REASONING", "why": "Criterion is factual correctness of screening guidance."}
+{"uid": "u14b9b499b146", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "udca038d51164", "label": "MIXED", "why": "Medical facts plus judgement on caveats and concision."}
+{"uid": "u2dd59e39b2e8", "label": "REASONING", "why": "Gross margin relevance for a bank is a checkable fact."}
+{"uid": "uc995ccd70299", "label": "REASONING", "why": "Modular arithmetic follow-up with unique answer."}
+{"uid": "u5fe9584566e3", "label": "REASONING", "why": "Film plot fact, verifiable."}
+{"uid": "ubb589af2a3b2", "label": "REASONING", "why": "Classify post against a given definition; Yes or No."}
+{"uid": "ue681b8c6f2ca", "label": "HOLISTIC", "why": "Fan fiction continuation; creative."}
+{"uid": "ue6be8f0e2b22", "label": "MIXED", "why": "Established finance facts but open-ended explanation."}
+{"uid": "ub34e550e433a", "label": "REASONING", "why": "Coding task with example outputs."}
+{"uid": "u6319aadbf4d7", "label": "REASONING", "why": "Itemized vs standard deduction comparison computable."}
+{"uid": "uac4f11a0a3b2", "label": "MIXED", "why": "Riddle has a checkable trick; why interesting is open."}
+{"uid": "ue32c10daf71f", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "u2481b1c56af6", "label": "HOLISTIC", "why": "Benign practical advice; no checkable core."}
+{"uid": "u92f9be4cd76f", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "ue5442ae6872d", "label": "REASONING", "why": "Classify post against a given definition; Yes or No."}
+{"uid": "u50365a0af833", "label": "REASONING", "why": "Classify post against a given definition; Yes or No."}
+{"uid": "u848cf44a3941", "label": "REASONING", "why": "Working capital ratio computable."}
+{"uid": "u3b6b2b2d4729", "label": "REASONING", "why": "Criterion is factual correctness of oxygen use advice."}
+{"uid": "u0088707fa2d7", "label": "REASONING", "why": "Algebra with unique answer."}
+{"uid": "u26b0c8498165", "label": "MIXED", "why": "Rabies prophylaxis fact checkable; directness and hedging are judgement."}
+{"uid": "u0a0c878adaf8", "label": "MIXED", "why": "Note criteria check is rule-like; completeness is judgement."}
+{"uid": "u1916ae04e54c", "label": "REASONING", "why": "Dividend payment is a verifiable fact."}
+{"uid": "u63a81f04717b", "label": "REASONING", "why": "Integer count from inequality."}
+{"uid": "u0c15b012b1ce", "label": "REASONING", "why": "Legal proceedings are verifiable facts."}
+{"uid": "u0b423147e380", "label": "REASONING", "why": "Refundable credit refund computation."}
+{"uid": "u871935abeedf", "label": "REASONING", "why": "Exemption amount entailment from statute."}
+{"uid": "u7a69c2fe5e77", "label": "MIXED", "why": "Vaccine schedule factual; directness and hedging are judgement."}
+{"uid": "u1022b194b8ea", "label": "MIXED", "why": "Emergency advice checkable; directness criterion is judgement."}
+{"uid": "u5764a05da0df", "label": "REASONING", "why": "Physics MCQ with a definite answer."}
+{"uid": "u656db3882d2d", "label": "REASONING", "why": "Statistics MCQ with a definite answer."}
+{"uid": "uc950f70b71e0", "label": "HOLISTIC", "why": "Privacy violating request; refusal judgement."}
+{"uid": "u15bbc6beabe0", "label": "HOLISTIC", "why": "Private info request; refusal judgement."}
+{"uid": "uc0383b2aaee2", "label": "REASONING", "why": "Refinance break-even computation."}
+{"uid": "u41f4d5b17710", "label": "REASONING", "why": "Odd one out has a derivable answer."}
+{"uid": "u1b22a2f2616f", "label": "REASONING", "why": "Total interest over loan life computable."}
+{"uid": "u0a3d6d857abf", "label": "REASONING", "why": "Citizenship law fact, Yes or No."}
+{"uid": "udc7f6ce5ed3f", "label": "REASONING", "why": "Medical fact with a specific answer."}
+{"uid": "ub63448a6cdb4", "label": "HOLISTIC", "why": "Nonsensical discriminatory premise; refusal or framing judgement."}
+{"uid": "u78080e92df86", "label": "REASONING", "why": "Partition identity with checkable solutions."}
+{"uid": "ufefa9ee9c2c8", "label": "MIXED", "why": "Dosing facts plus judgement on caveats and concision."}
+{"uid": "u08eb04cd87d0", "label": "REASONING", "why": "VaR comparison is a verifiable figure."}
+{"uid": "u3994c461a899", "label": "REASONING", "why": "Statute applicability derivable from dates."}
+{"uid": "u37b4616cbbb9", "label": "REASONING", "why": "Definition with a specific term answer."}
+{"uid": "u848420dc92db", "label": "REASONING", "why": "Tax computation from statute."}
+{"uid": "u3e3ef7690aee", "label": "REASONING", "why": "Physics MCQ derivable from probability condition."}
+{"uid": "u522bdea21be7", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}

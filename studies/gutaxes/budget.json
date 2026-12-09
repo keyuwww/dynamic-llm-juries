@@ -1,0 +1,1 @@
+{"baseline": 86.857, "budget": 40.0, "set": "Tue Nov 24 16:59:38 2026", "baseline_orig": 56.071, "note": "Nov 24: rebased to current spend + $30 so parallel programs (ragrank rerun about $24, docrobust T6) do not use up BRIEF34's $40 window; the global $300 cap still holds"}

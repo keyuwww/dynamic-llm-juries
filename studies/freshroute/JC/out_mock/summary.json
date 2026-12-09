@@ -1,0 +1,325 @@
+{
+ "mock": true,
+ "thresholds": {
+  "t10": 0.30389427259356927,
+  "t20": 0.5221979764621815,
+  "t30": 0.6799050124367454,
+  "t40": 0.7911126225344008,
+  "t50": 0.8421168249279605,
+  "t60": 0.8889265232149972,
+  "t70": 0.9348361349813774,
+  "t80": 0.9952435503231877,
+  "t90": 1.0
+ },
+ "dev_rows": 4979,
+ "dev_rows_without_p_check": 0,
+ "checkroute": {
+  "n_test_rows": 26197,
+  "unclassified_rows": 0,
+  "unclassified_share": 0.0,
+  "rerun_needed": false,
+  "no_p_check_rows": 0,
+  "bars": {
+   "JEV-ROUTE": {
+    "A": "unresolved",
+    "A_ci": [
+     -1.04,
+     -1.43,
+     -0.69
+    ],
+    "B": "unresolved",
+    "B_ci": [
+     0.08,
+     -0.24,
+     0.37
+    ],
+    "tokens_saved": [
+     17.82,
+     16.31,
+     19.4
+    ],
+    "C_saves_30pct": false,
+    "routing_works": false,
+    "LENGTH": "unresolved",
+    "LENGTH_ci": [
+     -0.15,
+     -0.54,
+     0.22
+    ],
+    "minus_CLAUDE": [
+     -0.71,
+     -1.05,
+     -0.38
+    ],
+    "minus_METADATA": [
+     0.85,
+     0.29,
+     1.43
+    ],
+    "D_cr": "worse",
+    "D_cr_ci": [
+     -0.43,
+     -0.79,
+     -0.06
+    ],
+    "D_cr_n_rows": 20775,
+    "D_cr_without_bff": "worse",
+    "D_cr_without_bff_ci": [
+     -0.46,
+     -0.82,
+     -0.09
+    ],
+    "D_cr_without_bff_n_rows": 17975,
+    "without_bff_A_ci": [
+     -1.25,
+     -1.62,
+     -0.9
+    ],
+    "without_bff_B_ci": [
+     0.01,
+     -0.29,
+     0.31
+    ],
+    "E": false,
+    "E_minus_CLAUDE": [
+     -0.71,
+     -1.05,
+     -0.38
+    ],
+    "E_token_gap_points": 4.59,
+    "E_descriptive_margin_0_5": false
+   },
+   "NOUL-30": {
+    "A": "unresolved",
+    "A_ci": [
+     -1.48,
+     -1.97,
+     -1.0
+    ],
+    "B": "beats",
+    "B_ci": [
+     0.66,
+     0.28,
+     1.04
+    ],
+    "tokens_saved": [
+     30.71,
+     28.74,
+     32.78
+    ],
+    "C_saves_30pct": true,
+    "routing_works": false,
+    "LENGTH": "unresolved",
+    "LENGTH_ci": [
+     0.31,
+     -0.13,
+     0.74
+    ],
+    "minus_CLAUDE": [
+     -1.16,
+     -1.6,
+     -0.69
+    ],
+    "minus_METADATA": [
+     0.41,
+     -0.17,
+     0.98
+    ],
+    "D_cr": "unresolved",
+    "D_cr_ci": [
+     -0.27,
+     -0.74,
+     0.22
+    ],
+    "D_cr_n_rows": 20775,
+    "D_cr_without_bff": "unresolved",
+    "D_cr_without_bff_ci": [
+     -0.27,
+     -0.73,
+     0.15
+    ],
+    "D_cr_without_bff_n_rows": 17975,
+    "without_bff_A_ci": [
+     -2.0,
+     -2.48,
+     -1.57
+    ],
+    "without_bff_B_ci": [
+     0.4,
+     0.05,
+     0.76
+    ],
+    "E": false,
+    "E_minus_CLAUDE": [
+     -1.16,
+     -1.6,
+     -0.69
+    ],
+    "E_token_gap_points": 17.48,
+    "E_descriptive_margin_0_5": false
+   },
+   "CLAUDE-ROUTE (positive control)": {
+    "minus_ALWAYS": [
+     -0.32,
+     -0.58,
+     -0.09
+    ],
+    "minus_RANDOM": [
+     0.29,
+     0.09,
+     0.49
+    ],
+    "tokens_saved": [
+     13.23,
+     11.9,
+     14.64
+    ]
+   }
+  }
+ },
+ "fresh": {
+  "n_test_rows": 1770,
+  "unclassified_rows": 0,
+  "unclassified_share": 0.0,
+  "rerun_needed": false,
+  "no_p_check_rows": 0,
+  "bars": {
+   "JEV-ROUTE": {
+    "A": "unresolved",
+    "A_ci": [
+     -0.9,
+     -2.3,
+     0.51
+    ],
+    "B": "beats",
+    "B_ci": [
+     1.15,
+     0.16,
+     2.17
+    ],
+    "tokens_saved": [
+     36.57,
+     32.35,
+     41.01
+    ],
+    "C_saves_30pct": true,
+    "routing_works": false,
+    "LENGTH": "beats",
+    "LENGTH_ci": [
+     1.86,
+     0.51,
+     3.36
+    ],
+    "minus_CLAUDE": [
+     -0.96,
+     -2.12,
+     0.29
+    ],
+    "minus_METADATA": [
+     -0.45,
+     -1.63,
+     0.78
+    ],
+    "D": "unresolved",
+    "D_ci": [
+     1.43,
+     -0.11,
+     2.96
+    ],
+    "D_raw_minus_METADATA": [
+     -0.72,
+     -2.62,
+     1.1
+    ],
+    "D_n_rows": 830,
+    "E": false,
+    "E_minus_CLAUDE": [
+     -0.96,
+     -2.12,
+     0.29
+    ],
+    "E_token_gap_points": 8.63,
+    "E_descriptive_margin_0_5": false
+   },
+   "NOUL-30": {
+    "A": "fails",
+    "A_ci": [
+     -2.99,
+     -4.76,
+     -1.3
+    ],
+    "B": "unresolved",
+    "B_ci": [
+     0.58,
+     -0.54,
+     1.73
+    ],
+    "tokens_saved": [
+     53.79,
+     49.04,
+     58.57
+    ],
+    "C_saves_30pct": true,
+    "routing_works": false,
+    "LENGTH": "unresolved",
+    "LENGTH_ci": [
+     1.13,
+     -0.22,
+     2.52
+    ],
+    "minus_CLAUDE": [
+     -3.05,
+     -4.51,
+     -1.57
+    ],
+    "minus_METADATA": [
+     -2.54,
+     -3.94,
+     -1.14
+    ],
+    "D": "unresolved",
+    "D_ci": [
+     1.78,
+     -0.04,
+     3.61
+    ],
+    "D_raw_minus_METADATA": [
+     -2.41,
+     -4.86,
+     0.0
+    ],
+    "D_n_rows": 830,
+    "E": false,
+    "E_minus_CLAUDE": [
+     -3.05,
+     -4.51,
+     -1.57
+    ],
+    "E_token_gap_points": 25.85,
+    "E_descriptive_margin_0_5": false
+   },
+   "CLAUDE-ROUTE (positive control)": {
+    "minus_ALWAYS": [
+     0.06,
+     -1.07,
+     1.18
+    ],
+    "minus_RANDOM": [
+     0.89,
+     0.12,
+     1.67
+    ],
+    "tokens_saved": [
+     27.94,
+     24.18,
+     31.98
+    ]
+   }
+  }
+ },
+ "handcheck": {
+  "n": 100,
+  "read": 0,
+  "note": "blind packet written; reader labels go in overturn/freshroute/JC/out_mock/handcheck_reader.csv (hc_id, label), then rerun analyze.py unchanged"
+ }
+}

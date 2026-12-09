@@ -1,0 +1,20 @@
+## Leave one benchmark out, SWAVG - mean T30
+  without mmeval: +3.03 [+0.79, +5.42]; oss20 +4.93 [+1.88, +7.95]; q36 +1.13 [-1.36, +3.78]
+  without rmbench: +3.92 [+1.80, +6.06]; oss20 +6.20 [+3.40, +9.07]; q36 +1.64 [-0.84, +4.00]
+  without sciarena: +4.18 [+2.56, +5.86]; oss20 +6.84 [+4.49, +9.27]; q36 +1.52 [-0.36, +3.39]
+  without rmbench|safety-response: +3.76 [+2.07, +5.52]
+## One-order label-free cuts (skeptic alternative 3): median / mean of unlabelled cal-pool margins per juror x cell
+  SWAVG - median cut: +3.97 [+2.25, +5.78]; median - mean T30: -0.25 [-2.05, +1.48]
+  SWAVG - mean cut: +2.84 [+1.32, +4.46]; mean - mean T30: +0.87 [-0.60, +2.36]
+## Per-draw share of draws with D_k > 0, by juror x benchmark
+  oss20 mmeval: mean +7.94, share > 0 1.00
+  oss20 rmbench: mean +5.49, share > 0 1.00
+  oss20 sciarena: mean +4.47, share > 0 0.99
+  q36 mmeval: mean +1.99, share > 0 1.00
+  q36 rmbench: mean +0.94, share > 0 0.79
+  q36 sciarena: mean +1.28, share > 0 0.71
+## Swap consistency and SWAVG gain
+  oss20 consistent=False: n 422, acc SWAVG 63.0, RAW 46.9, T30 55.1
+  oss20 consistent=True: n 598, acc SWAVG 81.8, RAW 81.8, T30 77.1
+  q36 consistent=False: n 166, acc SWAVG 61.4, RAW 56.0, T30 53.7
+  q36 consistent=True: n 854, acc SWAVG 80.0, RAW 80.0, T30 79.8

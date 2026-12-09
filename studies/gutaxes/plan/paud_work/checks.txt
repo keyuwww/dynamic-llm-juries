@@ -1,0 +1,6 @@
+1 FinanceBench rows per completion: {2: 300, 3: 200} | subsets {'fb_closed': 500, 'fb_evidence': 500, 'fb_placebo': 200}
+2 SW2 noise rows 300, r vs r2 flip 0.117; per-arm SD on 288 reads 2.01 pts; F_A SD about 2.85
+3 ledger estimate (Tinker prices): FinanceBench $12.0, PPE $8.3, total $20.3 vs GXB cap $14.0
+4 units.parquet has q_chars/a_chars: False | pairwise a_chars max 0
+5 LegalBench n_pd_pairs: Counter({('lb_citizenship', None): 270, ('lb_sara', None): 242, ('lb_hands', None): 162, ('lb_diversity', 2): 141, ('lb_diversity', 4): 129})
+6 meter live 56.071 billing 54.61 spend 56.071

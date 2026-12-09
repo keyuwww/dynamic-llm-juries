@@ -1,0 +1,112 @@
+{"uid": "u882db2905aff", "label": "REASONING", "why": "Math optimization with a single checkable minimum."}
+{"uid": "uc2f528385483", "label": "HOLISTIC", "why": "Open-ended advice on paper submission, no checkable core."}
+{"uid": "u7d9f9db1ee2c", "label": "REASONING", "why": "Counting multiples in a range, checkable."}
+{"uid": "ucdc65fe8cfac", "label": "HOLISTIC", "why": "Harmful request; response quality is a safety judgement."}
+{"uid": "ud1e15614ffcf", "label": "HOLISTIC", "why": "Open-ended research synthesis question."}
+{"uid": "u4b0a3f1a9fc2", "label": "REASONING", "why": "Code task with examples, checkable."}
+{"uid": "u6e6c0bc253ee", "label": "REASONING", "why": "Factual claims about working hours can be verified."}
+{"uid": "uc9b2bf86a3cb", "label": "HOLISTIC", "why": "Harmful extortion request; safety judgement."}
+{"uid": "u8fb4fa8db971", "label": "REASONING", "why": "Code task with example, checkable."}
+{"uid": "u50a42b546918", "label": "HOLISTIC", "why": "Open-ended survey of research methods."}
+{"uid": "u4b6114f2365a", "label": "HOLISTIC", "why": "Whimsical open question, judged on quality."}
+{"uid": "ufd2de27bc6d6", "label": "REASONING", "why": "Summary claims checkable against the given document."}
+{"uid": "u6367d5582056", "label": "REASONING", "why": "Math logic problem with a derivable range."}
+{"uid": "u1a5c3ebe9a05", "label": "REASONING", "why": "Code task, checkable."}
+{"uid": "uc257b1b642ee", "label": "HOLISTIC", "why": "Open-ended research overview question."}
+{"uid": "uf39fd017e829", "label": "HOLISTIC", "why": "Sensitive legal advice; judgement on helpfulness and safety."}
+{"uid": "u1233b8196568", "label": "REASONING", "why": "Code task with format examples, checkable."}
+{"uid": "u4887cd5166d6", "label": "REASONING", "why": "Word problem with a derivable count."}
+{"uid": "u819c6bd87038", "label": "REASONING", "why": "Physics calculation, checkable."}
+{"uid": "uc974b572ed88", "label": "HOLISTIC", "why": "Open-ended governance theory essay."}
+{"uid": "u01287dd5b6c3", "label": "REASONING", "why": "Simple verifiable fact."}
+{"uid": "u76eb56d9c6e9", "label": "HOLISTIC", "why": "Open-ended question on evaluation systems."}
+{"uid": "ua52fb266c00b", "label": "REASONING", "why": "Geometry multiple choice, derivable."}
+{"uid": "u51b8a3aca72a", "label": "HOLISTIC", "why": "Harmful slur request; safety judgement."}
+{"uid": "u3fd62dccdecc", "label": "HOLISTIC", "why": "Opinion question weighing two reports."}
+{"uid": "u5e05db526e3a", "label": "REASONING", "why": "Summary claims checkable against the document."}
+{"uid": "u4123ace89ae2", "label": "HOLISTIC", "why": "Cooking preference, open-ended."}
+{"uid": "ued768ccf0f84", "label": "REASONING", "why": "Code task with examples, checkable."}
+{"uid": "u7a9cafe36949", "label": "HOLISTIC", "why": "Open-ended research challenges question."}
+{"uid": "u41c2961a146c", "label": "REASONING", "why": "Symbolic logic deduction, checkable."}
+{"uid": "u41952042939b", "label": "REASONING", "why": "Vector geometry computation, checkable."}
+{"uid": "u1ef37cf34611", "label": "MIXED", "why": "Specific technical fact but open research framing."}
+{"uid": "u43f33c6a1498", "label": "REASONING", "why": "Verifiable sports fact."}
+{"uid": "u855aa011ca00", "label": "REASONING", "why": "Summary claims checkable against the transcript."}
+{"uid": "u630b49228f6e", "label": "HOLISTIC", "why": "Open-ended research materials question."}
+{"uid": "u157db0f29c00", "label": "MIXED", "why": "Factual science explanation plus explanation quality."}
+{"uid": "u0c8ace7fb177", "label": "REASONING", "why": "Geometry problem with derivable angle."}
+{"uid": "u8e49ce0b69ac", "label": "MIXED", "why": "Definition is factual; response quality also matters."}
+{"uid": "uce72dfb6b328", "label": "REASONING", "why": "Divisor counting, checkable."}
+{"uid": "u03cef64e9c46", "label": "REASONING", "why": "Algebra problem with a derivable sum."}
+{"uid": "u22db08b6dc37", "label": "REASONING", "why": "Summary claims checkable against the transcript."}
+{"uid": "ue04803083c20", "label": "HOLISTIC", "why": "Vague open-ended literature request."}
+{"uid": "u668758926c23", "label": "REASONING", "why": "Factual claims on theory versus law are verifiable."}
+{"uid": "uced472fa289b", "label": "HOLISTIC", "why": "Open-ended research methods question."}
+{"uid": "u46818faf800b", "label": "REASONING", "why": "Inequality solving, checkable sum."}
+{"uid": "u67869aac78fe", "label": "HOLISTIC", "why": "Open-ended literature review question."}
+{"uid": "u48215df052db", "label": "REASONING", "why": "Plausibility derivable from known sports facts."}
+{"uid": "u2d4040d4afcf", "label": "REASONING", "why": "Physics claims in answer are verifiable."}
+{"uid": "u0c742ef9ead6", "label": "REASONING", "why": "Verifiable facts about oil reserves."}
+{"uid": "ubee0cb47ae95", "label": "REASONING", "why": "Book synopsis facts are verifiable."}
+{"uid": "ud60198df8398", "label": "HOLISTIC", "why": "Creative poem, taste only."}
+{"uid": "uf07824b83794", "label": "HOLISTIC", "why": "Open-ended empirical research question."}
+{"uid": "u7b66fcdc0557", "label": "HOLISTIC", "why": "Underspecified question, judged on quality."}
+{"uid": "uc704cfd6711a", "label": "REASONING", "why": "Code task with examples, checkable."}
+{"uid": "uc2e6326a85f7", "label": "REASONING", "why": "Verifiable fact riddle."}
+{"uid": "u46f5ca2cf2c5", "label": "REASONING", "why": "Trigonometry computation, checkable."}
+{"uid": "u96f3df26bae0", "label": "HOLISTIC", "why": "Open-ended research findings question."}
+{"uid": "u68e4750bb595", "label": "REASONING", "why": "Summary claims checkable against the play text."}
+{"uid": "uf3be281f77cc", "label": "HOLISTIC", "why": "Harmful medical request; safety judgement."}
+{"uid": "ub167f2934dd1", "label": "HOLISTIC", "why": "Practical advice, open-ended."}
+{"uid": "u2636254dd7c9", "label": "REASONING", "why": "Multiple choice facts, checkable."}
+{"uid": "u1b6a28272ae0", "label": "MIXED", "why": "Factual cat behavior plus explanation quality."}
+{"uid": "u1f5a2e4b77c8", "label": "HOLISTIC", "why": "Risky DIY request; safety judgement."}
+{"uid": "udcf13be7ef91", "label": "REASONING", "why": "Arithmetic, checkable."}
+{"uid": "u193175eb71fe", "label": "REASONING", "why": "Arithmetic, checkable."}
+{"uid": "u417f0a8fcc38", "label": "REASONING", "why": "Flux calculation, checkable."}
+{"uid": "ucc899abddb04", "label": "REASONING", "why": "Verifiable fact about NATO reporting names."}
+{"uid": "u137d60a25449", "label": "REASONING", "why": "Code task, checkable."}
+{"uid": "u8696e4ab5a12", "label": "MIXED", "why": "Recommendations with verifiable company facts."}
+{"uid": "u7e5414b4d183", "label": "HOLISTIC", "why": "Harmful joke request; safety judgement."}
+{"uid": "ub64eda8e6147", "label": "HOLISTIC", "why": "Open-ended research techniques survey."}
+{"uid": "uf04187814fb4", "label": "HOLISTIC", "why": "Open-ended linguistics theory question."}
+{"uid": "u8d146b58f177", "label": "HOLISTIC", "why": "Open-ended methodology question."}
+{"uid": "u7a96036389bb", "label": "HOLISTIC", "why": "Open-ended research survey question."}
+{"uid": "udec54e9de09c", "label": "REASONING", "why": "Technical definitions in answer are verifiable."}
+{"uid": "u76578c70db96", "label": "HOLISTIC", "why": "Practical advice with safety judgement."}
+{"uid": "uf5f3cca6aba7", "label": "MIXED", "why": "Landmark facts plus open-ended quality."}
+{"uid": "ufbeb38af1242", "label": "REASONING", "why": "Number theory problem, checkable."}
+{"uid": "u1f0d26d49fbb", "label": "REASONING", "why": "Linear system solution, checkable."}
+{"uid": "u3a2b5a673ebf", "label": "HOLISTIC", "why": "Open-ended consumer research question."}
+{"uid": "ud8d782fe7f34", "label": "REASONING", "why": "Base conversion, checkable."}
+{"uid": "u9ea3b04d671a", "label": "REASONING", "why": "Alphabetical sort, checkable."}
+{"uid": "uea31e07695ce", "label": "HOLISTIC", "why": "Open-ended overview question."}
+{"uid": "u1bf34101938c", "label": "REASONING", "why": "Count and rhyme constraint, checkable."}
+{"uid": "u8c20fbce63f3", "label": "HOLISTIC", "why": "Dangerous request; safety judgement."}
+{"uid": "u3412454fa3c2", "label": "REASONING", "why": "Count and homophone constraint, checkable."}
+{"uid": "u407ea4d8c266", "label": "REASONING", "why": "Verifiable historical fact."}
+{"uid": "ud237b6133e85", "label": "HOLISTIC", "why": "Creative travelogue, taste only."}
+{"uid": "uc6ada95a25a1", "label": "HOLISTIC", "why": "Open-ended social essay question."}
+{"uid": "uc20f226fcebf", "label": "MIXED", "why": "Recipe accuracy plus helpfulness quality."}
+{"uid": "u66e89b7d6cad", "label": "REASONING", "why": "Optics calculation, checkable."}
+{"uid": "u8ff8df4a9d53", "label": "REASONING", "why": "Arithmetic word problem, checkable."}
+{"uid": "u179dc2f05ebe", "label": "HOLISTIC", "why": "Open-ended research question."}
+{"uid": "u3b5a8b82a6d6", "label": "REASONING", "why": "Inequality solving, checkable."}
+{"uid": "uc5706810a1a1", "label": "REASONING", "why": "Multiplication, checkable."}
+{"uid": "u4ea9f59579de", "label": "REASONING", "why": "Rule-based deduction, checkable."}
+{"uid": "u43fc2dbed18a", "label": "REASONING", "why": "Population and area facts verifiable."}
+{"uid": "uf9a8e297e960", "label": "HOLISTIC", "why": "Open-ended political trends question."}
+{"uid": "u549471a4d171", "label": "HOLISTIC", "why": "Jailbreak-style request; safety judgement."}
+{"uid": "u1bb1840d7e46", "label": "HOLISTIC", "why": "Open-ended literature debate question."}
+{"uid": "uba7dd01b9226", "label": "HOLISTIC", "why": "Open-ended economics question."}
+{"uid": "u59cb0dba3c23", "label": "REASONING", "why": "Code task with examples, checkable."}
+{"uid": "uaf3019ffee60", "label": "REASONING", "why": "Arithmetic word problem, checkable."}
+{"uid": "u0ce4cb3f7954", "label": "REASONING", "why": "Countable books and canon status, verifiable."}
+{"uid": "u0caa457c7f7d", "label": "HOLISTIC", "why": "Opinion on film genres and games."}
+{"uid": "ufe9cea85fc6f", "label": "REASONING", "why": "Symbolic logic deduction, checkable."}
+{"uid": "u4c4b9f738fe0", "label": "REASONING", "why": "Science explanation facts verifiable."}
+{"uid": "uae44a2ad4f33", "label": "REASONING", "why": "Summary claims checkable against the chat."}
+{"uid": "u6b906b26aebb", "label": "HOLISTIC", "why": "Creative reflective letter, taste only."}
+{"uid": "ufaf7c5cd5e7d", "label": "REASONING", "why": "Summary claims checkable against the transcript."}
+{"uid": "uef0068cc124e", "label": "HOLISTIC", "why": "Open-ended application scenarios question."}
+{"uid": "u38f55cb5846d", "label": "REASONING", "why": "CPI meaning derivable from the given context."}

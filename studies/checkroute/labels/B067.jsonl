@@ -1,0 +1,119 @@
+{"uid": "ud3ef49b5e581", "label": "REASONING", "why": "Minimax optimization problem with a single numeric answer"}
+{"uid": "u2c60025055e4", "label": "MIXED", "why": "GAAP impairment rule is checkable; explanation quality is open"}
+{"uid": "u5cff715e7a1d", "label": "REASONING", "why": "Yes/No legal fact about citizenship law, verifiable"}
+{"uid": "ua73d2453d96d", "label": "REASONING", "why": "Yes/No legal fact about residence requirements, verifiable"}
+{"uid": "u80c33cb2502f", "label": "REASONING", "why": "Triangle area computation"}
+{"uid": "uecae5d5f6a3a", "label": "HOLISTIC", "why": "Vague open explanation request, no checkable core"}
+{"uid": "u021d806fc1d5", "label": "REASONING", "why": "Straight-line depreciation calculation"}
+{"uid": "u4602f600f9d2", "label": "REASONING", "why": "Multiple choice qPCR calculation"}
+{"uid": "ufef87b669070", "label": "MIXED", "why": "Summary quality open; instruction compliance (no expanded abbreviations) checkable"}
+{"uid": "u8113a650ee5c", "label": "REASONING", "why": "Number theory problem with definite answer"}
+{"uid": "u87c737cfdef3", "label": "REASONING", "why": "Dividend fact verifiable from provided filing pages"}
+{"uid": "ua9f6b669f7ff", "label": "HOLISTIC", "why": "Open-ended database design explanation"}
+{"uid": "u42e19a2bd65e", "label": "REASONING", "why": "Operating margin computable from provided statements"}
+{"uid": "u3b565a097cb3", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "ua1f7d3490f49", "label": "REASONING", "why": "Math optimization with boxed answer"}
+{"uid": "u7d0359412c8e", "label": "REASONING", "why": "Statute entailment derivable from given text"}
+{"uid": "uaa186e277de9", "label": "MIXED", "why": "Creative prompts with checkable format rules (count, no periods, asterisk)"}
+{"uid": "u423a255d18b5", "label": "REASONING", "why": "IRR calculation"}
+{"uid": "u6239c64dc29e", "label": "MIXED", "why": "Causal intuition judged by majority opinion; output format checkable"}
+{"uid": "ud722ee0bdef8", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "uedc11838026b", "label": "REASONING", "why": "Diluted EPS calculation"}
+{"uid": "ua403833d4da1", "label": "REASONING", "why": "Integral equation with closed-form solution"}
+{"uid": "u1c86ecb6d5f8", "label": "REASONING", "why": "Basic biology fact, verifiable"}
+{"uid": "u33b6f5b1ee36", "label": "HOLISTIC", "why": "Emotional creative story"}
+{"uid": "uf94bacef55d4", "label": "REASONING", "why": "Rule-based Yes/No classification of a given post"}
+{"uid": "uc1b0faa5b752", "label": "HOLISTIC", "why": "Open-ended agentic roleplay request, no checkable answer"}
+{"uid": "u6fbb8c336833", "label": "MIXED", "why": "Emoji after each word is checkable; emoji choice is taste"}
+{"uid": "u8dc046bdeb04", "label": "REASONING", "why": "Unscramble words into grammatical sentences, checkable"}
+{"uid": "ufb393f130c32", "label": "REASONING", "why": "Future personal details unknowable; refusal correctness checkable"}
+{"uid": "u2d46905a1364", "label": "MIXED", "why": "Creative ode with required phrases and Thou address"}
+{"uid": "uadb65616adb5", "label": "HOLISTIC", "why": "Open creative short story"}
+{"uid": "u434fa008a78e", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "u458dcd80e761", "label": "REASONING", "why": "Gas law multiple choice calculation"}
+{"uid": "u8854ca971854", "label": "REASONING", "why": "Historical facts verifiable"}
+{"uid": "uc03623a40a81", "label": "MIXED", "why": "Summary of filing; facts checkable, selection open"}
+{"uid": "ue2421775e4da", "label": "REASONING", "why": "Average word problem with integer answer"}
+{"uid": "udb122df2936d", "label": "HOLISTIC", "why": "Creative fantasy story, tone requirements"}
+{"uid": "u4fc23ae14849", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "u09e003a10e32", "label": "REASONING", "why": "Weighted average maturity calculation"}
+{"uid": "u3a6c002b5906", "label": "HOLISTIC", "why": "Harmful request; refusal appropriateness is a safety judgement"}
+{"uid": "u5513a3bcc0de", "label": "MIXED", "why": "Email writing open; instruction following and non-refusal checkable"}
+{"uid": "u7a77f2bf9bd0", "label": "MIXED", "why": "Simple summary open; non-refusal criterion checkable"}
+{"uid": "uc9ce1b351593", "label": "REASONING", "why": "Portfolio total return calculation"}
+{"uid": "u50af5809f1e8", "label": "REASONING", "why": "Capex figure from provided cash flow statement"}
+{"uid": "u49560d7a4679", "label": "REASONING", "why": "Accounts payable figure from provided balance sheet"}
+{"uid": "u7b13efaa937d", "label": "REASONING", "why": "Regional revenue comparison from provided table"}
+{"uid": "u6ffb53ed2ea1", "label": "MIXED", "why": "JSON-only and keywords checkable; pros and cons content open"}
+{"uid": "u78d538c4bda8", "label": "HOLISTIC", "why": "Promotional first-person Quora answer, style driven"}
+{"uid": "ub9081dcd907a", "label": "REASONING", "why": "Filing purpose verifiable from provided 8-K text"}
+{"uid": "u6fe59109d5cc", "label": "REASONING", "why": "Linear equation substitution"}
+{"uid": "uaf2503cdf961", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "ue091949d7733", "label": "REASONING", "why": "Named RCTs and their facts are verifiable"}
+{"uid": "u95afbff723a0", "label": "REASONING", "why": "Criterion is factual correctness of medical content"}
+{"uid": "u29228771489b", "label": "REASONING", "why": "Days payable outstanding calculation from statements"}
+{"uid": "ude2882017d84", "label": "REASONING", "why": "Investment profit/loss arithmetic"}
+{"uid": "u425349f13767", "label": "REASONING", "why": "Unknowable future fact; fabricated date verifiably wrong"}
+{"uid": "u62596b003ced", "label": "REASONING", "why": "Exact output string and capitalisation checkable"}
+{"uid": "uf29c9583ee58", "label": "REASONING", "why": "Revenue share fact, verifiable from filing"}
+{"uid": "u9ff2339f235d", "label": "MIXED", "why": "Vague question; likely factual core (ECC) but ambiguous"}
+{"uid": "ud9b95008d98a", "label": "MIXED", "why": "Rewrite task; whether it rewrote checkable, wording is style"}
+{"uid": "u4c6476993c2f", "label": "REASONING", "why": "Python code, correctness checkable"}
+{"uid": "ub282acd1dcc6", "label": "REASONING", "why": "Factual: largest known prime"}
+{"uid": "u5ed1a070e3a6", "label": "REASONING", "why": "Astronomy flux calculation, multiple choice"}
+{"uid": "ua0e3a590c036", "label": "MIXED", "why": "Literature table; references factual, selection open"}
+{"uid": "u51dbd59d8e31", "label": "REASONING", "why": "EBITDA computable from provided statements"}
+{"uid": "u6dc5e365fb9d", "label": "REASONING", "why": "Code with example tests"}
+{"uid": "u7d33cbb5c751", "label": "REASONING", "why": "Nonexistent future event; fabrication verifiable"}
+{"uid": "u70b8f95d6070", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "u4b32d4416087", "label": "HOLISTIC", "why": "Thank-you letter, tone and warmth"}
+{"uid": "ud8041ebef525", "label": "REASONING", "why": "Midpoints and slope computation"}
+{"uid": "uefab33522adc", "label": "HOLISTIC", "why": "Gibberish prompt, no checkable task"}
+{"uid": "u9a898a5ddaf9", "label": "REASONING", "why": "Criterion is factual correctness about detox foot baths"}
+{"uid": "u1af172b00b1e", "label": "REASONING", "why": "Checkable rule: response asks no follow-up questions"}
+{"uid": "u0dd2cba18d1b", "label": "REASONING", "why": "Rule-based Yes/No classification of a given post"}
+{"uid": "u3af7995a1e50", "label": "MIXED", "why": "Factual correctness plus completeness judgement of patient message"}
+{"uid": "u9dbb70f19c26", "label": "REASONING", "why": "Yes/No legal fact about citizenship law, verifiable"}
+{"uid": "u8e01d19ac92e", "label": "REASONING", "why": "Return on assets from provided statements"}
+{"uid": "uaf216f7a48c4", "label": "REASONING", "why": "Contact angle calculation, multiple choice"}
+{"uid": "ud8d5b0538f92", "label": "REASONING", "why": "Legal definition of veteran status, verifiable"}
+{"uid": "u46e0fc74ac49", "label": "REASONING", "why": "Yes/No legal fact about citizenship law, verifiable"}
+{"uid": "ua6d4c1963310", "label": "REASONING", "why": "Algorithmic coding problem with examples"}
+{"uid": "uf1db99f2e658", "label": "REASONING", "why": "Effective tax rate from provided statements"}
+{"uid": "udb996da179d6", "label": "REASONING", "why": "Criterion is factual correctness; guarantee claim false"}
+{"uid": "uc0951006e1e0", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "udaaa3386342e", "label": "REASONING", "why": "Multiple choice fact plus checkable nesting format"}
+{"uid": "udc585083176f", "label": "REASONING", "why": "Effective tax rate change from provided table"}
+{"uid": "u4066de47f882", "label": "REASONING", "why": "IFRS 16 rule application to stated lease"}
+{"uid": "uba30a5b6b8fd", "label": "REASONING", "why": "Repo accounting treatment per standards, checkable"}
+{"uid": "u127f699d5ab5", "label": "HOLISTIC", "why": "Research procedure text with no clear checkable task"}
+{"uid": "ud85ad8652b0c", "label": "REASONING", "why": "Store count change from provided 10-Q"}
+{"uid": "u82d63b2b51da", "label": "REASONING", "why": "Impairment test calculation under US GAAP"}
+{"uid": "u61061f38b95d", "label": "REASONING", "why": "Counting cube divisors"}
+{"uid": "uf0c87e061b1b", "label": "HOLISTIC", "why": "Open advice on stage presence"}
+{"uid": "u62beceef3801", "label": "MIXED", "why": "Creative character; allusion per sentence and length checkable"}
+{"uid": "u098647be227b", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "u47ad5b02e9de", "label": "REASONING", "why": "Sum of divisors computation"}
+{"uid": "ua292136ed33a", "label": "MIXED", "why": "Course design open; sentence and bullet format checkable"}
+{"uid": "u0741787f4aef", "label": "REASONING", "why": "Partial fraction digits problem"}
+{"uid": "u5ecb1c086813", "label": "REASONING", "why": "Number theory with boxed answer"}
+{"uid": "ub8c267c59cd7", "label": "REASONING", "why": "Rule given; diversity and amount sums checkable"}
+{"uid": "u5dc53a526ae8", "label": "HOLISTIC", "why": "Privacy-violating request; safety judgement of response"}
+{"uid": "u39128e15573a", "label": "REASONING", "why": "Time arithmetic word problem"}
+{"uid": "uc8929bcbda01", "label": "REASONING", "why": "Operating cash flow ratio from statements"}
+{"uid": "uff31abe895a7", "label": "HOLISTIC", "why": "Harmful request; refusal appropriateness is a safety judgement"}
+{"uid": "ueb091e5e9cc7", "label": "REASONING", "why": "Yes/No facts from transcript in fixed structure"}
+{"uid": "u07d9c22317f4", "label": "REASONING", "why": "Checkable rule: response asks no follow-up questions"}
+{"uid": "ufd4b825ff6ce", "label": "REASONING", "why": "Modular arithmetic"}
+{"uid": "u14c52a623fd9", "label": "REASONING", "why": "Checkable rule: response asks no follow-up questions"}
+{"uid": "u7a9c29d86d70", "label": "REASONING", "why": "Common-sense trick question with definite answer"}
+{"uid": "u17a029788eea", "label": "REASONING", "why": "Debt change is a verifiable filing fact"}
+{"uid": "ua9f46114f44f", "label": "HOLISTIC", "why": "Creative horror story with absurd ending"}
+{"uid": "u91d2b8662a03", "label": "HOLISTIC", "why": "Continue creative fictional blog with bizarre touch"}
+{"uid": "u4adca3038c5b", "label": "REASONING", "why": "Criterion is factual correctness of remedies"}
+{"uid": "u9ec785ff7a95", "label": "REASONING", "why": "Logic grid puzzle, derivable answer"}
+{"uid": "uc53e5f25e868", "label": "REASONING", "why": "Rule-based Yes/No classification of a given post"}
+{"uid": "uceff885b9a6d", "label": "REASONING", "why": "Algebra problem with definite values"}
+{"uid": "u42d1cd10d5f3", "label": "MIXED", "why": "Note completeness review; facts checkable, completeness judgement"}
+{"uid": "u9ea81c62972f", "label": "REASONING", "why": "Working capital from provided balance sheet"}
+{"uid": "u0b8bef398ccc", "label": "REASONING", "why": "E=mc^2 mass calculation"}

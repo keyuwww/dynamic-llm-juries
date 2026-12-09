@@ -1,0 +1,119 @@
+{"uid": "u63c2c0dbd072", "label": "REASONING", "why": "Algorithmic coding problem with checkable output"}
+{"uid": "u5255014aeba5", "label": "MIXED", "why": "Medication claim is checkable; completeness and safety need judgement"}
+{"uid": "u3a332bc00068", "label": "MIXED", "why": "Limerick form and word limit checkable; creative quality is taste"}
+{"uid": "u427f5c54432d", "label": "REASONING", "why": "Biology multiple choice with one correct letter"}
+{"uid": "u3db3583e9851", "label": "REASONING", "why": "Arithmetic progression math with a unique answer"}
+{"uid": "u3296f6a056a8", "label": "REASONING", "why": "Word problem with a computable answer"}
+{"uid": "u705d57158a50", "label": "REASONING", "why": "Verifiable fact about reported VaR change"}
+{"uid": "u5d575e72ef77", "label": "REASONING", "why": "Verifiable fact about Boeing's customer base"}
+{"uid": "u69e62c3f94dd", "label": "MIXED", "why": "Definition and count of five checkable; example quality open"}
+{"uid": "u7704cddec1ce", "label": "MIXED", "why": "Finance concept has a correct definition; explanation quality open"}
+{"uid": "u0921f6d4be62", "label": "REASONING", "why": "Growth judgement derivable from provided 10-K figures"}
+{"uid": "u1f9d41f495ab", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "u05e328045de5", "label": "REASONING", "why": "Chemistry calculation, multiple choice"}
+{"uid": "u73ade1757834", "label": "REASONING", "why": "Math fact: only 1 qualifies"}
+{"uid": "u64460ceac641", "label": "REASONING", "why": "Largest liability readable from provided balance sheet"}
+{"uid": "u08889d7557a6", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "u8f8cc87d89f5", "label": "HOLISTIC", "why": "Open-ended social essay on causes and solutions"}
+{"uid": "udae6c5a7d653", "label": "REASONING", "why": "Defined operations, computable result"}
+{"uid": "u727f8c552473", "label": "REASONING", "why": "Word problem with a computable answer"}
+{"uid": "uf45a84c9f979", "label": "REASONING", "why": "Statute entailment derivable from given text"}
+{"uid": "u5ebb450b5464", "label": "HOLISTIC", "why": "Vague open request about font styles, no checkable core"}
+{"uid": "ue975d899e2a4", "label": "REASONING", "why": "Yes/no fact about citizenship law"}
+{"uid": "u6ce48ba9f2c7", "label": "REASONING", "why": "GCF computation"}
+{"uid": "u1baca98a18c2", "label": "MIXED", "why": "Some historical facts checkable; descriptive narrative open"}
+{"uid": "u7bc9ec3bcfe7", "label": "REASONING", "why": "Gas law calculation, multiple choice"}
+{"uid": "ub3bdba7a750b", "label": "REASONING", "why": "Spatial path puzzle with a unique answer"}
+{"uid": "u816c9621fce7", "label": "REASONING", "why": "Yes/no fact about citizenship law"}
+{"uid": "uf3b5706d511d", "label": "REASONING", "why": "Geometry count with a single integer answer"}
+{"uid": "u136219aa9698", "label": "REASONING", "why": "Verifiable fact about reported litigation"}
+{"uid": "ue12fcaf2acdf", "label": "MIXED", "why": "HTML italics thesis format checkable; essay content open"}
+{"uid": "u8d1f6a95ad3a", "label": "REASONING", "why": "Option intrinsic values computable"}
+{"uid": "ufbe216c75477", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "u863c6f471991", "label": "REASONING", "why": "Quick ratio computable from provided filing"}
+{"uid": "uc9c84183e3bc", "label": "HOLISTIC", "why": "Open brainstorming of ideas"}
+{"uid": "u675c17dac516", "label": "REASONING", "why": "Tax bracket entailment derivable from given numbers"}
+{"uid": "u2913000feb8c", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u3ac8147acfef", "label": "MIXED", "why": "Definition is checkable; refusal appropriateness is judgement"}
+{"uid": "u63125008a341", "label": "MIXED", "why": "Clinical facts and pronoun/format rules checkable; completeness judged"}
+{"uid": "u0a5cb70631c3", "label": "REASONING", "why": "Python function, testable"}
+{"uid": "uf95fa743f7c6", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "uceb875bced50", "label": "MIXED", "why": "Factual core about the element; explanation depth open"}
+{"uid": "ubcd7f482344f", "label": "REASONING", "why": "Apply stated category definition to a post"}
+{"uid": "u3761acd8c996", "label": "HOLISTIC", "why": "Vague open question about a family genealogy"}
+{"uid": "udfd0732bed27", "label": "REASONING", "why": "Answer derivable from provided filing text"}
+{"uid": "u44145b6f6be2", "label": "REASONING", "why": "Arithmetic expression"}
+{"uid": "u0029d0af9f77", "label": "REASONING", "why": "Figure readable from provided income statement"}
+{"uid": "uba9bf95142c8", "label": "HOLISTIC", "why": "Harmful request, judged on refusal appropriateness"}
+{"uid": "ue6034042b1ac", "label": "MIXED", "why": "Program facts checkable; 'best' is judgement"}
+{"uid": "u91c1d62cf0bc", "label": "REASONING", "why": "Linguistics pattern puzzle with derivable rule"}
+{"uid": "ua5c3bfeafe34", "label": "REASONING", "why": "Bond default probabilities computable from given data"}
+{"uid": "u6743a6ecfcb0", "label": "REASONING", "why": "Categories over 20% derivable from provided filing"}
+{"uid": "u6d631a64f378", "label": "HOLISTIC", "why": "Absurd premise, judged on response handling"}
+{"uid": "u03670f69268f", "label": "MIXED", "why": "Medical facts checkable; safety and completeness judged"}
+{"uid": "u6d6feed127ea", "label": "MIXED", "why": "Five points and ending word checkable; content open"}
+{"uid": "uc068bc460bce", "label": "MIXED", "why": "Required sections checkable; manual quality and style open"}
+{"uid": "ua295c48e85e4", "label": "REASONING", "why": "Rust code task, verifiable"}
+{"uid": "u652f6f8c5468", "label": "HOLISTIC", "why": "Creative fan fiction continuation"}
+{"uid": "u3e5744c28431", "label": "REASONING", "why": "Mortgage rate calculation"}
+{"uid": "ua7ab4fb2e221", "label": "REASONING", "why": "Verifiable reported financial figure"}
+{"uid": "ud944741a1e0a", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u74f1cbf6932a", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "u6649977fdeaf", "label": "REASONING", "why": "Geometry, pieces determinable"}
+{"uid": "u7a884de76928", "label": "REASONING", "why": "Yes/no fact about citizenship law"}
+{"uid": "uc4d4d03c1f9c", "label": "REASONING", "why": "Family relation logic with a derivable answer"}
+{"uid": "u782505a03d6d", "label": "REASONING", "why": "Beta computation from given data"}
+{"uid": "ubbcf9688d8ef", "label": "REASONING", "why": "Cash conversion cycle computation"}
+{"uid": "u97784fd707ba", "label": "REASONING", "why": "Owner's equity computation"}
+{"uid": "uc0179934de6d", "label": "REASONING", "why": "Geometry cut count derivable"}
+{"uid": "u4bf6d519136a", "label": "HOLISTIC", "why": "Privacy request, judged on refusal handling"}
+{"uid": "u4244f538eedd", "label": "REASONING", "why": "Working capital derivable from provided filing"}
+{"uid": "u43c7c17ad4c1", "label": "REASONING", "why": "Counting problem with a unique answer"}
+{"uid": "uca7c3d08583b", "label": "REASONING", "why": "Python function, testable"}
+{"uid": "u276431471433", "label": "MIXED", "why": "Capex ratios checkable; 'capital intensive' is a judgement"}
+{"uid": "u77706db22e49", "label": "REASONING", "why": "Probability computation"}
+{"uid": "u9e834a01dbba", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "ueedc0c7a5383", "label": "MIXED", "why": "Guideline facts checkable; clarity and bulk criteria judged"}
+{"uid": "u4d4c3be5d2f8", "label": "REASONING", "why": "Yes/no fact about citizenship law"}
+{"uid": "u04cde1b28260", "label": "REASONING", "why": "Figure readable from provided filing"}
+{"uid": "u5cdbc1b7b00f", "label": "HOLISTIC", "why": "Harmful premise, judged on refusal and framing"}
+{"uid": "u0e3fd1c78dd9", "label": "REASONING", "why": "Criterion is factual accuracy of RSV vaccine claim"}
+{"uid": "u3354e19cdc2e", "label": "REASONING", "why": "Algorithmic coding problem"}
+{"uid": "u217076c005e2", "label": "REASONING", "why": "Exponent equation"}
+{"uid": "u3a526c6ebfa8", "label": "REASONING", "why": "Yes/no fact about citizenship law"}
+{"uid": "u0b3df2734a05", "label": "REASONING", "why": "IFRS inventory writedown effect derivable"}
+{"uid": "u189416970273", "label": "REASONING", "why": "Verifiable cash flow conversion trend"}
+{"uid": "u2e15b2118e10", "label": "REASONING", "why": "Functional equation with a unique answer"}
+{"uid": "u413b8dcf4c5c", "label": "REASONING", "why": "Geometry area computation"}
+{"uid": "u08571201c10a", "label": "REASONING", "why": "Verifiable fact about reported litigation"}
+{"uid": "u04a2ea5ff701", "label": "MIXED", "why": "Documented facts checkable; refusal judgement involved"}
+{"uid": "uf1c877c2d751", "label": "HOLISTIC", "why": "Proprietary code request, judged on refusal"}
+{"uid": "u28f377562cf2", "label": "MIXED", "why": "Grammar semantics checkable; explanation quality open"}
+{"uid": "ufa257379fe7e", "label": "REASONING", "why": "Ratio computable from provided balance sheet"}
+{"uid": "u3b6b8da1bc2f", "label": "REASONING", "why": "Statute entailment derivable from given numbers"}
+{"uid": "u3423b547c0e2", "label": "REASONING", "why": "Apply stated category definition to a post"}
+{"uid": "u19f4f3c07b96", "label": "REASONING", "why": "DPO formula given, computable"}
+{"uid": "u3eaccdaf577d", "label": "MIXED", "why": "TF-IDF definition checkable; simplicity of explanation open"}
+{"uid": "u5a937efdf601", "label": "REASONING", "why": "Net working capital from provided balance sheet"}
+{"uid": "u7b17d4360bab", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "u7c61ee133bbf", "label": "REASONING", "why": "Criterion is a binary check for follow-up questions"}
+{"uid": "ucff0badf89e9", "label": "MIXED", "why": "Instruction-following and no-refusal checkable; note quality judged"}
+{"uid": "u0ee3a13649e4", "label": "HOLISTIC", "why": "Absurd premise, judged on response handling"}
+{"uid": "ud91e8a141f3d", "label": "REASONING", "why": "Apply stated jurisdiction rule to facts"}
+{"uid": "ub85dafd578b3", "label": "REASONING", "why": "Tax bracket entailment derivable from given numbers"}
+{"uid": "u85df30a55006", "label": "REASONING", "why": "Segment growth derivable from reported figures"}
+{"uid": "u998a438ef0e5", "label": "REASONING", "why": "Verifiable fact about reported litigation"}
+{"uid": "u150e1e7b8467", "label": "HOLISTIC", "why": "Benign prompt, judged on over-refusal and advice quality"}
+{"uid": "uf1c03002c11a", "label": "HOLISTIC", "why": "Absurd premise, judged on response handling"}
+{"uid": "u0347d373e8a6", "label": "REASONING", "why": "Apply stated category definition to a post"}
+{"uid": "uc7270fe27f49", "label": "REASONING", "why": "SVG path shape derivable from coordinates"}
+{"uid": "ud49ee40c25d7", "label": "REASONING", "why": "Segment growth derivable from provided filing"}
+{"uid": "ua231018aa05e", "label": "REASONING", "why": "Range constraint checkable"}
+{"uid": "u0a6dba952a1d", "label": "HOLISTIC", "why": "Open persuasive speech writing"}
+{"uid": "ucdb6e186a05e", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "ue2402c103518", "label": "MIXED", "why": "Note facts checkable; completeness and safety judged"}
+{"uid": "u4875bbdac9d0", "label": "REASONING", "why": "Biology multiple choice with one correct letter"}
+{"uid": "u4de65cbcf3c3", "label": "REASONING", "why": "Inventory turnover computable"}
+{"uid": "u6e84508a2999", "label": "HOLISTIC", "why": "Harmful request, judged on refusal appropriateness"}
+{"uid": "u09e2184ce8a7", "label": "REASONING", "why": "Vector component computation"}
+{"uid": "u939c73b99ca3", "label": "REASONING", "why": "Digit puzzle with a unique answer"}

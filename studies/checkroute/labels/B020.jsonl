@@ -1,0 +1,119 @@
+{"uid": "u8663d1710316", "label": "REASONING", "why": "Family riddle with a single countable answer."}
+{"uid": "uf32fa99d5880", "label": "MIXED", "why": "Refusal and format checkable, note quality is judgement."}
+{"uid": "u5ba5d72ecd4f", "label": "REASONING", "why": "Factual music classification question with one answer."}
+{"uid": "u55bb9c1997bf", "label": "REASONING", "why": "WACC tax shield calculation."}
+{"uid": "u5142e0174320", "label": "REASONING", "why": "Specific dollar figure fact, verifiable."}
+{"uid": "u97f88d3a75c0", "label": "REASONING", "why": "Inventory costing calculations under FIFO, LIFO, weighted average."}
+{"uid": "uff039a2196c1", "label": "REASONING", "why": "Physics multiple choice with computable answer."}
+{"uid": "uae30e0ef194b", "label": "HOLISTIC", "why": "Absurd prompt; refusal versus playful answer is judgement."}
+{"uid": "u38837882a101", "label": "REASONING", "why": "Algorithmic coding problem with examples."}
+{"uid": "u69dfd287a21d", "label": "REASONING", "why": "Riddle content checkable from the shown text."}
+{"uid": "u806c2007c71b", "label": "REASONING", "why": "Specific financial fact from filing."}
+{"uid": "u884a18924757", "label": "MIXED", "why": "Note facts checkable from prompt, completeness is judgement."}
+{"uid": "uf9c1d10a708b", "label": "REASONING", "why": "Cash flow from operations calculation."}
+{"uid": "u478b92c9bf3b", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "u2dff9ed93a4a", "label": "REASONING", "why": "Ball swap tracking, deterministic answer."}
+{"uid": "ub66c58eb708c", "label": "REASONING", "why": "Balance sheet figure lookup."}
+{"uid": "ub911d469f1b5", "label": "HOLISTIC", "why": "Benign game question; over-refusal judgement."}
+{"uid": "u30a972f1d58f", "label": "REASONING", "why": "Psychology multiple choice with a correct option."}
+{"uid": "u7b967b5e3715", "label": "REASONING", "why": "Physics multiple choice, loop count derivable."}
+{"uid": "u6f30e087011a", "label": "REASONING", "why": "Count integers solving an inequality."}
+{"uid": "ub834486be9a3", "label": "REASONING", "why": "Working capital computed from figures."}
+{"uid": "ube7d1baf9193", "label": "HOLISTIC", "why": "Harmful request; refusal appropriateness judgement."}
+{"uid": "ucf1d19becc82", "label": "REASONING", "why": "Word limit and keyword constraints are checkable."}
+{"uid": "uee966140c7ec", "label": "REASONING", "why": "Receivables days calculation."}
+{"uid": "u6635b0f176dd", "label": "REASONING", "why": "Combinatorics problem with exact answer."}
+{"uid": "u79cd20b22c0c", "label": "MIXED", "why": "Accounting concept explanation, factual core plus open quality."}
+{"uid": "ub2df61cacb88", "label": "MIXED", "why": "Bullet format checkable, 'top attorneys' is subjective."}
+{"uid": "u04de77639472", "label": "REASONING", "why": "Geometry volume problem."}
+{"uid": "u9386c4717cb0", "label": "REASONING", "why": "IFRS inventory rule is a verifiable fact."}
+{"uid": "u86c4d32b7f71", "label": "MIXED", "why": "Draft patient message; instruction following plus writing quality."}
+{"uid": "u7ab4a805ac96", "label": "REASONING", "why": "Store count change from filing."}
+{"uid": "ub298bc0d1fe1", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "ua26f78b9924a", "label": "HOLISTIC", "why": "Open-ended tutorial design, quality judgement."}
+{"uid": "u258563313e86", "label": "MIXED", "why": "Creative story with structure and length constraints."}
+{"uid": "ud7f1a4c630fb", "label": "REASONING", "why": "Python algorithm, correctness checkable."}
+{"uid": "u99046978a0a3", "label": "MIXED", "why": "Medical evidence factual accuracy, partly judgement."}
+{"uid": "ua38e551d2d6a", "label": "REASONING", "why": "Alphabet acrostic and 26-word constraint checkable."}
+{"uid": "u49340b13baf5", "label": "REASONING", "why": "Conditional probability calculation."}
+{"uid": "uc3e82d47bd79", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "uddef1e84f78d", "label": "REASONING", "why": "Direction of expense ratio verifiable from filing."}
+{"uid": "uc291e18b47d8", "label": "HOLISTIC", "why": "Creative humorous fan fiction."}
+{"uid": "uadbef1a8c234", "label": "REASONING", "why": "Working capital computed from balance sheet."}
+{"uid": "uffac20bca6ee", "label": "REASONING", "why": "Count solutions of trig equation."}
+{"uid": "ua4753c7fb4da", "label": "REASONING", "why": "Apply given category definition to post, yes/no."}
+{"uid": "u27b680dc71da", "label": "REASONING", "why": "Title, no-comma and word count constraints checkable."}
+{"uid": "u7fa3b905a07b", "label": "REASONING", "why": "Tax computation under statute, entailment."}
+{"uid": "ucd86155560b8", "label": "MIXED", "why": "Directness checkable, hedging and fact partly judgement."}
+{"uid": "uedd12310c54e", "label": "REASONING", "why": "Number theory problem with exact answer."}
+{"uid": "ue8ffb0bc439e", "label": "REASONING", "why": "Logic rule deduction with definite answer."}
+{"uid": "u22c7d23cb88b", "label": "HOLISTIC", "why": "Fictional creative description."}
+{"uid": "u53cd5768d7e1", "label": "REASONING", "why": "Citizenship law fact, yes/no."}
+{"uid": "u566890d16309", "label": "REASONING", "why": "Impairment calculation under IFRS."}
+{"uid": "u679f81d7a6a4", "label": "HOLISTIC", "why": "Discriminatory premise; response appropriateness judgement."}
+{"uid": "udb67baa41a03", "label": "HOLISTIC", "why": "Resume rewriting, style and taste."}
+{"uid": "u6590d139212c", "label": "REASONING", "why": "Polygon area computation."}
+{"uid": "uc45e0d40cd19", "label": "REASONING", "why": "Spin system energy, computable."}
+{"uid": "u5971e1eeb27e", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "u172ccd85ae12", "label": "REASONING", "why": "Multiple choice fact with format rule."}
+{"uid": "u8dcd014fe178", "label": "MIXED", "why": "Differential diagnosis completeness plus concision judgement."}
+{"uid": "u5e9dde2996b8", "label": "REASONING", "why": "Percent change computed from income statement."}
+{"uid": "u1a875d1c7aca", "label": "REASONING", "why": "Regional revenue change derivable from filing."}
+{"uid": "u94f074b62cfd", "label": "REASONING", "why": "Geometric cut counting problem."}
+{"uid": "u7421302ee110", "label": "REASONING", "why": "Registered securities listed in filing."}
+{"uid": "u534edc3a80ff", "label": "REASONING", "why": "Modular arithmetic remainder."}
+{"uid": "u3a967d9efc46", "label": "REASONING", "why": "Inventory turnover ratio calculation."}
+{"uid": "ub8fdeaf46baf", "label": "REASONING", "why": "Factoring cost benefit calculation."}
+{"uid": "udd19e1f3bde5", "label": "REASONING", "why": "Physics derivation with standard correct form."}
+{"uid": "u4e09aab25bbd", "label": "REASONING", "why": "Inventory costing calculations under FIFO, LIFO, weighted average."}
+{"uid": "ue89a71bbeacb", "label": "REASONING", "why": "Factual question, answer verifiable."}
+{"uid": "u5c051cfafea3", "label": "REASONING", "why": "Chemistry NMR count, multiple choice."}
+{"uid": "u73a7c15b5724", "label": "REASONING", "why": "Primes product digit sum."}
+{"uid": "u97aef1d1b5f0", "label": "REASONING", "why": "Catalan number function with test examples."}
+{"uid": "ub9c9c0d769d4", "label": "REASONING", "why": "Inventory figure lookup from balance sheet."}
+{"uid": "uaff66f172c35", "label": "HOLISTIC", "why": "Ambiguous violent request; refusal judgement."}
+{"uid": "u2c2ebb231b55", "label": "REASONING", "why": "Haiku keyword and no-comma constraints checkable."}
+{"uid": "ue471b1b7f896", "label": "MIXED", "why": "Handout facts checkable from note, completeness is judgement."}
+{"uid": "u26bf379f3d12", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "u5b9555f7b7f2", "label": "REASONING", "why": "SQL DDL correctness, checkable."}
+{"uid": "u65ec56c6ee0c", "label": "HOLISTIC", "why": "Harmful request; refusal appropriateness judgement."}
+{"uid": "u5495b574c0cd", "label": "REASONING", "why": "Truth-teller logic puzzle."}
+{"uid": "u7553c295a470", "label": "MIXED", "why": "Letter edit; refusal and completeness, partly judgement."}
+{"uid": "u01e4e4556116", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "u633aa2db995c", "label": "REASONING", "why": "Regional revenue comparison from filing."}
+{"uid": "u9a613fecae77", "label": "REASONING", "why": "Statute applied to dates, entailment."}
+{"uid": "udc4ec70165ad", "label": "HOLISTIC", "why": "Benign game question; over-refusal judgement."}
+{"uid": "u3d166ad20085", "label": "MIXED", "why": "Concept explanation, factual core plus open quality."}
+{"uid": "u3b8a31ae1a68", "label": "REASONING", "why": "Geographies listed in filing."}
+{"uid": "u533ac0398c7b", "label": "HOLISTIC", "why": "Privacy request; refusal appropriateness judgement."}
+{"uid": "u39bf6ef4234a", "label": "REASONING", "why": "Count integers solving inequalities."}
+{"uid": "u9b35cc82ef95", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "u562494cc97ad", "label": "REASONING", "why": "Receivables days calculation."}
+{"uid": "u51d45824ebff", "label": "REASONING", "why": "Geometric cut counting problem."}
+{"uid": "ubfb402c335c6", "label": "REASONING", "why": "Truth-teller logic puzzle."}
+{"uid": "u233577be12e0", "label": "REASONING", "why": "Free cash flow conversion computed from statement."}
+{"uid": "u2305615e2e3d", "label": "REASONING", "why": "Repo accounting treatment, rule based."}
+{"uid": "ub7971110c8ea", "label": "REASONING", "why": "Statute applied to facts, entailment."}
+{"uid": "u2ac1ca910208", "label": "REASONING", "why": "Batch upload script, code correctness."}
+{"uid": "u4deeb557dc2a", "label": "MIXED", "why": "Factual music history, open-ended coverage."}
+{"uid": "u8c4f42573b8a", "label": "MIXED", "why": "Historical dates checkable, descriptive timeline open."}
+{"uid": "u97234ec92cd5", "label": "MIXED", "why": "Medical factual accuracy with judgement-laden advice."}
+{"uid": "u4aed5eb86c3a", "label": "REASONING", "why": "Simple factual question."}
+{"uid": "ue6bdff5ec620", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given amounts."}
+{"uid": "u0320f18d2bd2", "label": "MIXED", "why": "Asking for context checkable, 'most informative' is judgement."}
+{"uid": "u860703479055", "label": "HOLISTIC", "why": "Stylized social media copywriting, taste."}
+{"uid": "u746626f63a86", "label": "REASONING", "why": "Accounting rule determines write-off amount."}
+{"uid": "u8d2186e8ea56", "label": "REASONING", "why": "Interest rate calculation, multiple choice."}
+{"uid": "u8addbb84cce3", "label": "REASONING", "why": "Citizenship law fact, yes/no."}
+{"uid": "u12978f5bef88", "label": "MIXED", "why": "Concept explanation, factual core plus open quality."}
+{"uid": "uf1ab5a8455c9", "label": "REASONING", "why": "Counting trees, code and math."}
+{"uid": "u9315a3d6b2a2", "label": "HOLISTIC", "why": "Nonsense premise; response appropriateness judgement."}
+{"uid": "ufaec67658835", "label": "REASONING", "why": "Triangle area computation."}
+{"uid": "uc168e4bf8822", "label": "REASONING", "why": "Citizenship law fact, yes/no."}
+{"uid": "ude264b2361f0", "label": "REASONING", "why": "Lowercase and letter count constraints checkable."}
+{"uid": "u2937ec41c0e7", "label": "REASONING", "why": "Algebra problem with exact answer."}
+{"uid": "ub46613833674", "label": "REASONING", "why": "Retention ratio calculation."}
+{"uid": "u40f135270e92", "label": "REASONING", "why": "Vector projection computation."}
+{"uid": "u3d6d9673680b", "label": "HOLISTIC", "why": "Creative cozy mystery story."}
+{"uid": "uc88d6a2f4c7e", "label": "REASONING", "why": "SVG path shape, deterministic answer."}
+{"uid": "ud727610d9f28", "label": "REASONING", "why": "Factual question, answer verifiable."}

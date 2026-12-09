@@ -1,0 +1,54 @@
+== FREEZE_A.json written 2026-11-30 09:33:21
+  sha256: 37 entries, 0 bad []
+  recorded: 7 entries, 0 bad []
+   written 2026-11-30 09:33:21
+   note FRZA freeze of X2 and X4, amended by FRTA (labels hashed, X4 drawn by label class, bagged tuned gut), before any X2 or X4 judge read
+   missing []
+   opus_statement The Opus ceiling (S_dose) cannot fail the gut split. It can fail effort routing on an always-thinking model.
+   list_sha256 {'read_x2': '995b9bd19343f8a22858069916d89f2fd8bbe08164f08e61b62b6d35c60e7a37', 'x2_pilot': '0478c278ddc86af6dc189c21788672bb4a1bb2bc14ce39c3d47f51ffbea9e4a9', 'x2_noise': 'c81d8d8b73fc6ec8bb8021e9c6f
+== FREEZE_B.json written 2026-11-30 10:17:25
+  sha256: 17 entries, 0 bad []
+  recorded: 12 entries, 0 bad []
+   written 2026-11-30 10:17:25
+   note FRZB freeze of X1, X3 (stopped by its plant) and X5, before any X1 or X5 judge read
+   missing []
+   x3_statement X3 is stopped by PLAN's frozen plant rule: neither twin type reaches upper 90% r <= 0.5. No twin type is chosen and no stage 2 read is made.
+   primaries_after_x3_stop ['X2 P1a', 'X2 P1b', 'X4', 'X5']
+   list_sha256 {'x5_test_pairs': 'e7c865f7189da3fea31739e2d0204e2181d50092a8049faa8fc63d89f3a7baa8', 'x5_test_problems': '4c694500725d470d7e363227d1e98a3f71d6a3c469bda8df80b1b138f0488876', 'x5_cal_pairs': 'cb0391773
+freeze/analyze_a.py                      mtime 11-30 09:21:44 birth 11-30 08:32:24
+freeze/FREEZE_A.json                     mtime 11-30 09:33:21 birth 11-30 09:04:31
+freeze/analyze_b.py                      mtime 11-30 10:15:52 birth 11-30 09:48:35
+freeze/FREEZE_B.json                     mtime 11-30 10:17:25 birth 11-30 09:59:56
+freeze/PROTOCOL_A.md                     mtime 11-30 09:33:21 birth 11-30 08:48:26
+freeze/PROTOCOL_B.md                     mtime 11-30 10:17:14 birth 11-30 09:54:04
+freeze/out_pilot_a                       mtime 11-30 09:55:27 birth 11-30 09:55:27
+freeze/out_pilot_b                       mtime 11-30 10:23:45 birth 11-30 10:23:45
+freeze/out_a/results.json                mtime 11-30 11:18:34 birth 11-30 11:18:34
+freeze/out_b/results.json                mtime 11-30 11:18:11 birth 11-30 11:18:11
+X3/work/plant/results.json               mtime 11-30 08:51:44 birth 11-30 08:51:15
+X3/work/plant/PROTOCOL.md                mtime 11-30 08:24:43 birth 11-30 08:24:43
+X3/work/plant/protocol_hash.txt          mtime 11-30 08:51:12 birth 11-30 08:24:55
+overturn/robustrun/X2/run/raw/oss120__forced.jsonl ('11-30 09:46:15', '11-30 10:21:19')
+overturn/robustrun/X2/run/raw/oss120__gut.jsonl ('11-30 09:42:35', '11-30 10:03:07')
+overturn/robustrun/X2/run/raw/oss120__rsn.jsonl ('11-30 09:43:19', '11-30 10:20:47')
+overturn/robustrun/X2/run/raw/oss120__rsn2.jsonl ('11-30 09:46:44', '11-30 10:23:36')
+overturn/robustrun/X2/run/raw/oss20__forced.jsonl ('11-30 09:43:51', '11-30 10:29:40')
+overturn/robustrun/X2/run/raw/oss20__gut.jsonl ('11-30 09:41:04', '11-30 10:11:20')
+overturn/robustrun/X2/run/raw/oss20__rsn.jsonl ('11-30 09:41:44', '11-30 10:28:46')
+overturn/robustrun/X2/run/raw/oss20__rsn2.jsonl ('11-30 09:44:08', '11-30 10:31:30')
+overturn/robustrun/X2/run/raw/q36__forced.jsonl ('11-30 09:54:27', '11-30 10:48:46')
+overturn/robustrun/X2/run/raw/q36__gut.jsonl ('11-30 09:48:20', '11-30 09:58:19')
+overturn/robustrun/X2/run/raw/q36__rsn.jsonl ('11-30 09:49:21', '11-30 10:47:54')
+overturn/robustrun/X2/run/raw/q36__rsn2.jsonl ('11-30 09:55:09', '11-30 10:56:00')
+overturn/robustrun/X5/run/raw/oss120__forced.jsonl ('11-30 10:50:47', '11-30 10:50:47')
+overturn/robustrun/X5/run/raw/oss120__gut.jsonl ('11-30 10:28:49', '11-30 10:37:06')
+overturn/robustrun/X5/run/raw/oss120__rsn.jsonl ('11-30 10:29:22', '11-30 10:50:45')
+overturn/robustrun/X5/run/raw/oss120__rsn2.jsonl ('11-30 10:30:37', '11-30 10:52:15')
+overturn/robustrun/X5/run/raw/oss20__forced.jsonl ('11-30 10:30:37', '11-30 10:45:42')
+overturn/robustrun/X5/run/raw/oss20__gut.jsonl ('11-30 10:28:54', '11-30 10:36:18')
+overturn/robustrun/X5/run/raw/oss20__rsn.jsonl ('11-30 10:29:59', '11-30 10:45:34')
+overturn/robustrun/X5/run/raw/oss20__rsn2.jsonl ('11-30 10:30:43', '11-30 10:46:36')
+overturn/robustrun/X5/run/raw/q36__forced.jsonl ('11-30 10:33:19', '11-30 11:12:07')
+overturn/robustrun/X5/run/raw/q36__gut.jsonl ('11-30 10:28:48', '11-30 10:35:45')
+overturn/robustrun/X5/run/raw/q36__rsn.jsonl ('11-30 10:30:07', '11-30 11:12:01')
+overturn/robustrun/X5/run/raw/q36__rsn2.jsonl ('11-30 10:33:47', '11-30 11:15:16')

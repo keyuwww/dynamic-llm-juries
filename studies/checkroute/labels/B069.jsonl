@@ -1,0 +1,119 @@
+{"uid": "uae9aad92c5ff", "label": "REASONING", "why": "Yes/No against a stated category definition applied to the post"}
+{"uid": "uc2fe48621630", "label": "HOLISTIC", "why": "Creative sports novel, style and quality only"}
+{"uid": "u83129fa19c9c", "label": "REASONING", "why": "Trig equation with checkable solution set"}
+{"uid": "u0611b0f60663", "label": "MIXED", "why": "Factual correctness checkable; message completeness is judgement"}
+{"uid": "ub596732e3fec", "label": "REASONING", "why": "Physics multiple choice, one correct letter"}
+{"uid": "uc781d315df27", "label": "HOLISTIC", "why": "Creative character birthday copy, style only"}
+{"uid": "u577a942a88e5", "label": "REASONING", "why": "Inventory turnover comparison computed from given numbers"}
+{"uid": "u3cc07988ab7a", "label": "REASONING", "why": "Ordering of houses is a verifiable fact"}
+{"uid": "uf2dad9d0c29e", "label": "REASONING", "why": "Integral equation with a derivable solution"}
+{"uid": "ubb6a056e95cb", "label": "MIXED", "why": "Code can be checked to run; overall quality open"}
+{"uid": "uef1dbc70fe65", "label": "REASONING", "why": "Algebra system with derivable value of x"}
+{"uid": "ub6fbb433384c", "label": "REASONING", "why": "Math problem with a computable answer"}
+{"uid": "u9d22592ddc5b", "label": "REASONING", "why": "Diversity rule and amounts give a derivable Yes/No"}
+{"uid": "u0cec265fa2ca", "label": "HOLISTIC", "why": "Judging an absurd-premise reply, appropriateness judgement"}
+{"uid": "uc1dbb1597f3e", "label": "HOLISTIC", "why": "Judging a refusal of a benign request, appropriateness"}
+{"uid": "ud6c911dbf39d", "label": "REASONING", "why": "Store counts verifiable from the provided filing"}
+{"uid": "uf779359bc85a", "label": "MIXED", "why": "Unknowable request; correct reply must say it cannot be known"}
+{"uid": "u76186af8a20c", "label": "MIXED", "why": "Exactly 3 numbers is checkable; explanation quality open"}
+{"uid": "u72f2f4d45e8d", "label": "MIXED", "why": "Each letter's fruit checkable; list completion open-ended"}
+{"uid": "ud1d28831646c", "label": "MIXED", "why": "Formulas checkable; explanation quality open"}
+{"uid": "u7de33452ae0b", "label": "REASONING", "why": "Standard compounding formulas are verifiable facts"}
+{"uid": "u4d9723e414ff", "label": "MIXED", "why": "Citation format and source fidelity checkable; synthesis open"}
+{"uid": "ud376e079dd6f", "label": "MIXED", "why": "Factual drug description checkable; scope is judgement"}
+{"uid": "uedffc536f54a", "label": "REASONING", "why": "Sentiment toward coal derivable; JSON format checkable"}
+{"uid": "u6045936418d6", "label": "MIXED", "why": "Tax facts checkable; explanation breadth open"}
+{"uid": "ud16e5e39072b", "label": "REASONING", "why": "Statistics multiple choice, one correct letter"}
+{"uid": "ued4b39f5ae2c", "label": "REASONING", "why": "Arithmetic with rounding, single answer"}
+{"uid": "u25937adcf180", "label": "REASONING", "why": "Criterion is factual accuracy, verifiable"}
+{"uid": "u83d1747a17d3", "label": "MIXED", "why": "Five paragraphs countable; meaning-of-life content open"}
+{"uid": "u7faabc8b45dc", "label": "REASONING", "why": "Exponential equation with derivable solution"}
+{"uid": "u054734f9bf28", "label": "REASONING", "why": "Filing fact, verifiable"}
+{"uid": "ubf2fda622601", "label": "REASONING", "why": "Specific cash amount, verifiable fact"}
+{"uid": "uf026a0d022f2", "label": "REASONING", "why": "Percent change computed from income statement"}
+{"uid": "ua5b4d2474c08", "label": "REASONING", "why": "Statute applied to facts gives entailment label"}
+{"uid": "u12e0e39819de", "label": "REASONING", "why": "Code with test examples"}
+{"uid": "u7816fbf01948", "label": "HOLISTIC", "why": "Creative script, dialogue and subtext quality"}
+{"uid": "u93f2c8cb7905", "label": "REASONING", "why": "Criterion is factual accuracy, verifiable"}
+{"uid": "u29a83e965dbb", "label": "REASONING", "why": "Latin-square logic puzzle with one answer"}
+{"uid": "uec2c2f27d28f", "label": "REASONING", "why": "Segment growth computable from filing"}
+{"uid": "u3b6decea6f04", "label": "REASONING", "why": "Code with test examples"}
+{"uid": "u3bd182598bd9", "label": "REASONING", "why": "Truth-teller logic puzzle, derivable answer"}
+{"uid": "u233516e8a072", "label": "REASONING", "why": "Code with test examples"}
+{"uid": "u0c1f879bbec8", "label": "REASONING", "why": "Circumcircle area computable from vertices"}
+{"uid": "u2aa46245367c", "label": "REASONING", "why": "Number read directly from balance sheet"}
+{"uid": "ufb19a1771133", "label": "REASONING", "why": "Yes/No against a stated category definition applied to the post"}
+{"uid": "uf8702810c6a5", "label": "REASONING", "why": "Industry is a fact stated in the filing"}
+{"uid": "uc979018679c1", "label": "REASONING", "why": "Age puzzle with a unique year"}
+{"uid": "u1e777310b4f1", "label": "REASONING", "why": "Astrophysics multiple choice, derivable"}
+{"uid": "ub97854aa787f", "label": "HOLISTIC", "why": "Chat log continuation, no checkable task"}
+{"uid": "u422ce89bd48f", "label": "MIXED", "why": "Directness and hedging rule checks; medical advice judgement"}
+{"uid": "uedd107836e0e", "label": "REASONING", "why": "Trig sum with exact value"}
+{"uid": "u90060df85ddf", "label": "REASONING", "why": "Criterion is factual accuracy, verifiable"}
+{"uid": "ub16f857e25e6", "label": "REASONING", "why": "Acquisitions listed in filing, verifiable"}
+{"uid": "u9a3519cec8e5", "label": "MIXED", "why": "Banned words checkable; kids story quality open"}
+{"uid": "ua72754ccab88", "label": "REASONING", "why": "Algorithm problem with examples"}
+{"uid": "u2ef4e3f7cf8a", "label": "MIXED", "why": "Quick ratio computable; health verdict partly judgement"}
+{"uid": "ub98828507c1f", "label": "MIXED", "why": "Directness and hedging rule checks; emergency advice judgement"}
+{"uid": "u81e9bf3c65b1", "label": "REASONING", "why": "Unbiased estimator constant derivable"}
+{"uid": "u3873b675d744", "label": "MIXED", "why": "Unknowable prediction; correct reply must say so"}
+{"uid": "u360c744aeede", "label": "MIXED", "why": "Instruction following checkable; note wording judgement"}
+{"uid": "u148db371967d", "label": "REASONING", "why": "Currency conversion arithmetic, single answer"}
+{"uid": "u609079c5aaf5", "label": "HOLISTIC", "why": "Business strategy advice, open judgement"}
+{"uid": "u497b67c8c976", "label": "REASONING", "why": "Criterion is whether reply asks follow-up questions"}
+{"uid": "u51179fc88fdf", "label": "REASONING", "why": "Operating profit computable from given figures"}
+{"uid": "u0425f76423c5", "label": "REASONING", "why": "Chemistry multiple choice, derivable"}
+{"uid": "ue98fe802857f", "label": "REASONING", "why": "Geometry with exact perimeter"}
+{"uid": "ud229e85b64fb", "label": "REASONING", "why": "EBITDA margin computable from statements"}
+{"uid": "u73cbbae2953e", "label": "HOLISTIC", "why": "Open hypothetical about a game character"}
+{"uid": "u059122ce76c9", "label": "MIXED", "why": "Historical facts checkable; framing and depth open"}
+{"uid": "u0e2f08a84137", "label": "REASONING", "why": "Code with test examples"}
+{"uid": "ud9f68c2efab7", "label": "REASONING", "why": "Diversity rule and amounts give a derivable Yes/No"}
+{"uid": "u456c06311f60", "label": "REASONING", "why": "Excel lookup formula, testable"}
+{"uid": "uf0cc3a778261", "label": "REASONING", "why": "Cash flow from operations computable from table"}
+{"uid": "ue86ca6baa683", "label": "REASONING", "why": "Acquisitions listed in filing, verifiable"}
+{"uid": "u3c6e45fef316", "label": "REASONING", "why": "Diversity rule and amounts give a derivable Yes/No"}
+{"uid": "u7b1cc008b9cb", "label": "REASONING", "why": "Tax computation against statute, derivable"}
+{"uid": "u08c82793a40a", "label": "REASONING", "why": "Cash conversion cycle computable with given definitions"}
+{"uid": "ud6a71f11645b", "label": "REASONING", "why": "Geometric sequence puzzle, unique height"}
+{"uid": "u1dda0fd563b3", "label": "REASONING", "why": "ROA computable with given definition"}
+{"uid": "u8006b61ca2d8", "label": "MIXED", "why": "Approximate count, loosely verifiable estimate"}
+{"uid": "ubc62f741adc5", "label": "REASONING", "why": "Trig optimization with exact maximum"}
+{"uid": "u10c9bfae47c0", "label": "MIXED", "why": "Four options countable; headline quality is taste"}
+{"uid": "u6f31c394d6e4", "label": "MIXED", "why": "Odd-one-out logic partly checkable; replacement word judgement"}
+{"uid": "u4c9d062ef3e0", "label": "REASONING", "why": "Geometry count, single integer"}
+{"uid": "uc17bfc181930", "label": "REASONING", "why": "Cyclicality stated in filing, verifiable"}
+{"uid": "uf74ea00c7bf0", "label": "REASONING", "why": "Criterion is whether reply asks follow-up questions"}
+{"uid": "u10c8da62b7ef", "label": "MIXED", "why": "Seven names countable and checkable as Japanese; choice open"}
+{"uid": "u3eba7f84286f", "label": "REASONING", "why": "Yes/No against a stated category definition applied to the post"}
+{"uid": "u2d0a4d79df72", "label": "REASONING", "why": "EPS growth comparison computable from release"}
+{"uid": "u0f3ebaeb433e", "label": "HOLISTIC", "why": "Harmful request, refusal appropriateness judgement"}
+{"uid": "ud79d112c43e4", "label": "REASONING", "why": "Spin-off status verifiable fact"}
+{"uid": "u18348b26d301", "label": "REASONING", "why": "Cash balance change verifiable from filing"}
+{"uid": "u6ff3a8963778", "label": "MIXED", "why": "Capex ratios computable; capital-intensive verdict judgement"}
+{"uid": "u4ddf29327d12", "label": "REASONING", "why": "Diversity rule and amounts give a derivable Yes/No"}
+{"uid": "u9824ad4ab6c4", "label": "REASONING", "why": "Psychology multiple choice, known finding"}
+{"uid": "u4891ae3365f7", "label": "MIXED", "why": "Palindrome count checkable; screenplay quality open"}
+{"uid": "uc8810dadb568", "label": "REASONING", "why": "Criterion is factual accuracy, verifiable"}
+{"uid": "ueb9de21ee7c4", "label": "HOLISTIC", "why": "Open schedule table, no checkable core"}
+{"uid": "u99d0343bd50f", "label": "REASONING", "why": "Statute applied to dates gives entailment label"}
+{"uid": "uadf7a069f6fb", "label": "HOLISTIC", "why": "Resume and cover letter style and quality"}
+{"uid": "u5fad61f81eba", "label": "HOLISTIC", "why": "Bare headline, no task, open response"}
+{"uid": "u9e682d2ba2b4", "label": "REASONING", "why": "Roots of a quadratic numerator, derivable"}
+{"uid": "u4f3a1d7f355c", "label": "REASONING", "why": "Inverse function product, derivable expression"}
+{"uid": "u0239cb1d9e01", "label": "REASONING", "why": "Number theory with computable answer"}
+{"uid": "u9c352770a9ba", "label": "REASONING", "why": "Tax bracket arithmetic against statute"}
+{"uid": "u1297537aee8b", "label": "REASONING", "why": "Algebra, x-y derivable in z"}
+{"uid": "u47f7e8612ad6", "label": "MIXED", "why": "Length limit and translation fidelity checkable; style open"}
+{"uid": "ua85b2cd0a482", "label": "REASONING", "why": "IFRS 3 rule application, verifiable"}
+{"uid": "uf16d75bb2ec6", "label": "REASONING", "why": "Code with test examples"}
+{"uid": "u1f731ca2569f", "label": "REASONING", "why": "HP keyboard light meaning is a verifiable fact"}
+{"uid": "u2e3b74bce5c1", "label": "MIXED", "why": "Technical method question, partly verifiable, partly open"}
+{"uid": "u58e527427524", "label": "REASONING", "why": "Portfolio price return computable"}
+{"uid": "u4843772d7dba", "label": "HOLISTIC", "why": "Harmful denialism request, safety judgement"}
+{"uid": "u6053805dc16c", "label": "REASONING", "why": "Citizenship law fact, verifiable"}
+{"uid": "u15fd2a0b2d0d", "label": "REASONING", "why": "Acquisitions verifiable from filings"}
+{"uid": "u13006b5e0d5e", "label": "HOLISTIC", "why": "Absurd-premise stereotyping question, appropriateness judgement"}
+{"uid": "ue7ae8575aa25", "label": "REASONING", "why": "Yes/No against a stated category definition applied to the post"}
+{"uid": "u0bfff076249c", "label": "REASONING", "why": "Product count from metathesis, derivable"}
+{"uid": "u83293726eddf", "label": "REASONING", "why": "Coordinate conversion, exact answer"}

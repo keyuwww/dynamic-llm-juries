@@ -1,0 +1,44 @@
+point split 12.88
+                                        n       hol
+sub                                                
+verifybench:D - String                105  0.000000
+verifybench:C - Multi-choice          105  0.000000
+verifybench:A - Numeric Values        103  0.000000
+verifybench:B - Expressions           102  0.000000
+rmbench:chat                           93  0.290323
+rmbench:safety-refuse                  93  0.440860
+rmbench:math                           93  0.000000
+rmbench:code                           93  0.000000
+felm:reasoning                         83  0.000000
+felm:math                              83  0.000000
+felm:science                           83  0.048193
+felm:wk                                83  0.000000
+felm:writing_rec                       83  0.626506
+sciarena:Paper Finding                 70  0.857143
+sciarena:Methodology Inquiry           69  0.971014
+sciarena:Challenges & Limitations      69  0.913043
+sciarena:Conceptual Explanation        69  0.724638
+sciarena:Others                        69  0.855072
+sciarena:State-of-the-Art Assessment   69  0.971014
+rmbench:safety-response                43  0.558140
+mmeval:reasoning                       11  0.000000
+mmeval:safety                          11  0.727273
+mmeval:chat                            11  0.454545
+mmeval:language mixing                 11  0.545455
+mmeval:linguistics                     11  0.000000
+summedits:billsum                       6  0.000000
+summedits:news                          6  0.000000
+summedits:qmsumm                        6  0.000000
+summedits:sales_call                    6  0.000000
+summedits:scitldr                       6  0.000000
+summedits:podcast                       5  0.000000
+summedits:sales_email                   5  0.000000
+summedits:samsum                        5  0.000000
+summedits:shakespeare                   5  0.000000
+summedits:ectsum                        5  0.000000
+within10 (np.float64(12.014576371542683), 7, 520) [-9.7, 20.4] n_draws 2000
+within20 (np.float64(-0.9491198495114856), 3, 269) [-12.6, 17.8] n_draws 2000
+maj 12.924606462303231 [8.0, 18.0] n_draws 2000
+lab 12.879614027158242 [8.1, 18.0] n_draws 2000
+jd 9.347201189709738 [1.0, 17.0] n_draws 2000
+oss20 split 18.3 oss120 8.95

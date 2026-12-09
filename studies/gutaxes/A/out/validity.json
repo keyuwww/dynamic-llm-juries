@@ -1,0 +1,172 @@
+{
+ "labels": {
+  "files": 74,
+  "bad_lines": 0,
+  "dup_uids": 0
+ },
+ "qa_labels": {
+  "files": 8,
+  "bad_lines": 0,
+  "dup_uids": 0
+ },
+ "objective_items_without_label": 0,
+ "validity": {
+  "dev": {
+   "rho": 0.2742,
+   "lo": 0.2083,
+   "hi": 0.3409,
+   "passes": true,
+   "per_bench": {
+    "mtbench_math_verdicts": {
+     "rho": 0.1662,
+     "items": 228
+    },
+    "bbeh": {
+     "rho": 0.1832,
+     "items": 207
+    },
+    "bff": {
+     "rho": 0.2456,
+     "items": 799
+    },
+    "processbench": {
+     "rho": 0.4216,
+     "items": 450
+    }
+   }
+  },
+  "held": {
+   "rho": 0.2296,
+   "lo": 0.1744,
+   "hi": 0.2839,
+   "passes": true,
+   "per_bench": {
+    "ppe": {
+     "rho": 0.2011,
+     "items": 750
+    },
+    "financebench": {
+     "rho": 0.2516,
+     "items": 970
+    }
+   }
+  },
+  "both": {
+   "rho": 0.2517,
+   "lo": 0.2064,
+   "hi": 0.2948,
+   "passes": true,
+   "per_bench": {
+    "mtbench_math_verdicts": {
+     "rho": 0.1662,
+     "items": 228
+    },
+    "bbeh": {
+     "rho": 0.1832,
+     "items": 207
+    },
+    "bff": {
+     "rho": 0.2456,
+     "items": 799
+    },
+    "processbench": {
+     "rho": 0.4216,
+     "items": 450
+    },
+    "ppe": {
+     "rho": 0.2011,
+     "items": 750
+    },
+    "financebench": {
+     "rho": 0.2516,
+     "items": 970
+    }
+   }
+  },
+  "dev_bbeh_loo": {
+   "rho": 0.274,
+   "lo": 0.2088,
+   "hi": 0.3391,
+   "passes": true,
+   "per_bench": {
+    "mtbench_math_verdicts": {
+     "rho": 0.1662,
+     "items": 228
+    },
+    "bbeh": {
+     "rho": 0.1816,
+     "items": 207
+    },
+    "bff": {
+     "rho": 0.2456,
+     "items": 799
+    },
+    "processbench": {
+     "rho": 0.4216,
+     "items": 450
+    }
+   }
+  }
+ },
+ "agreement": {
+  "n": 881,
+  "agree": 0.8002,
+  "kappa": 0.6628,
+  "qwk": 0.7585,
+  "qwk_ci": [
+   0.7213,
+   0.7928
+  ],
+  "qwk_below_0_4": false,
+  "within_one": 0.9966,
+  "confusion": {
+   "EASY": {
+    "EASY": 277,
+    "HARD": 1,
+    "MEDIUM": 52
+   },
+   "HARD": {
+    "EASY": 2,
+    "HARD": 69,
+    "MEDIUM": 28
+   },
+   "MEDIUM": {
+    "EASY": 42,
+    "HARD": 51,
+    "MEDIUM": 359
+   }
+  },
+  "first_dist": {
+   "MEDIUM": 439,
+   "EASY": 321,
+   "HARD": 121
+  },
+  "qa_dist": {
+   "MEDIUM": 452,
+   "EASY": 330,
+   "HARD": 99
+  }
+ },
+ "cramers_v_vs_checkability": {
+  "n": 8808,
+  "v": 0.1649,
+  "above_0_6": false,
+  "table": {
+   "EASY": {
+    "HOLISTIC": 704,
+    "MIXED": 577,
+    "REASONING": 2004
+   },
+   "HARD": {
+    "HOLISTIC": 19,
+    "MIXED": 101,
+    "REASONING": 1085
+   },
+   "MEDIUM": {
+    "HOLISTIC": 661,
+    "MIXED": 1022,
+    "REASONING": 2635
+   }
+  }
+ }
+}

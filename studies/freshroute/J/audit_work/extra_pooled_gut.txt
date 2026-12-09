@@ -1,0 +1,8 @@
+noref oss20 pooled-30 gut cut-off 0.216 acc 77.7
+noref oss120 pooled-30 gut cut-off -3.557 acc 77.9
+noref q36 pooled-30 gut cut-off 1.697 acc 76.9
+noref gut pooled-30 acc [np.float64(77.5), np.float64(71.8), np.float64(82.8)] | Jev tuned - gut pooled-30 [np.float64(-2.1), np.float64(-4.8), np.float64(0.6)]
+ref oss20 pooled-30 gut cut-off -2.19 acc 94.7
+ref oss120 pooled-30 gut cut-off -5.687 acc 93.2
+ref q36 pooled-30 gut cut-off -1.37 acc 95.0
+ref gut pooled-30 acc [np.float64(94.3), np.float64(92.2), np.float64(96.0)] | Jev tuned - gut pooled-30 [np.float64(0.7), np.float64(-1.1), np.float64(2.5)]

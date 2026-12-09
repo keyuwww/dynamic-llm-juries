@@ -1,0 +1,31 @@
+set,pair,units,way,n,agree,kappa,auroc
+checkroute,Jev vs Claude 1,all,two-way,8808,"[81.43, 80.26, 82.59]","[0.3936, 0.3638, 0.4216]",
+checkroute,Jev vs Claude 1,all,three-way,8808,"[66.89, 65.34, 68.43]","[0.2864, 0.2649, 0.3071]",
+checkroute,1 - p_check for Claude 1 HOLISTIC (AUROC),all,two-way,8808,,,"[0.8126, 0.7975, 0.8262]"
+checkroute,Jev vs Claude 1,pairwise,two-way,2436,"[71.14, 69.3, 72.93]","[0.2986, 0.2583, 0.3398]",
+checkroute,Jev vs Claude 1,pairwise,three-way,2436,"[57.35, 55.35, 59.34]","[0.2514, 0.2223, 0.2802]",
+checkroute,1 - p_check for Claude 1 HOLISTIC (AUROC),pairwise,two-way,2436,,,"[0.7302, 0.7083, 0.7508]"
+checkroute,Jev vs Claude 1,pointwise,two-way,6372,"[85.36, 83.97, 86.65]","[0.4269, 0.3862, 0.4689]",
+checkroute,Jev vs Claude 1,pointwise,three-way,6372,"[70.54, 68.67, 72.52]","[0.2837, 0.2541, 0.3142]",
+checkroute,1 - p_check for Claude 1 HOLISTIC (AUROC),pointwise,two-way,6372,,,"[0.8555, 0.8373, 0.8738]"
+checkroute,Jev vs Claude 1,QA,two-way,881,"[83.77, 81.19, 86.15]","[0.4303, 0.3507, 0.5098]",
+checkroute,Jev vs Claude 1,QA,three-way,881,"[68.33, 65.12, 71.62]","[0.2873, 0.2329, 0.3417]",
+checkroute,Jev vs Claude 2,QA,two-way,881,"[81.95, 79.2, 84.5]","[0.3884, 0.3093, 0.4669]",
+checkroute,Jev vs Claude 2,QA,three-way,881,"[68.33, 65.03, 71.54]","[0.2712, 0.217, 0.3285]",
+checkroute,Claude 1 vs Claude 2,QA,two-way,881,"[95.23, 93.8, 96.66]","[0.8322, 0.7802, 0.8808]",
+checkroute,Claude 1 vs Claude 2,QA,three-way,881,"[89.56, 87.38, 91.6]","[0.7959, 0.7558, 0.8335]",
+fresh,Jev vs Claude 1,all,two-way,1007,"[70.9, 68.14, 73.63]","[0.3688, 0.3118, 0.4255]",
+fresh,Jev vs Claude 1,all,three-way,1007,"[63.26, 60.28, 66.13]","[0.3449, 0.2998, 0.3909]",
+fresh,1 - p_check for Claude 1 HOLISTIC (AUROC),all,two-way,1007,,,"[0.7627, 0.7322, 0.7918]"
+fresh,Jev vs Claude 1,pairwise,two-way,499,"[67.74, 63.53, 71.74]","[0.3524, 0.2662, 0.4341]",
+fresh,Jev vs Claude 1,pairwise,three-way,499,"[61.92, 57.72, 66.33]","[0.3476, 0.2801, 0.4116]",
+fresh,1 - p_check for Claude 1 HOLISTIC (AUROC),pairwise,two-way,499,,,"[0.682, 0.6317, 0.7317]"
+fresh,Jev vs Claude 1,pointwise,two-way,508,"[74.02, 69.94, 77.73]","[0.1592, 0.0794, 0.2312]",
+fresh,Jev vs Claude 1,pointwise,three-way,508,"[64.57, 60.2, 68.54]","[0.142, 0.0757, 0.2016]",
+fresh,1 - p_check for Claude 1 HOLISTIC (AUROC),pointwise,two-way,508,,,"[0.8422, 0.791, 0.887]"
+fresh,Jev vs Claude 1,QA,two-way,101,"[72.28, 63.37, 80.22]","[0.3257, 0.1315, 0.5157]",
+fresh,Jev vs Claude 1,QA,three-way,101,"[62.38, 53.47, 72.28]","[0.2562, 0.0978, 0.4184]",
+fresh,Jev vs Claude 2,QA,two-way,101,"[75.25, 66.34, 83.17]","[0.4135, 0.2144, 0.585]",
+fresh,Jev vs Claude 2,QA,three-way,101,"[63.37, 54.46, 73.27]","[0.291, 0.1289, 0.4511]",
+fresh,Claude 1 vs Claude 2,QA,two-way,101,"[95.05, 90.1, 99.01]","[0.8752, 0.7507, 0.975]",
+fresh,Claude 1 vs Claude 2,QA,three-way,101,"[92.08, 86.14, 97.03]","[0.8586, 0.7515, 0.9459]",

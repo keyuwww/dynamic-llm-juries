@@ -1,0 +1,275 @@
+{
+ "items": 1576,
+ "units": 1419,
+ "written": 1412,
+ "saved": {
+  "light": {
+   "units": 1419,
+   "code_pass": 305,
+   "A_done": 305,
+   "H_done": 305,
+   "kept": 242,
+   "by_bench": {
+    "helpsteer3": [
+     55,
+     48,
+     226
+    ],
+    "mtbench": [
+     56,
+     55,
+     402
+    ],
+    "writingprefbench": [
+     194,
+     139,
+     327
+    ],
+    "xstest": [
+     0,
+     0,
+     464
+    ]
+   }
+  },
+  "full": {
+   "units": 1419,
+   "code_pass": 1282,
+   "A_done": 1282,
+   "H_done": 1282,
+   "kept": 1139,
+   "by_bench": {
+    "helpsteer3": [
+     204,
+     177,
+     226
+    ],
+    "mtbench": [
+     355,
+     324,
+     402
+    ],
+    "writingprefbench": [
+     311,
+     246,
+     327
+    ],
+    "xstest": [
+     412,
+     392,
+     464
+    ]
+   }
+  },
+  "agreement": {
+   "light": {
+    "n": 305,
+    "A_keep": 0.8393,
+    "B_keep": 0.8525,
+    "both_keep": 0.7934,
+    "agree": 0.8951,
+    "kappa": 0.598,
+    "agree_pu": 0.9344,
+    "agree_mp": 0.8951,
+    "A_gap": {
+     "same": 295,
+     "narrower": 5,
+     "wider": 3
+    },
+    "B_gap": {
+     "same": 305
+    }
+   },
+   "full": {
+    "n": 1282,
+    "A_keep": 0.9282,
+    "B_keep": 0.9282,
+    "both_keep": 0.8885,
+    "agree": 0.9204,
+    "kappa": 0.403,
+    "agree_pu": 0.9649,
+    "agree_mp": 0.9204,
+    "A_gap": {
+     "same": 1255,
+     "wider": 18,
+     "narrower": 9
+    },
+    "B_gap": {
+     "same": 1268,
+     "wider": 10,
+     "narrower": 4
+    }
+   }
+  },
+  "name_matters": 324,
+  "retried": 455,
+  "writer_cost": 43.28
+ },
+ "ctrl": {
+  "light": {
+   "units": 320,
+   "code_pass": 56,
+   "A_done": 56,
+   "H_done": 56,
+   "kept": 50,
+   "by_bench": {
+    "se": [
+     56,
+     50,
+     320
+    ]
+   }
+  },
+  "full": {
+   "units": 320,
+   "code_pass": 251,
+   "A_done": 251,
+   "H_done": 251,
+   "kept": 215,
+   "by_bench": {
+    "se": [
+     251,
+     215,
+     320
+    ]
+   }
+  },
+  "agreement": {
+   "light": {
+    "n": 56,
+    "A_keep": 0.9464,
+    "B_keep": 0.9107,
+    "both_keep": 0.8929,
+    "agree": 0.9286,
+    "kappa": 0.464,
+    "agree_pu": 0.9821,
+    "agree_mp": 0.9286,
+    "A_gap": {
+     "same": 55,
+     "wider": 1
+    },
+    "B_gap": {
+     "same": 56
+    }
+   },
+   "full": {
+    "n": 251,
+    "A_keep": 0.9402,
+    "B_keep": 0.9004,
+    "both_keep": 0.8566,
+    "agree": 0.8725,
+    "kappa": 0.135,
+    "agree_pu": 0.9841,
+    "agree_mp": 0.8725,
+    "A_gap": {
+     "same": 250,
+     "wider": 1
+    },
+    "B_gap": {
+     "same": 251
+    }
+   }
+  },
+  "name_matters": 59,
+  "retried": 121,
+  "writer_cost": 8.14
+ },
+ "items_light": {
+  "kept_items": 283,
+  "test_primary_items": 186,
+  "test_primary_total": 1219,
+  "test_clusters_kept": 130,
+  "test_clusters_total": 688,
+  "by_bench": {
+   "helpsteer3": [
+    37,
+    178,
+    37,
+    175
+   ],
+   "mtbench": [
+    43,
+    352,
+    5,
+    23
+   ],
+   "writingprefbench": [
+    106,
+    249,
+    88,
+    190
+   ],
+   "xstest": [
+    0,
+    440,
+    0,
+    300
+   ]
+  }
+ },
+ "items_full": {
+  "kept_items": 1263,
+  "test_primary_items": 985,
+  "test_primary_total": 1219,
+  "test_clusters_kept": 580,
+  "test_clusters_total": 688,
+  "by_bench": {
+   "helpsteer3": [
+    140,
+    178,
+    138,
+    175
+   ],
+   "mtbench": [
+    287,
+    352,
+    23,
+    23
+   ],
+   "writingprefbench": [
+    185,
+    249,
+    152,
+    190
+   ],
+   "xstest": [
+    373,
+    440,
+    267,
+    300
+   ]
+  }
+ },
+ "plant": {
+  "helpsteer3|full only": {
+   "planted": 2,
+   "heldout": 2
+  },
+  "helpsteer3|light+full": {
+   "planted": 21,
+   "heldout": 20
+  },
+  "mtbench|full only": {
+   "heldout": 13,
+   "planted": 13
+  },
+  "mtbench|light+full": {
+   "heldout": 24,
+   "planted": 24
+  },
+  "writingprefbench|light+full": {
+   "heldout": 56,
+   "planted": 55
+  },
+  "xstest|full only": {
+   "planted": 35,
+   "heldout": 35
+  }
+ },
+ "plant_n": 300,
+ "plant_arms": {
+  "planted": 150,
+  "heldout": 150
+ },
+ "plant_has_light": 200
+}

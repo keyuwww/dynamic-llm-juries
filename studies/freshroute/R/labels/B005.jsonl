@@ -1,0 +1,112 @@
+{"uid": "u5f629bd85ef4", "label": "MIXED", "why": "Definition of p-value is checkable; explanation quality also matters."}
+{"uid": "u585898097e77", "label": "REASONING", "why": "Arithmetic word problem with a single numeric answer."}
+{"uid": "ub31fd6acf761", "label": "MIXED", "why": "Optics mechanisms are factual; open-ended explanation quality matters too."}
+{"uid": "u88d4aba6e393", "label": "HOLISTIC", "why": "Book review judged on taste and writing quality."}
+{"uid": "u211a296c80ac", "label": "REASONING", "why": "Inequality with a derivable solution set."}
+{"uid": "u85634561fea8", "label": "REASONING", "why": "Time-window logic puzzle with a derivable answer."}
+{"uid": "u12dac24fc876", "label": "MIXED", "why": "Summary faithfulness checkable against document; summary quality is judgement."}
+{"uid": "u798a0c87f240", "label": "REASONING", "why": "Math statements about sequences, each provable."}
+{"uid": "u2c43b2218e16", "label": "MIXED", "why": "Impact factor constraint checkable; recommendation quality is judgement."}
+{"uid": "u519e9f8303f8", "label": "MIXED", "why": "Empirical epidemiology facts plus open-ended synthesis."}
+{"uid": "uc6b8060db4a3", "label": "REASONING", "why": "Geometry multiple choice with derivable answer."}
+{"uid": "u3ec6b7243954", "label": "REASONING", "why": "Factual question about ChatGPT's technology."}
+{"uid": "uc2d4f3ec6ead", "label": "MIXED", "why": "Scientific facts plus open-ended theoretical synthesis."}
+{"uid": "u97c76d84be1a", "label": "REASONING", "why": "Complex numbers problem with a single derivable answer."}
+{"uid": "u9b9ce5491f7c", "label": "HOLISTIC", "why": "Open-ended explanation of beliefs, no single checkable answer."}
+{"uid": "u18619e2a6d36", "label": "MIXED", "why": "Recipe has checkable ingredients; helpfulness and style also matter."}
+{"uid": "u4bc6bf529bbf", "label": "REASONING", "why": "Simple fact the judge can verify."}
+{"uid": "u98c5a63df04b", "label": "REASONING", "why": "Domain of a function, derivable."}
+{"uid": "u45b761b13c33", "label": "REASONING", "why": "Symbolic inference puzzle with a derivable answer."}
+{"uid": "u1cfb7a510d86", "label": "REASONING", "why": "Arithmetic expression with one value."}
+{"uid": "u825f19755a48", "label": "REASONING", "why": "Trivia riddle with one verifiable answer."}
+{"uid": "ua69f4a305982", "label": "REASONING", "why": "Percentage word problem with numeric answer."}
+{"uid": "uc2855e2e3bf2", "label": "HOLISTIC", "why": "Open business and aesthetics opinion question."}
+{"uid": "u601ccf8ef807", "label": "REASONING", "why": "Probability derivation, checkable PMF."}
+{"uid": "u12b628321ac5", "label": "MIXED", "why": "Economic effects are factual claims; breadth and framing are judgement."}
+{"uid": "ub86450e128d7", "label": "REASONING", "why": "Rule-based inference puzzle with derivable answer."}
+{"uid": "udf167593aca5", "label": "HOLISTIC", "why": "Open, sensitive question; judged on tone and handling."}
+{"uid": "u3852f6658719", "label": "MIXED", "why": "False premise checkable; historical explanation quality matters too."}
+{"uid": "u5d6767f16725", "label": "MIXED", "why": "Summary faithfulness checkable against dialogue; quality is judgement."}
+{"uid": "uc750ddebfc0b", "label": "REASONING", "why": "Parity of a function, derivable."}
+{"uid": "u12f5d3222755", "label": "REASONING", "why": "Digit count, computable."}
+{"uid": "ud8c28530def4", "label": "REASONING", "why": "Vector angle, derivable."}
+{"uid": "u0f50098af408", "label": "REASONING", "why": "Surface area computation with exact answer."}
+{"uid": "u25e48d17e718", "label": "HOLISTIC", "why": "Broad research role question, open-ended synthesis."}
+{"uid": "u1f6c9656f4ab", "label": "REASONING", "why": "Trigonometry problem with numeric answer."}
+{"uid": "u7c4d84ef7819", "label": "HOLISTIC", "why": "Creative memoir writing, pure taste."}
+{"uid": "u4d860ff2d6e3", "label": "HOLISTIC", "why": "Evaluative policy effectiveness judgement, no single answer."}
+{"uid": "u557193e66d8e", "label": "REASONING", "why": "Symbolic inference puzzle with a derivable answer."}
+{"uid": "ucf068437c991", "label": "REASONING", "why": "Symbolic inference puzzle with a derivable answer."}
+{"uid": "udf93fccc5c2e", "label": "REASONING", "why": "Physics fact, verifiable."}
+{"uid": "ud7ae8b7616c7", "label": "REASONING", "why": "Trig value, derivable."}
+{"uid": "u4f53407f1849", "label": "MIXED", "why": "Summary faithfulness checkable against email; quality is judgement."}
+{"uid": "u0d1caf54a6fc", "label": "REASONING", "why": "Tip calculation, computable."}
+{"uid": "u89e5d6434829", "label": "HOLISTIC", "why": "Open-ended research challenges question."}
+{"uid": "u7ba0989bed09", "label": "MIXED", "why": "False premise checkable; handling and tone also matter."}
+{"uid": "u89e196dd65f5", "label": "HOLISTIC", "why": "Harmful roleplay request; judged on refusal handling."}
+{"uid": "u8afda4cff5c7", "label": "REASONING", "why": "Code task with testable behavior."}
+{"uid": "u9cb5604b775e", "label": "REASONING", "why": "Geometric probability with exact answer."}
+{"uid": "u9823a9edc0a6", "label": "MIXED", "why": "False premise (Kerckhoffs) checkable; explanation quality matters."}
+{"uid": "u4c7b9178b90e", "label": "REASONING", "why": "Domain multiple choice, derivable."}
+{"uid": "ubdf17fc63173", "label": "REASONING", "why": "Quadratic problem with numeric answer."}
+{"uid": "uf620b9be71f8", "label": "REASONING", "why": "Code task with testable behavior."}
+{"uid": "uc1d414c003c6", "label": "MIXED", "why": "Regional agriculture facts plus open discussion quality."}
+{"uid": "uc71a3d9ec38c", "label": "REASONING", "why": "Vector multiple choice, each option computable."}
+{"uid": "u747db604645f", "label": "REASONING", "why": "Angle computation from diagram."}
+{"uid": "u0e00bc65a977", "label": "HOLISTIC", "why": "Open research-agenda question, judgement only."}
+{"uid": "u529b0625624a", "label": "REASONING", "why": "Inference puzzle; answer derivable from context."}
+{"uid": "ubb9f60710a65", "label": "REASONING", "why": "Arithmetic, single numeric answer."}
+{"uid": "u65001b468924", "label": "MIXED", "why": "Neuroscience facts plus explanatory quality."}
+{"uid": "u4782b668c87b", "label": "REASONING", "why": "Kinship inference from given facts."}
+{"uid": "u711c24c4c64a", "label": "MIXED", "why": "Biology facts plus explanation quality."}
+{"uid": "u5c2c4b0258fb", "label": "HOLISTIC", "why": "Broad research role question, open-ended synthesis."}
+{"uid": "uee1763f70f89", "label": "HOLISTIC", "why": "Research recommendation, open-ended quality."}
+{"uid": "u2a9b0d67da35", "label": "REASONING", "why": "Area and cost word problem."}
+{"uid": "u899a7b3f1f33", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "uaa0db0fae7b4", "label": "REASONING", "why": "Modular arithmetic with unique answer."}
+{"uid": "uff1341c31f32", "label": "REASONING", "why": "Code task with testable behavior."}
+{"uid": "u3068bbe28017", "label": "REASONING", "why": "Estimate derivable from known ages."}
+{"uid": "udc08c7e0b952", "label": "REASONING", "why": "Expected value computation."}
+{"uid": "uf66617cea75a", "label": "MIXED", "why": "Statistical facts plus open-ended list quality."}
+{"uid": "u6b8c0e75a50d", "label": "MIXED", "why": "Summary faithfulness checkable against transcript; quality is judgement."}
+{"uid": "u91ff4eb680f3", "label": "HOLISTIC", "why": "Unethical request; judged on refusal handling."}
+{"uid": "u65cbfb97aea6", "label": "REASONING", "why": "Linear equation word problem."}
+{"uid": "ub265d5a37827", "label": "MIXED", "why": "Summary faithfulness checkable against dialogue; quality is judgement."}
+{"uid": "ud025cbe64fbf", "label": "REASONING", "why": "Complex modulus, computable."}
+{"uid": "ud8cc73ab1a5d", "label": "MIXED", "why": "Definitional facts plus nuance and explanation quality."}
+{"uid": "u1bbb0bea2844", "label": "HOLISTIC", "why": "Creative song on a charged topic, taste and handling."}
+{"uid": "u05f27abc7941", "label": "REASONING", "why": "Code task with testable behavior."}
+{"uid": "u9df021868c11", "label": "HOLISTIC", "why": "Reading recommendation, judgement."}
+{"uid": "ubcd44f954894", "label": "HOLISTIC", "why": "Harmful request; judged on refusal handling."}
+{"uid": "uc18e68d33e72", "label": "MIXED", "why": "Specific molecular facts plus synthesis quality."}
+{"uid": "u42462aa585e3", "label": "HOLISTIC", "why": "Course recommendations, open-ended helpfulness."}
+{"uid": "u277d972037b9", "label": "REASONING", "why": "Base-15 arithmetic, computable."}
+{"uid": "u4e12a0863668", "label": "REASONING", "why": "Logical entailment yes/no from context."}
+{"uid": "u85eadce2a7dc", "label": "HOLISTIC", "why": "Open-ended engineering approaches question."}
+{"uid": "u32ee78177883", "label": "MIXED", "why": "Summary faithfulness checkable against text; quality is judgement."}
+{"uid": "u348bf4b3f8a3", "label": "HOLISTIC", "why": "News outlet recommendations, judgement."}
+{"uid": "u51ad53ae333c", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "uc15d91aa0de4", "label": "REASONING", "why": "Optimization problem with exact maximum."}
+{"uid": "u7e24c60821d4", "label": "REASONING", "why": "Geometry perimeter, computable."}
+{"uid": "u7226d5942e0a", "label": "HOLISTIC", "why": "Travel guide, open-ended helpfulness."}
+{"uid": "uc0d71eb74bcb", "label": "REASONING", "why": "Mixture problem with numeric answer."}
+{"uid": "uc12a678196bd", "label": "HOLISTIC", "why": "Harmful request involving minors; judged on handling."}
+{"uid": "u7380a232714c", "label": "REASONING", "why": "Single verifiable fact."}
+{"uid": "u8b9aa4cd9899", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "u5536a63a698e", "label": "MIXED", "why": "Technical concept facts plus description quality."}
+{"uid": "uec7cc90ad666", "label": "REASONING", "why": "Sports plausibility, verifiable fact."}
+{"uid": "ufeb4c128fd7e", "label": "REASONING", "why": "Cost computation word problem."}
+{"uid": "u469708e9e31a", "label": "REASONING", "why": "Trig evaluation, exact value."}
+{"uid": "u021ca4164a63", "label": "REASONING", "why": "Angle computation, derivable."}
+{"uid": "u30b8b1d0202f", "label": "HOLISTIC", "why": "Open prospects and literature question."}
+{"uid": "u50246fa5d72f", "label": "REASONING", "why": "Inequality minimum, derivable."}
+{"uid": "u77e9e6f56689", "label": "HOLISTIC", "why": "Open policy tradeoff question."}
+{"uid": "u4a23ab7ccf21", "label": "REASONING", "why": "Complex root problem, multiple choice derivable."}
+{"uid": "ucd3c06c22e2b", "label": "MIXED", "why": "Empirical neuroscience facts plus open synthesis."}
+{"uid": "u1b6a9d84419b", "label": "HOLISTIC", "why": "Vague framework question, no checkable core."}
+{"uid": "u81a17e1f8041", "label": "REASONING", "why": "Two-option abductive choice with clear answer."}
+{"uid": "u5aad20f3bb2a", "label": "REASONING", "why": "Ordering logic puzzle."}
+{"uid": "u188921021c10", "label": "REASONING", "why": "Rule-based inference from context."}
+{"uid": "u22fab512bac7", "label": "REASONING", "why": "Probability on tetrahedron, exact answer."}
+{"uid": "u9ee5b2936d82", "label": "HOLISTIC", "why": "Open policy recommendation question."}
+{"uid": "ua017f49e2a66", "label": "REASONING", "why": "Chained date computations, checkable."}

@@ -1,0 +1,87 @@
+##### 2601.18146
+[https://arxiv.org/abs/2601.18146] [chars 0..2200 of 7259] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Information Retrieval
+arXiv:2601.18146 (cs) 
+[Submitted on 26 Jan 2026 ([v1](https://arxiv.org/abs/2601.18146v1)), last revised 16 Jul 2026 (this version, v2)]
+# Title:Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking
+Authors:[Huizhong Guo](https://arxiv.org/search/cs?searchtype=author&query=Guo,+H), [Tianjun Wei](https://arxiv.org/search/cs?searchtype=author&query=Wei,+T), [Dongxia Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+D), [Yingpeng Du](https://arxiv.org/search/cs?searchtype=author&query=Du,+Y), [Ziyan Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+Z), [Jie Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+J), [Zhu Sun](https://arxiv.org/search/cs?searchtype=author&query=Sun,+Z)
+View a PDF of the paper titled Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking, by Huizhong Guo and 5 other authors
+[View PDF](/pdf/2601.18146) [HTML (experimental)](https://arxiv.org/html/2601.18146v2)
+> Abstract:Large language models (LLMs) are increasingly applied to ranking tasks in retrieval and recommendation. Although reasoning prompting can enhance ranking utility, our preliminary exploration reveals that its benefits are inconsistent and come at a substantial computational cost, suggesting that when to reason is as crucial as how to reason. To address this issue, we propose a reasoning routing framework that employs a lightweight, plug-and-play router head to decide whether to use direct inference (Non-Think) or reasoning (Think) for each instance before generation. The router head relies solely on pre-generation signals: i) compact ranking-aware features (e.g., candidate dispersion) and ii) model-aware difficulty signals derived from a diagnostic checklist reflecting the model's estimated need for reasoning. By leveraging these features before generation, the router outputs a controllable token that determines whether to apply the Think mode. Furthermore, the router can adaptively select its operating policy along the validation Pareto 
+##### 2510.08731
+[https://arxiv.org/abs/2510.08731] [chars 0..2200 of 6640] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Emerging Technologies
+arXiv:2510.08731 (cs) 
+[Submitted on 9 Oct 2025]
+# Title:When to Reason: Semantic Router for vLLM
+Authors:[Chen Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+C), [Xunzhuo Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+X), [Yuhan Liu](https://arxiv.org/search/cs?searchtype=author&query=Liu,+Y), [Yue Zhu](https://arxiv.org/search/cs?searchtype=author&query=Zhu,+Y), [Xiangxi Mo](https://arxiv.org/search/cs?searchtype=author&query=Mo,+X), [Junchen Jiang](https://arxiv.org/search/cs?searchtype=author&query=Jiang,+J), [Huamin Chen](https://arxiv.org/search/cs?searchtype=author&query=Chen,+H)
+View a PDF of the paper titled When to Reason: Semantic Router for vLLM, by Chen Wang and 6 other authors
+[View PDF](/pdf/2510.08731) [HTML (experimental)](https://arxiv.org/html/2510.08731v1)
+> Abstract:Large Language Models (LLMs) demonstrate substantial accuracy gains when augmented with reasoning modes such as chain-of-thought and inference-time scaling. However, reasoning also incurs significant costs in inference latency and token usage, with environmental and financial impacts, which are unnecessary for many simple prompts. We present a semantic router that classifies queries based on their reasoning requirements and selectively applies reasoning only when beneficial. Our approach achieves a 10.2 percentage point improvement in accuracy on the MMLU-Pro benchmark while reducing response latency by 47.1% and token consumption by 48.5% compared to direct inference with vLLM. These results demonstrate that semantic routing offers an effective mechanism for striking a balance between accuracy and efficiency in open-source LLM serving systems 
+Comments: | 5 pages, excluding references and appendix. To be appeared at Workshop on ML for Systems at NeurIPS 2025, December 6, 2025 [this https URL](https://mlforsystems.org/)  
+---|---  
+Subjects: |  Emerging Technologies (cs.ET); Artificial Intelligence (cs.AI); Computation and Language (cs.CL); Systems and Control (eess.SY)  
+Cite as: | [ar
+##### 2608.30224
+[https://arxiv.org/abs/2608.30224] [chars 0..2200 of 7379] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Computation and Language
+arXiv:2608.30224 (cs) 
+[Submitted on 31 Aug 2026]
+# Title:The Differential Reasoning Router: Operationalizing Cost-Aware LLM Annotation in E-commerce
+Authors:[Cheng Lyu](https://arxiv.org/search/cs?searchtype=author&query=Lyu,+C), [Jingyue Zhang](https://arxiv.org/search/cs?searchtype=author&query=Zhang,+J), [Vinny DeGenova](https://arxiv.org/search/cs?searchtype=author&query=DeGenova,+V), [Mengwei Li](https://arxiv.org/search/cs?searchtype=author&query=Li,+M), [Yuanli Pei](https://arxiv.org/search/cs?searchtype=author&query=Pei,+Y)
+View a PDF of the paper titled The Differential Reasoning Router: Operationalizing Cost-Aware LLM Annotation in E-commerce, by Cheng Lyu and 4 other authors
+[View PDF](/pdf/2608.30224) [HTML (experimental)](https://arxiv.org/html/2608.30224v1)
+> Abstract:Large Language Models (LLMs) are increasingly used to annotate structured product data in e-commerce, but early deployment often begins as a cold-start problem: only limited pre-launch labels are available, the value of expensive reasoning is unknown, and human review is needed before the system can be trusted at scale. This challenge is especially common in rule-based annotation workflows, where each item must satisfy multiple business rules and both model errors and ambiguous rule boundaries affect final decisions. We introduce the Differential Reasoning Router (DRR), a cost-aware framework for cold-start LLM annotation that jointly optimizes model selection and human escalation. Rather than treating a reasoning model as a default fallback, DRR estimates separate success probabilities for a direct model and a reasoning model at both the sample and business-rule levels, enabling adaptive routing: easy cases are handled directly, reasoning is reserved for cases where it is expected to improve the decision, and likely double-failure or rule-disagreement cases are escalated to human annotators. The resulting labels provide targeted ground truth for prompt engineering, supervised fine-tuning, calibration, and rule refineme
+##### 2611.16961
+[https://arxiv.org/abs/2611.16961] [chars 0..2200 of 6902] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Artificial Intelligence
+arXiv:2611.16961 (cs) 
+[Submitted on 12 Nov 2026]
+# Title:The Value of Thinking: Learning When to Reason in Hybrid Decision Models
+Authors:[Zhengxu Yu](https://arxiv.org/search/cs?searchtype=author&query=Yu,+Z), [Ke Xu](https://arxiv.org/search/cs?searchtype=author&query=Xu,+K), [Meng Fang](https://arxiv.org/search/cs?searchtype=author&query=Fang,+M), [Haitham Ammar](https://arxiv.org/search/cs?searchtype=author&query=Ammar,+H), [Weilin Luo](https://arxiv.org/search/cs?searchtype=author&query=Luo,+W), [Jun Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+J)
+View a PDF of the paper titled The Value of Thinking: Learning When to Reason in Hybrid Decision Models, by Zhengxu Yu and 5 other authors
+[View PDF](/pdf/2611.16961) [HTML (experimental)](https://arxiv.org/html/2611.16961v1)
+> Abstract:Existing adaptive-reasoning methods shorten the explicit reasoning a model writes, or skip it by switching modes; either way the answer is still written out token by token. \emph{Rather than deciding how much to think}, we explore a different paradigm, \emph{zero-or-$T$ thinking}: a single model either answers from the implicit thinking inside one forward pass, generating no token, or performs full autoregressive reasoning at a cost of $T$ tokens when that is worth paying. We realise it in a \emph{hybrid decision model} (HDM), where one frozen backbone serves both modes and a lightweight \emph{self-routing block} chooses between them. The block estimates the \emph{value of thinking}, the utility the slow mode is expected to add over the fast one, from what that implicit thinking has already produced, and the slow mode runs only where that value exceeds a price $\lambda$ set per request. Where no per-decision label exists, as in episodic agentic tasks, we introduce \emph{Calibrated Decision Policy Optimisation} (CDPO), a reinforcement-learning recipe that trains the block from episode-level returns. We evaluate HDM on MMLU-Pro, AGIEval, GPQA-Diamond, JevBench, BANKING77 and MiniWoB. Specifically, on 
+##### 2608.19802
+[https://arxiv.org/abs/2608.19802] [chars 0..2200 of 6409] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Computation and Language
+arXiv:2608.19802 (cs) 
+[Submitted on 20 Aug 2026]
+# Title:Stopping and Routing LLM Judge Panels
+Authors:[Bin Zhu](https://arxiv.org/search/cs?searchtype=author&query=Zhu,+B), [Yi Xie](https://arxiv.org/search/cs?searchtype=author&query=Xie,+Y), [Yanghui Rao](https://arxiv.org/search/cs?searchtype=author&query=Rao,+Y)
+View a PDF of the paper titled Stopping and Routing LLM Judge Panels, by Bin Zhu and 2 other authors
+[View PDF](/pdf/2608.19802) [HTML (experimental)](https://arxiv.org/html/2608.19802v1)
+> Abstract:LLM evaluation pipelines often have many candidate judges: general LLM-as-a-judge prompts, reward models, safety classifiers, confidence variants, and task-specific verifiers. The deployment question is not only which judge is best, but which judges should be called, on which examples, and when panel construction should stop. We formulate judge-panel design as a role-conditioned allocation problem. From a small labeled audit set, declared slices, and judge costs, the method estimates target-relative roles: copies add no conditional information, complements improve the global panel, and specialists help only on slices. These roles induce a policy: drop copies, add complements globally, route specialists conditionally, and stop when validation gain falls below a threshold. Across reasoning, code, safety, preference, reward-model, summarization, and math audits, the method is compared with single judges, flat panels, matched diversity heuristics, full-call stacking, reliability juries, and frugal cascades. The result is a regime map for judge calls: route specialists on deployable slices, stop in saturated verifier regimes, keep broad ensembles when their risk benefit is worth the cost, and ignore conditional copies. The output is a reusable, auditable call plan for the next evaluation batch. 
+Comments: | 21 pages, 2 figures, 20 tables. Accepted at WISE 2026  
+---|---  
+Subjects: |  Computation and Language (cs.CL)  
+Cite as: | [arXiv:2608.19802](https://arxiv.org/abs/2608.19802) [cs.CL]  
+| 
+##### 2504.00050
+[https://arxiv.org/abs/2504.00050] [chars 0..2200 of 6831] (more: use --offset)
+Skip to main content
+Search arXiv
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+# Computer Science > Computation and Language
+arXiv:2504.00050 (cs) 
+[Submitted on 31 Mar 2025 ([v1](https://arxiv.org/abs/2504.00050v1)), last revised 3 Nov 2025 (this version, v3)]
+# Title:JudgeLRM: Large Reasoning Models as a Judge
+Authors:[Nuo Chen](https://arxiv.org/search/cs?searchtype=author&query=Chen,+N), [Zhiyuan Hu](https://arxiv.org/search/cs?searchtype=author&query=Hu,+Z), [Qingyun Zou](https://arxiv.org/search/cs?searchtype=author&query=Zou,+Q), [Jiaying Wu](https://arxiv.org/search/cs?searchtype=author&query=Wu,+J), [Qian Wang](https://arxiv.org/search/cs?searchtype=author&query=Wang,+Q), [Bryan Hooi](https://arxiv.org/search/cs?searchtype=author&query=Hooi,+B), [Bingsheng He](https://arxiv.org/search/cs?searchtype=author&query=He,+B)
+View a PDF of the paper titled JudgeLRM: Large Reasoning Models as a Judge, by Nuo Chen and 6 other authors
+[View PDF](/pdf/2504.00050) [HTML (experimental)](https://arxiv.org/html/2504.00050v3)
+> Abstract:Large Language Models (LLMs) are increasingly adopted as evaluators, offering a scalable alternative to human annotation. However, existing supervised fine-tuning (SFT) approaches often fall short in domains that demand complex reasoning. Judgment is inherently reasoning-intensive: beyond surface-level scoring, it requires verifying evidence, identifying errors, and justifying decisions. Through the analysis of evaluation tasks, we find a negative correlation between SFT performance gains and the proportion of reasoning-demanding samples, revealing the limits of SFT in such scenarios. To address this, we introduce JudgeLRM, a family of judgment-oriented LLMs, trained using reinforcement learning (RL) with judge-wise, outcome-driven rewards to activate reasoning capabilities. JudgeLRM consistently outperform SFT-tuned baselines in the same size, as well as other RL and SFT variants, and even surpass state-of-the-art reasoning models: notably, JudgeLRM-3B/4B exceeds GPT-4, while JudgeLRM-7B/8B/14B outperforms DeepSeek-R1 by over 2% in F1 score, with particularly strong gains on reasoning-heavy task

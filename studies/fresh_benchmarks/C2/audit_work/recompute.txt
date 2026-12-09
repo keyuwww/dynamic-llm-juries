@@ -1,0 +1,43 @@
+items 1982
+oss20 orig: rows 1982, unique ids 1982, ids not in items 0, items missing 0, bad params 0, juror field ok True, order field ok True
+oss20 swap: rows 1982, unique ids 1982, ids not in items 0, items missing 0, bad params 0, juror field ok True, order field ok True
+q36 orig: rows 1982, unique ids 1982, ids not in items 0, items missing 0, bad params 0, juror field ok True, order field ok True
+q36 swap: rows 1982, unique ids 1982, ids not in items 0, items missing 0, bad params 0, juror field ok True, order field ok True
+margin parse mismatches vs stored (sign-flipped) margin: 0; gold field mismatches vs item label: 0
+oss20 token set: {'A': 2183, 'B': 1781}
+q36 token set: {'B': 2003, 'A': 1961}
+unparsed orig 0, swap 0
+split mismatches (within the table, rank order) 0; pilot-flag mismatches 0; shown-order/label mismatches 0
+cal rows 1678, scored test rows 2040, items 1020, clusters 1020
+frozen test row order matches mine: True; T30 ok-matrix cell disagreements 8 of 408000; BAL 16
+
+## Primary D = SWAVG - mean_k T30_k
+pooled +3.71 [+2.01, +5.43]; acc SWAVG 75.49, T30 71.78, RAW 71.72
+  oss20: +5.99 [+3.79, +8.23]; acc SWAVG 74.02, T30 68.03, RAW 67.35, swapped alone 69.90
+  q36: +1.43 [-0.39, +3.30]; acc SWAVG 76.96, T30 75.53, RAW 76.08, swapped alone 74.12
+  benchmarks equal: +3.68 [+2.04, +5.27]
+  mmeval: +4.96 [+2.69, +7.27] n 724
+  rmbench: +3.21 [+0.83, +5.73] n 592
+  sciarena: +2.87 [-0.75, +6.68] n 724
+  per-draw D_k: 2.5% +2.20, 97.5% +4.95, share >= +1 1.000
+    oss20: share > 0 1.000, range [+3.14, +8.14]
+    q36: share > 0 0.950, range [-0.98, +4.12]
+verdict by frozen rule: CONFIRMED
+
+## Secondaries
+ok_SW - ok_BAL: +2.66 [+1.15, +4.10]; oss20 +4.89 [+2.79, +7.12]; q36 +0.43 [-1.26, +2.16]
+ok_SW - ok_RAW: +3.77 [+2.16, +5.59]; oss20 +6.67 [+3.92, +9.41]; q36 +0.88 [-0.88, +2.55]
+ok_RAW - ok_T30: -0.06 [-1.41, +1.38]; oss20 -0.67 [-2.78, +1.55]; q36 +0.55 [-1.03, +2.15]
+ok_SW - ok_T30_1: +3.14 [+0.98, +5.34]; oss20 +4.80 [+1.96, +7.65]; q36 +1.47 [-1.08, +4.02]
+ok_RAW - ok_BAL: -1.11 [-2.30, +0.08]; oss20 -1.78 [-3.96, +0.33]; q36 -0.45 [-1.66, +0.73]
+  oss20: accept-A orig 53.2%, swapped 57.0% (shown A of the swapped prompt), gold A 46.7%, swap consistency 58.6%, corr(m, m_sw) +0.49
+     inconsistent rows 422: SWAVG 63.0, RAW 46.9, T30 55.1
+  q36: accept-A orig 46.9%, swapped 51.2% (shown A of the swapped prompt), gold A 46.7%, swap consistency 83.7%, corr(m, m_sw) +0.85
+     inconsistent rows 166: SWAVG 61.4, RAW 56.0, T30 53.7
+
+## Audit extras (exploratory, mine)
+SWAVG - mean T30 fit on the swap-averaged margin m2 (do labels help once both orders are read?): +1.35 [+0.05, +2.69]; oss20 +1.19 [-0.38, +2.81]; q36 +1.52 [+0.01, +3.01]
+  acc T30 on m2 74.14
+  without mmeval: +3.03 [+0.84, +5.47]
+  without rmbench: +3.92 [+1.78, +6.09]
+  without sciarena: +4.18 [+2.54, +5.86]

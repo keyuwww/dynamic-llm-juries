@@ -1,0 +1,21 @@
+frozen_at 2026-11-30 06:19:35 files 122 jev_dir_at_freeze ['choice_mock.jsonl', 'choice_para_mock.jsonl', 'choice_retest_mock.jsonl', 'noul_mock.jsonl', 'noul_para_mock.jsonl', 'noul_retest_mock.jsonl']
+mismatched ['overturn/freshroute/JC/code/run_jev_classify.py']
+frozen copy matches FREEZE hash: True
+not hashed: overturn/freshroute/JC/code/mock_run.log
+not hashed: overturn/freshroute/JC/code/selftest.log
+not hashed: overturn/freshroute/JC/code/selftest.pid
+mtime 06:14:32 overturn/freshroute/JC/code/analyze.py
+mtime 06:34:10 overturn/freshroute/JC/code/selftest.txt
+mtime 06:15:00 overturn/freshroute/JC/code/freeze.py
+mtime 06:33:32 overturn/freshroute/JC/code/run_jev_classify.py
+mtime 06:19:35 overturn/freshroute/JC/FREEZE.json
+mtime 06:27:06 overturn/freshroute/JC/jev/choice.jsonl
+mtime 21:14:33 overturn/freshroute/JC/jev/choice_mock.jsonl
+mtime 06:09:37 overturn/freshroute/JC/jev/choice_para_mock.jsonl
+mtime 21:24:37 overturn/freshroute/JC/jev/choice_retest_mock.jsonl
+mtime 06:25:45 overturn/freshroute/JC/jev/noul.jsonl
+mtime 21:14:33 overturn/freshroute/JC/jev/noul_mock.jsonl
+mtime 06:09:37 overturn/freshroute/JC/jev/noul_para_mock.jsonl
+mtime 21:24:37 overturn/freshroute/JC/jev/noul_retest_mock.jsonl
+real outputs ['overturn/freshroute/JC/jev/choice.jsonl', 'overturn/freshroute/JC/jev/noul.jsonl']
+out/ exists: False

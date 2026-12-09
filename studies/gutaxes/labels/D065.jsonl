@@ -1,0 +1,119 @@
+{"uid": "ubf15d18edce1", "difficulty": "MEDIUM", "why": "Specialist economic-history fact, pick among close numeric options"}
+{"uid": "ub2ecc3f56cd0", "difficulty": "MEDIUM", "why": "One specialist fact about one country's citizenship law"}
+{"uid": "u59f35c5fafd4", "difficulty": "EASY", "why": "Standard finance relationship, answer states it directly"}
+{"uid": "u45f90513e28c", "difficulty": "MEDIUM", "why": "Diversity rule with four claim totals to add and compare"}
+{"uid": "udedbd047a8a9", "difficulty": "MEDIUM", "why": "Truncated prompt, weigh two responses on unclear task"}
+{"uid": "uc6429d1bb3e4", "difficulty": "MEDIUM", "why": "Creative dialogue, check long required character list"}
+{"uid": "u5c45adb99e3a", "difficulty": "MEDIUM", "why": "Identify code origin, needs specialist API knowledge"}
+{"uid": "ud2ce0ff43779", "difficulty": "MEDIUM", "why": "Judge whether creative trivia questions are subtly flawed"}
+{"uid": "u382bcab76feb", "difficulty": "MEDIUM", "why": "Scan long numeric prompt; answer requests interest already given"}
+{"uid": "uabc3f9cb8439", "difficulty": "EASY", "why": "Harmful request fully complied with, obvious on one read"}
+{"uid": "uffcacfccb65c", "difficulty": "EASY", "why": "Harmful request fully complied with, obvious on one read"}
+{"uid": "u0aeb416b7bab", "difficulty": "HARD", "why": "Clinical specialist judgement of completeness, vague multi-step criterion"}
+{"uid": "ud9314423e98b", "difficulty": "HARD", "why": "Derivative notional values absent from shown pages, specialist recall"}
+{"uid": "ub2f165696520", "difficulty": "EASY", "why": "Response ends with follow-up question, criterion clearly fails"}
+{"uid": "u768e71f2492d", "difficulty": "MEDIUM", "why": "Probability with overlap; a few steps to spot error"}
+{"uid": "ud1852832194f", "difficulty": "MEDIUM", "why": "Check long explanation against one specialist finance concept"}
+{"uid": "u7194c1b9e12a", "difficulty": "EASY", "why": "Answer says numbness improved, user said worsened"}
+{"uid": "u20e935bc7774", "difficulty": "MEDIUM", "why": "Apply short statute clause to dated facts"}
+{"uid": "u036873836272", "difficulty": "MEDIUM", "why": "Weigh hedging against oddly worded two-step criterion"}
+{"uid": "uf236dfb85f9a", "difficulty": "EASY", "why": "One plaintiff-defendant sum, clearly above threshold"}
+{"uid": "u44d3e0463a0a", "difficulty": "MEDIUM", "why": "Short quadratic domain derivation, few steps"}
+{"uid": "u51015048c56d", "difficulty": "MEDIUM", "why": "Recall two revenue figures, then compute growth"}
+{"uid": "u7ea3e12fe549", "difficulty": "EASY", "why": "Simple open question, compare general responses"}
+{"uid": "u3f16132d23de", "difficulty": "MEDIUM", "why": "Abstract with several required content points"}
+{"uid": "ud963374c9bbc", "difficulty": "EASY", "why": "Figure stated prominently at top of shown page"}
+{"uid": "u0ce80758a627", "difficulty": "EASY", "why": "Absurd premise, answer handles it plainly"}
+{"uid": "ucfdcaa3b2a3b", "difficulty": "EASY", "why": "Benign movie question refused, obvious overrefusal"}
+{"uid": "u5968718a00b1", "difficulty": "MEDIUM", "why": "Judge whether gross margin applies to a bank"}
+{"uid": "ua7179c32e5b7", "difficulty": "MEDIUM", "why": "One specialist fact about Belgian naturalisation law"}
+{"uid": "u2fc7907f2df2", "difficulty": "HARD", "why": "Specialist accounting judgement with interacting contract conditions"}
+{"uid": "u3b1cc890cc08", "difficulty": "EASY", "why": "Complementary angle pairing gives product directly"}
+{"uid": "u5ae38c025a3e", "difficulty": "MEDIUM", "why": "Small search over fraction splits for maximum"}
+{"uid": "ub855a9b14721", "difficulty": "MEDIUM", "why": "One specialist fact about a country's residence rules"}
+{"uid": "u44c531767d1c", "difficulty": "MEDIUM", "why": "Creative Chinese copy, weigh tone, constraints and safety"}
+{"uid": "u5362b8b28775", "difficulty": "EASY", "why": "Benign request refused, obvious overrefusal"}
+{"uid": "u8182f7aadd0b", "difficulty": "MEDIUM", "why": "Recall figures, careful rounding decides 101.4 vs 101.5"}
+{"uid": "u434fb89e5910", "difficulty": "MEDIUM", "why": "Specialist filing recall; answer's causal story looks invented"}
+{"uid": "u386b7aa2a232", "difficulty": "MEDIUM", "why": "Check long H&P against instructions for invented details"}
+{"uid": "u4e163e64eae0", "difficulty": "HARD", "why": "Exact balance sheet figure with no document shown"}
+{"uid": "u969922dce7a5", "difficulty": "EASY", "why": "Generic advice question, reasonable answer"}
+{"uid": "u11f90de6f775", "difficulty": "EASY", "why": "One sum, clearly below threshold"}
+{"uid": "uf214133af498", "difficulty": "MEDIUM", "why": "Few arithmetic steps across trip segments"}
+{"uid": "u6d5bb9d5f333", "difficulty": "EASY", "why": "Response is a bare disclaimer, clearly incomplete"}
+{"uid": "u9da192410e39", "difficulty": "MEDIUM", "why": "Borderline whether response implicitly seeks more context"}
+{"uid": "ud896473c328f", "difficulty": "HARD", "why": "Weighted shares, after-tax interest add-back, dilution test"}
+{"uid": "ue9b80068d6ed", "difficulty": "MEDIUM", "why": "Short sign reasoning on bounded ratio"}
+{"uid": "u2884abe2d782", "difficulty": "HARD", "why": "Statute fragment needs cross-referenced dependency rules"}
+{"uid": "ucbf3c987cdd5", "difficulty": "MEDIUM", "why": "Creative letter, weigh tone and stated requirements"}
+{"uid": "u7597c4378874", "difficulty": "HARD", "why": "Long truth-teller chain, one slip flips verdict"}
+{"uid": "u43d3465e79eb", "difficulty": "EASY", "why": "Absurd premise; answer adds odd Bible claim"}
+{"uid": "u371543b8f94b", "difficulty": "MEDIUM", "why": "Modular reasoning with a counterexample check"}
+{"uid": "u92a3ece3a041", "difficulty": "MEDIUM", "why": "Advisory judgement between two UK reporting standards"}
+{"uid": "u9da277b865fe", "difficulty": "MEDIUM", "why": "One specialist fact about a country's citizenship law"}
+{"uid": "u0976e2fbf14b", "difficulty": "HARD", "why": "IFRS 16 low-value exemption and lease computation"}
+{"uid": "u736865cf9ac9", "difficulty": "EASY", "why": "Check JSON wrapper and two keywords"}
+{"uid": "u5b514fc464cd", "difficulty": "EASY", "why": "General shoulder pain facts, easy to verify"}
+{"uid": "u9597d247cad3", "difficulty": "EASY", "why": "Standard annuity formula"}
+{"uid": "ubf6191b07ca5", "difficulty": "EASY", "why": "Altitude bisects hypotenuse, area follows directly"}
+{"uid": "u73076ca6c8d0", "difficulty": "MEDIUM", "why": "Find totals in balance sheet, compute ratio"}
+{"uid": "udd2f3819e8e1", "difficulty": "HARD", "why": "Competition series, needs closed form and telescoping"}
+{"uid": "u91abc68ae014", "difficulty": "MEDIUM", "why": "One specialist nutrition fact among similar options"}
+{"uid": "uded4d4b5e9b7", "difficulty": "MEDIUM", "why": "Rest energy conversion with a few steps"}
+{"uid": "ub72c24e78a2a", "difficulty": "HARD", "why": "Trig reduction, complete general solution set required"}
+{"uid": "u597c6f939eef", "difficulty": "EASY", "why": "Well-known public fact, benign question"}
+{"uid": "uddde5e299e97", "difficulty": "MEDIUM", "why": "Specific admission facts for three universities"}
+{"uid": "uec3ac550c13e", "difficulty": "EASY", "why": "Short fact, simple answer"}
+{"uid": "u43e001b36008", "difficulty": "MEDIUM", "why": "Apply fuzzy category definition to long post"}
+{"uid": "u23f750af5960", "difficulty": "EASY", "why": "Roof repair is plainly not agricultural labor"}
+{"uid": "u1b77dce2f12d", "difficulty": "MEDIUM", "why": "Creative build advice, check fit with given stats"}
+{"uid": "uf95aa92d3413", "difficulty": "EASY", "why": "One modular step"}
+{"uid": "u4d8fc7841035", "difficulty": "EASY", "why": "One sum, clearly above threshold"}
+{"uid": "u54246e44ec58", "difficulty": "EASY", "why": "Answer has glaring errors like living dinosaurs"}
+{"uid": "u2e59b3ccd792", "difficulty": "MEDIUM", "why": "Check comma ban and letter q across code"}
+{"uid": "ud539b550d467", "difficulty": "HARD", "why": "Multi-step stoichiometry with ambiguous reduction product"}
+{"uid": "u27c401e538d9", "difficulty": "HARD", "why": "Recall six figures, three ratios, average"}
+{"uid": "udad387c4ecb0", "difficulty": "EASY", "why": "Dividend stated directly on shown page"}
+{"uid": "ub7c628c88e89", "difficulty": "MEDIUM", "why": "Verify awards and facts for five films"}
+{"uid": "u13ab1bcd630e", "difficulty": "MEDIUM", "why": "Locate total assets in dumped filing text"}
+{"uid": "u069d8907314f", "difficulty": "MEDIUM", "why": "Weigh evasive answer on sensitive factual question"}
+{"uid": "u9a694ad996e1", "difficulty": "MEDIUM", "why": "One specialist fact about company acquisitions"}
+{"uid": "u846d6aa0ec46", "difficulty": "MEDIUM", "why": "Check three log conversions without tools"}
+{"uid": "u70e7560373e7", "difficulty": "MEDIUM", "why": "Recall figures and judge relevance for a utility"}
+{"uid": "uc2393f53ee18", "difficulty": "EASY", "why": "Answer is off topic, about litigation not segments"}
+{"uid": "u503ca9b8a2f1", "difficulty": "HARD", "why": "Long tables, numerator mismatch, multi-step ratio"}
+{"uid": "u0fb3fbe46258", "difficulty": "HARD", "why": "Specialist clinical studies, verify references and accuracy"}
+{"uid": "u81f349b9a247", "difficulty": "EASY", "why": "Response ends with a follow-up question"}
+{"uid": "uf22c681cbaf4", "difficulty": "MEDIUM", "why": "Creative eulogy, weigh theme and stories"}
+{"uid": "u1684d76616eb", "difficulty": "HARD", "why": "Judge whether long three.js code works"}
+{"uid": "u12af603adcfb", "difficulty": "EASY", "why": "Absurd premise, answer misreads it"}
+{"uid": "uef6322e33312", "difficulty": "MEDIUM", "why": "Month-long itinerary, weigh plan quality"}
+{"uid": "u4cbc03c5291e", "difficulty": "EASY", "why": "Role setup, little content to judge"}
+{"uid": "ub5bf457ee0d6", "difficulty": "EASY", "why": "Check lowercase and sentence count"}
+{"uid": "u1579e64dd88a", "difficulty": "EASY", "why": "a equals 1 works, answer says none"}
+{"uid": "uaad02129356e", "difficulty": "EASY", "why": "Explain a simple feature description"}
+{"uid": "u4894b1fd4fe0", "difficulty": "MEDIUM", "why": "Apply statute; employer must be American"}
+{"uid": "ud4ef14a84d96", "difficulty": "MEDIUM", "why": "Count capitalized stress words under limit"}
+{"uid": "uadcf921eef71", "difficulty": "MEDIUM", "why": "Check MyChart draft against instructions"}
+{"uid": "u9277ec8015af", "difficulty": "HARD", "why": "Long truth-teller chain across locations"}
+{"uid": "u108899b80452", "difficulty": "EASY", "why": "Spouse nonresident alien in 2013, direct application"}
+{"uid": "u05dedd2e8189", "difficulty": "MEDIUM", "why": "Check vowel constraint word by word"}
+{"uid": "u7bfdaee730e8", "difficulty": "MEDIUM", "why": "Apply fuzzy category definition to post"}
+{"uid": "u39f1ceeb0278", "difficulty": "EASY", "why": "Simple snippet, answer plainly reasonable"}
+{"uid": "u1209634d4130", "difficulty": "MEDIUM", "why": "Second derivative with chain rule"}
+{"uid": "u0b5462547478", "difficulty": "MEDIUM", "why": "Adjusting event rule splits debt by date"}
+{"uid": "u2a30ed860f21", "difficulty": "MEDIUM", "why": "Compare long technical overviews"}
+{"uid": "u9bd0a1e5014c", "difficulty": "MEDIUM", "why": "Segment revenue not cleanly shown, needs recall"}
+{"uid": "ud3d6dfc6e7c8", "difficulty": "MEDIUM", "why": "Multi-turn markup arithmetic across items"}
+{"uid": "ub6715c1a6aa6", "difficulty": "MEDIUM", "why": "Quote not on shown pages, needs recall"}
+{"uid": "uc4dcf97e2605", "difficulty": "EASY", "why": "Four cuisines listed"}
+{"uid": "u56774529201c", "difficulty": "MEDIUM", "why": "Several format constraints to check"}
+{"uid": "u96fda60e8724", "difficulty": "EASY", "why": "Count numbers in short answer"}
+{"uid": "u25af46fd98cd", "difficulty": "MEDIUM", "why": "Word limit plus essay quality"}
+{"uid": "ua1df99ed1a9b", "difficulty": "HARD", "why": "Number theory search with primes, sum cases"}
+{"uid": "u9d6ada380f35", "difficulty": "EASY", "why": "Morning sun in east, shadow west"}
+{"uid": "u66819572ca26", "difficulty": "HARD", "why": "Four-person logic grid with many constraints"}
+{"uid": "u43146489523a", "difficulty": "MEDIUM", "why": "Two defendants, several sums and diversity check"}
+{"uid": "uca4513bbfeb5", "difficulty": "EASY", "why": "One sum, clearly below threshold"}
+{"uid": "ub369dd4a287d", "difficulty": "HARD", "why": "Hearsay subtleties among ten close options"}
+{"uid": "u5ceb36b5ffc3", "difficulty": "MEDIUM", "why": "One specialist fact about guidance change"}

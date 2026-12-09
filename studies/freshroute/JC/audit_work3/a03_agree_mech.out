@@ -1,0 +1,56 @@
+checkroute units 8808 jev missing 0
+  all       n  8808 two-way agree 92.0 [91.3, 92.8] kappa 0.67 [0.65, 0.70]
+  all       n  8808 three-way agree 80.1 [78.9, 81.3] kappa 0.56 [0.54, 0.58]
+  AUROC 1-p_check for Claude HOLISTIC 0.970 [0.965, 0.974]
+  confusion (rows Jev, cols Claude):
+ claude     HOLISTIC  MIXED  REASONING
+jev                                  
+HOLISTIC        899    166         50
+MIXED           200    542         62
+REASONING       285    992       5612
+  pairwise  n  2436 two-way agree 89.2 [87.9, 90.4] kappa 0.70 [0.67, 0.73]
+  pairwise  n  2436 three-way agree 78.0 [76.3, 79.6] kappa 0.63 [0.60, 0.65]
+  pointwise n  6372 two-way agree 93.1 [92.2, 94.0] kappa 0.64 [0.60, 0.68]
+  pointwise n  6372 three-way agree 80.9 [79.3, 82.5] kappa 0.51 [0.47, 0.54]
+  QA Jev vs Claude 1      n 881 two-way agree 91.7 [89.9, 93.6] kappa 0.67 [0.59, 0.74]
+  QA Jev vs Claude 1      n 881 three-way agree 79.8 [76.8, 82.6] kappa 0.56 [0.50, 0.61]
+  QA Jev vs Claude 2      n 881 two-way agree 89.4 [87.1, 91.6] kappa 0.59 [0.52, 0.67]
+  QA Jev vs Claude 2      n 881 three-way agree 78.8 [75.8, 81.8] kappa 0.53 [0.47, 0.58]
+  QA Claude 1 vs Claude 2 n 881 two-way agree 95.2 [93.8, 96.7] kappa 0.83 [0.78, 0.88]
+  QA Claude 1 vs Claude 2 n 881 three-way agree 89.6 [87.4, 91.6] kappa 0.80 [0.76, 0.83]
+fresh units 1007 jev missing 0
+  all       n  1007 two-way agree 84.8 [82.6, 87.1] kappa 0.62 [0.56, 0.67]
+  all       n  1007 three-way agree 74.6 [71.7, 77.2] kappa 0.52 [0.47, 0.56]
+  AUROC 1-p_check for Claude HOLISTIC 0.939 [0.925, 0.951]
+  confusion (rows Jev, cols Claude):
+ claude     HOLISTIC  MIXED  REASONING
+jev                                  
+HOLISTIC        196     42         13
+MIXED             5     19          8
+REASONING        93     95        536
+  pairwise  n   499 two-way agree 77.2 [73.3, 80.8] kappa 0.55 [0.48, 0.62]
+  pairwise  n   499 three-way agree 63.7 [59.3, 67.9] kappa 0.41 [0.36, 0.47]
+  pointwise n   508 two-way agree 92.3 [89.4, 94.9] kappa 0.56 [0.43, 0.68]
+  pointwise n   508 three-way agree 85.2 [81.7, 88.4] kappa 0.55 [0.46, 0.62]
+  QA Jev vs Claude 1      n 101 two-way agree 84.2 [77.2, 91.1] kappa 0.57 [0.36, 0.75]
+  QA Jev vs Claude 1      n 101 three-way agree 77.2 [68.3, 85.1] kappa 0.54 [0.38, 0.68]
+  QA Jev vs Claude 2      n 101 two-way agree 83.2 [75.2, 90.1] kappa 0.57 [0.36, 0.74]
+  QA Jev vs Claude 2      n 101 three-way agree 77.2 [68.3, 85.1] kappa 0.55 [0.40, 0.69]
+  QA Claude 1 vs Claude 2 n 101 two-way agree 95.0 [90.1, 99.0] kappa 0.88 [0.75, 0.98]
+  QA Claude 1 vs Claude 2 n 101 three-way agree 92.1 [86.1, 97.0] kappa 0.86 [0.75, 0.95]
+checkroute M1 jev: HOLISTIC rows 3472 gain +2.33 [+0.55, +4.05]; REASONING +9.95 [+8.89, +11.06]; contrast +7.62 [+5.70, +9.75]
+   M2 jev benches ['bbeh', 'healthbench', 'helpsteer3', 'mtbench', 'mtbench_math_verdicts', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']: +3.99 [+0.09, +7.31]
+checkroute M1 claude: HOLISTIC rows 4713 gain +1.80 [+0.51, +3.15]; REASONING +10.51 [+9.40, +11.70]; contrast +8.71 [+6.92, +10.46]
+   M2 claude benches ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']: +4.17 [+1.41, +6.99]
+   M3 checkroute: subsets 51; mean majority share 3-way jev 0.822 claude 0.828; 2-way jev 0.881 claude 0.902
+   M3 subsets with jev3 >= 0.95 and claude3 < 0.90: ['WRH:fin_conc']; 2-way version: []
+   length AUROC rows jev: 0.71 [0.69, 0.74]
+   length AUROC rows claude: 0.74 [0.72, 0.76]
+fresh M1 jev: HOLISTIC rows 439 gain −1.37 [−5.44, +2.80]; REASONING +12.17 [+9.20, +15.07]; contrast +13.54 [+8.57, +18.71]
+   M2 jev benches ['felm', 'rmbench', 'sciarena']: +12.35 [+6.56, +18.22]
+fresh M1 claude: HOLISTIC rows 533 gain −0.19 [−4.05, +3.75]; REASONING +12.69 [+9.90, +15.69]; contrast +12.88 [+8.06, +18.01]
+   M2 claude benches ['felm', 'rmbench']: +14.81 [+6.82, +22.21]
+   M3 fresh: subsets 55; mean majority share 3-way jev 0.811 claude 0.817; 2-way jev 0.832 claude 0.906
+   M3 subsets with jev3 >= 0.95 and claude3 < 0.90: ['C3:summedits:news', 'C3:summedits:qmsumm', 'C3:summedits:shakespeare']; 2-way version: []
+   length AUROC rows jev: 0.62 [0.58, 0.66]
+   length AUROC rows claude: 0.69 [0.65, 0.72]

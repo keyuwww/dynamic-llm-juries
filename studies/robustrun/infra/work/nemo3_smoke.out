@@ -1,0 +1,9 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+21:12:19 waking nemo3
+21:15:51 up after 211.4s: nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16
+21:16:02 nothink: {"wall_s": 11.1, "out_tokens": 38868, "tok_per_s": 3486.4, "parse": 0.9921875, "acc": 0.984375, "pairable": 2, "truncated": 0.0, "mean_out": 303.65625, "p90_out": 500.29999999999995}
+21:16:35 think: {"wall_s": 32.8, "out_tokens": 96859, "tok_per_s": 2949.5, "parse": 1.0, "acc": 0.9921875, "pairable": 1, "truncated": 0.0, "mean_out": 756.7109375, "p90_out": 1455.3999999999999}
+Are you sure you want to stop container 'ta-01M8N3JZ5F1TQ4A4VZ6E6JCJ4R'? [y/N]: 
+Aborted: no interactive terminal detected. Rerun with --yes (-y) to skip confirmation.
+21:16:36 stopped ta-01M8N3JZ5F1TQ4A4VZ6E6JCJ4R
+21:16:36 NEMO3 SMOKE DONE

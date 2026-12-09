@@ -1,0 +1,88 @@
+{
+ "opus|low|sm": {
+  "n": 10,
+  "errors": 0,
+  "parse": 10,
+  "gate_pass": 7,
+  "trunc": 0,
+  "thinking": 3,
+  "n_out_mean": 129.2,
+  "n_out_max": 520,
+  "n_in_mean": 1540.0,
+  "cost": 0.0874,
+  "models": {
+   "claude-opus-5-5": 10
+  },
+  "backends": {
+   "googlevertexai-dev-global": 6,
+   "bedrock-dev-us-west-1": 1,
+   "anthropic-dev": 2,
+   "bedrock-dev-us-east-1": 1
+  }
+ },
+ "opus|low|se": {
+  "n": 20,
+  "errors": 0,
+  "parse": 20,
+  "gate_pass": 20,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 16.0,
+  "n_out_max": 16,
+  "n_in_mean": 1503.8,
+  "cost": 0.1267,
+  "models": {
+   "claude-opus-5-5": 20
+  },
+  "backends": {
+   "googlevertexai-dev-global": 16,
+   "bedrock-dev-ca-central-1": 2,
+   "anthropic-dev": 2
+  }
+ },
+ "opus|high|sm": {
+  "n": 10,
+  "errors": 0,
+  "parse": 10,
+  "gate_pass": 0,
+  "trunc": 0,
+  "thinking": 10,
+  "n_out_mean": 1550.0,
+  "n_out_max": 2386,
+  "n_in_mean": 1485.0,
+  "cost": 0.3694,
+  "models": {
+   "claude-opus-5-5": 10
+  },
+  "backends": {
+   "anthropic-dev": 4,
+   "googlevertexai-dev-global": 5,
+   "bedrock-dev-ca-central-1": 1
+  }
+ },
+ "opus|high|se": {
+  "n": 20,
+  "errors": 0,
+  "parse": 20,
+  "gate_pass": 0,
+  "trunc": 0,
+  "thinking": 20,
+  "n_out_mean": 738.5,
+  "n_out_max": 1471,
+  "n_in_mean": 1448.8,
+  "cost": 0.4113,
+  "models": {
+   "claude-opus-5-5": 20
+  },
+  "backends": {
+   "googlevertexai-dev-global": 18,
+   "anthropic-dev": 1,
+   "bedrock-dev-us-west-2": 1
+  }
+ },
+ "opus|item_cost": {
+  "mean": 0.0331616,
+  "max": 0.06242,
+  "total": 0.994848
+ }
+}

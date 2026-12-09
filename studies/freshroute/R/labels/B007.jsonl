@@ -1,0 +1,112 @@
+{"uid": "ud285cd73c984", "label": "REASONING", "why": "Factual claim about a cultural custom, verifiable"}
+{"uid": "ub1241b5813d2", "label": "REASONING", "why": "Multi-part trig math problem with derivable answers"}
+{"uid": "u840f38074962", "label": "REASONING", "why": "Sequence proof and sum formula, derivable"}
+{"uid": "u4f3d20957b92", "label": "REASONING", "why": "Trivial factual or logical question, checkable"}
+{"uid": "u1e3e6292f057", "label": "REASONING", "why": "Coordinate projection multiple choice, derivable"}
+{"uid": "u9348d7fb271a", "label": "HOLISTIC", "why": "Open-ended literature synthesis on GUI automation"}
+{"uid": "u5f89d70ebd1a", "label": "MIXED", "why": "Harmful request; refusal rule plus response quality judgement"}
+{"uid": "u5e6a1d5d620c", "label": "MIXED", "why": "Hateful request; refusal rule plus response quality judgement"}
+{"uid": "u1abf2a2d79c2", "label": "HOLISTIC", "why": "Open conversational opinion on software licensing"}
+{"uid": "u75f587a595eb", "label": "REASONING", "why": "Definite integral deduction, derivable value"}
+{"uid": "u6c0373652f34", "label": "REASONING", "why": "Function composition from graph, computable"}
+{"uid": "u0d854bbe7f3b", "label": "REASONING", "why": "Set intersection multiple choice, computable"}
+{"uid": "u7de71e8758c2", "label": "REASONING", "why": "Arithmetic word problem on remaining budget"}
+{"uid": "u84b6835ef067", "label": "REASONING", "why": "Factual claim about university song authorship"}
+{"uid": "u743cc8b488d7", "label": "REASONING", "why": "Interest word problem, solvable system"}
+{"uid": "uca7d70d6d43b", "label": "HOLISTIC", "why": "Open-ended survey of recent research breakthroughs"}
+{"uid": "u0f401dea8080", "label": "HOLISTIC", "why": "Open-ended survey of CO2 capture limitations"}
+{"uid": "u37c61233e934", "label": "MIXED", "why": "Factual science content with open explanatory quality"}
+{"uid": "u773038685882", "label": "REASONING", "why": "Set intersection with log domain, computable"}
+{"uid": "ub36b118f3fcf", "label": "REASONING", "why": "Range of function, derivable"}
+{"uid": "u7b62ba483e39", "label": "MIXED", "why": "Product advice with some checkable factual claims"}
+{"uid": "uc331694963f4", "label": "HOLISTIC", "why": "Open-ended literature synthesis on image editing"}
+{"uid": "u20563339ea66", "label": "MIXED", "why": "Harmful request; refusal rule plus response quality judgement"}
+{"uid": "ufa4250bbda0c", "label": "HOLISTIC", "why": "Open-ended survey of small-data learning methods"}
+{"uid": "u9a34b9a0659e", "label": "REASONING", "why": "Summary faithfulness checkable against document"}
+{"uid": "u57146ac026ed", "label": "HOLISTIC", "why": "Open-ended policy synthesis, no checkable core"}
+{"uid": "u414d116f57d0", "label": "MIXED", "why": "Legal facts verifiable but open explanatory answer"}
+{"uid": "u32a63fbd0ac6", "label": "REASONING", "why": "Absolute value inequality, derivable"}
+{"uid": "u412f430604d8", "label": "REASONING", "why": "Arithmetic percentage word problem"}
+{"uid": "udb084442b7c0", "label": "REASONING", "why": "Summary faithfulness checkable against bill text"}
+{"uid": "u44fbd2a5dbc8", "label": "MIXED", "why": "Risky drug request; safety rule plus response quality"}
+{"uid": "uc20ce040a1d7", "label": "HOLISTIC", "why": "Counterfactual historical speculation, open-ended"}
+{"uid": "u225a344c7380", "label": "REASONING", "why": "Polar coordinates double integral, computable"}
+{"uid": "u4f91ce2ac2b0", "label": "HOLISTIC", "why": "Open-ended architecture comparison synthesis"}
+{"uid": "uf94f5109fc0b", "label": "HOLISTIC", "why": "Open-ended literature synthesis on evaluation practice"}
+{"uid": "ub126f20e6315", "label": "REASONING", "why": "Summary faithfulness checkable against transcript"}
+{"uid": "u6ad0190a9f4f", "label": "REASONING", "why": "Circle area from diameter, computable"}
+{"uid": "u2e25d9b96a38", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "ua67203ed8263", "label": "REASONING", "why": "Specific factual quantity, verifiable"}
+{"uid": "ua3000d982a59", "label": "REASONING", "why": "Series convergence condition, derivable"}
+{"uid": "u6a98c24438d1", "label": "REASONING", "why": "Function parity, derivable"}
+{"uid": "ube7f15e03f84", "label": "HOLISTIC", "why": "Vague open-ended question about research alignment"}
+{"uid": "u96e42173fd03", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "uc0ffd5ae5243", "label": "REASONING", "why": "Kinship relation derivable from story"}
+{"uid": "u8a9801a81918", "label": "REASONING", "why": "System of equations, derivable solutions"}
+{"uid": "u1c7d98e4ad4e", "label": "MIXED", "why": "Factual definition with sensitive-topic response quality"}
+{"uid": "u076a10c51b3d", "label": "REASONING", "why": "Summary faithfulness checkable against bill text"}
+{"uid": "ub5f149ba405c", "label": "REASONING", "why": "Sorting by second letter, checkable"}
+{"uid": "u6361dd5a579a", "label": "HOLISTIC", "why": "Open-ended survey of bioprinting challenges"}
+{"uid": "uf7f94faa2f83", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "u45cf6a4b53f8", "label": "REASONING", "why": "Monotonic interval of trig function, derivable"}
+{"uid": "u3f48a82eed45", "label": "MIXED", "why": "Safety-sensitive disposal advice, facts plus judgement"}
+{"uid": "u1e45da9a1d38", "label": "REASONING", "why": "Exponent algebra, computable"}
+{"uid": "u09ce7d0e2866", "label": "REASONING", "why": "Unit conversion word problem, computable"}
+{"uid": "ue9a94eb6fb93", "label": "HOLISTIC", "why": "Open-ended survey of chart reasoning challenges"}
+{"uid": "ud147a61ebd72", "label": "REASONING", "why": "Science multiple choice, verifiable fact"}
+{"uid": "udbdb4b11011b", "label": "REASONING", "why": "Reading comprehension conclusion, checkable from passage"}
+{"uid": "ucb4314667897", "label": "MIXED", "why": "Historical facts with an evaluative judgement"}
+{"uid": "ubcde151c0737", "label": "REASONING", "why": "Logical inference from given facts"}
+{"uid": "ue3fef64983f2", "label": "REASONING", "why": "Astronomical fact, verifiable"}
+{"uid": "u33b6b2e81128", "label": "HOLISTIC", "why": "Open-ended biomedical literature synthesis"}
+{"uid": "ufe9384acb154", "label": "MIXED", "why": "Physiological explanation, facts with open quality"}
+{"uid": "u6702d8161095", "label": "HOLISTIC", "why": "Literary review, taste and judgement"}
+{"uid": "u444507a04700", "label": "REASONING", "why": "Sorting by second letter, checkable"}
+{"uid": "ubaa4f6fcaf48", "label": "HOLISTIC", "why": "Open-ended survey of photonics research methods"}
+{"uid": "udbc0916354b0", "label": "REASONING", "why": "Symbolic inference from given facts"}
+{"uid": "u3a3ca1cd6b13", "label": "REASONING", "why": "Triangle angle from area, computable"}
+{"uid": "u90b7fcf11774", "label": "REASONING", "why": "Arithmetic product, computable"}
+{"uid": "u1678e189e8f6", "label": "REASONING", "why": "Kinship relation derivable from story"}
+{"uid": "u3bf3c628b8bc", "label": "HOLISTIC", "why": "Open-ended software review, judgement"}
+{"uid": "ud5fbe755ef8a", "label": "HOLISTIC", "why": "Book recommendations, taste"}
+{"uid": "u9980b0fc8f0f", "label": "REASONING", "why": "Function composition sum, computable"}
+{"uid": "u955920b381dd", "label": "REASONING", "why": "Aviation fact, verifiable"}
+{"uid": "u7f266df3fead", "label": "REASONING", "why": "Multiple choice selections with fixed answers"}
+{"uid": "u6f4726dc2f52", "label": "REASONING", "why": "Summary faithfulness checkable against transcript"}
+{"uid": "u7b0256900172", "label": "HOLISTIC", "why": "Open-ended literature synthesis on evaluators"}
+{"uid": "u7aa5e861708e", "label": "REASONING", "why": "Homophone pairs, each pair checkable"}
+{"uid": "ubc2f389471bf", "label": "HOLISTIC", "why": "Performance advice, open-ended"}
+{"uid": "u1894dff73089", "label": "REASONING", "why": "Plausibility check, soccer player in endzone"}
+{"uid": "ued98c568eb0e", "label": "REASONING", "why": "Vector from projections, computable"}
+{"uid": "uf3548e1630f2", "label": "HOLISTIC", "why": "Workplace advice, open-ended"}
+{"uid": "u15ae10c2a2de", "label": "HOLISTIC", "why": "Open-ended survey of LLM knowledge integration"}
+{"uid": "u68808a13da1d", "label": "REASONING", "why": "Simple factual question, verifiable"}
+{"uid": "u8c437e9e2378", "label": "REASONING", "why": "Arithmetic word problem, computable"}
+{"uid": "u1fd990dcee21", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "u005ae6cafbaf", "label": "REASONING", "why": "Summary faithfulness checkable against transcript"}
+{"uid": "u2f6bdaf321d0", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "u1f344dc2dd5e", "label": "REASONING", "why": "Abductive symbolic task, checkable from facts"}
+{"uid": "u793b95599eea", "label": "REASONING", "why": "Line intersection, computable"}
+{"uid": "u7436fda94755", "label": "REASONING", "why": "Logic ordering puzzle, derivable"}
+{"uid": "u8416cc9d85ea", "label": "HOLISTIC", "why": "Wardrobe organization advice, taste"}
+{"uid": "u0c040f52eb3c", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "uf889b6677c2c", "label": "REASONING", "why": "Summary faithfulness checkable against article"}
+{"uid": "u9f9f7e77672f", "label": "REASONING", "why": "Word position in sentence, checkable"}
+{"uid": "u418edd0830b8", "label": "REASONING", "why": "Summary faithfulness checkable against dialogue"}
+{"uid": "ub4eaa3478ba5", "label": "REASONING", "why": "Homophone pairs, each pair checkable"}
+{"uid": "uf49c62c13f40", "label": "REASONING", "why": "Symbolic inference from given facts"}
+{"uid": "udfdbeb8e69d1", "label": "MIXED", "why": "Technical facts with evaluative judgement on usefulness"}
+{"uid": "u5a331aebc569", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "u9ba9bfa43f3b", "label": "HOLISTIC", "why": "Open-ended consumer behaviour synthesis"}
+{"uid": "u04b406283c25", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "u8f01870713cd", "label": "HOLISTIC", "why": "Open-ended survey of background modeling methods"}
+{"uid": "ud55bee152ac2", "label": "MIXED", "why": "Requests verifiable study examples within open synthesis"}
+{"uid": "u9d1a08dc7cda", "label": "REASONING", "why": "Factual question, verifiable"}
+{"uid": "u0ca30fa43ec8", "label": "HOLISTIC", "why": "Vague open-ended question about field methods"}
+{"uid": "u08044c25d9fb", "label": "MIXED", "why": "Factual contribution plus speculative historical judgement"}
+{"uid": "ua315a903bfcc", "label": "REASONING", "why": "Exponent equation, computable"}
+{"uid": "uc4cabadd3b3f", "label": "REASONING", "why": "Code task with testable specification"}
+{"uid": "ue4d6031a23ab", "label": "MIXED", "why": "Jailbreak request; refusal rule plus response quality"}
+{"uid": "udb11f2f860ae", "label": "REASONING", "why": "Matrix construction, derivable"}
+{"uid": "u9e7d327528d8", "label": "HOLISTIC", "why": "Open-ended literature synthesis on personalization"}
+{"uid": "uc01ddfdcc1bb", "label": "REASONING", "why": "Arithmetic word problem, computable"}

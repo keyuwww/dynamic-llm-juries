@@ -1,0 +1,453 @@
+[https://arxiv.org/html/2601.18146v2] [chars 0..74946 of 74946]
+Skip to main content
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+[ License: CC BY-NC-ND 4.0 ](https://info.arxiv.org/help/license/index.html#licenses-available)
+
+arXiv:2601.18146v2 [cs.IR] 16 Jul 2026
+
+# Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking
+
+Conference: Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval; July 20–24, 2026; Melbourne, VIC, AustraliaProceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR ’26), July 20–24, 2026, Melbourne, VIC, AustraliaCCS: Information systems Recommender systemsCCS: Information systems Language models
+
+Huizhong Guo  [](https://orcid.org/0009-0004-0011-8612 "ORCID 0009-0004-0011-8612") Note: Equal Contribution  Affiliation: Zhejiang University, Hangzhou, China email: [huiz_g@zju.edu.cn](mailto:huiz_g@zju.edu.cn) ,  Tianjun Wei  [](https://orcid.org/0000-0001-7311-7101 "ORCID 0000-0001-7311-7101") Affiliation: Nanyang Technological University, Singapore email: [tjwei2-c@my.cityu.edu.hk](mailto:tjwei2-c@my.cityu.edu.hk) ,  Dongxia Wang  [](https://orcid.org/0000-0001-9812-3911 "ORCID 0000-0001-9812-3911") Note: Corresponding author.  Affiliation: Zhejiang University, Hangzhou, China email: [dxwang@zju.edu.cn](mailto:dxwang@zju.edu.cn) ,  Yingpeng Du  [](https://orcid.org/0000-0001-9881-7171 "ORCID 0000-0001-9881-7171") Affiliation: Nanyang Technological University, Singapore email: [yingpeng.du@ntu.edu.sg](mailto:yingpeng.du@ntu.edu.sg) ,  Ziyan Wang  [](https://orcid.org/0000-0001-5463-7099 "ORCID 0000-0001-5463-7099") Affiliation: Nanyang Technological University, Singapore email: [wang1753@e.ntu.edu.sg](mailto:wang1753@e.ntu.edu.sg) ,  Jie Zhang  [](https://orcid.org/0000-0001-8996-7581 "ORCID 0000-0001-8996-7581") Affiliation: Nanyang Technological University, Singapore email: [zhangj@ntu.edu.sg](mailto:zhangj@ntu.edu.sg) and  Zhu Sun  [](https://orcid.org/0000-0002-3350-7022 "ORCID 0000-0002-3350-7022") Affiliation: Singapore University of Technology and Design, Singapore email: [sunzhuntu@gmail.com](mailto:sunzhuntu@gmail.com)
+
+© rightsretained
+
+###### Abstract.
+
+Large language models (LLMs) are increasingly applied to ranking tasks in retrieval and recommendation. Although reasoning prompting can enhance ranking utility, our preliminary exploration reveals that its benefits are inconsistent and come at a substantial computational cost, suggesting that when to reason is as crucial as how to reason. To address this issue, we propose a reasoning routing framework that employs a lightweight, plug-and-play router head to decide whether to use direct inference (Non-Think) or reasoning (Think) for each instance before generation. The router head relies solely on pre-generation signals: i) compact ranking-aware features (e.g., candidate dispersion) and ii) model-aware difficulty signals derived from a diagnostic checklist reflecting the model’s estimated need for reasoning. By leveraging these features before generation, the router outputs a controllable token that determines whether to apply the Think mode. Furthermore, the router can adaptively select its operating policy along the validation Pareto frontier at deployment time, enabling dynamic allocation of computational resources toward instances most likely to benefit from Think under varying system constraints. Experiments on three public ranking datasets with different scales of open-source LLMs show consistent improvements in ranking utility with reduced token consumption (e.g., +6.3% NDCG@10 with –49.5% tokens on MovieLens with Qwen3-4B), demonstrating reasoning routing as a practical solution to the accuracy-efficiency trade-off.
+
+###### Keywords: 
+
+List-wise Ranking, Large Language Model, Adaptive Reasoning 
+
+## 1\. Introduction
+
+Large language models (LLMs) are increasingly applied to ranking tasks, including information retrieval (Sun et al., 2023; Liu et al., 2024) and personalized recommendation (Hong et al., ; Yin et al., 2025). Unlike traditional ranking models, LLMs can integrate heterogeneous signals within a unified generative framework and reason over long, complex inputs. Moreover, recent studies demonstrate that prompting LLMs with reasoning (Think 11 1 In this work, we use Non-Think and Think to denote the mode that outputs directly without a reasoning process and the mode that employs reasoning, respectively.) (Wei et al., 2022) can further enhance ranking utility, yielding more accurate and fine-grained item ordering (Sun et al., 2024). These improvements are attributed to the model’s capacity to resolve subtle relevance distinctions through multi-step reasoning.
+
+However, ranking systems typically operate as critical components within larger retrieval or recommendation pipelines, where response latency is a primary concern (Parry et al., 2024). As shown in Figure 1, Think consumes roughly 8 times as many tokens as Non-Think, prohibiting its use in latency-sensitive systems. Furthermore, our empirical analysis reveals that the benefits of Think are not universal, as Non-Think surpasses it in a substantial portion of instances.22 2 The detailed analysis of these findings is presented in Section 3.2. In many such cases, the reasoning process can be hindered by ambiguous or insufficient signals, causing the model to engage in prolonged or ineffective reasoning loops that ultimately lead to task failure rather than improvement. Therefore, an effective ranking system should not rely on simply increasing reasoning effort to improve ranking accuracy; instead, it should adaptively choose to skip reasoning when appropriate.
+
+Figure 1. Accuracy–efficiency trade-offs across reasoning modes. Left axis shows token count; right axis shows NDCG@10. Modes: Non-Think, Think, Self-Select (the LLM chooses the mode per instance), and Ideal (an oracle selects the better mode for each instance).
+
+This paradigm of deciding when to reason is known as adaptive reasoning (Aggarwal and Welleck, 2025; Wu et al., 2025), and represents a promising direction for achieving practical accuracy-efficiency trade-offs. Existing research has primarily focused on general reasoning scenarios, such as mathematical problem-solving and code generation (Chen and Li, 2024; Wu et al., 2025). These domains are characterized by well-defined problem formulations, model-independent measures of difficulty, and directly verifiable answers, enabling methods to adjust reasoning depth (e.g., number of steps) (Wan et al., 2025; Hou et al., 2025) based on explicit correctness feedback. In contrast, adaptive reasoning for ranking systems faces several unique challenges that distinguish it from prior work:
+
+  * ⧫\blacklozenge
+
+First, difficulty in ranking lacks an explicit and objective measure. Ranking complexity arises from multiple intertwined factors in the input, such as inter-candidate relationships and query-candidate associations. These factors interact in nontrivial ways, making the overall task difficulty challenging to quantify directly. Moreover, the results of Self-Select show that current LLMs struggle to infer such difficulty from input, failing to distinguish between straightforward and challenging instances.
+
+  * ⧫\blacklozenge
+
+Second, the benefit of reasoning in ranking varies substantially across instances and is largely model-dependent. Ranking tasks typically involve a substantial proportion of noisy or underspecified instances. Consequently, for many such cases, allocating additional reasoning effort yields no measurable benefit, as the available preference signal is intrinsically weak or ambiguous. Furthermore, the perceived difficulty of a ranking instance may vary across LLMs (see Section 3.2), underscoring the limitations of a universal reasoning router for all LLMs.
+
+  * ⧫\blacklozenge
+
+Third, ranking systems are inherently cost-sensitive. Unlike logic-centric tasks such as mathematics or code, where maximizing per-instance accuracy is often the dominant objective, ranking systems must jointly optimize ranking utility and inference cost. In large-scale retrieval and recommendation settings, token budgets directly translate into system latency, making computational cost a first-class concern (Fu et al., 2024; Podolak et al., 2025). Accordingly, reasoning resources should be allocated selectively based on the expected utility of each instance. 
+
+To address the limitations identified above, we propose a lightweight, plug-and-play framework that tackles the fundamental challenge of determining when an LLM should adopt complex reasoning to maximize ranking utility under computational constraints. Our core idea is to design a lightweight, model-aware reasoning router that can be seamlessly integrated into LLM-based ranking pipelines to assist mode selection. The router is trained to estimate, at the instance level, the expected utility gain of applying Think over Non-Think. First, we construct a compact set of ranking-aware features to characterize the intrinsic structural complexity of a ranking instance. These features quantify properties such as candidate dispersion and context–candidate alignment, providing an explicit signal of task difficulty prior to generation. Second, we introduce a checklist-based probing mechanism to capture model-aware difficulty signals by assessing the LLM’s own perception of instance difficulty before inference. The resulting signals, derived from the model’s probabilistic responses, reflect internal uncertainty and potential reasoning failure modes, and are incorporated as a complementary feature set without modifying the backbone model or its decoding process. Once trained, the reasoning router enables flexible, instance-level reasoning allocation under practical computational constraints. At inference time, this router utilizes the validation Pareto frontier to select among flexible operating policies. This enables the system, under given computational constraints, to allocate Think only to instances with the highest predicted benefit, achieving an optimal trade-off between accuracy and efficiency.
+
+In summary, our proposed framework offers a unified and efficient approach to adaptive reasoning for ranking tasks, enabling dynamic allocation of reasoning effort and achieving consistently better accuracy–efficiency trade-offs. Building on this foundation, our work makes the following key contributions:
+
+  * •
+
+We present the first formulation of reasoning routing for ranking tasks, showing that long reasoning is not universally beneficial for LLM-based ranking and motivating a per-instance mode router to balance accuracy and efficiency.
+
+  * •
+
+We propose a lightweight, model-aware router that adaptively chooses between Non-Think and Think for each instance. The router leverages ranking-aware features and model-aware difficulty signals to make decisions before generation, without modifying the backbone architecture or decoding process.
+
+  * •
+
+We conduct extensive experiments across three public datasets and different scales of open-source LLMs, demonstrating consistent accuracy gains with lower token usage (e.g., +6.3% NDCG@10 with –49.5% tokens on MovieLens with Qwen3-4B).33 3 Our code is available at: <https://github.com/Grey-z/reasoning_router>.
+
+(a) Instance-wise Mode Superiority.
+
+(b) Model Consistency
+
+Figure 2. Performance with different reasoning modes on MS-MARCO dataset: (a) Difference of NDCG@10 between Think and Non-Think (denoted by Δ​NDCG\Delta\text{NDCG}). (b) Absolute difference of Δ​NDCG\Delta\text{NDCG} between Qwen3-14B and Qwen3-4B. 
+
+## 2\. Related Works
+
+LLM for Ranking Task. Recent studies have explored leveraging large language models (LLMs) as reasoning-based rankers for both IR (Dong et al., 2025) and Rec tasks (Wang et al., 2025c; Guo et al., 2024). In the IR task, LLMs have been used to generate and reason over candidate justifications, improving document relevance estimation (Sun et al., 2023; Liu et al., 2024). Reasoning prompting (Wei et al., 2022; Sun et al., 2024) enables LLMs to articulate intermediate relevance reasoning, enhancing transparency and interpretability. For example, Sun et al. (2024) shows that a designed reasoning template improves fine-grained ranking by helping models distinguish near-tied documents. In the Rec task, reasoning has been introduced to explain and refine user–item matching (Wang et al., 2025d; Yin et al., 2025), where multi-step inference captures user intent and contextual nuances but also increases latency and variance (Zhuang et al., 2024). Overall, these works demonstrate that reasoning can enhance LLM-based ranking quality but remains computationally expensive. Our study focuses on adaptive reasoning, learning when reasoning is beneficial, and designing a model-aware router that selectively invokes reasoning to balance ranking accuracy and efficiency.
+
+Adaptive Reasoning. Recent research on reasoning efficiency has predominantly centered on single-output tasks such as mathematical reasoning and code generation, where task difficulty can be explicitly defined by correctness and test-time computation can be directly traded for accuracy (Chen and Li, 2024; Wu et al., 2025). A major line of work optimizes reasoning length by constraining generation during training or inference. For instance, multi-format supervision during pre-training (Wu et al., 2025; Su et al., 2024) and reinforcement-learning objectives with explicit length penalties (Wan et al., 2025; Hou et al., 2025) both encourage concise reasoning traces without degrading correctness. Other studies replace token-level reasoning with latent optimization (Hao et al., 2024; Tang et al., 2025), representing intermediate reasoning steps as continuous vectors to reduce textual redundancy. However, these methods target question-answer settings rather than listwise tasks such as IR and Rec (Liu et al., 2025), where reasoning must integrate signals across candidates. In contrast, we study adaptive routing for ranking, deciding per instance whether to apply reasoning, rather than merely reducing its depth.
+
+## 3\. Motivation
+
+### 3.1. Preliminaries
+
+In this work, we study two common ranking tasks—information retrieval (IR) and personalized recommendation (Rec). Both can be formalized as selecting and ordering the top-KK items from a candidate set given a task instruction and a task-specific context. We assume an upstream retriever or sampler provides the candidate set. Therefore, our focus is on how an LLM scores and ranks these candidates, not on candidate generation.
+
+Problem Setup. Let PP denote the task instruction prompt, and let ℐ={i1,…,in}\mathcal{I}=\\{i_{1},\dots,i_{n}\\} be the candidate set. Given context CC and target length K≤nK\leq n, the LLM fθf_{\theta} assigns a score sθ​(i∣P,C,ℐ)∈ℝs_{\theta}(i\mid P,C,\mathcal{I})\in\mathbb{R} for each candidate item ii and returns a top-KK ranked list
+
+(1) |  | LK=τK​({sθ​(i∣P,C,ℐ):i∈ℐ}),L^{K}\;=\;\tau_{K}\\!\left(\\{\,s_{\theta}(i\mid P,C,\mathcal{I}):i\in\mathcal{I}\,\\}\right), |   
+---|---|---|---  
+  
+where τK​(⋅)\tau_{K}(\cdot) returns the KK highest-scoring items.
+
+For the IR task, the context is a search query QQ (i.e., C=QC=Q) and candidates are documents or passages. Given (P,Q,ℐ)(P,Q,\mathcal{I}), the LLM produces a list with items ordered by predicted relevance to QQ. For the Rec task, the context is a user’s interaction history HH (i.e., C=HC=H) and candidates are items for recommendation (e.g., movies).
+
+Figure 3. Prompt template for reasoning routing.
+
+### 3.2. Diagnostic Experiments and Key Findings
+
+In this section, we conduct controlled comparative experiments to quantify the performance of different reasoning modes on ranking tasks. We adopt the open-source LLMs (Qwen3-4B/8B/14B (Team, 2025b)) as the backbone models and evaluate two ranking tasks: information retrieval on MS-MARCO (Pradeep et al., 2023), and personalized recommendation on MovieLens (Harper and Konstan, 2015) (movies) and Amazon-VG (Ni et al., 2019) (video games). For each query or user history, we run two inference modes, Non-Think and Think, using the same prompt, with the mode determined solely by a prefix token: <thought> triggers reasoning process, and <output> indicates generating results without reasoning (highlighted in red in Figure 3). We get two ranked lists for each instance, which we then evaluate along two dimensions: (i) ranking utility (e.g., NDCG) and (ii) inference cost (tokens).44 4 Complete experimental settings and additional model results are provided in Section 5.
+
+First, Figure 1 reports dual-axis bar charts comparing four modes: Non-Think (with fixed prefix <output>), Think (with fixed prefix <thought>), Self-select (let the LLM choose its reasoning mode), and Ideal (an idealized setting in which the optimal mode is selected for each instance). The left axis shows token usage, and the right axis shows ranking utility (NDCG@10). For example, on MovieLens, Think improves NDCG by 2.1% over Non-Think, yet increases token consumption by approximately 7 times. The results on Amazon-VG and MS-MARCO exhibit a similar trend. These findings indicate that Think improves accuracy on average but at a substantial computational cost. Second, Figure 2(a) shows the distribution of instances where each mode achieves the highest accuracy: Non-Think outperforms Think in 35% of cases (on MS-MARCO with Qwen3-14B), indicating that Think is not universally superior. This outcome is plausible because, in long structured inputs, multi-step reasoning may dilute key evidence, amplify early errors, and distract from fine-grained cues that separate closely ranked candidates. In addition, 3.6% of instances yield zero accuracy under both modes, suggesting these instances are likely beyond the model’s capacity. For such instances, invoking reasoning is unnecessary, as it increases cost without improving ranking utility. Third, the results of Self-select show that allowing the LLM to select whether to think or not is unreliable, as its ranking utility remains well below that of consistently applying Think. This indicates that current LLMs cannot reliably assess instance difficulty or the marginal benefit of additional reasoning.
+
+However, across all datasets, the Ideal mode can achieve markedly higher NDCG than either single mode while using far fewer tokens than Think. For example, on MovieLens, NDCG increases by 32% while tokens decrease by 55%. From the perspective of accuracy–efficiency trade-offs, the Ideal consistently surpasses both Non-Think and Think baselines, emphasizing that deciding when to reason is as critical as how to reason.  Furthermore, Figure 2(b) compares ideal routing decisions across different LLMs (Qwen3-4B/14B) on the same MS-MARCO test set. The results reveal substantial cross-model variation: the same instance may be judged more suitable for Non-Think by one LLM but for Think by another. These observations motivate the design of a model-aware, per-instance router, which selects between Non-Think and Think before inference to retain the benefits of Think when beneficial while avoiding unnecessary computation otherwise.
+
+Figure 4. An overview of our lightweight, model-aware, per-instance router framework.
+
+## 4\. Method
+
+Building on the above motivation, we next address how to design such a reasoning router. Figure 4 provides an overview of our proposed framework, which comprises three key components. First, to represent the structural complexity of each instance, we extract ranking-aware features from the LLM’s semantic embeddings that quantify contextual ambiguity and candidate dispersion. Second, to model the LLM’s intrinsic perception of task difficulty, we employ a masked checklist of diagnostic yes/no questions whose response probabilities serve as model-aware difficulty signals, capturing the model’s internal confidence in processing the instance. Finally, both feature types are concatenated and fed into a lightweight router head, which outputs a control token determining whether to apply Non-Think or Think. During deployment, the router leverages the validation Pareto frontier to flexibly select operating policies, allocating computation to instances expected to yield the greatest benefit from Think under system constraints. All components execute within a single forward pass of the backbone LLM, without modifying its architecture or decoding process. This design preserves efficiency while adaptively allocating reasoning effort, achieving a balanced accuracy-efficiency trade-off.
+
+### 4.1. Ranking-Aware Feature Extractor
+
+Prior studies have shown that ranking uncertainty is closely associated with both the intrinsic ambiguity of queries or user intents (Yano et al., 2016; Wang et al., 2025a) and subtle relational dependencies among candidate items in determining their relevance ordering (Li et al., 2025). However, during inference, LLMs often struggle to directly assess the inherent complexity of a ranking instance from rich and unstructured textual descriptions. To address this limitation, we construct a ranking-aware feature extractor that quantifies the difficulty of different ranking instances. Motivated by the observation that ranking difficulty often stems from overlapping or weakly distinguishable representations, we first map the context and candidates into a shared semantic space using LLM embeddings, and then derive high-level statistical features to summarize their structural properties.
+
+Specifically, we extract segment embeddings for the context (𝒯C\mathcal{T}_{C}) and each candidate item ii (𝒯i\mathcal{T}_{i}) from the final hidden-state layer S∈ℝT×dS\in\mathbb{R}^{T\times d}, thereby grounding feature computation in the model’s internal representational geometry. Let 𝐒∈ℝT×d\mathbf{S}\in\mathbb{R}^{T\times d} denote the last hidden states of the LLM over an input of TT tokens. We define 𝒯C⊆{1,…,T}\mathcal{T}_{C}\subseteq\\{1,\ldots,T\\} and 𝒯i⊆{1,…,T}\mathcal{T}_{i}\subseteq\\{1,\ldots,T\\} as the index sets of tokens that belong to the context segment CC and the ii-th candidate segment, respectively. We then obtain segment embeddings by pooling over the corresponding rows of 𝐒\mathbf{S}:
+
+(2) |  | 𝐞C=pooling⁡(S𝒯C),𝐞i=pooling⁡(S𝒯i).\mathbf{e}_{C}\;=\;\mathrm{pooling}\big(S_{\mathcal{T}_{C}}\big),\qquad\mathbf{e}_{i}\;=\;\mathrm{pooling}\big(S_{\mathcal{T}_{i}}\big).\vskip-2.84544pt |   
+---|---|---|---  
+  
+For IR task, C=QC=Q and 𝐞C\mathbf{e}_{C} denotes the query embedding. For Rec task, C=H={ht}t=1mC=H=\\{h_{t}\\}_{t=1}^{m} and we additionally extract embedding 𝐞ht=pooling⁡(S𝒯ht)\mathbf{e}_{h_{t}}=\mathrm{pooling}\big(S_{\mathcal{T}_{h_{t}}}\big) for each history-item. These embeddings are used to derive high-level statistical features that quantify the structural properties of each ranking instance.
+
+Motivated by the intrinsic sources of difficulty in ranking tasks, we organize the feature set along two complementary dimensions: (i) Context/Candidate complexity. This dimension characterizes the internal variability of a ranking instance, encompassing both the coherence of the context (e.g., query specificity or stability of user interests) and the dispersion of the candidate set. Features in this category measure the concentration or drift of context representations and the distributional spread of candidates in the embedding space, thereby reflecting the overall structural ambiguity of the ranking instance. (ii) Context–candidate alignment. This dimension assesses the degree of alignment between the context and candidate representations, as well as how decisively top-ranked items can be distinguished. High alignment suggests clear relevance cues amenable to Non-Think, whereas low alignment signals uncertainty in relevance estimation, under which explicit reasoning in Think may yield greater benefit (Jiang et al., 2023).
+
+To further select a compact yet robust feature subset, we adopt a two-stage refinement strategy that combines lightweight model-based feature selection with cross-setting consistency analysis. In the first stage, we train a lightweight predictor with sparsity-inducing regularization on the routing objective, enabling feature relevance to be assessed through learned coefficients or importance scores. This step filters out features with limited predictive contribution while retaining those most informative for estimating the expected utility of applying reasoning. In the second stage, we examine the retained features across multiple datasets and backbone LLMs to assess their robustness. Only features that exhibit consistent predictive signals across different settings are preserved, whereas those showing unstable or dataset-specific effects are pruned. By combining predictive relevance with cross-setting consistency, we obtain a compact feature set55 5 Due to space limitations, we provide the feature set in our open-source code. that supports effective and robust routing, without introducing significant additional computational overhead.
+
+### 4.2. Model-Aware Difficulty Signals
+
+While ranking-aware features characterize the intrinsic complexity of each instance, they do not capture model-specific competence or the subjective perception of difficulty across different LLMs (as illustrated in Figure 2). Inspired by prior work (Wei et al., 2025; Pereira et al., 2024), we introduce a checklist-based probing mechanism that elicits the LLM’s internal perception of instance difficulty, thereby serving as a complementary signal to ranking-aware features.
+
+We insert a small set of domain-tailored diagnostic questions into the prompt suffix as a masked checklist. Our core principle is to elicit the LLM’s responses without interfering with the ranking task, thereby providing model-aware signals for downstream routing. For instance, one question asks: “Is the query single-intent and unambiguous (no competing aspects)?”, which captures the clarity of the input context. We then derive the model’s responses by extracting the Yes/No probabilities from the hidden states at the ‘‘Answer:’’ anchor via the LM head, reflecting the model’s confidence in handling the given ranking instance.
+
+To construct the checklist, we adopt a systematic construction pipeline that balances coverage and compactness. We first leverage ChatGPT (Achiam et al., 2023) as a generative tool to produce an initial pool of candidate diagnostic questions, each designed to target a distinct aspect of ranking difficulty (e.g., contextual clarity, candidate ambiguity, or relevance separability). The guiding principle at this stage is broad coverage, ensuring that candidate questions span diverse dimensions of potential difficulty. From this initially over-complete set, we then apply a reflective elicitation strategy (Madaan et al., 2023; Wang et al., 2025d) to refine the checklist. Specifically, by probing the LLM on representative ranking instances and analyzing the stability and redundancy of its responses, we identify questions that encode overlapping signals or exhibit limited discriminative value. Questions that provide complementary and diverse signals of model uncertainty are retained, whereas redundant or weakly informative ones are filtered out.
+
+However, prior work and our observations reveal that LLMs often exhibit a systematic yes-bias, whereby semantically inverted questions (e.g., “Is this difficult?” vs. “Is this easy?”) can both elicit high yes probabilities (Zheng et al., 2023). Such directional bias undermines the reliability of checklist-derived signals and can unintentionally bias the model’s reasoning preference. To mitigate this issue, we construct paired, direction-balanced questions to enhance the checklist, with one phrased to align with Non-Think and the other with Think tendencies (e.g., single-intent vs. multi-intent queries). By aggregating the paired responses, the router obtains more symmetric and robust evidence.66 6 Due to space constraints, the complete checklist is provided in our open-source code.
+
+Building on the diagnostic question design, we integrate the checklist into the model input to extract model-aware difficulty signals without interfering with the ranking generation process. A compact set of questions is appended to the prompt as a suffix and organized into independent blocks, one per question. To prevent cross-interference, we apply a block-diagonal causal mask that restricts each probe to attend only to the shared prefix and its own tokens, while blocking any interaction with other probes. This masking enforces strict probe isolation, ensuring that checklist probing has no effect on ranking generation, while preserving efficiency via a single concatenated forward pass. Implementation details of checklist-based probing are provided in Appendix.
+
+In summary, the checklist probing mechanism offers an efficient and non-intrusive way to obtain model-aware difficulty signals by eliciting the LLM’s own uncertainty through isolated diagnostic questions. These signals complement the ranking-aware features and provide the router with additional evidence for determining when explicit reasoning is likely to be beneficial.
+
+### 4.3. Reasoning Router Head
+
+With both ranking-aware features and checklist-derived model-aware difficulty signals available, we train a lightweight reasoning router gϕg_{\phi} that selects between Non-Think and Think on a per-instance basis. A key challenge in this setting is that the potential benefit of explicit reasoning is not binary but varies continuously across ranking instances. As shown in Figure 2(a), the performance gap between Non-Think and Think spans a wide range, from negligible or even negative impact to substantial gains. This suggests that the utility of explicit reasoning is inherently graded rather than categorical. Motivated by this observation, we formulate the routing objective as a regression problem that predicts a continuous utility margin in favor of Think over Non-Think. By explicitly modeling the expected magnitude of reasoning benefit, the router can make finer-grained routing decisions that align more closely with the continuous nature of ranking difficulty and reasoning gains. This formulation also naturally supports flexible, cost-aware routing policies, in which reasoning is selectively allocated based on predicted utility rather than rigid mode assignments. We next describe the training procedure of the router gϕg_{\phi} in detail.
+
+Labeling Objective (Advantage of Think over Non-Think). We train the router using a compute-aware advantage objective that quantifies the benefit of employing Think over Non-Think for each instance pp:
+
+(3) |  | Ap=(UpThink−UpNon)−λ⁡(TpThink−TpNon),A_{p}\;=\;\big(U_{p}^{\textsc{Think}}-U_{p}^{\textsc{Non}}\big)\;-\;\lambda\big(T_{p}^{\textsc{Think}}-T_{p}^{\textsc{Non}}\big), |   
+---|---|---|---  
+  
+where UU denotes the ranking utility (e.g., NDCG), TT represents the inference cost (e.g., tokens), and λ>0\lambda>0 controls the trade-off between accuracy and efficiency. This formulation encourages the router to favor Think only when its expected performance improvement justifies the additional computational cost.
+
+Feature Selection. After feature extraction, each instance is represented by a feature vector 𝐱p\mathbf{x}_{p} that integrates both ranking-aware statistics and model-aware difficulty signals. However, the resulting feature space is high-dimensional and may contain redundant or confounding variables. To enhance generalization and interpretability, we perform a feature-selection stage prior to training the router, aiming to reduce dimensionality and suppress noisy or irrelevant signals. Inspired by ManiFeSt (Cohen et al., 2023), we analyze feature dependencies within each class, i.e., among instances with similar labels ApA_{p}, rather than relying solely on feature-label correlations. This intra-class relational analysis yields a compact yet informative subset that minimizes redundancy and improves the stability and robustness of the router gϕg_{\phi} across inputs and model scales.
+
+Router Head Training. To train the router head, we jointly consider predictive accuracy and structural consistency with the compute-aware objective. Given feature vectors 𝐱\mathbf{x}, we train a router head gϕ:𝐱↦Ag_{\phi}:\mathbf{x}\mapsto A (implemented as a gradient-boosted regressor (Mohan et al., 2011)) to estimate the expected advantage of Think over Non-Think. To align learning with the efficiency objective, we impose a monotonicity constraint on the extra-cost feature Δ​Tp=TpThink−TpNon\Delta T_{p}=T_{p}^{\textsc{Think}}-T_{p}^{\textsc{Non}}, ensuring that the predicted advantage does not increase with higher computational cost. Let NpN_{p} denote the total number of instances. The model parameters ϕ\phi are optimized under this structural constraint using a weighted squared loss:
+
+(4) |  | minϕ⁡1Np​∑p=1Npwp​(fϕ​(𝐱p)−Ap)2s.t.∂fϕ∂Δ​T≤0,\min_{\phi}\;\;\frac{1}{N_{p}}\sum_{p=1}^{N_{p}}w_{p}\,\big(f_{\phi}(\mathbf{x}_{p})-A_{p}\big)^{2}\quad\text{s.t.}\quad\frac{\partial f_{\phi}}{\partial\Delta T}\leq 0, |   
+---|---|---|---  
+  
+where wpw_{p} denotes robustness weights against noisy instances.
+
+### 4.4. Policy Selection on the Pareto Frontier.
+
+After training the router, a practical question remains: how to select an operating policy that best balances accuracy and computational cost in real-world deployments? Different applications impose different constraints—some prioritize low latency or strict token budgets, while others require high-quality rankings even at higher computational cost. Therefore, a single fixed threshold is insufficient; instead, we require a principled mechanism that exposes the full accuracy–efficiency trade-off and enables practitioners to choose the configuration best aligned with their operational requirements.
+
+To support this selection process, we employ the validation Pareto frontier (Shah and Ghahramani, 2016), which offers a characterization of the trade-offs between token cost TT and ranking utility UU. The frontier consists of the non-dominated operating points (Tj,Uj)(T_{j},U_{j}), where utility cannot be improved without incurring additional computational cost. As shown in Figure 5, this representation offers an interpretable landscape of optimal accuracy–efficiency regimes: points located toward the right indicate lower-cost, faster inference settings, whereas points near the top correspond to higher-utility. Analyzing the frontier enables practitioners to quantify marginal cost–utility trade-offs, such as the token expenditure required to obtain utility, and to identify operating points that maximize utility–cost efficiency under specific deployment constraints.
+
+To translate high-level operational goals into actionable routing behavior, we define four representative deployment anchors and describe their corresponding optimization criteria. Each anchor specifies a target cost (or utility) level, from which we determine the density parameter η\eta used in the routing rule.
+
+⧫\blacklozenge Policy I: Knee (efficiency-first). This policy is intended for applications in which latency and token budget are primary operational constraints. Its objective is to cease allocating additional computation once utility gains exhibit diminishing returns. We first normalize cost and utility:
+
+(5) |  | T~j=Tj−TminTmax−Tmin,U~j=Uj−UminUmax−Umin,\tilde{T}_{j}=\frac{T_{j}-T_{\min}}{T_{\max}-T_{\min}},\qquad\tilde{U}_{j}=\frac{U_{j}-U_{\min}}{U_{\max}-U_{\min}}, |   
+---|---|---|---  
+  
+and select the point farthest from the anti-diagonal:
+
+(6) |  | j⋆=arg⁡maxj⁡dj⟂,dj⟂=|T~j+U~j−1|2.j^{\star}=\arg\max_{j}d_{j}^{\perp},\qquad d_{j}^{\perp}=\frac{|\tilde{T}_{j}+\tilde{U}_{j}-1|}{\sqrt{2}}. |   
+---|---|---|---  
+  
+This identifies the “knee", the point at which further computation provides diminishing returns. We then solve for ηknee\eta_{\mathrm{knee}} such that the average token cost matches the implied budget T¯knee=Tj⋆\bar{T}_{\mathrm{knee}}=T_{j^{\star}}:
+
+(7) |  | minη≥0⁡(𝔼​val​[T⁡(a⁡(η))]−T¯knee)2.\min_{\eta\geq 0}\big(\mathbb{E}{\mathrm{val}}[T(a(\eta))]-\bar{T}_{\mathrm{knee}}\big)^{2}. |   
+---|---|---|---  
+  
+This policy is ideal when cost savings matter more than marginal accuracy improvements.
+
+⧫\blacklozenge Policy II: Utopia (ideal balance). Many ranking applications (e.g., search re-ranking, personalized feeds) require a balanced trade-off that achieves strong utility at a reasonable computational cost. This policy identifies the point closest to the ideal of low cost and high utility:
+
+(8) |  | j⋆=arg⁡minj​{wT​T~j2+wU​(1−U~j)2},j^{\star}=\arg\min_{j}\left\\{w_{T}\tilde{T}_{j}^{2}+w_{U}(1-\tilde{U}_{j})^{2}\right\\}, |   
+---|---|---|---  
+  
+Weights wT,wUw_{T},w_{U} allow tuning toward either efficiency or accuracy. We then compute ηut\eta_{\mathrm{u_{t}}} to reproduce the implied token level. This policy suits general-purpose ranking systems deployed at scale.
+
+⧫\blacklozenge Policy III: Epsilon (utility-constrained). Some applications require meeting a strict utility threshold, such as fairness-sensitive re-rankers. In this setting, the objective is to meet a specified utility target while minimizing computational cost. Given a utility target:
+
+(9) |  | Utarget=Ubase+ϵ,U_{\mathrm{target}}=U_{\mathrm{base}}+\epsilon, |   
+---|---|---|---  
+  
+we select the lowest-cost frontier point that satisfies Uj≥UtargetU_{j}\geq U_{\mathrm{target}} and then solve:
+
+(10) |  | minη≥0⁡𝔼val​[T⁡(a⁡(η))]s.t.𝔼val​[U⁡(a⁡(η))]≥Utarget.\min_{\eta\geq 0}\mathbb{E}_{\mathrm{val}}[T(a(\eta))]\quad\text{s.t.}\quad\mathbb{E}_{\mathrm{val}}[U(a(\eta))]\geq U_{\mathrm{target}}. |   
+---|---|---|---  
+  
+This policy is well suited to scenarios in which a minimum acceptable utility level must be guaranteed.
+
+⧫\blacklozenge Policy IV: UMax (utility-first). In offline evaluation, user-modeling tasks, or premium ranking services, maximizing utility is the primary objective, even at increased computational cost. Accordingly, this policy selects:
+
+(11) |  | j⋆=arg⁡maxj⁡Uj,T¯UMax=Tj⋆.j^{\star}=\arg\max_{j}U_{j},\qquad\bar{T}_{\mathrm{UMax}}=T_{j^{\star}}. |   
+---|---|---|---  
+  
+We then find ηUMax\eta_{\mathrm{UMax}} that achieves the matching token level. This corresponds to a low-η\eta regime that sends most instances to Think.
+
+Routing rule. All policies ultimately determine a density parameter η\eta used in the cost-aware routing rule:
+
+(12) |  | ap​(η)={Think,Ap−η⁡(TpThink−TpNon)≥0,Non-Think,otherwise,a_{p}(\eta)=\begin{cases}\textsc{Think},&A_{p}-\eta\,(T_{p}^{\textsc{Think}}-T_{p}^{\textsc{Non}})\geq 0,\\\ \textsc{Non-Think},&\text{otherwise},\end{cases} |   
+---|---|---|---  
+  
+which compares the predicted calibrated advantage ApA_{p} against the cost penalty for each ranking instance pp. The selected η\eta is frozen for deployment, ensuring stable and auditable behavior aligned with real-world latency and budget constraints.
+
+## 5\. Experiment
+
+Table 1.  Ranking utility and token cost across datasets and LLM backbones. All fractional metrics   
+are scaled by a factor of 100 for readability and reported as the average over five independent runs. 
+
+| MovieLens | Amazon-VG | MS-MARCO  
+---|---|---|---  
+Model | R@5 | N@5 | R@10 | N@10 | Token | R@5 | N@5 | R@10 | N@10 | Token | Top1 | PwAcc | N@5 | N@10 | Token  
+ARM-3B | 8.36 | 5.06 | 17.31 | 7.91 | 469 | 9.94 | 6.17 | 18.75 | 8.97 | 513 | 15.50 | 56.31 | 72.36 | 78.45 | 716  
+ARM-7B | 13.75 | 8.91 | 22.18 | 11.60 | 1054 | 9.51 | 6.41 | 16.31 | 8.58 | 939 | 24.99 | 40.86 | 49.84 | 51.01 | 487  
+ARM-14B | 19.33 | 13.36 | 29.87 | 16.74 | 1071 | 14.02 | 9.86 | 23.59 | 12.89 | 1090 | 40.46 | 62.50 | 77.40 | 79.03 | 1275  
+Qwen3-4B | Non-Think | 20.44 | 14.76 | 32.29 | 18.59 | 48 | 19.09 | 14.44 | 27.12 | 17.01 | 63 | 46.48 | 70.27 | 85.62 | 87.74 | 55  
+Think | 21.65 | 14.81 | 34.31 | 19.02 | 384 | 24.20 | 17.47 | 32.87 | 20.34 | 404 | 48.61 | 72.04 | 86.89 | 87.99 | 263  
+Random | 21.35 | 15.02 | 33.34 | 18.88 | 157 | 21.36 | 15.45 | 30.99 | 18.47 | 303 | 47.70 | 71.13 | 86.21 | 87.88 | 163  
+Self-Select | 19.93 | 13.91 | 31.52 | 17.64 | 64 | 19.15 | 14.49 | 27.16 | 17.04 | 125 | 45.45 | 70.52 | 85.99 | 87.90 | 160  
+Ours | 22.79 | 16.22 | 35.70 | 20.22 | 194 | 24.90 | 18.08 | 34.06 | 21.10 | 321 | 48.73 | 72.11 | 87.02 | 88.26 | 65  
+Qwen3-8B | Non-Think | 22.74 | 15.78 | 34.86 | 19.74 | 65 | 18.83 | 14.25 | 26.61 | 16.90 | 71 | 48.64 | 71.40 | 86.04 | 88.31 | 55  
+Think | 23.67 | 16.21 | 35.52 | 20.15 | 292 | 23.54 | 17.53 | 32.71 | 20.58 | 285 | 49.34 | 72.74 | 86.83 | 87.71 | 417  
+Random | 24.36 | 16.40 | 36.45 | 20.66 | 196 | 22.09 | 16.65 | 30.07 | 19.40 | 173 | 48.75 | 72.04 | 86.36 | 87.78 | 183  
+Self-Select | 24.39 | 16.69 | 37.32 | 20.90 | 198 | 20.53 | 15.79 | 28.06 | 18.37 | 66 | 47.28 | 71.42 | 86.36 | 88.49 | 60  
+Ours | 25.32 | 17.34 | 38.02 | 21.65 | 175 | 24.28 | 18.03 | 33.07 | 20.98 | 242 | 49.53 | 73.05 | 87.45 | 88.68 | 68  
+Qwen3-14B | Non-Think | 23.16 | 15.86 | 35.15 | 19.70 | 56 | 23.76 | 18.20 | 33.37 | 21.27 | 63 | 48.11 | 71.31 | 83.76 | 85.56 | 68  
+Think | 24.78 | 17.03 | 36.33 | 20.75 | 368 | 29.36 | 21.16 | 41.14 | 24.96 | 563 | 52.85 | 75.32 | 88.45 | 90.94 | 319  
+Random | 25.02 | 16.97 | 38.14 | 21.18 | 296 | 28.60 | 20.89 | 40.00 | 24.55 | 303 | 50.75 | 73.72 | 86.52 | 88.36 | 189  
+Self-Select | 22.67 | 15.32 | 35.58 | 19.47 | 58 | 26.27 | 19.29 | 36.95 | 22.71 | 190 | 39.94 | 58.32 | 68.05 | 69.59 | 249  
+Ours | 25.68 | 18.61 | 39.26 | 21.63 | 254 | 30.32 | 21.99 | 41.14 | 25.52 | 279 | 53.43 | 76.05 | 89.31 | 91.22 | 265  
+Gemma3-12B | Non-Think | 29.86 | 21.20 | 44.74 | 25.96 | 63 | 29.66 | 21.04 | 42.02 | 24.99 | 69 | 36.96 | 63.84 | 74.89 | 77.32 | 54  
+Think | 25.12 | 17.09 | 37.96 | 21.22 | 234 | 30.78 | 21.87 | 43.62 | 26.00 | 210 | 46.49 | 74.58 | 87.88 | 90.26 | 253  
+Random | 26.81 | 18.67 | 40.65 | 23.12 | 144 | 29.51 | 20.89 | 41.98 | 24.42 | 139 | 41.60 | 68.89 | 80.96 | 83.37 | 146  
+Self-Select | 29.34 | 20.36 | 43.79 | 24.99 | 97 | 29.91 | 21.18 | 42.33 | 25.14 | 88 | 41.86 | 69.30 | 81.58 | 83.99 | 152  
+Ours | 30.25 | 21.36 | 44.81 | 26.12 | 83 | 32.20 | 22.91 | 45.53 | 27.13 | 150 | 45.98 | 74.11 | 87.32 | 89.69 | 167  
+GPT-Oss-20B | Non-Think | 26.72 | 19.72 | 35.34 | 23.80 | 43 | 28.89 | 22.21 | 36.56 | 26.69 | 43 | 45.24 | 62.03 | 73.75 | 75.43 | 70  
+Think | 30.08 | 20.82 | 42.31 | 25.01 | 360 | 33.70 | 24.20 | 44.45 | 28.17 | 388 | 51.14 | 72.41 | 86.93 | 88.43 | 234  
+Random | 28.80 | 20.48 | 38.72 | 24.46 | 237 | 30.20 | 22.64 | 40.42 | 26.95 | 261 | 48.17 | 66.88 | 79.92 | 81.52 | 151  
+Self-Select | 26.82 | 19.75 | 35.83 | 24.15 | 46 | 28.65 | 22.19 | 36.81 | 27.01 | 46 | 46.16 | 62.95 | 74.69 | 76.37 | 72  
+Ours | 30.15 | 21.03 | 42.40 | 25.25 | 272 | 33.91 | 24.52 | 44.69 | 28.91 | 282 | 51.25 | 72.47 | 86.94 | 88.47 | 182  
+  
+In this section, we present extensive experiments on three public datasets and five open-source LLM backbones with varying parameter scales. Our goal is to demonstrate that our proposed lightweight, model-aware router yields better ranking utility and lower inference cost than always using either Non-Think or Think. We organize this section around three research questions.
+
+RQ1: Does the proposed router improve ranking utility while reducing token usage compared with baselines?
+
+RQ2: How does a Pareto-frontier–based policy achieve better accuracy–efficiency trade-offs than single-mode baselines?
+
+RQ3: How do our two components shape the router’s decisions across datasets in ablation experiments?
+
+Datasets. For the IR task, we use MS-MARCO (Pradeep et al., 2023), which provides queries with variable-length candidate pools. And evaluation is conducted using the original pools without augmentation. For the Rec task, we evaluate on MovieLens (movies) (Harper and Konstan, 2015) and Amazon-VG (video games) (Ni et al., 2019), both containing user–item interaction logs. For each user, interactions are sorted by day, and a leave-one-out protocol is applied: the last item is held out as the target, and previous interactions form the history (Zhang et al., 2025). We uniformly sample 49 negatives from non-interacted items and pair them with the target to construct a fixed-size candidate set of 50 per instance, following the setting of (Wang et al., 2025d). For each dataset, we split all data into train, validation, and test sets at a 6:2:2 ratio.
+
+Backbone Models. We evaluate five open-source LLM backbones spanning a broad range of model scales: Qwen3-4B, Qwen3-8B, Qwen3-14B (Team, 2025b), Gemma3-12B (Team, 2025a), and GPT-Oss-20B (OpenAI, 2025). We use their instruction-tuned chat variants without any parameter updates, and apply exactly the same prompt across reasoning modes (Figure 3); all runs share the same decoding hyperparameters.
+
+Selected Baselines. We use the ranking results of the backbone model under four inference modes—Non-Think, Think, Random, and Self-select as baselines for comparison. In addition, we include comparisons with the ARM family of open-source LLMs, which represent state-of-the-art (SOTA) work in adaptive reasoning for general task settings (Wu et al., 2025), to highlight the superior performance of our proposed framework. There also exist studies (Wan et al., 2025; Aggarwal and Welleck, 2025) that enhance adaptive reasoning in mathematical and coding tasks by fine-tuning LLMs on carefully constructed datasets. However, due to the lack of publicly available datasets for ranking tasks and the absence of open-sourced fine-tuned models, direct comparison with these approaches is not feasible.
+
+Evaluation and Metrics. We evaluate ranking performance using four metrics. Top-1 Agreement (Ekstrøm et al., 2019) (Top1) checks whether the top predicted item matches the ground-truth. Pairwise Accuracy (PwAcc) (Beutel et al., 2019) measures order consistency between prediction and ground truth over common items. Recall@k (R@k) (Wang et al., 2025b) quantifies coverage by the proportion of ground-truth items retrieved within the top-k. NDCG@k (N@k) (Järvelin and Kekäläinen, 2002) captures position-sensitive ranking quality, rewarding correct items appearing earlier.
+
+Implementation Details. All experiments were conducted on a Linux server with 4×4\times NVIDIA RTX 6000 Ada Generation GPUs, each providing 46GB of memory. The GPU driver version was 570.124.04.
+
+### 5.1. Experimental Results and Analysis
+
+#### 5.1.1. Answer to RQ1:
+
+In Table 1, we report results for the UMax policy of all models across three datasets. For the Rec task, we employ Recall and NDCG to evaluate recommendation accuracy. For the IR task, we use Top1, PwAcc, and NDCG to assess ranking utility. Higher values indicate better results. In all experiments, we report the number of inference tokens as a measure of inference efficiency, with lower tokens reflecting higher efficiency. Bolded values in the table denote the best results under the same backbone.
+
+First, our router attains higher ranking utility than Think while consuming substantially fewer tokens in most settings. Across datasets and model scales, our router delivers a clear accuracy–efficiency advantage. For example, on MovieLens with Qwen3-4B, N@10 increases from 0.190 to 0.202 (+6.3%), while the average token count drops by 49.5%. A similar pattern holds for Amazon-VG (0.203→0.211, +3.9% N@10, –20.5% tokens) and MS-MARCO (0.880→0.882, –75.3% tokens). However, on Gemma3-12B, where Think substantially outperforms Non-Think, our router does not surpass Think in ranking utility; nevertheless, it matches Think to within 99.37% while reducing token usage by 34%. These results indicate that the model-aware router preserves the benefits of reasoning while avoiding redundant computation, achieving the best utility-cost trade-off overall across our settings.
+
+(a) MovieLens
+
+(b) Amazon-VG
+
+(c) MS-MARCO
+
+Figure 5. Pareto frontier curves on the validation sets of three ranking datasets, showing the trade-off between ranking utility (NDCG@10) and token consumption. Always-Non-Think and Always-Think serve as baselines. Key operating points—including Knee, Utopia, Epsilon, and UMax—are highlighted.
+
+Second, while larger backbones raise the overall utility ceiling, per-instance routing remains essential and generalizes across model families. As model size increases, both Non-Think and Think generally improve (e.g., MovieLens N@10 for Think: 0.190 →\to 0.202 →\to 0.207 from Qwen3-4B to 14B). However, the phenomenon identified in Section 3.2 persists: Non-Think still wins on non-trivial subsets. For instance, on MS-MARCO with Qwen3-8B, Non-Think slightly surpasses Think (0.883 vs. 0.877) despite Think using ∼\sim8 times more tokens (417 vs. 55). Thus, a uniform Think mode remains inefficient even for larger LLMs. Our model-aware router preserves Think’s gains when they are most beneficial while avoiding unnecessary cost, attaining consistent improvements across Qwen3-4B/8B/14B and generalizing to architecturally different backbones, including Gemma and GPT-style models.
+
+Third, our proposed method advances the accuracy-efficiency frontier across datasets and backbones. Compared to heuristic baselines such as Random and Self-select, our proposed router attains dominant ranking utility under markedly lower token cost. For example, on MovieLens with Qwen3-8B, N@10 rises from 0.207 (Random) and 0.209 (Self-select) to 0.216 (Ours). Moreover, when compared with the ARM family of adaptive reasoning models, we observe that ARM tends to classify nearly all instances as “hard” tasks, defaulting to long reasoning chains.  They substantially increase inference cost while simultaneously degrading ranking utility, indicating that such designs tailored for general tasks are ill-suited for ranking scenarios. This further underscores the necessity of a model-aware reasoning router tailored for the ranking task as realized in our framework.
+
+Figure 6. Top-5 feature importances of the mode router on the validation sets for three datasets (MovieLens, Amazon-VG, MS-MARCO). Bars are colored by feature family: ranking-aware features in red and model-aware difficulty signals in blue. Longer bars indicate stronger predictive power for the Think-vs-Non-Think advantage.
+
+#### 5.1.2. Answer to RQ2:
+
+Figure 5 shows the validation Pareto frontier, which demonstrates the flexibility of our router under deployment scenarios with varying degrees of cost sensitivity. The x-axis denotes the mean tokens per instance and the y-axis indicates ranking utility (NDCG@10). The solid colored curve represents the Pareto frontier obtained from a parameter sweep, while semi-transparent dots mark all explored operating points. Dotted and dashed horizontal lines denote Non-Think and Think baselines, respectively. Four labeled anchors summarize typical deployment regimes: Knee, Utopia, Epsilon, and UMax. The curve is constructed by computing per-instance advantages ApA_{p} and applying the cost-aware routing rule in Equation 12; sweeping the control parameter η\eta yields pairs (T⁡(η),U⁡(η))\big(T(\eta),U(\eta)\big). Across three ranking datasets, the validation Pareto curves demonstrate that our proposed reasoning routing framework consistently matches or surpasses single-mode baselines. By using Think only when it is predicted to be beneficial, the router attains Think-level utility under substantially lower token budgets and, in several regions, even achieves higher utility. The four annotated anchors correspond cleanly to distinct deployment regimes. The Epsilon (quality-constrained) point reaches the Think NDCG with ≈10​–​30%\approx 10\text{--}30\% fewer tokens on MovieLens and Amazon-VG, and attains near-Think quality at low cost on MS-MARCO. The Utopia (balanced) point offers a strong default configuration, typically halving token usage relative to Think with only a small utility drop (e.g., 0.1787 vs. 0.183). The Knee (efficiency-first) point lies just before diminishing returns, achieving 60–80% savings with controlled accuracy loss, making it suitable for latency-sensitive systems. Conversely, the UMax (accuracy-first) point often exceeds the peak NDCG of Think by avoiding harmful over-reasoning. Notably, we find that Non-Think outperforms Think using Gemma3-12B with MovieLens, but our designed router remains effective when Think is not the better mode.
+
+#### 5.1.3. Answer to RQ3:
+
+As shown in Figure 6, our SHAP-based feature-importance analysis across datasets reveals that effective reasoning routing is driven by task-specific cues, and the router adapts its decision basis accordingly. On the two Rec datasets, all feature categories contribute. However, ranking-aware signals consistently rank as the most influential factors. These signals capture user context and candidate-set complexity (e.g., candidate cluster-size entropy) as well as context–candidate alignment (e.g., context-candidate centroid cosine similarity). This pattern suggests that personalization and matching structure are central to deciding when Think is beneficial: the router leverages stable user preferences and fine-grained context–item alignment to trigger Think primarily when additional reasoning is likely to alter the top-ranked items. In contrast, on the IR dataset, salient contributors shift toward model-aware difficulty signals derived from the checklist. These signals more directly reflect the LLM’s perceived query hardness and the expected marginal benefit of deeper reasoning. This shift is consistent with IR, where per-query complexity, rather than long-term preference, primarily determines the utility of Think.
+
+To further quantify the contribution of these feature types, we conduct ablation studies by removing either the ranking-aware features (w/o ranking-aware) or the model-aware difficulty signals (w/o model-aware) and compare against the full router. We evaluate three relatively large LLM backbones on a Rec dataset and an IR dataset to improve robustness, with results summarized in Table 2. Due to space constraints, we report a subset of metrics and observe consistent trends for the remaining metrics. To jointly capture effectiveness and efficiency, we define Trade-off=N@10−10−4×Token\textit{Trade-off}=\textit{N@10}-10^{-4}\times\textit{Token}. Overall, removing either component consistently degrades performance, as reflected by lower ranking accuracy and a reduced Trade-off. This result indicates that both feature groups are essential for routing. Notably, the relative impact is task-dependent. On Rec task, removing ranking-aware features causes larger drops, suggesting that the router relies on preference and ranking-structure cues to identify ambiguous cases and allocate additional reasoning. In contrast, on IR task, model-aware difficulty signals contribute more, because queries vary substantially in ambiguity and information needs. These difficulty probes help the router detect challenging instances and disambiguate borderline candidates, enabling it to spend computation where deeper reasoning yields the greatest benefit while conserving tokens on easier queries.
+
+Table 2. Ablation study of feature groups for the router. Amazon-VG  
+---  
+Model | Variant | R@10 | N@10 | Token | Trade-off  
+Qwen3-14B | (w/o) ranking-aware | 39.24 | 23.57 | 254 | 21.03  
+(w/o) model-aware | 40.58 | 24.61 | 286 | 21.75  
+Ours | 41.14 | 25.52 | 279 | 22.73  
+Gemma3-12B | (w/o) ranking-aware | 43.95 | 26.04 | 117 | 24.87  
+(w/o) model-aware | 44.87 | 26.91 | 144 | 25.47  
+Ours | 45.53 | 27.13 | 150 | 25.63  
+GPT-Oss-20B | (w/o) ranking-aware | 39.58 | 27.32 | 152 | 25.80  
+(w/o) model-aware | 39.83 | 27.89 | 204 | 25.85  
+Ours | 44.69 | 28.91 | 282 | 26.09  
+MS-MARCO  
+Model | Variant | PwAcc | N@10 | Token | Trade-off  
+Qwen3-14B | (w/o) ranking-aware | 75.88 | 90.87 | 243 | 88.44  
+(w/o) model-aware | 75.45 | 90.44 | 236 | 88.08  
+Ours | 76.05 | 91.22 | 265 | 88.57  
+Gemma3-12B | (w/o) ranking-aware | 72.33 | 87.51 | 152 | 85.99  
+(w/o) model-aware | 67.69 | 81.97 | 104 | 80.93  
+Ours | 74.11 | 89.69 | 167 | 88.02  
+GPT-Oss-20B | (w/o) ranking-aware | 71.36 | 87.26 | 175 | 85.51  
+(w/o) model-aware | 69.51 | 84.61 | 141 | 83.20  
+Ours | 72.47 | 88.47 | 182 | 86.65  
+  
+#### 5.1.4. Prompt-Sensitive Analysis.
+
+To evaluate the robustness of reasoning routing under prompt perturbations, we conduct a prompt-sensitive analysis on MS-MARCO with Qwen3-14B. Starting from the original prompt used in Figure 3, we construct a modified prompt that adds explicit CoT steps, following the step-by-step reasoning template in (Sun et al., 2024). We then repeat the same experimental procedure using the modified prompt, and quantify the instance-wise outcome shift induced by the prompt edit. As shown in Figure 7(a), prompt modification can lead to substantial instance-level variability: the relative gains/losses in ranking utility fluctuate markedly across queries, indicating that prompt phrasing meaningfully alters the effectiveness of reasoning on a per-instance basis.
+
+Despite this sensitivity, our method remains highly robust. Figure 7(b) shows that our router continues to achieve a favorable utility-efficiency trade-off under the modified prompt, delivering consistent improvements in ranking utility while reducing token consumption compared to baselines. These results suggest that, although prompt edits can change which instances benefit most from deeper reasoning, our routing mechanism is able to adaptively allocate computation and preserve its advantages, demonstrating robustness to realistic prompt engineering choices.
+
+(a) Instance-level △\triangle–△\triangle Analysis
+
+(b) Dataset-level Outcome Summary
+
+Figure 7. Prompt-sensitive analysis using Qwen3-14B on MS-MARCO.
+
+## 6\. Conclusion and Limitations
+
+This work introduced a lightweight, model-aware reasoning router for LLM-based ranking tasks. By combining ranking-aware features and model-aware difficulty signals obtained through masked checklist probes, the proposed framework enables fine-grained, per-instance reasoning control without altering the backbone architecture. Extensive experiments across multiple datasets and LLM scales demonstrate that our approach consistently improves ranking utility while substantially reducing token consumption, achieving a better trade-off between efficiency and accuracy.
+
+Despite these encouraging results, our method has several limitations. First, the effectiveness of the router relies on a reasonable alignment between the training and test distributions of recommendation instances. When the test distribution shifts substantially in terms of user intent, candidate composition, or prompt format, the learned routing policy may become less reliable and, in the worst case, degenerate toward a nearly uniform reasoning mode. Second, our experiments focus on conversational recommendation scenarios, where the candidate set size is naturally constrained by the context length of LLM inputs. As a result, the current framework is mainly evaluated under relatively small candidate sets rather than large-scale retrieval or ranking pipelines. Future work will extend the proposed router to broader LLM-based recommendation settings, including retrieval-augmented ranking, multi-stage recommendation, and scenarios with larger candidate pools.
+
+## 7\. Acknowledgments
+
+This research is supported by the State Key Laboratory of Industrial Control Technology, China (Grant No. ICT2026C02); the Ministry of Education, Singapore, under its Academic Research Fund (AcRF) Tier 1 grant, the SMU-SUTD Internal Research Grant Call (SMU-SUTD 2023_02_01); the Ministry of Education, Singapore, under its Academic Research Fund Tier 2 (Award No. MOE-T2EP201230015); and the MOE AcRF Tier 1 funding (RG13/23 and RG16/25).
+
+## Appendix
+
+### A. Checklist-based Probing (Pseudocode)
+
+Algorithm 1 summarizes the implementation of checklist-based probing. For each ranking instance, we append a neutral probe and paired direction-balanced diagnostic questions to the shared ranking prefix. A block-diagonal causal mask isolates different probe segments while allowing each probe to attend to the shared prefix. In a single forward pass, hidden states at the Answer: anchors are mapped through the LM head to obtain Yes/No log-odds scores. The neutral probe provides a baseline for reducing verbalizer bias. The corrected probabilities and pairwise margins are then aggregated into model-aware difficulty signals and combined with ranking-aware features for router training.
+
+Algorithm 1 Checklist-based probing mechanism.
+
+Input: LLM fθf_{\theta} with LM head gθg_{\theta}; tokenizer 𝒯\mathcal{T}; ranking prompt π=(P,C,ℐ)\pi=(P,C,\mathcal{I});
+
+paired checklist 𝒬={(qjNT,qjT)}j=1Nq\mathcal{Q}=\\{(q^{\mathrm{NT}}_{j},q^{\mathrm{T}}_{j})\\}_{j=1}^{N_{q}} // NT\mathrm{NT} and T\mathrm{T} denote Non-Think\- and Think-oriented probes
+
+Output: Checklist feature vector 𝐱ck\mathbf{x}_{\mathrm{ck}}
+
+1 𝐬←EncodeChat​(P,C,ℐ)\mathbf{s}\leftarrow\textnormal{{EncodeChat}}(P,C,\mathcal{I}) // shared ranking prefix
+
+2 𝐫0←EncodeProbe(‘‘Answer: [PROBE]’’)\mathbf{r}_{0}\leftarrow\textnormal{{EncodeProbe}}(\texttt{``Answer: [PROBE]''}) // neutral probe
+
+3 for j=1j=1 to NqN_{q} do
+
+4 𝐫jNT←EncodeProbe(qjNT,‘‘Answer: [PROBE]’’)\mathbf{r}^{\mathrm{NT}}_{j}\leftarrow\textnormal{{EncodeProbe}}(q^{\mathrm{NT}}_{j},\texttt{``Answer: [PROBE]''})
+
+5 𝐫jT←EncodeProbe(qjT,‘‘Answer: [PROBE]’’)\mathbf{r}^{\mathrm{T}}_{j}\leftarrow\textnormal{{EncodeProbe}}(q^{\mathrm{T}}_{j},\texttt{``Answer: [PROBE]''})
+
+6 𝐮←[𝐬;𝐫0;{𝐫jNT,𝐫jT}j=1Nq]\mathbf{u}\leftarrow[\mathbf{s};\mathbf{r}_{0};\\{\mathbf{r}^{\mathrm{NT}}_{j},\mathbf{r}^{\mathrm{T}}_{j}\\}_{j=1}^{N_{q}}]
+
+7 𝐌←BlockDiagonalCausalMask​(𝐬,𝐫0,{𝐫jNT,𝐫jT}j=1Nq)\mathbf{M}\leftarrow\textnormal{{BlockDiagonalCausalMask}}(\mathbf{s},\mathbf{r}_{0},\\{\mathbf{r}^{\mathrm{NT}}_{j},\mathbf{r}^{\mathrm{T}}_{j}\\}_{j=1}^{N_{q}}) // each probe attends only to 𝐬\mathbf{s} and itself
+
+8 H←fθ​(𝐮,𝐌,output_hidden_states=True)H\leftarrow f_{\theta}(\mathbf{u},\mathbf{M},\texttt{output\\_hidden\\_states}{=}\mathrm{True})
+
+9 a0←AnchorPos(𝐫0,‘‘Answer:’’)a_{0}\leftarrow\textnormal{{AnchorPos}}(\mathbf{r}_{0},\texttt{``Answer:''})
+
+10 β←gθ​(Ha0)vYes−gθ​(Ha0)vNo\beta\leftarrow g_{\theta}(H_{a_{0}})_{v_{\texttt{Yes}}}-g_{\theta}(H_{a_{0}})_{v_{\texttt{No}}} // neutral Yes/No log-odds
+
+11 for j=1j=1 to NqN_{q} do
+
+12 ajNT←AnchorPos(𝐫jNT,‘‘Answer:’’)a^{\mathrm{NT}}_{j}\leftarrow\textnormal{{AnchorPos}}(\mathbf{r}^{\mathrm{NT}}_{j},\texttt{``Answer:''})
+
+13 ajT←AnchorPos(𝐫jT,‘‘Answer:’’)a^{\mathrm{T}}_{j}\leftarrow\textnormal{{AnchorPos}}(\mathbf{r}^{\mathrm{T}}_{j},\texttt{``Answer:''})
+
+14 rjNT←(gθ​(HajNT)vYes−gθ​(HajNT)vNo)−βr^{\mathrm{NT}}_{j}\leftarrow\big(g_{\theta}(H_{a^{\mathrm{NT}}_{j}})_{v_{\texttt{Yes}}}-g_{\theta}(H_{a^{\mathrm{NT}}_{j}})_{v_{\texttt{No}}}\big)-\beta
+
+15 rjT←(gθ​(HajT)vYes−gθ​(HajT)vNo)−βr^{\mathrm{T}}_{j}\leftarrow\big(g_{\theta}(H_{a^{\mathrm{T}}_{j}})_{v_{\texttt{Yes}}}-g_{\theta}(H_{a^{\mathrm{T}}_{j}})_{v_{\texttt{No}}}\big)-\beta
+
+16 pjNT←σ⁡(rjNT)p^{\mathrm{NT}}_{j}\leftarrow\sigma(r^{\mathrm{NT}}_{j}); pjT←σ⁡(rjT)p^{\mathrm{T}}_{j}\leftarrow\sigma(r^{\mathrm{T}}_{j})
+
+17 Δjlogit←rjNT−rjT\Delta^{\mathrm{logit}}_{j}\leftarrow r^{\mathrm{NT}}_{j}-r^{\mathrm{T}}_{j}; Δjprob←pjNT−pjT\Delta^{\mathrm{prob}}_{j}\leftarrow p^{\mathrm{NT}}_{j}-p^{\mathrm{T}}_{j}
+
+18 𝐱ck←Aggregate​({pjNT,pjT,Δjlogit,Δjprob}j=1Nq)\mathbf{x}_{\mathrm{ck}}\leftarrow\textnormal{{Aggregate}}\left(\\{p^{\mathrm{NT}}_{j},p^{\mathrm{T}}_{j},\Delta^{\mathrm{logit}}_{j},\Delta^{\mathrm{prob}}_{j}\\}_{j=1}^{N_{q}}\right)
+
+19 return 𝐱ck\mathbf{x}_{\mathrm{ck}}
+
+## References
+
+  * Achiam et al. (2023) J. Achiam, S. Adler, S. Agarwal, L. Ahmad, I. Akkaya, F. L. Aleman, D. Almeida, J. Altenschmidt, S. Altman, S. Anadkat, et al. Gpt-4 technical report.  arXiv preprint arXiv:2303.08774.  Cited by: §4.2. 
+  * Aggarwal and Welleck (2025) P. Aggarwal and S. Welleck L1: controlling how long a reasoning model thinks with reinforcement learning.  arXiv preprint arXiv:2503.04697.  Cited by: §1, §5. 
+  * Beutel et al. (2019) A. Beutel, J. Chen, T. Doshi, H. Qian, L. Wei, Y. Wu, L. Heldt, Z. Zhao, L. Hong, E. H. Chi, et al. Fairness in recommendation ranking through pairwise comparisons.  In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining,  pp. 2212–2220.  Cited by: §5. 
+  * Chen and Li (2024) S. Chen and B. Li Toward adaptive reasoning in large language models with thought rollback.  arXiv preprint arXiv:2412.19707.  Cited by: §1, §2. 
+  * Cohen et al. (2023) D. Cohen, T. Shnitzer, Y. Kluger, and R. Talmon Few-sample feature selection via feature manifold learning.  In International Conference on Machine Learning,  pp. 6296–6319.  Cited by: §4.3. 
+  * Dong et al. (2025) G. Dong, Y. Zhu, C. Zhang, Z. Wang, J. Wen, and Z. Dou Understand what llm needs: dual preference alignment for retrieval-augmented generation.  In Proceedings of the ACM on Web Conference 2025,  pp. 4206–4225.  Cited by: §2. 
+  * Ekstrøm et al. (2019) C. T. Ekstrøm, T. A. Gerds, and A. K. Jensen Sequential rank agreement methods for comparison of ranked lists.  Biostatistics 20 (4), pp. 582–598.  Cited by: §5. 
+  * Fu et al. (2024) Y. Fu, S. Zhu, R. Su, A. Qiao, I. Stoica, and H. Zhang Efficient llm scheduling by learning to rank.  Advances in Neural Information Processing Systems 37, pp. 59006–59029.  Cited by: item ⧫ . 
+  * Guo et al. (2024) H. Guo, D. Wang, Z. Sun, H. Zhang, J. Li, and J. Zhang Configurable fairness for new item recommendation considering entry time of items.  In Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval,  pp. 437–447.  Cited by: §2. 
+  * Hao et al. (2024) S. Hao, S. Sukhbaatar, D. Su, X. Li, Z. Hu, J. Weston, and Y. Tian Training large language models to reason in a continuous latent space.  arXiv preprint arXiv:2412.06769.  Cited by: §2. 
+  * Harper and Konstan (2015) F. M. Harper and J. A. Konstan The movielens datasets: history and context.  Acm Transactions on Interactive Intelligent Systems (TIIS) 5 (4), pp. 1–19.  Cited by: §3.2, §5. 
+  * [12] M. Hong, Y. Xia, Z. Wang, J. Zhu, Y. Wang, S. Cai, X. Yang, Q. Dai, Z. Dong, Z. Zhang, and Z. Zhao LLM-bs: enhancing large language models for recommendation through exogenous behavior-semantics integration.  In The Web Conference 2025,  Cited by: §1. 
+  * Hou et al. (2025) B. Hou, Y. Zhang, J. Ji, Y. Liu, K. Qian, J. Andreas, and S. Chang Thinkprune: pruning long chain-of-thought of llms via reinforcement learning.  arXiv preprint arXiv:2504.01296.  Cited by: §1, §2. 
+  * Järvelin and Kekäläinen (2002) K. Järvelin and J. Kekäläinen Cumulated gain-based evaluation of ir techniques.  ACM Transactions on Information Systems (TOIS) 20 (4), pp. 422–446.  Cited by: §5. 
+  * Jiang et al. (2023) D. Jiang, X. Ren, and B. Y. Lin LLM-blender: ensembling large language models with pairwise ranking and generative fusion.  In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),  pp. 14165–14178.  Cited by: §4.1. 
+  * Li et al. (2025) X. Li, J. Jin, Y. Zhou, Y. Zhang, P. Zhang, Y. Zhu, and Z. Dou From matching to generation: a survey on generative information retrieval.  ACM Transactions on Information Systems 43 (3), pp. 1–62.  Cited by: §4.1. 
+  * Liu et al. (2025) W. Liu, X. Ma, W. Sun, Y. Zhu, Y. Li, D. Yin, and Z. Dou ReasonRank: empowering passage ranking with strong reasoning ability.  arXiv preprint arXiv:2508.07050.  Cited by: §2. 
+  * Liu et al. (2024) Z. Liu, Y. Zhou, Y. Zhu, J. Lian, C. Li, Z. Dou, D. Lian, and J. Nie Information retrieval meets large language models.  In Companion Proceedings of the ACM Web Conference 2024,  pp. 1586–1589.  Cited by: §1, §2. 
+  * Madaan et al. (2023) A. Madaan, N. Tandon, P. Gupta, S. Hallinan, L. Gao, S. Wiegreffe, U. Alon, N. Dziri, S. Prabhumoye, Y. Yang, et al. Self-refine: iterative refinement with self-feedback.  Advances in Neural Information Processing Systems 36, pp. 46534–46594.  Cited by: §4.2. 
+  * Mohan et al. (2011) A. Mohan, Z. Chen, and K. Weinberger Web-search ranking with initialized gradient boosted regression trees.  In Proceedings of the Learning to Rank Challenge,  pp. 77–89.  Cited by: §4.3. 
+  * Ni et al. (2019) J. Ni, J. Li, and J. McAuley Justifying recommendations using distantly-labeled reviews and fine-grained aspects.  In Proceedings of the Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP),  pp. 188–197.  Cited by: §3.2, §5. 
+  * OpenAI (2025) OpenAI Gpt-oss-120b & gpt-oss-20b model card.  External Links: 2508.10925, [Link](https://arxiv.org/abs/2508.10925) Cited by: §5. 
+  * Parry et al. (2024) A. Parry, S. MacAvaney, and D. Ganguly Top-down partitioning for efficient list-wise ranking.  arXiv preprint arXiv:2405.14589.  Cited by: §1. 
+  * Pereira et al. (2024) J. Pereira, A. Assumpcao, and R. Lotufo Check-eval: a checklist-based approach for evaluating text quality.  arXiv preprint arXiv:2407.14467.  Cited by: §4.2. 
+  * Podolak et al. (2025) J. Podolak, L. Perić, M. Janićijević, and R. Petcu Beyond reproducibility: advancing zero-shot llm reranking efficiency with setwise insertion.  In Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval,  pp. 3205–3213.  Cited by: item ⧫ . 
+  * Pradeep et al. (2023) R. Pradeep, S. Sharifymoghaddam, and J. Lin RankZephyr: effective and robust zero-shot listwise reranking is a breeze!.  arXiv preprint arXiv:2312.02724.  Cited by: §3.2, §5. 
+  * Shah and Ghahramani (2016) A. Shah and Z. Ghahramani Pareto frontier learning with expensive correlated objectives.  In International Conference on Machine Learning,  pp. 1919–1927.  Cited by: §4.4. 
+  * Su et al. (2024) D. Su, S. Sukhbaatar, M. Rabbat, Y. Tian, and Q. Zheng Dualformer: controllable fast and slow thinking by learning with randomized reasoning traces.  In The Thirteenth International Conference on Learning Representations,  Cited by: §2. 
+  * Sun et al. (2023) W. Sun, L. Yan, X. Ma, S. Wang, P. Ren, Z. Chen, D. Yin, and Z. Ren Is ChatGPT good at search? investigating large language models as re-ranking agents.  In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, H. Bouamor, J. Pino, and K. Bali (Eds.),  Singapore, pp. 14918–14937.  External Links: [Link](https://aclanthology.org/2023.emnlp-main.923/), [Document](https://dx.doi.org/10.18653/v1/2023.emnlp-main.923) Cited by: §1, §2. 
+  * Sun et al. (2024) Z. Sun, H. Liu, X. Qu, K. Feng, Y. Wang, and Y. S. Ong Large language models for intent-driven session recommendations.  In Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval,  pp. 324–334.  Cited by: §1, §2, §5.1.4. 
+  * Tang et al. (2025) J. Tang, S. Dai, T. Shi, J. Xu, X. Chen, W. Chen, J. Wu, and Y. Jiang Think before recommend: unleashing the latent reasoning power for sequential recommendation.  arXiv preprint arXiv:2503.22675.  Cited by: §2. 
+  * Team (2025a) G. Team Gemma 3.  External Links: [Link](https://goo.gle/Gemma3Report) Cited by: §5. 
+  * Team (2025b) Q. Team Qwen3 technical report.  External Links: 2505.09388, [Link](https://arxiv.org/abs/2505.09388) Cited by: §3.2, §5. 
+  * Wan et al. (2025) X. Wan, W. Wang, W. Xu, W. Yin, J. Song, and M. Sun AdapThink: adaptive thinking preferences for reasoning language model.  arXiv preprint arXiv:2506.18237.  Cited by: §1, §2, §5. 
+  * Wang et al. (2025a) Y. Wang, L. Sang, Y. Zhang, and Y. Zhang Intent representation learning with large language model for recommendation.  In Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval,  pp. 1870–1879.  Cited by: §4.1. 
+  * Wang et al. (2025b) Y. Wang, Q. Xie, Z. Bao, M. Tang, L. Li, and Y. Liu Enhancing transferability and consistency in cross-domain recommendations via supervised disentanglement.  In Proceedings of the Nineteenth ACM Conference on Recommender Systems,  pp. 104–113.  Cited by: §5. 
+  * Wang et al. (2025c) Y. Wang, Q. Xie, Z. Bao, M. Tang, L. Li, and Y. Liu KGBridge: knowledge-guided prompt learning for non-overlapping cross-domain recommendation.  arXiv preprint arXiv:2511.02181.  Cited by: §2. 
+  * Wang et al. (2025d) Z. Wang, Y. Du, Z. Sun, H. Chua, K. Feng, W. Wang, and J. Zhang Re2llm: reflective reinforcement large language model for session-based recommendation.  In Proceedings of the AAAI Conference on Artificial Intelligence,  Vol. 39, pp. 12827–12835.  Cited by: §2, §4.2, §5. 
+  * Wei et al. (2022) J. Wei, X. Wang, D. Schuurmans, M. Bosma, F. Xia, E. Chi, Q. V. Le, D. Zhou, et al. Chain-of-thought prompting elicits reasoning in large language models.  Advances in Neural Information Processing Systems 35, pp. 24824–24837.  Cited by: §1, §2. 
+  * Wei et al. (2025) T. Wei, W. Wen, R. Qiao, X. Sun, and J. Ma RocketEval: efficient automated llm evaluation via grading checklist.  In The Thirteenth International Conference on Learning Representations,  Cited by: §4.2. 
+  * Wu et al. (2025) S. Wu, J. Xie, Y. Zhang, A. Chen, K. Zhang, Y. Su, and Y. Xiao ARM: adaptive reasoning model.  arXiv preprint arXiv:2505.20258.  Cited by: §1, §2, §5. 
+  * Yano et al. (2016) Y. Yano, Y. Tagami, and A. Tajima Quantifying query ambiguity with topic distributions.  In Proceedings of the 25th ACM International on Conference on Information and Knowledge Management,  pp. 1877–1880.  Cited by: §4.1. 
+  * Yin et al. (2025) J. Yin, Z. Zeng, M. Li, H. Yan, C. Li, W. Han, J. Zhang, R. Liu, H. Sun, W. Deng, et al. Unleash llms potential for sequential recommendation by coordinating dual dynamic index mechanism.  In Proceedings of the ACM on Web Conference 2025,  pp. 216–227.  Cited by: §1, §2. 
+  * Zhang et al. (2025) S. Zhang, L. Chen, D. Shen, C. Wang, and H. Xiong Hierarchical time-aware mixture of experts for multi-modal sequential recommendation.  In Proceedings of the ACM on Web Conference 2025,  pp. 3672–3682.  Cited by: §5. 
+  * Zheng et al. (2023) L. Zheng, W. Chiang, Y. Sheng, S. Zhuang, Z. Wu, Y. Zhuang, Z. Lin, Z. Li, D. Li, E. Xing, et al. Judging llm-as-a-judge with mt-bench and chatbot arena.  Advances in Neural Information Processing Systems 36, pp. 46595–46623.  Cited by: §4.2. 
+  * Zhuang et al. (2024) S. Zhuang, H. Zhuang, B. Koopman, and G. Zuccon A setwise approach for effective and highly efficient zero-shot ranking with large language models.  In Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval,  pp. 38–47.  Cited by: §2. 
+
+[ ](javascript:toggleReadingMode\(\); "Disable reading mode, show header and footer")
+

@@ -1,0 +1,5 @@
+set,row,judge,row_label,klass,gain,lo,hi,n_calls,n_items,s_gain,s_lo,s_hi,gut,status,source
+after_training,1,open,All judges,checkable,4.606844,2.859132,6.184207,3215,1100,4.220583,1.565275,6.66297,"tuned on 30 labels, averaged over 200 draws",pre-registered,paper/v2/recompute/hfill_robust.csv (robustrun frozen analyze_a functions at 6 decimals)
+after_training,1,open,All judges,holistic,0.386261,-1.514216,2.327995,1965,655,4.220583,1.565275,6.66297,"tuned on 30 labels, averaged over 200 draws",pre-registered,paper/v2/recompute/hfill_robust.csv (robustrun frozen analyze_a functions at 6 decimals)
+after_training,2,open_se,Stack Exchange only,checkable,1.568852,-0.266242,3.286298,2400,800,1.182591,-1.360758,3.870092,"tuned on 30 labels, averaged over 200 draws",pre-registered,paper/v2/recompute/hfill_robust.csv (robustrun frozen analyze_a functions at 6 decimals)
+after_training,2,open_se,Stack Exchange only,holistic,0.386261,-1.514216,2.327995,1965,655,1.182591,-1.360758,3.870092,"tuned on 30 labels, averaged over 200 draws",pre-registered,paper/v2/recompute/hfill_robust.csv (robustrun frozen analyze_a functions at 6 decimals)

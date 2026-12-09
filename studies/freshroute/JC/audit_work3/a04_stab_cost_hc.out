@@ -1,0 +1,33 @@
+  retest three-way n 200 agree 100.0 kappa 1.000
+  retest two-way n 200 agree 100.0 kappa 1.000
+  retest p_check r 1.0000 identical p_check 1.000
+  retest byte-identical probs: True
+  latency p50 main choice 0.074 retest choice 0.020; main noul 0.074 retest noul 0.020
+  paraphrase three-way n 100 agree 93.0 kappa 0.830
+  paraphrase two-way n 100 agree 94.0 kappa 0.766
+  paraphrase p_check r 0.9865 identical p_check 0.350
+  retest on the 100 three-way n 100 agree 100.0 kappa 1.000
+  retest on the 100 two-way n 100 agree 100.0 kappa 1.000
+  retest on the 100 p_check r 1.0000 identical p_check 1.000
+  paraphrase flips 7 [('HOLISTIC', 'REASONING'), ('HOLISTIC', 'REASONING'), ('HOLISTIC', 'REASONING'), ('HOLISTIC', 'REASONING'), ('HOLISTIC', 'MIXED'), ('REASONING', 'MIXED'), ('HOLISTIC', 'MIXED')]
+  para_flips.csv rows 7 same set: True
+  v113 vs v114 three-way n 3778 agree 96.5 [95.8, 97.0] kappa 0.91 [0.89, 0.92]
+  v113 vs v114 two-way n 3778 agree 97.4 [96.9, 98.0] kappa 0.90 [0.89, 0.92]
+  P(HOLISTIC) r 0.985; identical probs share 0.491; HOLISTIC count 1.13 642 1.14 571
+  noul 1.13 vs 1.14 n 40 r 0.994 mean abs diff 0.029
+hand check: own selection 81 per set {'checkroute': 51, 'fresh': 30} equals handcheck_key uids: True
+reader file rows 81 columns ['hc_id', 'label']
+  read 81 sides with Jev 21 Claude 60; by set {'mj': {'checkroute': 12, 'fresh': 9}, 'mc': {'checkroute': 39, 'fresh': 21}}
+  by direction {'n': {'jev HOL, claude not': 44, 'jev not, claude HOL': 37}, 'jev': {'jev HOL, claude not': 11, 'jev not, claude HOL': 10}}
+  blind packet columns ['hc_id', 'question']
+cost
+  choice main    calls 7908 tokens 5673986 usd@0.042 0.2383 per1k q 0.0301 p50 0.074 p95 0.108 models ['jev-1.14.0']
+  noul main      calls 7908 tokens 4479878 usd@0.042 0.1882 per1k q 0.0238 p50 0.074 p95 0.106 models ['jev-1.14.0']
+  choice retest  calls 200 tokens 143507 usd@0.042 0.0060 per1k q 0.0301 p50 0.020 p95 0.038 models ['jev-1.14.0']
+  noul retest    calls 200 tokens 113307 usd@0.042 0.0048 per1k q 0.0238 p50 0.020 p95 0.028 models ['jev-1.14.0']
+  choice para    calls 100 tokens 75685 usd@0.042 0.0032 per1k q 0.0318 p50 0.075 p95 0.107 models ['jev-1.14.0']
+  noul para      calls 100 tokens 60585 usd@0.042 0.0025 per1k q 0.0254 p50 0.073 p95 0.106 models ['jev-1.14.0']
+  all main+retest+para tokens 10546948 @0.042 0.4430 @0.05 0.5273
+  pilot labels (1.14): {'REASONING': 29, 'MIXED': 7, 'HOLISTIC': 4}
+  ledger proxy/JCRUN entries 16416 sum 0.527213 first 08:17:51 last 08:20:46
+  expected calls: pilot 80 + full 2*7868 + retest 400 + para 200 = 16416

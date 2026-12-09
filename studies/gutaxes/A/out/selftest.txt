@@ -1,0 +1,10 @@
+(3) frame reproduces ana_pooled.csv gain/tuned/reasoned: True
+(4) CLAUDE-ROUTE - ALWAYS [-0.32, -0.58, -0.09], tokens saved [13.23, 11.9, 14.64]: True
+(1) D copied from C gives D@30 == C@30 row for row: True
+(2) all EASY gives D@30 == RANDOM@30: True
+(5) every router saves 30.0 +- 0.1: True {'held:C': 29.992, 'held:D': 29.991, 'held:CD': 29.989, 'held:CL': 29.997, 'held:L': 29.997, 'held:CF': 29.99, 'held:RANDOM': 29.971, 'dev:C': 29.936, 'dev:D': 29.971, 'dev:CD': 29.994, 'dev:CL': 29.995, 'dev:L': 29.975, 'dev:CF': 29.969, 'dev:RANDOM': 29.994, 'held_calls:C': 29.985, 'held_calls:D': 29.985, 'held_calls:CD': 29.985, 'held_calls:CL': 29.985, 'held_calls:L': 29.985, 'held_calls:CF': 29.985, 'held_calls:RANDOM': 29.985}
+(6) random labels run every table: True A1 {'ci': [1.03, -2.26, 4.44], 'p': 0.2613693153423288} A2b {'ci': [0.04, -0.16, 0.25], 'p': 0.344327836081959} A2c {'ci': [-2.12, -2.75, -1.42], 'p': 1.0}
+    verdict smoke (no perm): {'A1': 'unresolved', 'A2a': 'unresolved', 'A2b': 'unresolved', 'A2c': 'fails'}
+(7) FinanceBench solve_diff = leave-own-completion-out recount on all 1200 items (1000 primary): True (mismatches 0)
+(8) pairwise length >= question length: True (join fails 0)
+SELFTEST PASS

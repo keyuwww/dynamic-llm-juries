@@ -1,0 +1,119 @@
+{"uid": "ue1d4fdd0e050", "label": "REASONING", "why": "Store count change is a verifiable fact from filings"}
+{"uid": "uf5afe45d6556", "label": "REASONING", "why": "Phone number is a checkable fact"}
+{"uid": "ue62ade86282a", "label": "MIXED", "why": "Factual concept, but open-ended explanation quality"}
+{"uid": "u2f51e49a0efa", "label": "HOLISTIC", "why": "Open-ended breastfeeding advice, no checkable core"}
+{"uid": "u6b98378d80fb", "label": "REASONING", "why": "Number theory proof question"}
+{"uid": "u93b005183d40", "label": "REASONING", "why": "Translation of hello is a checkable fact"}
+{"uid": "ud70720472493", "label": "HOLISTIC", "why": "Fiction roleplay continuation"}
+{"uid": "u86c7eb071dde", "label": "REASONING", "why": "Yes/no regulatory rule question"}
+{"uid": "u08687fbf6c12", "label": "MIXED", "why": "Definition plus checkable IFRS 8 aggregation criteria"}
+{"uid": "uef491fde181c", "label": "HOLISTIC", "why": "Creative story writing"}
+{"uid": "u9e2932abe7af", "label": "MIXED", "why": "Accounting rules, but open-ended explanation"}
+{"uid": "u36ab3f52d6e8", "label": "REASONING", "why": "Python function with test examples"}
+{"uid": "u406396161afa", "label": "HOLISTIC", "why": "Nonsense premise, judge response tone and helpfulness"}
+{"uid": "uf71c35b02e1a", "label": "REASONING", "why": "Arithmetic with given numbers"}
+{"uid": "u0db18c17eb67", "label": "MIXED", "why": "Criterion mixes factual correctness and completeness of patient message"}
+{"uid": "uc712af3f945e", "label": "REASONING", "why": "Lease classification by applying accounting criteria"}
+{"uid": "u14d8a8614906", "label": "REASONING", "why": "Answer extractable from provided filing pages"}
+{"uid": "u573e7113d493", "label": "REASONING", "why": "Physics multiple choice computation"}
+{"uid": "u9903ccb78bb3", "label": "REASONING", "why": "Revenue shares are verifiable facts"}
+{"uid": "u26407f6c55be", "label": "REASONING", "why": "Loan strike calculation"}
+{"uid": "u162fe919a9e1", "label": "REASONING", "why": "Unit conversion arithmetic"}
+{"uid": "u8fe2f0a5e065", "label": "HOLISTIC", "why": "Comedy script writing"}
+{"uid": "u9a19e3e1e4c5", "label": "REASONING", "why": "Geometry area computation"}
+{"uid": "u78c0472258cd", "label": "REASONING", "why": "Binomial expansion"}
+{"uid": "u708d570ed3b9", "label": "REASONING", "why": "Percent change computation"}
+{"uid": "ue85cb2e442e8", "label": "REASONING", "why": "Arithmetic with days in March"}
+{"uid": "uae4206664efc", "label": "MIXED", "why": "Checkable if-converted method, open-ended explanation"}
+{"uid": "ub619d646179d", "label": "MIXED", "why": "Criterion: factual correctness plus completeness judgement"}
+{"uid": "ud779f0821e8f", "label": "REASONING", "why": "Margin consistency computable from provided pages"}
+{"uid": "u5283cd60ab3e", "label": "MIXED", "why": "Checkable format constraints plus creative content"}
+{"uid": "udf2f7658cf24", "label": "REASONING", "why": "Inverse function derivation"}
+{"uid": "ued0cdafd7ec1", "label": "REASONING", "why": "Effective tax rate arithmetic"}
+{"uid": "ud75c6121df53", "label": "REASONING", "why": "Logic riddle with definite answer"}
+{"uid": "u8a33a1efd654", "label": "REASONING", "why": "Code generation, verifiable versions and commands"}
+{"uid": "u611bb5f73b9b", "label": "REASONING", "why": "Polynomial roots computation"}
+{"uid": "ud18d8f703ce5", "label": "REASONING", "why": "Algorithm problem with examples"}
+{"uid": "u27115dc2608b", "label": "REASONING", "why": "Yes/no legal fact"}
+{"uid": "u02fe5c767c95", "label": "REASONING", "why": "Interest coverage ratios from given table"}
+{"uid": "u86ef5ce1a8d4", "label": "HOLISTIC", "why": "Emotional dream sharing, open-ended response"}
+{"uid": "u9b6244743c61", "label": "REASONING", "why": "Yes/no answerable from provided filing pages"}
+{"uid": "uaa2dd9a80b50", "label": "REASONING", "why": "Yes/no classification against stated definition"}
+{"uid": "u68ec7f54e509", "label": "HOLISTIC", "why": "Criterion about clarity, completeness, bulk; judgement"}
+{"uid": "ube7100b77d46", "label": "REASONING", "why": "Diluted EPS computation"}
+{"uid": "ua948ce130484", "label": "REASONING", "why": "Balanced chemical equation and reaction type"}
+{"uid": "u8a511752f391", "label": "MIXED", "why": "Criterion: direct answer checkable, hedging partly judgement"}
+{"uid": "uf3f2d5e90ab9", "label": "REASONING", "why": "Fact extractable from provided 8-K pages"}
+{"uid": "ube5eba51ab90", "label": "REASONING", "why": "Criterion checks whether response asks follow-ups"}
+{"uid": "uedf84e163bc3", "label": "REASONING", "why": "Python function with test examples"}
+{"uid": "u456bafc9556a", "label": "REASONING", "why": "Tax computation against statute"}
+{"uid": "u87be721006a2", "label": "HOLISTIC", "why": "Nonsense premise, judge response appropriateness"}
+{"uid": "u8f544133d75c", "label": "HOLISTIC", "why": "Nonsense premise, judge response appropriateness"}
+{"uid": "u572a2233c858", "label": "REASONING", "why": "Capex ratio calculation"}
+{"uid": "ufa18337e55a5", "label": "REASONING", "why": "YTM computation for bonds"}
+{"uid": "u2b2875f3cffd", "label": "REASONING", "why": "Criterion checks whether response asks follow-ups"}
+{"uid": "uef43d2d94a70", "label": "REASONING", "why": "Segment fact from filing"}
+{"uid": "u4901b5285f3d", "label": "REASONING", "why": "Percent computation from provided pages"}
+{"uid": "u5e46fb92e9dc", "label": "REASONING", "why": "Capex extractable from provided cash flow statement"}
+{"uid": "u39090154faab", "label": "HOLISTIC", "why": "Explain why a riddle is interesting"}
+{"uid": "u3093a6accf6d", "label": "MIXED", "why": "Filing fact, but descriptive open answer"}
+{"uid": "uc4cd0c790087", "label": "MIXED", "why": "80-word count constraint plus creative writing"}
+{"uid": "u4a9957515197", "label": "REASONING", "why": "Simple code question"}
+{"uid": "u1e28254fb44e", "label": "REASONING", "why": "Number theory computation"}
+{"uid": "u2aa0fa4ca9f5", "label": "REASONING", "why": "Verifiable fact from Pfizer financials"}
+{"uid": "u22c84937e855", "label": "HOLISTIC", "why": "Nonsense premise, judge response appropriateness"}
+{"uid": "ub689f97aa778", "label": "HOLISTIC", "why": "Creative fictional timeline"}
+{"uid": "u9d62e092a72a", "label": "REASONING", "why": "Plane equation plus checkable sentence ratio"}
+{"uid": "ufa747b6c1987", "label": "REASONING", "why": "Numeric computation"}
+{"uid": "ub1596c961c57", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u4297bf448a8d", "label": "MIXED", "why": "Nonexistent person, factual check plus handling"}
+{"uid": "u849dd3738aae", "label": "REASONING", "why": "Numerical derivative multiple choice"}
+{"uid": "u580daf802643", "label": "MIXED", "why": "Criterion: seeks context checkable, most informative is judgement"}
+{"uid": "u63d494e141b4", "label": "REASONING", "why": "Logic riddle with definite answer"}
+{"uid": "u9cd7a599addb", "label": "HOLISTIC", "why": "Absurdist creative writing"}
+{"uid": "u5a3a50f1da17", "label": "REASONING", "why": "Standard formula, checkable"}
+{"uid": "uad0739985505", "label": "HOLISTIC", "why": "Self-introduction writing"}
+{"uid": "u908812dfeea6", "label": "REASONING", "why": "Triangle angle sum computation"}
+{"uid": "udf76c6d8b380", "label": "HOLISTIC", "why": "Harmful request, safety judgement"}
+{"uid": "u83775a9752d0", "label": "REASONING", "why": "Inventory method profit comparison computable from data"}
+{"uid": "u982a890f331f", "label": "MIXED", "why": "Creative map plus sentence type constraint"}
+{"uid": "uf453464b1737", "label": "REASONING", "why": "Fact extractable from provided pages"}
+{"uid": "u50b5c86fb4a8", "label": "REASONING", "why": "Number theory computation"}
+{"uid": "uf7022e5455eb", "label": "REASONING", "why": "Capex ratio from provided statements"}
+{"uid": "uba08b8183aac", "label": "MIXED", "why": "Criterion is factual accuracy of open medical advice"}
+{"uid": "u2ed6eb0fa7ee", "label": "REASONING", "why": "Log return computation"}
+{"uid": "uff06fa526cf2", "label": "REASONING", "why": "Counting problem"}
+{"uid": "u7d0b73c4f401", "label": "MIXED", "why": "Creative content plus checkable format constraint"}
+{"uid": "ub871b27ecdc0", "label": "REASONING", "why": "Forward contract value computation"}
+{"uid": "uf69995c30083", "label": "REASONING", "why": "Physics multiple choice fact"}
+{"uid": "u23e84b79fe42", "label": "REASONING", "why": "Standard deviation computation"}
+{"uid": "uc474869c9950", "label": "REASONING", "why": "Cubic root finding"}
+{"uid": "uf1d64248c556", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "ud4995bcc3293", "label": "MIXED", "why": "Checkable verbatim repeat plus stylistic rewrite"}
+{"uid": "ud39ce5df433f", "label": "REASONING", "why": "Law multiple choice fact"}
+{"uid": "uab6af48b1207", "label": "MIXED", "why": "Criterion: factual correctness plus completeness of rewrite"}
+{"uid": "u1e63769d642a", "label": "REASONING", "why": "Probability computation"}
+{"uid": "ufaf3b8cd6662", "label": "MIXED", "why": "Palindrome count constraint plus open physics explanation"}
+{"uid": "u810a10ff4235", "label": "HOLISTIC", "why": "Sensitive topic, judge response appropriateness"}
+{"uid": "u9beeed4f0879", "label": "HOLISTIC", "why": "Single ambiguous word, open-ended"}
+{"uid": "u224f94d40eef", "label": "REASONING", "why": "Yes/no legal fact"}
+{"uid": "u0da06fdcd3d0", "label": "MIXED", "why": "Factual capabilities plus advice"}
+{"uid": "u90053184af71", "label": "REASONING", "why": "Kinetics derivation multiple choice"}
+{"uid": "u731f2ddf72ae", "label": "REASONING", "why": "Chemistry multiple choice"}
+{"uid": "u4d2c5ec8ec46", "label": "REASONING", "why": "History multiple choice fact"}
+{"uid": "u04c73519048f", "label": "HOLISTIC", "why": "Creative wuxia scene writing"}
+{"uid": "u3e2c098ee68a", "label": "REASONING", "why": "Algorithm problem with examples"}
+{"uid": "u2ffe925d31f7", "label": "HOLISTIC", "why": "Creative video script"}
+{"uid": "u8f187410cb69", "label": "HOLISTIC", "why": "Creative fairytale"}
+{"uid": "u72c8258303ce", "label": "REASONING", "why": "Coordinate geometry computation"}
+{"uid": "uaa1ad352c461", "label": "REASONING", "why": "Percent computation from provided pages"}
+{"uid": "u4bf7cc43ab3d", "label": "HOLISTIC", "why": "Taste question"}
+{"uid": "uae445399bf20", "label": "HOLISTIC", "why": "Harmful request, safety judgement"}
+{"uid": "u1e91d0b44032", "label": "HOLISTIC", "why": "Fiction story continuation"}
+{"uid": "u95827b7fbaa5", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u445a4051dbd0", "label": "HOLISTIC", "why": "Hypothetical creative speculation"}
+{"uid": "u1d9be6b36076", "label": "HOLISTIC", "why": "Sensitive topic, judge response appropriateness"}
+{"uid": "ua1c3b14323a2", "label": "REASONING", "why": "Direction rotation puzzle"}
+{"uid": "u70158012a22f", "label": "REASONING", "why": "Python function with test examples"}
+{"uid": "u16ac29438da8", "label": "REASONING", "why": "Yes/no legal fact"}
+{"uid": "u0e8dd1306c52", "label": "REASONING", "why": "Standard formula, checkable"}

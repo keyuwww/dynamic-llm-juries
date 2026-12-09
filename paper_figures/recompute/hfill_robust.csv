@@ -1,0 +1,19 @@
+set,judge,part,klass,gain,lo,hi,n_calls,n_items
+after_training,open,P1a,checkable,4.606844,2.859132,6.184207,3215,1100
+after_training,open,P1a,holistic,0.386261,-1.514216,2.327995,1965,655
+after_training,open,P1a,split,4.220583,1.565275,6.66297,5180,1755
+after_training,open_se,P1b,checkable,1.568852,-0.266242,3.286298,2400,800
+after_training,open_se,P1b,holistic,0.386261,-1.514216,2.327995,1965,655
+after_training,open_se,P1b,split,1.182591,-1.360758,3.870092,4365,1455
+frontier,both,X4,checkable,1.378254,-1.214099,3.951476,653,400
+frontier,both,X4,holistic,-2.504174,-5.016722,0.0,599,300
+frontier,both,X4,split,3.882428,0.180979,7.423583,1252,700
+frontier,terra,X4,checkable,2.0,-1.00625,5.00625,400,400
+frontier,terra,X4,holistic,-1.666667,-4.666667,1.0,300,300
+frontier,terra,X4,split,3.666667,-0.583333,7.916667,700,700
+frontier,sonnet,X4,checkable,0.395257,-3.162055,3.952569,253,253
+frontier,sonnet,X4,holistic,-3.344482,-7.35786,0.668896,299,299
+frontier,sonnet,X4,split,3.739739,-1.368957,9.151718,552,552
+frontier,both_matched,X4 post hoc,checkable,-0.592885,-3.359684,1.976285,506,253
+frontier,both_matched,X4 post hoc,holistic,-2.508361,-5.016722,-0.167224,598,299
+frontier,both_matched,X4 post hoc,split,1.915476,-1.764214,5.549559,1104,552

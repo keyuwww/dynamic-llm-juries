@@ -1,0 +1,266 @@
+{
+ "tag": "dev",
+ "n_rows": 12230,
+ "n_checkable": 9980,
+ "n_holistic": 2250,
+ "n_q": 1489,
+ "diff_missing_rows": 0,
+ "diff_share": {
+  "EASY": 0.317,
+  "MEDIUM": 0.5567,
+  "HARD": 0.1263
+ },
+ "saved": {
+  "C": 29.936,
+  "D": 29.966,
+  "CD": 29.954,
+  "CL": 29.995,
+  "L": 29.975,
+  "CF": 29.969,
+  "RANDOM": 29.994
+ },
+ "saved_calls": {
+  "C": 29.935,
+  "D": 30.0,
+  "CD": 29.926,
+  "CL": 29.992,
+  "L": 29.943,
+  "CF": 29.992,
+  "RANDOM": 30.0
+ },
+ "A1": {
+  "ci": [
+   -2.05,
+   -9.54,
+   6.46
+  ],
+  "p": 0.6851574212893553
+ },
+ "A2a": {
+  "ci": [
+   0.34,
+   -0.36,
+   1.05
+  ],
+  "p": 0.17641179410294852
+ },
+ "A2b": {
+  "ci": [
+   0.05,
+   -0.28,
+   0.39
+  ],
+  "p": 0.4097951024487756
+ },
+ "A2c": {
+  "ci": [
+   -0.96,
+   -1.92,
+   0.01
+  ],
+  "p": 0.974512743628186
+ },
+ "CF": {
+  "ci": [
+   -0.02,
+   -0.19,
+   0.15
+  ],
+  "p": 0.6351824087956022
+ },
+ "checks": {
+  "gold_balanced": {
+   "A1": -3.4,
+   "A2a": 0.37,
+   "A2b": 0.07,
+   "A2c": -0.96,
+   "CF": -0.02
+  },
+  "gpt-oss": {
+   "A1": -0.09,
+   "A2a": 0.26,
+   "A2b": 0.11,
+   "A2c": -0.94,
+   "CF": -0.01
+  },
+  "qwen": {
+   "A1": 1.95,
+   "A2a": -0.16,
+   "A2b": -0.03,
+   "A2c": -0.71,
+   "CF": -0.08
+  },
+  "equal_weight": {
+   "A2a": 0.19,
+   "A2b": -0.04,
+   "A2c": -1.82,
+   "CF": -0.05,
+   "A1": -1.94
+  },
+  "per_bench": {
+   "bbeh": {
+    "A1": NaN,
+    "A2a": 0.56,
+    "A2b": 0.19,
+    "A2c": -5.27,
+    "CF": 0.56
+   },
+   "bff": {
+    "A1": -4.22,
+    "A2a": 3.14,
+    "A2b": -0.43,
+    "A2c": -2.32,
+    "CF": 0.14
+   },
+   "judgebench": {
+    "A1": -8.57,
+    "A2a": -1.3,
+    "A2b": -1.44,
+    "A2c": -5.63,
+    "CF": -0.43
+   },
+   "mtbench": {
+    "A1": -3.71,
+    "A2a": -1.48,
+    "A2b": 0.32,
+    "A2c": 1.59,
+    "CF": 0.0
+   },
+   "mtbench_math_verdicts": {
+    "A1": NaN,
+    "A2a": -0.13,
+    "A2b": 0.39,
+    "A2c": 0.0,
+    "CF": -0.39
+   },
+   "processbench": {
+    "A1": 8.75,
+    "A2a": -0.62,
+    "A2b": -0.21,
+    "A2c": -2.22,
+    "CF": -0.28
+   },
+   "rewardbench2": {
+    "A1": NaN,
+    "A2a": 0.93,
+    "A2b": 1.17,
+    "A2c": 0.0,
+    "CF": 0.0
+   },
+   "writingprefbench": {
+    "A1": NaN,
+    "A2a": 0.41,
+    "A2b": -0.3,
+    "A2c": -0.71,
+    "CF": 0.0
+   }
+  }
+ },
+ "truncation": {
+  "share_length_all": 0.0241,
+  "share_length_checkable": 0.0289,
+  "A1_without_truncated": [
+   -0.71,
+   -8.46,
+   7.68
+  ]
+ },
+ "control_gut_margin": {
+  "margin_t0": [
+   3.62,
+   -12.1,
+   19.97
+  ],
+  "margin_t1": [
+   2.54,
+   -8.03,
+   14.54
+  ],
+  "margin_t2": [
+   -3.15,
+   -14.3,
+   7.4
+  ]
+ },
+ "seconds": 9.6,
+ "labels": {
+  "files": 74,
+  "bad_lines": 0,
+  "dup_uids": 0
+ },
+ "freeze_mismatch": [],
+ "verdicts_dev": {
+  "A1": {
+   "status": "unresolved",
+   "point_ci": [
+    -2.05,
+    -9.54,
+    6.46
+   ],
+   "p": 0.6851574212893553,
+   "holm_sig": false,
+   "perm_q975": 9.568095730040856,
+   "versions": {
+    "gold_balanced": -3.4,
+    "gpt-oss": -0.09,
+    "qwen": 1.95,
+    "equal_weight": -1.94
+   },
+   "benches_agree": "1 of 4"
+  },
+  "A2a": {
+   "status": "holds",
+   "point_ci": [
+    0.34,
+    -0.36,
+    1.05
+   ],
+   "p": 0.17641179410294852,
+   "holm_sig": null,
+   "perm_q975": 0.4987735077677842,
+   "versions": {
+    "gold_balanced": 0.37,
+    "gpt-oss": 0.26,
+    "qwen": -0.16,
+    "equal_weight": 0.19
+   },
+   "benches_agree": "6 of 8"
+  },
+  "A2b": {
+   "status": "unresolved",
+   "point_ci": [
+    0.05,
+    -0.28,
+    0.39
+   ],
+   "p": 0.4097951024487756,
+   "holm_sig": false,
+   "perm_q975": 0.21259198691741618,
+   "versions": {
+    "gold_balanced": 0.07,
+    "gpt-oss": 0.11,
+    "qwen": -0.03,
+    "equal_weight": -0.04
+   },
+   "benches_agree": "4 of 8"
+  },
+  "A2c": {
+   "status": "unresolved",
+   "point_ci": [
+    -0.96,
+    -1.92,
+    0.01
+   ],
+   "p": 0.974512743628186,
+   "holm_sig": false,
+   "perm_q975": -1.2019623875715453,
+   "versions": {
+    "gold_balanced": -0.96,
+    "gpt-oss": -0.94,
+    "qwen": -0.71,
+    "equal_weight": -1.82
+   },
+   "benches_agree": "1 of 8"
+  }
+ }
+}

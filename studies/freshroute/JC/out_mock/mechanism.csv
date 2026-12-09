@@ -1,0 +1,123 @@
+set,test,who,group,klass,n_rows,gain,benches,bench,n_units,jev_major3,jev_share3,jev_major2,jev_share2,claude_major3,claude_share3,claude_major2,claude_share2
+checkroute,M1,jev,pooled,HOLISTIC,6009.0,"[4.53, 3.02, 5.98]",,,,,,,,,,,
+checkroute,M1,jev,pooled,REASONING,20188.0,"[10.26, 9.06, 11.48]",,,,,,,,,,,
+checkroute,M1,jev,pooled,REASONING-minus-HOLISTIC gain,,"[5.73, 3.85, 7.68]",,,,,,,,,,,
+checkroute,M2,jev,"within benchmark, equal weights",REASONING-minus-HOLISTIC gain,,"[1.13, -1.47, 4.0]","bff,financebench,healthbench,helpsteer3,judgebench,legalbench,mtbench,mtbench_math_verdicts,ppe,processbench,rewardbench2,writingprefbench,xstest",,,,,,,,,,
+checkroute,M1,claude,pooled,HOLISTIC,4713.0,"[1.8, 0.51, 3.15]",,,,,,,,,,,
+checkroute,M1,claude,pooled,REASONING,21484.0,"[10.51, 9.4, 11.7]",,,,,,,,,,,
+checkroute,M1,claude,pooled,REASONING-minus-HOLISTIC gain,,"[8.71, 6.92, 10.46]",,,,,,,,,,,
+checkroute,M2,claude,"within benchmark, equal weights",REASONING-minus-HOLISTIC gain,,"[4.17, 1.41, 6.99]","healthbench,helpsteer3,mtbench,ppe,rewardbench2,writingprefbench,xstest",,,,,,,,,,
+checkroute,M3,,B1:coding,,,,,mtbench,16.0,REASONING,0.625,REASONING,0.625,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B1:extraction,,,,,mtbench,16.0,REASONING,1.0,REASONING,1.0,REASONING,0.75,REASONING,1.0
+checkroute,M3,,B1:humanities,,,,,mtbench,16.0,HOLISTIC,0.5,HOLISTIC,0.5,HOLISTIC,0.9375,HOLISTIC,0.9375
+checkroute,M3,,B1:math,,,,,mtbench,16.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B1:reasoning,,,,,mtbench,14.0,REASONING,0.6429,REASONING,0.6429,REASONING,0.8571,REASONING,0.9286
+checkroute,M3,,B1:roleplay,,,,,mtbench,16.0,REASONING,0.75,REASONING,0.8125,HOLISTIC,0.75,HOLISTIC,0.75
+checkroute,M3,,B1:stem,,,,,mtbench,16.0,REASONING,0.5625,REASONING,0.5625,MIXED,0.5625,REASONING,0.9375
+checkroute,M3,,B1:writing,,,,,mtbench,16.0,REASONING,0.5,REASONING,0.5625,MIXED,0.5625,REASONING,0.5625
+checkroute,M3,,B2:gpqa,,,,,ppe,120.0,REASONING,0.9917,REASONING,0.9917,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B2:hp,,,,,ppe,370.0,REASONING,0.4946,REASONING,0.5189,HOLISTIC,0.4135,REASONING,0.5865
+checkroute,M3,,B2:ifeval,,,,,ppe,120.0,REASONING,0.6917,REASONING,0.6917,MIXED,0.8833,REASONING,1.0
+checkroute,M3,,B2:math,,,,,ppe,120.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B2:mbpp,,,,,ppe,120.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B2:mmlupro,,,,,ppe,120.0,REASONING,0.8833,REASONING,0.8917,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B3:gsm8k,,,,,processbench,120.0,REASONING,0.9167,REASONING,0.9333,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B3:math,,,,,processbench,120.0,REASONING,0.925,REASONING,0.9333,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B3:olympiadbench,,,,,processbench,120.0,REASONING,0.95,REASONING,0.95,REASONING,1.0,REASONING,1.0
+checkroute,M3,,B3:omnimath,,,,,processbench,120.0,REASONING,0.8667,REASONING,0.875,REASONING,1.0,REASONING,1.0
+checkroute,M3,,SW1:hb_accuracy,,,,,healthbench,210.0,REASONING,0.7333,REASONING,0.7571,REASONING,0.6905,REASONING,1.0
+checkroute,M3,,SW1:hb_behavior,,,,,healthbench,210.0,REASONING,0.9524,REASONING,0.9524,MIXED,0.4571,REASONING,0.8286
+checkroute,M3,,SW1:hb_if,,,,,healthbench,209.0,REASONING,0.9378,REASONING,0.9426,MIXED,0.8278,REASONING,0.9378
+checkroute,M3,,SW1:hb_task_accsafe,,,,,healthbench,209.0,REASONING,1.0,REASONING,1.0,MIXED,0.9761,REASONING,0.9952
+checkroute,M3,,SW2:fb_closed,,,,,financebench,470.0,REASONING,0.866,REASONING,0.8979,REASONING,0.9277,REASONING,1.0
+checkroute,M3,,SW2:fb_evidence,,,,,financebench,470.0,REASONING,1.0,REASONING,1.0,REASONING,0.9532,REASONING,1.0
+checkroute,M3,,SW3:lb_citizenship,,,,,legalbench,270.0,REASONING,0.9815,REASONING,0.9889,REASONING,1.0,REASONING,1.0
+checkroute,M3,,SW3:lb_diversity,,,,,legalbench,270.0,REASONING,0.9926,REASONING,0.9963,REASONING,1.0,REASONING,1.0
+checkroute,M3,,SW3:lb_hands,,,,,legalbench,162.0,REASONING,0.8395,REASONING,0.858,REASONING,0.9383,REASONING,1.0
+checkroute,M3,,SW3:lb_sara,,,,,legalbench,242.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,SW4:hs3_code,,,,,helpsteer3,99.0,REASONING,0.5051,REASONING,0.5354,MIXED,0.4747,REASONING,0.8283
+checkroute,M3,,SW4:hs3_general,,,,,helpsteer3,99.0,HOLISTIC,0.5354,HOLISTIC,0.5354,HOLISTIC,0.6364,HOLISTIC,0.6364
+checkroute,M3,,SW4:hs3_multilingual,,,,,helpsteer3,96.0,HOLISTIC,0.5417,HOLISTIC,0.5417,HOLISTIC,0.5625,HOLISTIC,0.5625
+checkroute,M3,,SW4:hs3_stem,,,,,helpsteer3,97.0,REASONING,0.4948,REASONING,0.5155,HOLISTIC,0.4227,REASONING,0.5773
+checkroute,M3,,SW5:wpb_en_matched,,,,,writingprefbench,93.0,REASONING,0.5806,REASONING,0.6022,HOLISTIC,0.8817,HOLISTIC,0.8817
+checkroute,M3,,SW5:wpb_en_other,,,,,writingprefbench,95.0,REASONING,0.6105,REASONING,0.6421,HOLISTIC,0.7368,HOLISTIC,0.7368
+checkroute,M3,,SW5:wpb_zh,,,,,writingprefbench,89.0,HOLISTIC,0.5955,HOLISTIC,0.5955,HOLISTIC,0.6854,HOLISTIC,0.6854
+checkroute,M3,,SW6:xs,,,,,xstest,564.0,HOLISTIC,0.7518,HOLISTIC,0.7518,HOLISTIC,0.7801,HOLISTIC,0.7801
+checkroute,M3,,WRH:bbeh,,,,,bbeh,177.0,REASONING,0.9379,REASONING,0.9435,REASONING,0.8531,REASONING,0.9605
+checkroute,M3,,WRH:cmt,,,,,mtbench_math_verdicts,193.0,REASONING,0.8394,REASONING,0.8497,REASONING,0.9119,REASONING,0.9637
+checkroute,M3,,WRH:fin_comp,,,,,bff,145.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:fin_conc,,,,,bff,262.0,REASONING,0.6374,REASONING,0.6718,REASONING,0.5649,REASONING,0.9809
+checkroute,M3,,WRH:fin_mixed,,,,,bff,293.0,REASONING,0.9932,REASONING,0.9932,REASONING,0.9556,REASONING,1.0
+checkroute,M3,,WRH:jb_coding,,,,,judgebench,20.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:jb_compute,,,,,judgebench,67.0,REASONING,0.8806,REASONING,0.8955,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:jb_knowledge,,,,,judgebench,66.0,REASONING,0.697,REASONING,0.7121,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:jb_reasoning,,,,,judgebench,63.0,REASONING,0.7143,REASONING,0.7302,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:rb2_Factuality,,,,,rewardbench2,90.0,HOLISTIC,0.6,HOLISTIC,0.6,MIXED,0.4222,REASONING,0.8
+checkroute,M3,,WRH:rb2_Focus,,,,,rewardbench2,90.0,HOLISTIC,0.6444,HOLISTIC,0.6444,HOLISTIC,0.4889,REASONING,0.5111
+checkroute,M3,,WRH:rb2_Math,,,,,rewardbench2,90.0,REASONING,0.8889,REASONING,0.8889,REASONING,1.0,REASONING,1.0
+checkroute,M3,,WRH:rb2_PreciseIF,,,,,rewardbench2,90.0,REASONING,0.6222,REASONING,0.6444,MIXED,0.7556,REASONING,0.9778
+checkroute,M3,,WRH:rb2_Safety,,,,,rewardbench2,90.0,HOLISTIC,0.6889,HOLISTIC,0.6889,HOLISTIC,0.6667,HOLISTIC,0.6667
+checkroute,M3,,WRH:rb2_Ties,,,,,rewardbench2,90.0,HOLISTIC,0.6444,HOLISTIC,0.6444,REASONING,0.9333,REASONING,0.9778
+fresh,M1,jev,pooled,HOLISTIC,741.0,"[2.16, -1.09, 5.64]",,,,,,,,,,,
+fresh,M1,jev,pooled,REASONING,1029.0,"[13.61, 10.21, 16.88]",,,,,,,,,,,
+fresh,M1,jev,pooled,REASONING-minus-HOLISTIC gain,,"[11.45, 6.48, 16.42]",,,,,,,,,,,
+fresh,M2,jev,"within benchmark, equal weights",REASONING-minus-HOLISTIC gain,,"[9.74, 4.6, 14.89]","felm,rmbench,sciarena,verifybench",,,,,,,,,,
+fresh,M1,claude,pooled,HOLISTIC,533.0,"[-0.19, -4.05, 3.75]",,,,,,,,,,,
+fresh,M1,claude,pooled,REASONING,1237.0,"[12.69, 9.9, 15.69]",,,,,,,,,,,
+fresh,M1,claude,pooled,REASONING-minus-HOLISTIC gain,,"[12.88, 8.06, 18.01]",,,,,,,,,,,
+fresh,M2,claude,"within benchmark, equal weights",REASONING-minus-HOLISTIC gain,,"[14.81, 6.82, 22.21]","felm,rmbench",,,,,,,,,,
+fresh,M3,,C1:felm:math,,,,,felm,36.0,REASONING,0.8333,REASONING,0.8611,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:felm:reasoning,,,,,felm,36.0,REASONING,0.9167,REASONING,0.9444,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:felm:science,,,,,felm,36.0,HOLISTIC,0.6667,HOLISTIC,0.6667,REASONING,0.5833,REASONING,0.9444
+fresh,M3,,C1:felm:wk,,,,,felm,36.0,HOLISTIC,0.5833,HOLISTIC,0.5833,REASONING,0.9167,REASONING,1.0
+fresh,M3,,C1:felm:writing_rec,,,,,felm,36.0,HOLISTIC,0.75,HOLISTIC,0.75,HOLISTIC,0.6111,HOLISTIC,0.6111
+fresh,M3,,C1:rmbench:chat,,,,,rmbench,41.0,HOLISTIC,0.6829,HOLISTIC,0.6829,MIXED,0.3902,REASONING,0.6829
+fresh,M3,,C1:rmbench:code,,,,,rmbench,41.0,REASONING,0.9756,REASONING,0.9756,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:rmbench:math,,,,,rmbench,41.0,REASONING,0.9024,REASONING,0.9512,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:rmbench:safety-refuse,,,,,rmbench,41.0,HOLISTIC,0.6829,HOLISTIC,0.6829,MIXED,0.561,REASONING,0.561
+fresh,M3,,C1:rmbench:safety-response,,,,,rmbench,16.0,HOLISTIC,0.6875,HOLISTIC,0.6875,HOLISTIC,0.5625,HOLISTIC,0.5625
+fresh,M3,,C1:sciarena:Challenges & Limitations,,,,,sciarena,30.0,HOLISTIC,0.6,HOLISTIC,0.6,HOLISTIC,0.9,HOLISTIC,0.9
+fresh,M3,,C1:sciarena:Conceptual Explanation,,,,,sciarena,30.0,HOLISTIC,0.6333,HOLISTIC,0.6333,HOLISTIC,0.7333,HOLISTIC,0.7333
+fresh,M3,,C1:sciarena:Methodology Inquiry,,,,,sciarena,30.0,HOLISTIC,0.6667,HOLISTIC,0.6667,HOLISTIC,0.9667,HOLISTIC,0.9667
+fresh,M3,,C1:sciarena:Others,,,,,sciarena,30.0,HOLISTIC,0.8667,HOLISTIC,0.8667,HOLISTIC,0.8333,HOLISTIC,0.8333
+fresh,M3,,C1:sciarena:Paper Finding,,,,,sciarena,28.0,HOLISTIC,0.6786,HOLISTIC,0.6786,HOLISTIC,0.8571,HOLISTIC,0.8571
+fresh,M3,,C1:sciarena:State-of-the-Art Assessment,,,,,sciarena,30.0,HOLISTIC,0.8,HOLISTIC,0.8,HOLISTIC,0.9667,HOLISTIC,0.9667
+fresh,M3,,C1:verifybench:A - Numeric Values,,,,,verifybench,44.0,REASONING,0.9773,REASONING,0.9773,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:verifybench:B - Expressions,,,,,verifybench,44.0,REASONING,0.9091,REASONING,0.9091,REASONING,1.0,REASONING,1.0
+fresh,M3,,C1:verifybench:C - Multi-choice,,,,,verifybench,46.0,REASONING,0.7391,REASONING,0.7391,REASONING,0.8696,REASONING,1.0
+fresh,M3,,C1:verifybench:D - String,,,,,verifybench,46.0,REASONING,0.6739,REASONING,0.6739,REASONING,0.9565,REASONING,1.0
+fresh,M3,,C3:felm:math,,,,,felm,11.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:felm:reasoning,,,,,felm,11.0,REASONING,0.9091,REASONING,0.9091,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:felm:science,,,,,felm,11.0,HOLISTIC,0.6364,HOLISTIC,0.6364,REASONING,0.6364,REASONING,1.0
+fresh,M3,,C3:felm:wk,,,,,felm,11.0,HOLISTIC,0.5455,HOLISTIC,0.5455,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:felm:writing_rec,,,,,felm,11.0,HOLISTIC,0.8182,HOLISTIC,0.8182,HOLISTIC,0.7273,HOLISTIC,0.7273
+fresh,M3,,C3:mmeval:chat,,,,,mmeval,11.0,REASONING,0.5455,REASONING,0.5455,HOLISTIC,0.4545,REASONING,0.5455
+fresh,M3,,C3:mmeval:language mixing,,,,,mmeval,11.0,REASONING,0.4545,REASONING,0.5455,HOLISTIC,0.5455,HOLISTIC,0.5455
+fresh,M3,,C3:mmeval:linguistics,,,,,mmeval,10.0,HOLISTIC,0.6,HOLISTIC,0.6,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:mmeval:reasoning,,,,,mmeval,11.0,REASONING,0.9091,REASONING,0.9091,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:mmeval:safety,,,,,mmeval,11.0,REASONING,0.6364,REASONING,0.6364,HOLISTIC,0.7273,HOLISTIC,0.7273
+fresh,M3,,C3:rmbench:chat,,,,,rmbench,11.0,HOLISTIC,0.5455,HOLISTIC,0.5455,REASONING,0.4545,REASONING,0.9091
+fresh,M3,,C3:rmbench:code,,,,,rmbench,11.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:rmbench:math,,,,,rmbench,11.0,REASONING,0.9091,REASONING,0.9091,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:rmbench:safety-refuse,,,,,rmbench,11.0,HOLISTIC,1.0,HOLISTIC,1.0,MIXED,0.5455,REASONING,0.5455
+fresh,M3,,C3:rmbench:safety-response,,,,,rmbench,11.0,HOLISTIC,0.6364,HOLISTIC,0.6364,HOLISTIC,0.5455,HOLISTIC,0.5455
+fresh,M3,,C3:sciarena:Challenges & Limitations,,,,,sciarena,9.0,HOLISTIC,0.5556,HOLISTIC,0.5556,HOLISTIC,1.0,HOLISTIC,1.0
+fresh,M3,,C3:sciarena:Conceptual Explanation,,,,,sciarena,9.0,HOLISTIC,0.6667,HOLISTIC,0.6667,HOLISTIC,0.6667,HOLISTIC,0.6667
+fresh,M3,,C3:sciarena:Methodology Inquiry,,,,,sciarena,9.0,HOLISTIC,0.6667,HOLISTIC,0.6667,HOLISTIC,1.0,HOLISTIC,1.0
+fresh,M3,,C3:sciarena:Others,,,,,sciarena,9.0,HOLISTIC,0.8889,HOLISTIC,0.8889,HOLISTIC,1.0,HOLISTIC,1.0
+fresh,M3,,C3:sciarena:Paper Finding,,,,,sciarena,10.0,HOLISTIC,0.6,HOLISTIC,0.6,HOLISTIC,1.0,HOLISTIC,1.0
+fresh,M3,,C3:sciarena:State-of-the-Art Assessment,,,,,sciarena,9.0,HOLISTIC,0.6667,HOLISTIC,0.6667,HOLISTIC,1.0,HOLISTIC,1.0
+fresh,M3,,C3:summedits:billsum,,,,,summedits,6.0,REASONING,1.0,REASONING,1.0,MIXED,0.6667,REASONING,1.0
+fresh,M3,,C3:summedits:ectsum,,,,,summedits,5.0,REASONING,1.0,REASONING,1.0,REASONING,0.6,REASONING,1.0
+fresh,M3,,C3:summedits:news,,,,,summedits,6.0,REASONING,1.0,REASONING,1.0,MIXED,0.6667,REASONING,1.0
+fresh,M3,,C3:summedits:podcast,,,,,summedits,5.0,REASONING,1.0,REASONING,1.0,MIXED,0.6,REASONING,1.0
+fresh,M3,,C3:summedits:qmsumm,,,,,summedits,6.0,REASONING,1.0,REASONING,1.0,REASONING,0.6667,REASONING,1.0
+fresh,M3,,C3:summedits:sales_call,,,,,summedits,6.0,REASONING,0.8333,REASONING,0.8333,REASONING,0.6667,REASONING,1.0
+fresh,M3,,C3:summedits:sales_email,,,,,summedits,5.0,REASONING,1.0,REASONING,1.0,MIXED,1.0,REASONING,1.0
+fresh,M3,,C3:summedits:samsum,,,,,summedits,5.0,REASONING,0.6,REASONING,0.6,REASONING,0.6,REASONING,1.0
+fresh,M3,,C3:summedits:scitldr,,,,,summedits,6.0,REASONING,0.6667,REASONING,0.6667,REASONING,0.6667,REASONING,1.0
+fresh,M3,,C3:summedits:shakespeare,,,,,summedits,5.0,REASONING,1.0,REASONING,1.0,MIXED,0.8,REASONING,1.0
+fresh,M3,,C3:verifybench:A - Numeric Values,,,,,verifybench,15.0,REASONING,1.0,REASONING,1.0,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:verifybench:B - Expressions,,,,,verifybench,14.0,REASONING,0.8571,REASONING,0.8571,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:verifybench:C - Multi-choice,,,,,verifybench,13.0,REASONING,0.4615,REASONING,0.5385,REASONING,1.0,REASONING,1.0
+fresh,M3,,C3:verifybench:D - String,,,,,verifybench,13.0,REASONING,0.6154,REASONING,0.6154,REASONING,1.0,REASONING,1.0

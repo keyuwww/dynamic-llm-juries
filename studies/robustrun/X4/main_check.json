@@ -1,0 +1,365 @@
+{
+ "terra|gut_lp|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 100,
+  "gate_pass": 100,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 8.1,
+  "n_out_max": 14,
+  "cost": 0.1255,
+  "models": {
+   "gpt-6.1-terra": 100
+  },
+  "backends": {
+   "openai_sandbox_2": 100
+  }
+ },
+ "terra|gut_lp|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 600,
+  "gate_pass": 600,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 8.0,
+  "n_out_max": 8,
+  "cost": 0.7113,
+  "models": {
+   "gpt-6.1-terra": 600
+  },
+  "backends": {
+   "openai_sandbox_2": 600
+  }
+ },
+ "terra|gut_lp|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "terra|gut_lp_sw|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 100,
+  "gate_pass": 100,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 8.0,
+  "n_out_max": 8,
+  "cost": 0.1255,
+  "models": {
+   "gpt-6.1-terra": 100
+  },
+  "backends": {
+   "openai_sandbox_2": 100
+  }
+ },
+ "terra|gut_lp_sw|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 600,
+  "gate_pass": 600,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 8.0,
+  "n_out_max": 8,
+  "cost": 0.7113,
+  "models": {
+   "gpt-6.1-terra": 600
+  },
+  "backends": {
+   "openai_sandbox_2": 600
+  }
+ },
+ "terra|gut_lp_sw|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "terra|gut_sp|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 100,
+  "gate_pass": 100,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 14.5,
+  "n_out_max": 15,
+  "cost": 0.1322,
+  "models": {
+   "gpt-6.1-terra": 100
+  },
+  "backends": {
+   "openai_sandbox_2": 100
+  }
+ },
+ "terra|gut_sp|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 600,
+  "gate_pass": 600,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 14.4,
+  "n_out_max": 15,
+  "cost": 0.7515,
+  "models": {
+   "gpt-6.1-terra": 600
+  },
+  "backends": {
+   "openai_sandbox_2": 600
+  }
+ },
+ "terra|gut_sp|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "terra|rsn|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 99,
+  "gate_pass": 1,
+  "trunc": 1,
+  "thinking": 99,
+  "n_out_mean": 629.5,
+  "n_out_max": 6000,
+  "cost": 0.4661,
+  "models": {
+   "gpt-6.1-terra": 100
+  },
+  "backends": {
+   "openai_sandbox_2": 100
+  }
+ },
+ "terra|rsn|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 600,
+  "gate_pass": 2,
+  "trunc": 0,
+  "thinking": 598,
+  "n_out_mean": 142.3,
+  "n_out_max": 2003,
+  "cost": 1.1473,
+  "models": {
+   "gpt-6.1-terra": 600
+  },
+  "backends": {
+   "openai_sandbox_2": 600
+  }
+ },
+ "terra|rsn|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "terra|cost_main": 4.3822,
+ "sonnet|gut_sp|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 0,
+  "gate_pass": 0,
+  "trunc": 100,
+  "thinking": 0,
+  "n_out_mean": 40.0,
+  "n_out_max": 40,
+  "cost": 0.3647,
+  "models": {
+   "claude-sonnet-5-5": 100
+  },
+  "backends": {
+   "googlevertexai-dev-global": 54,
+   "anthropic-dev": 12,
+   "bedrock-dev-us-east-1": 11,
+   "bedrock-dev-us-east-2": 9,
+   "bedrock-dev-us-west-1": 8,
+   "bedrock-dev-us-west-2": 6
+  }
+ },
+ "sonnet|gut_sp|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 552,
+  "gate_pass": 552,
+  "trunc": 48,
+  "thinking": 0,
+  "n_out_mean": 17.9,
+  "n_out_max": 40,
+  "cost": 2.0103,
+  "models": {
+   "claude-sonnet-5-5": 600
+  },
+  "backends": {
+   "googlevertexai-dev-global": 346,
+   "bedrock-dev-us-east-2": 48,
+   "bedrock-dev-us-west-2": 53,
+   "anthropic-dev": 45,
+   "bedrock-dev-us-west-1": 55,
+   "bedrock-dev-us-east-1": 53
+  }
+ },
+ "sonnet|gut_sp|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "sonnet|rsn|sm": {
+  "items": 100,
+  "missing": 0,
+  "errors": 0,
+  "parse": 99,
+  "gate_pass": 0,
+  "trunc": 1,
+  "thinking": 9,
+  "n_out_mean": 1004.9,
+  "n_out_max": 4000,
+  "cost": 1.3188,
+  "models": {
+   "claude-sonnet-5-5": 100
+  },
+  "backends": {
+   "googlevertexai-dev-global": 64,
+   "bedrock-dev-us-east-2": 7,
+   "bedrock-dev-us-east-1": 8,
+   "bedrock-dev-us-west-2": 6,
+   "bedrock-dev-us-west-1": 7,
+   "anthropic-dev": 8
+  }
+ },
+ "sonnet|rsn|se": {
+  "items": 600,
+  "missing": 0,
+  "errors": 0,
+  "parse": 600,
+  "gate_pass": 0,
+  "trunc": 0,
+  "thinking": 0,
+  "n_out_mean": 470.1,
+  "n_out_max": 1266,
+  "cost": 4.6584,
+  "models": {
+   "claude-sonnet-5-5": 600
+  },
+  "backends": {
+   "googlevertexai-dev-global": 353,
+   "bedrock-dev-us-west-1": 60,
+   "anthropic-dev": 55,
+   "bedrock-dev-us-west-2": 53,
+   "bedrock-dev-us-east-1": 41,
+   "bedrock-dev-us-east-2": 38
+  }
+ },
+ "sonnet|rsn|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "sonnet|cost_main": 8.8066,
+ "opus|low|sm": {
+  "items": 60,
+  "missing": 0,
+  "errors": 0,
+  "parse": 60,
+  "gate_pass": 32,
+  "trunc": 0,
+  "thinking": 28,
+  "n_out_mean": 232.5,
+  "n_out_max": 1316,
+  "cost": 0.6978,
+  "models": {
+   "claude-opus-5-5": 60
+  },
+  "backends": {
+   "googlevertexai-dev-global": 47,
+   "anthropic-dev": 7,
+   "bedrock-dev-ca-central-1": 1,
+   "bedrock-dev-us-west-2": 2,
+   "bedrock-dev-us-east-2": 2,
+   "bedrock-dev-us-east-1": 1
+  }
+ },
+ "opus|low|se": {
+  "items": 240,
+  "missing": 0,
+  "errors": 0,
+  "parse": 240,
+  "gate_pass": 226,
+  "trunc": 0,
+  "thinking": 14,
+  "n_out_mean": 28.5,
+  "n_out_max": 373,
+  "cost": 1.5766,
+  "models": {
+   "claude-opus-5-5": 240
+  },
+  "backends": {
+   "googlevertexai-dev-global": 197,
+   "bedrock-dev-us-east-1": 8,
+   "bedrock-dev-us-east-2": 4,
+   "anthropic-dev": 21,
+   "bedrock-dev-us-west-2": 5,
+   "bedrock-dev-ca-central-1": 3,
+   "bedrock-dev-us-west-1": 2
+  }
+ },
+ "opus|low|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "opus|high|sm": {
+  "items": 60,
+  "missing": 0,
+  "errors": 0,
+  "parse": 60,
+  "gate_pass": 0,
+  "trunc": 0,
+  "thinking": 60,
+  "n_out_mean": 1645.1,
+  "n_out_max": 4472,
+  "cost": 2.3798,
+  "models": {
+   "claude-opus-5-5": 60
+  },
+  "backends": {
+   "googlevertexai-dev-global": 53,
+   "bedrock-dev-ca-central-1": 1,
+   "anthropic-dev": 4,
+   "bedrock-dev-us-west-2": 2
+  }
+ },
+ "opus|high|se": {
+  "items": 240,
+  "missing": 0,
+  "errors": 0,
+  "parse": 240,
+  "gate_pass": 0,
+  "trunc": 0,
+  "thinking": 238,
+  "n_out_mean": 768.3,
+  "n_out_max": 2636,
+  "cost": 5.0751,
+  "models": {
+   "claude-opus-5-5": 240
+  },
+  "backends": {
+   "googlevertexai-dev-global": 194,
+   "anthropic-dev": 24,
+   "bedrock-dev-ca-central-1": 5,
+   "bedrock-dev-us-east-1": 2,
+   "bedrock-dev-us-west-2": 5,
+   "bedrock-dev-us-west-1": 4,
+   "bedrock-dev-us-east-2": 6
+  }
+ },
+ "opus|high|noise": {
+  "draws": 40,
+  "ok": 40
+ },
+ "opus|cost_main": 10.8323
+}

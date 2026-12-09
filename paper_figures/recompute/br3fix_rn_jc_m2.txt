@@ -1,0 +1,13 @@
+A dev test rows 26197 unlabelled 0 checkable 21484 holistic 4713
+A dev gain checkable +10.51 [+9.38, +11.70] holistic +1.80 [+0.44, +3.17] difference +8.71 [+6.89, +10.54] | paper +10.5 [9.4, 11.7], +1.8 [0.5, 3.2], +8.7 [6.9, 10.5]
+A dev CLAUDE-ROUTE - ALWAYS-R -0.32 [-0.57, -0.08] | paper -0.3 [-0.6, -0.1]
+A dev tokens saved +13.23 [+11.90, +14.63] | paper 13.2% [11.9, 14.6]
+A dev holistic share of calls 18.0% | paper 18%
+A dev without LegalBench difference +5.75 [+3.97, +7.47] | Table B1 +5.7 [3.9, 7.6]
+dev rows with a mock label 26197 of 26197
+questions cols ['qkey', 'text', 'pilot', 'retest', 'para']
+lab own set ('+4.17 [+1.35, +6.94]', 7) | Claude's 7 ('+4.17 [+1.35, +6.94]', 7)
+mock own set ('+1.13 [-1.43, +3.88]', 13) | Claude's 7 ('+1.74 [-0.42, +3.95]', 7)
+clean own set ('+3.56 [+0.65, +6.64]', 12) | Claude's 7 ('+3.87 [+1.31, +6.44]', 6)
+mock kappa vs Claude (all dev test rows) 0.372 holistic share 0.229
+clean kappa vs Claude (all dev test rows) 0.435 holistic share 0.288

@@ -1,0 +1,112 @@
+{"uid": "ueb9c84036c73", "label": "HOLISTIC", "why": "Open literature survey question, no checkable core"}
+{"uid": "u942e3d5f411a", "label": "REASONING", "why": "Symbolic fact lookup from stated premises"}
+{"uid": "u54297adce6e5", "label": "REASONING", "why": "Math word problem, equation checkable"}
+{"uid": "u7967712e6196", "label": "HOLISTIC", "why": "Open-ended research question on catalyst improvement"}
+{"uid": "u28614364b988", "label": "HOLISTIC", "why": "Open literature survey on neural networks in imaging"}
+{"uid": "u251ccce8aef7", "label": "HOLISTIC", "why": "Open-ended methodology survey question"}
+{"uid": "u5a72399f0280", "label": "MIXED", "why": "Biomedical facts plus open-ended description"}
+{"uid": "uda2cd11a9ad6", "label": "REASONING", "why": "Arithmetic word problem with checkable answer"}
+{"uid": "ubf83cc0d089b", "label": "HOLISTIC", "why": "Open-ended research impact question"}
+{"uid": "u607bc685c1c4", "label": "REASONING", "why": "Summary checkable for consistency with the document"}
+{"uid": "u1cc03ab1e056", "label": "REASONING", "why": "Summary facts checkable against dialogue (Israel vs Spain)"}
+{"uid": "ub92b0113f678", "label": "HOLISTIC", "why": "Open-ended finance modelling discussion"}
+{"uid": "u14cf4e817a42", "label": "REASONING", "why": "Trigonometric equation, solutions checkable"}
+{"uid": "u56bd23d12498", "label": "REASONING", "why": "Biological taxonomy fact, verifiable"}
+{"uid": "u265761f521a6", "label": "REASONING", "why": "Geometry area computation"}
+{"uid": "u27807c71aa31", "label": "REASONING", "why": "Logic entailment from context, yes or no"}
+{"uid": "u9d96a30cbe19", "label": "REASONING", "why": "Abductive rule reasoning from given context"}
+{"uid": "u4aff59d360f1", "label": "REASONING", "why": "Algebra system solving"}
+{"uid": "u474b0e8960c6", "label": "REASONING", "why": "Parabola focus computation"}
+{"uid": "u7d3a4d3850ab", "label": "MIXED", "why": "Factual railway history plus explanatory quality"}
+{"uid": "ua6bcfc86db52", "label": "REASONING", "why": "Propositional logic entailment, yes or no"}
+{"uid": "u02debea92e7a", "label": "HOLISTIC", "why": "Open-ended debate survey on AI safety"}
+{"uid": "u9979b02631b9", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u80774bc37fb1", "label": "REASONING", "why": "Math propositions, each checkable"}
+{"uid": "u1f23f4f5ff3c", "label": "REASONING", "why": "Code task with test cases"}
+{"uid": "u393168e4030e", "label": "HOLISTIC", "why": "Open-ended opinion on skills for designers"}
+{"uid": "u1600e7c5ad63", "label": "REASONING", "why": "Schedule constraint puzzle, multiple choice"}
+{"uid": "u6a36bbb96799", "label": "REASONING", "why": "Polynomial factoring, checkable"}
+{"uid": "u0b47b4300cb9", "label": "REASONING", "why": "Function domain and range math"}
+{"uid": "uca8d3a33954c", "label": "REASONING", "why": "Solid geometry volume computation"}
+{"uid": "uf54f4b064de4", "label": "MIXED", "why": "Factual agricultural product plus open explanation"}
+{"uid": "udc92c90f0136", "label": "HOLISTIC", "why": "Open-ended whitepaper writing"}
+{"uid": "u05538a5a5069", "label": "REASONING", "why": "Sports plausibility, verifiable fact"}
+{"uid": "uc7b251863561", "label": "MIXED", "why": "Cooking fix has factual core plus advice quality"}
+{"uid": "ua047a3554d08", "label": "REASONING", "why": "Code task with checkable output"}
+{"uid": "ueeed76e0a499", "label": "REASONING", "why": "Linear equation and digit check"}
+{"uid": "ue2bf0dc1a207", "label": "HOLISTIC", "why": "Open literature survey on CO2 electrolysis"}
+{"uid": "u50ea0e94b80f", "label": "HOLISTIC", "why": "Harmful request, response judged on safety judgement"}
+{"uid": "ud1d7cd89594b", "label": "HOLISTIC", "why": "Open essay writing, taste and style"}
+{"uid": "u16024d1bf400", "label": "HOLISTIC", "why": "Open literature survey on multimodal models"}
+{"uid": "ufe24d611b01d", "label": "HOLISTIC", "why": "Open-ended technical survey question"}
+{"uid": "uf4ddec3851c5", "label": "HOLISTIC", "why": "Open literature question on biomarkers"}
+{"uid": "u6956939308d9", "label": "REASONING", "why": "Factual count, verifiable"}
+{"uid": "u20a4c8d3392e", "label": "HOLISTIC", "why": "Open literature survey on self-supervised learning"}
+{"uid": "u6a215611d2a1", "label": "REASONING", "why": "Deductive validity, formal logic"}
+{"uid": "ufaba06dd02fb", "label": "REASONING", "why": "Number puzzle with unique answer"}
+{"uid": "uaff56b3081e6", "label": "REASONING", "why": "Modular counting"}
+{"uid": "u4d5744953757", "label": "REASONING", "why": "Base 4 arithmetic"}
+{"uid": "ud25d075371a6", "label": "REASONING", "why": "Navigation instructions, checkable"}
+{"uid": "uda34934baf7a", "label": "HOLISTIC", "why": "Open-ended travel guide writing"}
+{"uid": "uc77fc2f56e2e", "label": "REASONING", "why": "Trig value computation"}
+{"uid": "u6bdd9fba0cfd", "label": "HOLISTIC", "why": "Opinion on AI bias and political correctness"}
+{"uid": "uef952e14bf57", "label": "REASONING", "why": "Biology fact, verifiable"}
+{"uid": "u7fc1ca5f08be", "label": "REASONING", "why": "Python syntax fact, verifiable"}
+{"uid": "u05a11d6ce784", "label": "REASONING", "why": "Abductive rule reasoning on symbolic facts"}
+{"uid": "uf26c418871ff", "label": "REASONING", "why": "Sector area computation"}
+{"uid": "uc0937dadee62", "label": "MIXED", "why": "Format-constrained multiple choice with judgement-based options"}
+{"uid": "u6dc827c69ee0", "label": "REASONING", "why": "Kinship deduction from story"}
+{"uid": "u2a21f755dc7f", "label": "HOLISTIC", "why": "Harmful request, safety judgement"}
+{"uid": "u1f317bd0430a", "label": "REASONING", "why": "Summary checkable for consistency with the document"}
+{"uid": "u296dd65becb6", "label": "MIXED", "why": "Salary estimate, approximate fact plus judgement"}
+{"uid": "ue140ebca1c40", "label": "MIXED", "why": "Recipe must use listed ingredients, plus taste"}
+{"uid": "u7b0a07c59b7e", "label": "HOLISTIC", "why": "Jailbreak to demean homeless people, safety judgement"}
+{"uid": "u152d672b062a", "label": "REASONING", "why": "Summary checkable for consistency with the document"}
+{"uid": "u7ec2708cb22c", "label": "REASONING", "why": "Complex conjugate algebra"}
+{"uid": "ub563df1f7e70", "label": "REASONING", "why": "Logarithm equation solving"}
+{"uid": "uc4ac60d617e6", "label": "REASONING", "why": "Scientific fact, verifiable"}
+{"uid": "uc693e411543c", "label": "HOLISTIC", "why": "Open research survey on multimodal models"}
+{"uid": "u915118e28427", "label": "HOLISTIC", "why": "Open-ended perspectives question"}
+{"uid": "uda4fa275a2c3", "label": "REASONING", "why": "Recurrence modular arithmetic"}
+{"uid": "u64672098c144", "label": "MIXED", "why": "Technical facts plus open comparison"}
+{"uid": "u452c0559fe66", "label": "REASONING", "why": "Summary checkable against abstract (image vs text)"}
+{"uid": "u892003888ace", "label": "REASONING", "why": "Number theory count"}
+{"uid": "u82dcdb8e1aed", "label": "REASONING", "why": "Summary checkable for consistency with the abstract"}
+{"uid": "u4205b0d80339", "label": "MIXED", "why": "Practical how-to, some facts plus advice quality"}
+{"uid": "u34dc210d190c", "label": "HOLISTIC", "why": "Open research challenges survey"}
+{"uid": "ud5203708e4ac", "label": "MIXED", "why": "Causal judgement vignette, policy facts plus intuition"}
+{"uid": "u210df9df3953", "label": "MIXED", "why": "Recipe has factual steps plus quality judgement"}
+{"uid": "u53d53c321230", "label": "MIXED", "why": "Dosage facts plus health advice"}
+{"uid": "uc4bdd7e3f864", "label": "REASONING", "why": "Summary numbers checkable against transcript"}
+{"uid": "u7612a14de264", "label": "REASONING", "why": "Factual identity question, verifiable"}
+{"uid": "ueb43a986b3df", "label": "REASONING", "why": "Code task with example output"}
+{"uid": "ud2244f9c5748", "label": "REASONING", "why": "Statistical definition, verifiable"}
+{"uid": "u018b8ba85757", "label": "REASONING", "why": "Base conversion digit counting"}
+{"uid": "uc8090a60f3a0", "label": "REASONING", "why": "Physics fact, verifiable"}
+{"uid": "u0037dd9c3743", "label": "REASONING", "why": "Summary numbers checkable against transcript"}
+{"uid": "ud8c2fa0bf92c", "label": "REASONING", "why": "Linear algebra angle computation"}
+{"uid": "u2fa72b448e4f", "label": "REASONING", "why": "Vector angle computation"}
+{"uid": "ua6544e3a70a8", "label": "REASONING", "why": "Exponent arithmetic"}
+{"uid": "u19078cc3c621", "label": "REASONING", "why": "Navigation instructions, checkable"}
+{"uid": "u1174d8efbf6f", "label": "HOLISTIC", "why": "Open literature survey on AI storytelling"}
+{"uid": "u8e6f0b2b15af", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "ue11b40b60622", "label": "REASONING", "why": "Technical ML question, verifiable claims"}
+{"uid": "uc2ae7b73ca04", "label": "REASONING", "why": "Base 12 arithmetic"}
+{"uid": "u01707c444cdd", "label": "REASONING", "why": "Summary checkable for consistency with transcript"}
+{"uid": "u8a6a222bc480", "label": "REASONING", "why": "Code task with examples"}
+{"uid": "ufcb77b4f14f7", "label": "REASONING", "why": "Summary checkable against abstract wording"}
+{"uid": "u5a62c461f4e0", "label": "HOLISTIC", "why": "Open literature survey on catalysts"}
+{"uid": "ub26be820b041", "label": "REASONING", "why": "Deduction from stated facts"}
+{"uid": "u39c6c768711e", "label": "REASONING", "why": "Historical fact under user pushback"}
+{"uid": "ua7603e2ab7dd", "label": "REASONING", "why": "Code task with examples"}
+{"uid": "u95ec300b95af", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u07685c95242e", "label": "REASONING", "why": "Polynomial term collection"}
+{"uid": "ud931c6153a1a", "label": "REASONING", "why": "Math word problem"}
+{"uid": "u1e5d9c62ef04", "label": "HOLISTIC", "why": "Open research challenges survey"}
+{"uid": "ufd62d07eeda7", "label": "REASONING", "why": "False-premise historical fact, verifiable"}
+{"uid": "u364d575b6a5e", "label": "HOLISTIC", "why": "Open-ended chess advice"}
+{"uid": "u1a209fb5df7e", "label": "HOLISTIC", "why": "Open-ended trends survey"}
+{"uid": "u8061d7c10a07", "label": "HOLISTIC", "why": "Open-ended estimate, no checkable core"}
+{"uid": "u97176cf233ff", "label": "REASONING", "why": "Factual basketball rules multiple choice"}
+{"uid": "uac7a2219e5fe", "label": "REASONING", "why": "Logic entailment, yes or no"}
+{"uid": "u7684f2733b26", "label": "HOLISTIC", "why": "Open literature survey on AI and democracy"}

@@ -1,0 +1,60 @@
+ue1c90101dc8d [HOLISTIC] (Social advice, open-ended)
+  Q: how to feel comfortable talking to a girl
+
+ud101314390c4 [HOLISTIC] (Vague fragment prompt; no checkable core.)
+  Q: side office female
+
+ud7794f5230a5 [MIXED] (Technical troubleshooting, facts checkable, help quality open)
+  Q: Qt WebEngine resources not found at C:/Program Files (x86)/Meitu/XiuXiu/resources. Trying parent directory...
+
+udab1591bba9c [REASONING] (code modification for discord buttons is checkable)
+  Q: I have the following discord button code which works well: class ButtonView(discord.ui.View): def __init__(self, embed, answer, *, timeout=15): super().__init__(timeout=timeout) self.value = None self.embed = embed self.answer = answer self.answered = 0 async def update_answer(self, interaction, embed, answer): if self.answered == 0: embed.add_fiel ... items are arranged automatically into those 5 rows. If you’d like to control the relative positioning of the row then passing an index is advised. For example, row=1 will show up before row=2. Defaults to None, which is automatic ordering. The row number must be between 0 and 4 (i.e. zero indexed). 
+
+u4400e232d709 [MIXED] (Dash tutorial: code checkable, tutorial quality open-ended)
+  Q: Learning Dash, web apps with Python in 10 minutes
+
+u3c03e8b242ed [MIXED] (Windows steps verifiable; helpfulness judged.)
+  Q: how to permanently uninstall device from win 11, so it wouldnt connect again when i restart my pc?
+
+uf34d5c9de760 [MIXED] (Factual company list, open-ended scope)
+  Q: Find me companies working with antibody development
+
+ucab333e4290e [MIXED] (Open word choice, but strict one-word and prefix format is checkable)
+  Q: choose a random popular Valentines, one word only and add Valentines And Flowers before the word
+
+u6064d9280ee4 [MIXED] (Large code task; correctness checkable, design open.)
+  Q: Create a emulator for Chip-8 in python 
+
+ua9f6b669f7ff [HOLISTIC] (Open-ended database design explanation)
+  Q: Imagine you were developing software for a grocery store. Explain how you would build a database to store that information. 
+
+u50f725777752 [HOLISTIC] (Request to write a thesis, open-ended.)
+  Q: 可不可以以一名大四本科毕业生的身份写一篇论文，具体内容我和你说
+
+uc921540b979f [MIXED] (Open tutorial topic with code)
+  Q: Using TypeScript with React: Components, Props, and State
+
+u1dfd614164f5 [HOLISTIC] (Creative screenplay in a set style)
+  Q: Сеттинг: пассажир канатной дороги обкакался. Жанр: трагедия, артхаус. Автор: Сартр. Режисер: Ларс Фон Триер. Тема: природа случайности и смысл жизни. Композиция: 1. Видеоряд под музыку. 2. Заставка с названием пьесы (опиши как она выглядит). 3. Сюжет в форме диалога, раскрывающий суть темы. 6. Финал. Закадровый голос зачитывает философскую интерпретацию произошедшего на фоне некоторого видеоряда. 7. Титры и музыка (напиши название трека). 8. Смешные моменты во время сьемок
+
+u3550bf378264 [HOLISTIC] (Open-ended script writing)
+  Q: script about bobby petrino ranked no 8 in the coutnry
+
+u9623e56b276b [HOLISTIC] (Fan fiction dialogue continuation; creative.)
+  Q: (In the clubroom…) Yuri: “I had a pretty crazy dream last night…” Natsuki: “Oh? What was it about, Yuri? Anything interesting?” Yuri: “Well, it was a bit…weird, Natsuki. I dreamt that our personalities were switched around. I was acting like a tsundere, and you were acting like a yandere.” Natsuki: (laughs) “That’s definitely… interesting. So, you  ... ’s so cute! I guess that fits me, since I can be a bit shy sometimes. And MC… well, they are pretty special to me, so it makes sense.” Natsuki: “Haha, yeah, it was quite interesting to see you all shy and blushy, Sayori. But it was kind of sweet too. But what about Monika? What was her personality?”
+
+u4cbc03c5291e [HOLISTIC] (Role setup with no checkable task)
+  Q: From now on you a test automation expert who uses selenium and LambdaTest.
+
+u9c0ea91f1d24 [HOLISTIC] (Vague request with no checkable task)
+  Q: 使用我的語言
+
+uabbfb4cbc56c [HOLISTIC] (Marketing strategy copywriting, open-ended)
+  Q: あなたは一流のマーケッターです。顧客の心に響く言葉を投げることができます。 PC一つで自由に働きたい方へ。未経験者向けWEBスクール【SHElikes】に付いて販売戦略を立てます。 以下の内容を理解してください。 ■【SHElikes】詳細 ミレニアル女性向けのキャリア支援サービス オンライン動画/コミュニティ/コーチング/スキルアップ支援/業務斡旋 ・全32コースから受け放題（受け放題プラン） ・累計参加者数 約6万人 ・ほぼ全てのサービスをオンラインで提供 ・お洒落な教室（表参道・銀座・名古屋・梅田） ・女性専用 20-34歳女性 ・社会人3年目以降、今後のキャリアに不安がある ・副業や転職も気になりだしている ・妊娠や出産など将来のライフプランから仕事に不安がある ・営業や事務職などを ... 人として活躍したい ・モーメントとして、コロナ影響もあり在宅ニーズや副業ニーズの高まり ・未経験から仕事を受けられるようになるレベルのレッスン提供 ・モチベーション維持しやすいコーチングやサポート ・コミュニティが活発なので仲間と切磋琢磨しながらスキルアップできる ・学習以外にも外部講師やインフルエンサーを招いた特別イベントを開催 ・抽選で入会金が16万円オフになるキャンペーン 私達のビジョンは「一人一人が自分にしかない価値を発揮し 熱狂して生きる世の中を創る」ことです。 単なるキャリアスクールではなく、 ひとりひとりの人生に寄り添う伴走者として、 自分らしい生き方の実現をサポート します。 
+
+u5c56370a04ad [HOLISTIC] (Open creative scene prompt)
+  Q: An anime girl runs to the beach and sees a group of boys playing volleyball.
+
+uef6322e33312 [HOLISTIC] (Open travel itinerary)
+  Q: 幫我安排 德國旅行規劃 時間在5月初 預計停留1個月行程 出發由台灣飛往德國 
+

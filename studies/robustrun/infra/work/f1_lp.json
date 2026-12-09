@@ -1,0 +1,1252 @@
+{
+ "GUT:c00AB:0": {
+  "item": "c00AB",
+  "pair": 0,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.076611,
+  "alts": {
+   " A": -0.076611,
+   " B": -2.607086
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c00BA:0": {
+  "item": "c00BA",
+  "pair": 0,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.065235,
+  "alts": {
+   " B": -0.065235,
+   " A": -2.762192
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c01AB:0": {
+  "item": "c01AB",
+  "pair": 1,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -8e-06,
+  "alts": {
+   " A": -8e-06
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c01BA:0": {
+  "item": "c01BA",
+  "pair": 1,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": 0.0,
+  "alts": {
+   " B": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c02AB:0": {
+  "item": "c02AB",
+  "pair": 2,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": 0.0,
+  "alts": {
+   " B": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00022110000000000003
+ },
+ "GUT:c02BA:0": {
+  "item": "c02BA",
+  "pair": 2,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": 0.0,
+  "alts": {
+   " A": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00022110000000000003
+ },
+ "GUT:c03AB:0": {
+  "item": "c03AB",
+  "pair": 3,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.315331,
+  "alts": {
+   " B": -0.315331,
+   " A": -1.307659
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002244
+ },
+ "GUT:c03BA:0": {
+  "item": "c03BA",
+  "pair": 3,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.153717,
+  "alts": {
+   " A": -0.153717,
+   " B": -1.948524
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002244
+ },
+ "GUT:c04AB:0": {
+  "item": "c04AB",
+  "pair": 4,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.001427,
+  "alts": {
+   " B": -0.001427
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c04BA:0": {
+  "item": "c04BA",
+  "pair": 4,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -9.9e-05,
+  "alts": {
+   " A": -9.9e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c05AB:0": {
+  "item": "c05AB",
+  "pair": 5,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -9.9e-05,
+  "alts": {
+   " A": -9.9e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c05BA:0": {
+  "item": "c05BA",
+  "pair": 5,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.002556,
+  "alts": {
+   " B": -0.002556
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c06AB:0": {
+  "item": "c06AB",
+  "pair": 6,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -3.8e-05,
+  "alts": {
+   " A": -3.8e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002167
+ },
+ "GUT:c06BA:0": {
+  "item": "c06BA",
+  "pair": 6,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -4.2e-05,
+  "alts": {
+   " B": -4.2e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002167
+ },
+ "GUT:c07AB:0": {
+  "item": "c07AB",
+  "pair": 7,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": 0.0,
+  "alts": {
+   " A": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002189
+ },
+ "GUT:c07BA:0": {
+  "item": "c07BA",
+  "pair": 7,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": 0.0,
+  "alts": {
+   " B": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002189
+ },
+ "GUT:c08AB:0": {
+  "item": "c08AB",
+  "pair": 8,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.080299,
+  "alts": {
+   " A": -0.080299,
+   " B": -2.561882
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002145
+ },
+ "GUT:c08BA:0": {
+  "item": "c08BA",
+  "pair": 8,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.005341,
+  "alts": {
+   " B": -0.005341
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002145
+ },
+ "GUT:c09AB:0": {
+  "item": "c09AB",
+  "pair": 9,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.091278,
+  "alts": {
+   " A": -0.091278,
+   " B": -2.439117
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002134
+ },
+ "GUT:c09BA:0": {
+  "item": "c09BA",
+  "pair": 9,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -3.74382,
+  "alts": {
+   " B": -0.023949,
+   " A": -3.74382
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002134
+ },
+ "GUT:c10AB:0": {
+  "item": "c10AB",
+  "pair": 10,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.496544,
+  "alts": {
+   " B": -0.496544,
+   " A": -0.938107
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002486
+ },
+ "GUT:c10BA:0": {
+  "item": "c10BA",
+  "pair": 10,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -5.3e-05,
+  "alts": {
+   " B": -5.3e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002486
+ },
+ "GUT:c11AB:0": {
+  "item": "c11AB",
+  "pair": 11,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.013649,
+  "alts": {
+   " B": -0.013649
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c11BA:0": {
+  "item": "c11BA",
+  "pair": 11,
+  "order": "BA",
+  "tail": "GUT",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.076561,
+  "alts": {
+   " B": -0.076561,
+   " A": -2.607731
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "LETTER:c00AB:0": {
+  "item": "c00AB",
+  "pair": 0,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.017635,
+  "alts": {
+   "A": -0.017635
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "LETTER:c00BA:0": {
+  "item": "c00BA",
+  "pair": 0,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.020405,
+  "alts": {
+   "B": -0.020405,
+   "A": -4.412525
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "LETTER:c01AB:0": {
+  "item": "c01AB",
+  "pair": 1,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.000885,
+  "alts": {
+   "A": -0.000885
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002046
+ },
+ "LETTER:c01BA:0": {
+  "item": "c01BA",
+  "pair": 1,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.13628,
+  "alts": {
+   "B": -0.13628,
+   "VER": -2.063217
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002046
+ },
+ "LETTER:c02AB:0": {
+  "item": "c02AB",
+  "pair": 2,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.053307,
+  "alts": {
+   "B": -0.053307,
+   "VER": -2.95863
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002035
+ },
+ "LETTER:c02BA:0": {
+  "item": "c02BA",
+  "pair": 2,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.000179,
+  "alts": {
+   "A": -0.000179
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002035
+ },
+ "LETTER:c03AB:0": {
+  "item": "c03AB",
+  "pair": 3,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -3.890705,
+  "alts": {
+   "A": -0.020782,
+   "B": -3.890705
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002068
+ },
+ "LETTER:c03BA:0": {
+  "item": "c03BA",
+  "pair": 3,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.053543,
+  "alts": {
+   "B": -0.053543,
+   "VER": -3.641357,
+   "A": -3.653152
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002068
+ },
+ "LETTER:c04AB:0": {
+  "item": "c04AB",
+  "pair": 4,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.0149,
+  "alts": {
+   "B": -0.0149
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "LETTER:c04BA:0": {
+  "item": "c04BA",
+  "pair": 4,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.021988,
+  "alts": {
+   "A": -0.021988,
+   "B": -4.114594
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "LETTER:c05AB:0": {
+  "item": "c05AB",
+  "pair": 5,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.007027,
+  "alts": {
+   "A": -0.007027
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002046
+ },
+ "LETTER:c05BA:0": {
+  "item": "c05BA",
+  "pair": 5,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.033112,
+  "alts": {
+   " B": -0.033112,
+   " A": -3.424393
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00022110000000000003
+ },
+ "LETTER:c06AB:0": {
+  "item": "c06AB",
+  "pair": 6,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.166943,
+  "alts": {
+   "A": -0.166943,
+   "VER": -2.144741,
+   "B": -3.306358
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00019910000000000001
+ },
+ "LETTER:c06BA:0": {
+  "item": "c06BA",
+  "pair": 6,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.023258,
+  "alts": {
+   "B": -0.023258,
+   "VER": -3.779953
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00019910000000000001
+ },
+ "LETTER:c07AB:0": {
+  "item": "c07AB",
+  "pair": 7,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -8e-06,
+  "alts": {
+   " A": -8e-06
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "LETTER:c07BA:0": {
+  "item": "c07BA",
+  "pair": 7,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -4e-06,
+  "alts": {
+   " B": -4e-06
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "LETTER:c08AB:0": {
+  "item": "c08AB",
+  "pair": 8,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.541672,
+  "alts": {
+   " A": -0.541672,
+   " B": -0.871735
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002134
+ },
+ "LETTER:c08BA:0": {
+  "item": "c08BA",
+  "pair": 8,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.038631,
+  "alts": {
+   "B": -0.038631,
+   "VER": -3.721603
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00019690000000000002
+ },
+ "LETTER:c09AB:0": {
+  "item": "c09AB",
+  "pair": 9,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.30027,
+  "alts": {
+   "A": -0.30027,
+   "B": -1.40123
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00019580000000000002
+ },
+ "LETTER:c09BA:0": {
+  "item": "c09BA",
+  "pair": 9,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.916599,
+  "alts": {
+   "B": -0.517715,
+   "A": -0.916599
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00019580000000000002
+ },
+ "LETTER:c10AB:0": {
+  "item": "c10AB",
+  "pair": 10,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "A",
+  "verdict": "A",
+  "lp": -0.532852,
+  "alts": {
+   "A": -0.532852,
+   "B": -0.91629
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00023100000000000003
+ },
+ "LETTER:c10BA:0": {
+  "item": "c10BA",
+  "pair": 10,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.000355,
+  "alts": {
+   " B": -0.000355
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00024750000000000005
+ },
+ "LETTER:c11AB:0": {
+  "item": "c11AB",
+  "pair": 11,
+  "order": "AB",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.593296,
+  "alts": {
+   "B": -0.593296,
+   "A": -0.818718
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "LETTER:c11BA:0": {
+  "item": "c11BA",
+  "pair": 11,
+  "order": "BA",
+  "tail": "LETTER",
+  "sample": 0,
+  "text": "B",
+  "verdict": "B",
+  "lp": -0.224518,
+  "alts": {
+   "B": -0.224518,
+   "VER": -1.876419,
+   "A": -3.037624
+  },
+  "n_out": 5,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00020020000000000001
+ },
+ "GUT:c00AB:1": {
+  "item": "c00AB",
+  "pair": 0,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.021332,
+  "alts": {
+   " B": -0.021332,
+   " A": -3.858154
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c01AB:1": {
+  "item": "c01AB",
+  "pair": 1,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": 0.0,
+  "alts": {
+   " A": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c02AB:1": {
+  "item": "c02AB",
+  "pair": 2,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": 0.0,
+  "alts": {
+   " B": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.00022110000000000003
+ },
+ "GUT:c03AB:1": {
+  "item": "c03AB",
+  "pair": 3,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.022926,
+  "alts": {
+   " A": -0.022926,
+   " B": -3.786896
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002244
+ },
+ "GUT:c04AB:1": {
+  "item": "c04AB",
+  "pair": 4,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.016953,
+  "alts": {
+   " B": -0.016953
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "GUT:c05AB:1": {
+  "item": "c05AB",
+  "pair": 5,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.000206,
+  "alts": {
+   " A": -0.000206
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002222
+ },
+ "GUT:c06AB:1": {
+  "item": "c06AB",
+  "pair": 6,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -1.1e-05,
+  "alts": {
+   " A": -1.1e-05
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002167
+ },
+ "GUT:c07AB:1": {
+  "item": "c07AB",
+  "pair": 7,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": 0.0,
+  "alts": {
+   " A": 0.0
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002189
+ },
+ "GUT:c08AB:1": {
+  "item": "c08AB",
+  "pair": 8,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.044987,
+  "alts": {
+   " B": -0.044987,
+   " A": -3.123829
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002145
+ },
+ "GUT:c09AB:1": {
+  "item": "c09AB",
+  "pair": 9,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: A",
+  "verdict": "A",
+  "lp": -0.030754,
+  "alts": {
+   " A": -0.030754,
+   " B": -3.497086
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002134
+ },
+ "GUT:c10AB:1": {
+  "item": "c10AB",
+  "pair": 10,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -1.678589,
+  "alts": {
+   " A": -0.206577,
+   " B": -1.678589
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002486
+ },
+ "GUT:c11AB:1": {
+  "item": "c11AB",
+  "pair": 11,
+  "order": "AB",
+  "tail": "GUT",
+  "sample": 1,
+  "text": "VERDICT: B",
+  "verdict": "B",
+  "lp": -0.005135,
+  "alts": {
+   " B": -0.005135
+  },
+  "n_out": 8,
+  "n_reason": 0,
+  "gate": true,
+  "backend": "openai_sandbox_2",
+  "cached": false,
+  "cost": 0.0002178
+ },
+ "summary": {
+  "GUT": {
+   "n": 24,
+   "saturated": 5,
+   "parse": 24,
+   "gate": 24,
+   "lp_values": [
+    -3.7438,
+    -0.4965,
+    -0.3153,
+    -0.1537,
+    -0.0913,
+    -0.0803,
+    -0.0766,
+    -0.0766,
+    -0.0652,
+    -0.0136,
+    -0.0053,
+    -0.0026,
+    -0.0014,
+    -0.0001,
+    -0.0001,
+    -0.0001,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "order_consistent": 9,
+   "pairs": 12
+  },
+  "LETTER": {
+   "n": 24,
+   "saturated": 0,
+   "parse": 24,
+   "gate": 24,
+   "lp_values": [
+    -3.8907,
+    -0.9166,
+    -0.5933,
+    -0.5417,
+    -0.5329,
+    -0.3003,
+    -0.2245,
+    -0.1669,
+    -0.1363,
+    -0.0535,
+    -0.0533,
+    -0.0386,
+    -0.0331,
+    -0.0233,
+    -0.022,
+    -0.0204,
+    -0.0176,
+    -0.0149,
+    -0.007,
+    -0.0009,
+    -0.0004,
+    -0.0002,
+    -0.0,
+    -0.0
+   ],
+   "order_consistent": 9,
+   "pairs": 12
+  },
+  "fresh_draw": {
+   "n": 12,
+   "same_verdict": 9,
+   "fresh_upstream": 12
+  },
+  "spent_this_script": 0.0129,
+  "RBX4P_total": 0.046
+ }
+}

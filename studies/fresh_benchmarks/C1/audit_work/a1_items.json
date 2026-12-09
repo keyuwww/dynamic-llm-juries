@@ -1,0 +1,85 @@
+{
+ "freeze_hash_match": {
+  "data/item_table.parquet": true,
+  "data/items.jsonl": true,
+  "build.py": true,
+  "run.py": true,
+  "analyze.py": true,
+  "kit.py": true,
+  "frozen.py": true,
+  "all_prompts": true
+ },
+ "raw_counts": {
+  "verifybench": 2000,
+  "sciarena": 2000,
+  "rmbench": 1327,
+  "felm": 845
+ },
+ "item_table_vs_my_loader_mismatches": {
+  "gold": 0,
+  "klass": 0,
+  "qid": 0,
+  "subset": 0,
+  "text": 0,
+  "missing": 0
+ },
+ "counts": {
+  "n": 840,
+  "by_split": {
+   "test": 720,
+   "cal": 120
+  },
+  "test_by_class": {
+   "CHECK": 334,
+   "HOL": 257,
+   "OTHER": 129
+  },
+  "dup": 36,
+  "dup_all_test": true
+ },
+ "test_gold_rate": {
+  "felm": 0.722,
+  "rmbench": 0.533,
+  "sciarena": 0.578,
+  "verifybench": 0.467
+ },
+ "pair_A_better_share_test": {
+  "rmbench": 0.533,
+  "sciarena": 0.578
+ },
+ "disjoint_hits": {
+  "norm_eq_saved": [
+   "vb|1057"
+  ],
+  "norm_eq_g7": [],
+  "in_g5": [],
+  "q_contained_in_saved": [
+   "vb|1072",
+   "vb|135",
+   "vb|1833"
+  ],
+  "saved_q_contained_in_q": []
+ },
+ "dup_prompt_texts_within_C1": 0,
+ "dup_questions_within_C1": 12,
+ "cal_test_shared_qclusters": 4,
+ "test_qclusters": {
+  "felm": 180,
+  "rmbench": 180,
+  "sciarena": 180,
+  "verifybench": 175
+ },
+ "pool_after_my_filters": {
+  "sciarena": 2000,
+  "verifybench": 1533,
+  "rmbench": 1037,
+  "felm": 810
+ },
+ "selection_rebuild": {
+  "both": 840,
+  "only_me": 0,
+  "only_frozen": 0,
+  "split_disagree": 0
+ },
+ "dup_rebuild_match": true
+}

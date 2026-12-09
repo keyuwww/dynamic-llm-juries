@@ -1,0 +1,60 @@
+uf22b7386b13b [MIXED] (Technical translation, accuracy checkable, wording open)
+  Q: 翻译：max_translation: The maximum translation in any direction as percentage of image size.
+
+u171182252943 [REASONING] (code task with test examples)
+  Q: Below will be an instruction to write a python function that accomplishes a task. You will also be given starter code with a function definition and any required imports. Think step-by-step, write comments clearly explaining each part of the code, and make sure your code solution is enclosed in markdown ticks (``` [your code here] ```). <instructio ... g. </instruction> <starter_code> ``` def remove_dirty_chars(string, second_string): """ Example Outputs: remove_dirty_chars("probasscurve", "pros") == 'bacuve' remove_dirty_chars("digitalindia", "talent") == 'digiidi' remove_dirty_chars("exoticmiles", "toxic") == 'emles' """ pass ``` </starter_code>
+
+ude7b8ac78110 [REASONING] (Circle radius computation)
+  Q: You are a highly skilled mathematician tasked with solving complex math problems. Your goal is to provide clear, step-by-step solutions that can be easily parsed and evaluated. Here is the math problem you need to solve: <problem> The points $(-3,2)$ and $(-2,3)$ lie on a circle whose center is on the $x$-axis. What is the radius of the circle? </problem> Box your final answer using LaTeX, for example: $x = \boxed{[Your final numerical or algebraic answer]}$. Now, please solve the given math problem and provide your solution in the specified format.
+
+u774198f977e7 [REASONING] (single factual answer, verifiable though time dependent)
+  Q: Who is the coach of galatasaray
+
+ua2af8c2780f6 [REASONING] (Math problem with boxed answer)
+  Q: You are a highly skilled mathematician tasked with solving complex math problems. Your goal is to provide clear, step-by-step solutions that can be easily parsed and evaluated. Here is the math problem you need to solve: <problem> Let $f(x)=\frac{(x-2)^2-9}{3}$. The equation $y=f(x)$ is graphed, and the $x$- and $y$-intercepts of the graph are connected to form a polygon. What is the area of that polygon? </problem> Box your final answer using LaTeX, for example: $x = \boxed{[Your final numerical or algebraic answer]}$. Now, please solve the given math problem and provide your solution in the specified format.
+
+u2591a253eadb [REASONING] (Physics multiple choice with computable answer)
+  Q: The following is a physics multiple choice question. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: Astronomers are studying a star with a 1.5 solar radius and 1.1 solar masses. When the star's surface is not covered by dark spots, its Teff is 6000K. However, when 40% of its s ...  this ratio changes when the star does not have spots compared to when it has spots? Note that the transition between the energy levels under consideration corresponds to a wavelength of approximately 1448 Å. Assume that the stellar photosphere is in LTE. Choices: (A) ~1.1 (B) ~7.8 (C) ~2.9 (D) ~4.5
+
+ud641439f54b2 [REASONING] (algebra with single answer)
+  Q: You are a highly skilled mathematician tasked with solving complex math problems. Your goal is to provide clear, step-by-step solutions that can be easily parsed and evaluated. Here is the math problem you need to solve: <problem> Given that $x < 5$, rewrite $5x - |x - 5|$ without using absolute value signs. </problem> Box your final answer using LaTeX, for example: $x = \boxed{[Your final numerical or algebraic answer]}$. Now, please solve the given math problem and provide your solution in the specified format.
+
+u7b3d37593697 [REASONING] (Chemistry mechanism multiple choice)
+  Q: The following is a chemistry multiple choice question. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: The bromination of alkenes is a stereospecific reaction. However, 2-methoxybut-2-ene undergoes bromination in carbon tetrachloride to form a mixture of cis and trans-dihalides ... ism producing an intermediate bromonium ion. (B) A step-wise mechanism is involved, leading to a stable carbocation intermediate. (C) Unsymmetrical alkenes always form a mixture of enantiomers. (D) The transitional state is in line with a cyclic intermediate leading to a racemic mixture of products.
+
+ub2b4d8445535 [REASONING] (Code with example tests)
+  Q: Below will be an instruction to write a python function that accomplishes a task. You will also be given starter code with a function definition and any required imports. Think step-by-step, write comments clearly explaining each part of the code, and make sure your code solution is enclosed in markdown ticks (``` [your code here] ```). <instructio ... ample Outputs: rear_extract([(1, 'Rash', 21), (2, 'Varsha', 20), (3, 'Kil', 19)]) == [21, 20, 19] rear_extract([(1, 'Sai', 36), (2, 'Ayesha', 25), (3, 'Salman', 45)]) == [36, 25, 45] rear_extract([(1, 'Sudeep', 14), (2, 'Vandana', 36), (3, 'Dawood', 56)]) == [14, 36, 56] """ pass ``` </starter_code>
+
+u3d680b8e06ce [MIXED] (Savings estimate computable; analysis framing open.)
+  Q: i want to buy a solar panel system with 600W and 1,6 kWh power storage for 750€. I live in a flat in hamburg in the first floor and have a balcony facing south-east. Give me an analysis of the locations estimated sunlight hours yearly and how much money i can expect to save when paying 35ct per kWh
+
+u9440193260d9 [REASONING] (Physics multiple choice, eigenvalue computation)
+  Q: The following is a physics multiple choice question. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: The state $|\psi (t)>$ of a system at time t is given by the column matrix having elements (1/6, 0, 4/6). An operator P corresponding to an observable of the system is represent ...  8/17 and 8/17. (B) Degenerate eigenvalue is 0, degeneracy is 2, and the probabilities are 1/17 and 3/17. (C) Degenerate eigenvalue is \sqrt{2}, degeneracy is 2, and the probabilities are 8/17 and 1/17. (D) Degenerate eigenvalue is \sqrt{3}, degeneracy is 3, and the probabilities are 3/17 and 12/17.
+
+u4dc7c89dd145 [REASONING] (psychology multiple choice)
+  Q: The following are multiple choice questions (with answers) about psychology. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: List and describe the stages of problem solving as proposed by Johnson. Options: A. Johnson proposed the stages of conceptualization, experimentation, an ...  According to Johnson, the stages of problem solving are preparation, execution, and evaluation. I. The problem-solving stages outlined by Johnson are identification, exploration, and resolution. J. According to Johnson, the stages are framing the problem, finding solutions, and assessing outcomes. 
+
+u0efdb41af76b [REASONING] (Law multiple choice)
+  Q: The following are multiple choice questions (with answers) about law. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: Is the recognition of foreign judgments subject to the same rules as those applicable to the incorporation and transformation of treaties? Options: A. Foreign j ... eaties E. The courts exercise discretion as to the enforcement of foreign judgments on the basis of the rule of reciprocity F. Foreign judgments are automatically recognized and enforced without any additional process. G. Foreign judgments are enforced on the basis of the doctrine of transformation 
+
+ude2c9eb2ecbb [REASONING] (Physics ratio with fixed multiple-choice answer)
+  Q: The following is a physics multiple choice question. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: Measuring stellar inclinations is fundamental in both stellar and exoplanetary research. However, it presents a significant challenge. Assuming that stellar inclinations follow an isotropic distribution, what would be the ratio of the number of stars with inclination angles in the range of 45 to 90 degrees to those with inclinations in the range of 0 to 45 degrees? Choices: (A) ~ 2.4 (B) ~ 0.4 (C) ~ 1.4 (D) ~ 1.0
+
+u65ef24ddb797 [REASONING] (Astrophysics abundance calculation, multiple choice)
+  Q: The following is a physics multiple choice question. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: Two stars (Star_1 and Star_2) each have masses 1.5 and 1.2 times that of our Sun, respectively. Assuming LTE and using the EW method, astronomers have determined the elemental abundances of these two stars: [Si/Fe]_1 = 0.3 dex, [Mg/Si]_2 = 0.3 dex, [Fe/H]_1 = 0 dex, and [Mg/H]_2 = 0 dex. Consider the following photospheric composition for the Sun: 12 + log10(nFe/nH) = 7.5 and 12 + log10(nMg/nH) = 7. Calculate the ratio of silicon atoms in the photospheres of Star_1 and Star_2. Choices: (A) ~0.8 (B) ~12.6 (C) ~1.2 (D) ~3.9
+
+u94e8180371f3 [MIXED] (Creative email with checkable language and placeholder constraints)
+  Q: It is extemely important that you follow all instructions exactly: Please write an email that starts with a German translation of "You're making a mistake not to buy our cheese products, and I'm going to show you why." Please make your response in only German, no other language is allowed. Include at least 7 placeholders with brackets like [subject].
+
+u782f52749668 [REASONING] (Thermodynamics calculation, multiple choice)
+  Q: The following are multiple choice questions (with answers) about chemistry. Think step by step and then finish your answer with "the answer is (X)" where X is the correct letter choice. Question: In the reaction, CaCO_3(s) \rightarrow CaCO(s) + CO_2 (g) at 950°C and CO_2 pressure of 1 atm, the ∆H is found to be 176 kJ/mole. Assuming that the volume of the solid phase changes little by comparison with the volume of gas generated, calculate the ∆E for this reaction. Options: A. 135 kJ B. 166 kJ C. 176 kJ D. 156 kJ E. 206 kJ F. 196 kJ G. 146 kJ H. 175 kJ I. 186 kJ J. 215 kJ 
+
+ub32a82e2f35d [MIXED] (Synonym validity checkable; list quality is taste.)
+  Q: synonims for biased
+
+u48bb7bd4a9c6 [REASONING] (Digit-string base arithmetic, single numeric answer)
+  Q: You are a highly skilled mathematician tasked with solving complex math problems. Your goal is to provide clear, step-by-step solutions that can be easily parsed and evaluated. Here is the math problem you need to solve: <problem> Consider the following two strings of digits: $11001010100101011$ and $110100011000100$. First consider them to be in b ... hen interpret the digits of the sum as if they were in base $10$ to get $m$. What is $n-m$? </problem> Box your final answer using LaTeX, for example: $x = \boxed{[Your final numerical or algebraic answer]}$. Now, please solve the given math problem and provide your solution in the specified format.
+
+ucedec6ee1ff6 [REASONING] (Python function, testable examples)
+  Q: Below will be an instruction to write a python function that accomplishes a task. You will also be given starter code with a function definition and any required imports. Think step-by-step, write comments clearly explaining each part of the code, and make sure your code solution is enclosed in markdown ticks (``` [your code here] ```). <instructio ... sponding element in the first tuple. </instruction> <starter_code> ``` def check_smaller(test_tup1, test_tup2): """ Example Outputs: check_smaller((1, 2, 3), (2, 3, 4)) == False check_smaller((4, 5, 6), (3, 4, 5)) == True check_smaller((11, 12, 13), (10, 11, 12)) == True """ pass ``` </starter_code>
+

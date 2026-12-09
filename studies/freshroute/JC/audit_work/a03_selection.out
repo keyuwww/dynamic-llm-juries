@@ -1,0 +1,9 @@
+items 10510 1380 qkey == q + sha256(text)[:12]: True
+cal rows 4979 items 1322 questions 1077
+test rows 26197 items 7323 questions 5571
+dev and test overlap 43
+pilot benches 14 | my pilot == flagged: True | per bench {'legalbench': 3, 'judgebench': 3, 'rewardbench2': 3, 'helpsteer3': 3, 'writingprefbench': 3, 'processbench': 3, 'financebench': 3, 'xstest': 3, 'healthbench': 3, 'bbeh': 3, 'bff': 3, 'ppe': 3, 'mtbench': 2, 'mtbench_math_verdicts': 2}
+retest == flagged: True by set {'checkroute': 168, 'fresh': 32}
+para candidates (checkroute test in retest) 143 | para == flagged: True
+paraphrase.parquet qkeys == para: True 100
+client mentions: {'qmap': True, 'reads': True, 'items_all': False, 'labels/': False, 'gold': False, 'bench': True}

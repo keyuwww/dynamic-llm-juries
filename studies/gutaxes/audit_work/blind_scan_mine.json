@@ -1,0 +1,647 @@
+{
+ "D001": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 7
+ },
+ "D002": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D003": {
+  "calls": 17,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D004": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D005": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D006": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 6
+ },
+ "D007": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D008": {
+  "calls": 17,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 9
+ },
+ "D009": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 9
+ },
+ "D010": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D011": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D012": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D013": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D014": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 8
+ },
+ "D015": {
+  "calls": 9,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D016": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 8
+ },
+ "D017": {
+  "calls": 18,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D018": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 3,
+  "py_scripts": 1
+ },
+ "D019": {
+  "calls": 17,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 8
+ },
+ "D020": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D021": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 6
+ },
+ "D022": {
+  "calls": 21,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D023": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D024": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 3,
+  "py_scripts": 1
+ },
+ "D025": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 8
+ },
+ "D026": {
+  "calls": 22,
+  "forbidden": [
+   "verdict"
+  ],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D027": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 4
+ },
+ "D028": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D029": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D030": {
+  "calls": 18,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 3,
+  "py_scripts": 10
+ },
+ "D031": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D032": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D033": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "D034": {
+  "calls": 18,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "D035": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D036": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D037": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D038": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D039": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 7
+ },
+ "D040": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D041": {
+  "calls": 18,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D042": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D043": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D044": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 3,
+  "py_scripts": 0
+ },
+ "D045": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D046": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D047": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "D048": {
+  "calls": 10,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D049": {
+  "calls": 20,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 12
+ },
+ "D050": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D051": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 7
+ },
+ "D052": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D053": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D054": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D055": {
+  "calls": 12,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D056": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "D057": {
+  "calls": 13,
+  "forbidden": [
+   "gold"
+  ],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "D058": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 8
+ },
+ "D059": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D060": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D061": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.md"
+  ],
+  "protocol_reads": 3,
+  "py_scripts": 1
+ },
+ "D062": {
+  "calls": 19,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D063": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 7
+ },
+ "D064": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 8
+ },
+ "D065": {
+  "calls": 16,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D066": {
+  "calls": 15,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D067": {
+  "calls": 17,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D068": {
+  "calls": 18,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D069": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 1
+ },
+ "D070": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D071": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "D072": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 4,
+  "py_scripts": 1
+ },
+ "D073": {
+  "calls": 9,
+  "forbidden": [],
+  "other_labels": [
+   "labels/D001.jsonl",
+   "labels/D001.md"
+  ],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "D074": {
+  "calls": 13,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ },
+ "Q01": {
+  "calls": 19,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "Q02": {
+  "calls": 19,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "Q03": {
+  "calls": 9,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "Q04": {
+  "calls": 20,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 9
+ },
+ "Q05": {
+  "calls": 11,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 0
+ },
+ "Q06": {
+  "calls": 14,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 1,
+  "py_scripts": 1
+ },
+ "Q07": {
+  "calls": 16,
+  "forbidden": [
+   "gold",
+   "verdict"
+  ],
+  "other_labels": [],
+  "protocol_reads": 3,
+  "py_scripts": 0
+ },
+ "Q08": {
+  "calls": 17,
+  "forbidden": [],
+  "other_labels": [],
+  "protocol_reads": 2,
+  "py_scripts": 0
+ }
+}

@@ -1,0 +1,21 @@
+frozen_at 2026-11-30 06:19:35 files 122 differ ['overturn/freshroute/JC/code/run_jev_classify.py']
+jev_dir_at_freeze ['choice_mock.jsonl', 'choice_para_mock.jsonl', 'choice_retest_mock.jsonl', 'noul_mock.jsonl', 'noul_para_mock.jsonl', 'noul_retest_mock.jsonl']
+run_jev_classify.frozen.py == frozen client: True
+run_jev_classify.openrouter.py == frozen client: False
+run_jev_classify.py == frozen client: False
+prompt constants found ['CHOICE_CRIT', 'CHOICE_INSTR', 'NOUL_CRIT', 'NOUL_INSTR'] identical live vs frozen: True
+CHOICE_INSTR every text appears verbatim in PROTOCOL.md: True
+CHOICE_CRIT every text appears verbatim in PROTOCOL.md: True
+NOUL_INSTR every text appears verbatim in PROTOCOL.md: True
+NOUL_CRIT every text appears verbatim in PROTOCOL.md: False
+jev_v113 choice.jsonl 740c3894246972981c2aab0ad653d35620b4ce8643ce9e84133aa697bb9899ec
+jev_v113 noul.jsonl ac0b2064a0d935e5519551cef3ebcdfe38a0a0a6d3ad95162214ba2305ddb640
+740c3894246972981c2aab0ad653d35620b4ce8643ce9e84133aa697bb9899ec  jev/choice.jsonl
+ac0b2064a0d935e5519551cef3ebcdfe38a0a0a6d3ad95162214ba2305ddb640  jev/noul.jsonl
+choice.jsonl 7908 unique qkeys 7908 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:17:50 last t 2026-11-30 08:19:22
+choice_para.jsonl 100 unique qkeys 100 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:20:43 last t 2026-11-30 08:20:44
+choice_retest.jsonl 200 unique qkeys 200 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:20:41 last t 2026-11-30 08:20:42
+noul.jsonl 7908 unique qkeys 7908 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:17:51 last t 2026-11-30 08:20:41
+noul_para.jsonl 100 unique qkeys 100 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:20:44 last t 2026-11-30 08:20:45
+noul_retest.jsonl 200 unique qkeys 200 models ['jev-1.14.0'] via ['shopify'] first t 2026-11-30 08:20:42 last t 2026-11-30 08:20:43
+NOUL_CRIT verbatim after whitespace normalisation: True

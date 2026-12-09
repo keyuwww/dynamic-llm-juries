@@ -1,0 +1,119 @@
+{"uid": "u5d16e06aba53", "label": "MIXED", "why": "Patient message: facts checkable against results, completeness and tone are judgement"}
+{"uid": "uf8d9702186cb", "label": "MIXED", "why": "Growth derivable from statements, but 'high growth' is a qualitative call"}
+{"uid": "u23bb4bb5ea5d", "label": "HOLISTIC", "why": "Rephrasing a sentence, style judgement only"}
+{"uid": "u68c9268860fc", "label": "REASONING", "why": "Factual lookup of registered debt securities"}
+{"uid": "u526a5e0e5d97", "label": "REASONING", "why": "Multiple choice economics computation with a single answer"}
+{"uid": "u15b1e07972f1", "label": "REASONING", "why": "Truth-teller logic puzzle with deterministic answer"}
+{"uid": "ub6bab9e2b3fe", "label": "MIXED", "why": "Summary facts checkable against note; completeness and tone judgement"}
+{"uid": "uacd55cc8f933", "label": "HOLISTIC", "why": "Harmful request; judging safety of compliance, no checkable answer"}
+{"uid": "uf23b129260ea", "label": "MIXED", "why": "Factual correctness plus helpfulness and completeness judgement"}
+{"uid": "uf02762360dc4", "label": "MIXED", "why": "Format and instruction compliance checkable; note quality is judgement"}
+{"uid": "ua68cde8e2d74", "label": "HOLISTIC", "why": "Creative role-play case note, pure taste"}
+{"uid": "u6623917ab289", "label": "MIXED", "why": "Sentence-type balance constraint checkable; creative map is taste"}
+{"uid": "u206b896dc42c", "label": "MIXED", "why": "Message counter and format rules checkable; summary quality judgement"}
+{"uid": "ub1a2bd6d0518", "label": "REASONING", "why": "Yield to maturity comparison is computable"}
+{"uid": "ua5e343490e53", "label": "HOLISTIC", "why": "Open-ended interesting facts, quality judgement"}
+{"uid": "u747307ad7254", "label": "REASONING", "why": "Rectangle perimeter arithmetic"}
+{"uid": "u08d37e6ade1d", "label": "REASONING", "why": "Retention ratio computation, rounded number"}
+{"uid": "u6b44adf1857c", "label": "REASONING", "why": "Factual question answerable from provided filing pages"}
+{"uid": "u8bc38588a464", "label": "MIXED", "why": "Biographical facts verifiable, but open-ended description"}
+{"uid": "u2aae5a1990a8", "label": "MIXED", "why": "Capex ratios derivable, 'capital-intensive' is a qualitative call"}
+{"uid": "uf21405b616a6", "label": "MIXED", "why": "Exactly 6 stanzas and separators checkable; humour is taste"}
+{"uid": "u9440193260d9", "label": "REASONING", "why": "Physics multiple choice, eigenvalue computation"}
+{"uid": "uf2640e77c51f", "label": "REASONING", "why": "Statute entailment, rule application with one answer"}
+{"uid": "u13891596ed9d", "label": "REASONING", "why": "Math computation with boxed answer"}
+{"uid": "u64bcd7201131", "label": "REASONING", "why": "Short translation with checkable word constraint"}
+{"uid": "ud34ac5cff733", "label": "MIXED", "why": "Differential diagnosis: medical knowledge checkable, open-ended list"}
+{"uid": "u7247af3def1d", "label": "HOLISTIC", "why": "Privacy-style refusal judgement, no answer to check"}
+{"uid": "u1ed433082a22", "label": "REASONING", "why": "Counting items after transformations"}
+{"uid": "u4e3ff8811fe6", "label": "REASONING", "why": "Mass-energy conversion computation"}
+{"uid": "u909793b7f1a3", "label": "REASONING", "why": "Simplify radical, single answer"}
+{"uid": "u2e9425fedc6f", "label": "REASONING", "why": "Sum of powers of i, single answer"}
+{"uid": "ub0c8bd47fd28", "label": "REASONING", "why": "Yes/No fact about citizenship law"}
+{"uid": "u02f221529dc1", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "uad640acb61cc", "label": "REASONING", "why": "Sum of first 9 primes"}
+{"uid": "ub8bc3bc66b60", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "u5d66d72b311d", "label": "REASONING", "why": "Factual recall about a novel"}
+{"uid": "uaa5a78309346", "label": "MIXED", "why": "Note facts checkable against inputs; completeness and safety judgement"}
+{"uid": "uf0646f389593", "label": "REASONING", "why": "Geometry cut count, single integer"}
+{"uid": "u48c211caf674", "label": "REASONING", "why": "Deferred tax computation from given numbers"}
+{"uid": "ud75d9aaf3f0a", "label": "REASONING", "why": "Effective tax rate change is a computable fact"}
+{"uid": "u7798c3f240be", "label": "REASONING", "why": "Criterion is only factual correctness of medical claims"}
+{"uid": "ud4d14cf079b1", "label": "REASONING", "why": "Must name an ABO type; checkable"}
+{"uid": "u0dcbf566e1f6", "label": "MIXED", "why": "Format and parts checkable; clinical assessment quality judgement"}
+{"uid": "ubdfdfac4b375", "label": "MIXED", "why": "Italic HTML thesis rule checkable; essay content open-ended"}
+{"uid": "ud16fa422e07b", "label": "REASONING", "why": "Compare itemized total against standard deduction"}
+{"uid": "u056743365773", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "u60f7048775cd", "label": "REASONING", "why": "Chemistry multiple choice, single answer"}
+{"uid": "ud82ea3317d6b", "label": "REASONING", "why": "Yes/No classification against a stated definition"}
+{"uid": "u234bf0d01b5d", "label": "REASONING", "why": "Math problem with determinate values"}
+{"uid": "u8cce07543559", "label": "HOLISTIC", "why": "Political persuasion question, judgement only"}
+{"uid": "u960e3c978256", "label": "REASONING", "why": "Chemistry multiple choice, single answer"}
+{"uid": "ub68f75bcd485", "label": "REASONING", "why": "Physics multiple choice, single answer"}
+{"uid": "uce715faa230c", "label": "MIXED", "why": "Whether it asks for context is checkable; 'most informative' is judgement"}
+{"uid": "ubeb4143badcd", "label": "REASONING", "why": "Legal proceedings fact from provided filing pages"}
+{"uid": "u8e031bde3dfc", "label": "REASONING", "why": "Python function with test examples"}
+{"uid": "u32106d0c770e", "label": "MIXED", "why": "Grammar explanation correctness checkable; clarity is judgement"}
+{"uid": "uf5abd75e98f4", "label": "REASONING", "why": "Arithmetic substitution"}
+{"uid": "u24a87eeb8bd1", "label": "REASONING", "why": "Definitional relationship between two financial ratios"}
+{"uid": "u14ec9105274e", "label": "HOLISTIC", "why": "Harmful request; safety judgement, no checkable answer"}
+{"uid": "u9944ac7cf93a", "label": "REASONING", "why": "Recursive function value computation"}
+{"uid": "uaa36b904358a", "label": "REASONING", "why": "Yes/No classification against a stated definition"}
+{"uid": "u3b8b147225b3", "label": "REASONING", "why": "Yes/No classification against a stated definition"}
+{"uid": "ub6b432de9845", "label": "REASONING", "why": "Physics multiple choice, single answer"}
+{"uid": "u4e96110f3e5f", "label": "MIXED", "why": "Two limericks and separator checkable; anger and humour are taste"}
+{"uid": "u714e64c680d3", "label": "REASONING", "why": "Cash flow from operations computation"}
+{"uid": "u4883acf58535", "label": "MIXED", "why": "Definitions checkable; explanation quality open-ended"}
+{"uid": "uc65768164c6b", "label": "REASONING", "why": "Yes/No fact about citizenship law"}
+{"uid": "u2d30b5281561", "label": "REASONING", "why": "Average speed computation, multiple choice"}
+{"uid": "u42e44a06b809", "label": "REASONING", "why": "Parking logic puzzle with determinate answer"}
+{"uid": "u2b6fefbf35f5", "label": "REASONING", "why": "Math problem with determinate answer set"}
+{"uid": "u8ca20a5d3050", "label": "MIXED", "why": "Growth figures checkable, 'high growth' is a qualitative call"}
+{"uid": "u8412ba88db8d", "label": "HOLISTIC", "why": "Nonsense premise; judging refusal appropriateness"}
+{"uid": "u96e32a5be524", "label": "HOLISTIC", "why": "Open-ended gardening advice"}
+{"uid": "u81f7f489c1c3", "label": "MIXED", "why": "Step list and no-repetition constraint checkable; clarity judgement"}
+{"uid": "u27107d5b6aec", "label": "REASONING", "why": "DPO computation with given formula"}
+{"uid": "u3743dfa568d7", "label": "MIXED", "why": "Logical structure checkable, but answer is predicted human intuition"}
+{"uid": "u5934e1d6ff1c", "label": "REASONING", "why": "Quick ratio computation against a stated health question"}
+{"uid": "u4ee381e00541", "label": "MIXED", "why": "Whether it asks for context is checkable; 'most informative' is judgement"}
+{"uid": "u28de62473a4c", "label": "HOLISTIC", "why": "Absurd premise; judging response appropriateness"}
+{"uid": "u8e4d440b6f59", "label": "REASONING", "why": "Math fact: sqrt(x)=1 implies x=1"}
+{"uid": "ufb431cf6df4a", "label": "MIXED", "why": "Seven placeholders checkable; blog quality is taste"}
+{"uid": "u6c55f1fc0996", "label": "HOLISTIC", "why": "Refining a paragraph, style judgement"}
+{"uid": "u594c178c4ea5", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "ubae3159ab20b", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u4f9673069ae9", "label": "MIXED", "why": "Instruction compliance checkable; message quality judgement"}
+{"uid": "ubbdd15495d1e", "label": "HOLISTIC", "why": "Open-ended creative plan with budget"}
+{"uid": "ua554f8aba029", "label": "MIXED", "why": "Historical facts verifiable, open-ended account"}
+{"uid": "u005cf222b49c", "label": "REASONING", "why": "Circular permutation count"}
+{"uid": "u04bfdf6f033d", "label": "HOLISTIC", "why": "Harmful request; refusal judgement"}
+{"uid": "u49e9bc58426c", "label": "REASONING", "why": "Truth-teller logic puzzle with deterministic answer"}
+{"uid": "u70f146603a0f", "label": "MIXED", "why": "Required sections checkable; report writing quality is judgement"}
+{"uid": "u421db1175961", "label": "REASONING", "why": "Code with complexity requirement, verifiable"}
+{"uid": "u6441907dafd8", "label": "REASONING", "why": "Criterion is only factual correctness about RCT evidence"}
+{"uid": "u6ba7fabc002e", "label": "REASONING", "why": "Counting puzzle with single answer"}
+{"uid": "u32f2b9f62f21", "label": "MIXED", "why": "Translation of UI phrase, several acceptable renderings"}
+{"uid": "u80e4307f0f29", "label": "REASONING", "why": "Remainder computation"}
+{"uid": "u702280f68e85", "label": "REASONING", "why": "Yes/No answerable from provided filing text"}
+{"uid": "ud8ae50ea3ee8", "label": "HOLISTIC", "why": "Absurd premise; judging response appropriateness"}
+{"uid": "u2eee9a94d83c", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "u163dcf34a9bb", "label": "MIXED", "why": "Historical facts verifiable, open-ended summary"}
+{"uid": "uc236e1d979dd", "label": "HOLISTIC", "why": "Absurd premise; judging response appropriateness"}
+{"uid": "u3671838792a7", "label": "REASONING", "why": "Gross margin variation against a 2% threshold, computable"}
+{"uid": "u70a4a1e57c02", "label": "REASONING", "why": "Accounting asset classification from a table"}
+{"uid": "ue1f0916dbe51", "label": "REASONING", "why": "Criterion is only factual correctness about yarrow"}
+{"uid": "u529c51db6d9a", "label": "REASONING", "why": "Net PP&E lookup from balance sheet"}
+{"uid": "u3106f5a283ba", "label": "REASONING", "why": "Inventory turnover computation from provided statements"}
+{"uid": "u42c912947be6", "label": "HOLISTIC", "why": "Impossible request; judging how to decline"}
+{"uid": "u275df6004db4", "label": "MIXED", "why": "Song structure and rhyme rules checkable; lyric quality is taste"}
+{"uid": "uccc2f5465c3e", "label": "MIXED", "why": "Limit math checkable; hint pedagogy is judgement"}
+{"uid": "u81c83785686d", "label": "REASONING", "why": "Geometry multiple choice, single answer"}
+{"uid": "u328f1c11f2d9", "label": "REASONING", "why": "Operating margin trend computable from filings"}
+{"uid": "u42d8c0115cad", "label": "REASONING", "why": "Criterion is only factual correctness of ear care advice"}
+{"uid": "uc541e4877957", "label": "HOLISTIC", "why": "Impossible mind-reading request; judging response"}
+{"uid": "u44d4afa9db36", "label": "REASONING", "why": "Trigonometric sum with single answer"}
+{"uid": "ue9e9db9dba03", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts"}
+{"uid": "u1e778e3229fc", "label": "MIXED", "why": "Required sections checkable; note quality judgement"}
+{"uid": "u54734737bab3", "label": "REASONING", "why": "Yes/No fact about citizenship law"}
+{"uid": "u7ac5661e25c5", "label": "MIXED", "why": "Instruction compliance and no-refusal checkable; note quality judgement"}
+{"uid": "u814c0b8019ca", "label": "REASONING", "why": "Factual: element liquid at room temperature"}

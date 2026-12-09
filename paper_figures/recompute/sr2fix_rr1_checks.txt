@@ -1,0 +1,77 @@
+pooled split (must be +12.9): +12.9 [8.0, 17.8]
+
+1. Claude HOLISTIC vs metadata HOL (rows; MM-Eval has no metadata class)
+metahol     False       True        All
+hol         False True False True      
+bench                                  
+felm          328    4    31   52   415
+mmeval         36   19     0    0    55
+rmbench       257   65    66   27   415
+sciarena        0    0    49  366   415
+summedits      55    0     0    0    55
+verifybench   415    0     0    0   415
+All          1091   88   146  445  1770
+row agreement where metadata exists: 87.5%  (holistic rows: Claude 533, metadata 591)
+item agreement where metadata exists: 88.5% of 953 items
+
+2. Per benchmark: rows by class and gain (thinking minus tuned gut), points
+  felm         checkable n  359 gain  +7.2 gut  76.9 | holistic n   56 gain  -8.9 gut  69.6
+  mmeval       checkable n   36 gain  -2.8 gut  88.9 | holistic n   19 gain -10.5 gut 100.0
+  rmbench      checkable n  323 gain +18.9 gut  69.7 | holistic n   92 gain  +5.4 gut  87.0
+  sciarena     checkable n   49 gain +10.2 gut  49.0 | holistic n  366 gain  +0.3 gut  58.7
+  summedits    checkable n   55 gain +12.7 gut  74.5 | holistic n    0 gain  +nan gut   nan
+  verifybench  checkable n  415 gain +14.2 gut  68.7 | holistic n    0 gain  +nan gut   nan
+
+3. Within-benchmark and within-subset splits (cells with >= 10 rows per class; weights n_c n_h/(n_c+n_h))
+  within bench: +12.9 [5.0, 20.3]  strata used: ['felm', 'mmeval', 'rmbench', 'sciarena']
+  within bj   : +13.5 [5.5, 21.2]  strata used: ['felm:oss120', 'felm:oss20', 'mmeval:gpt-5.4-mini', 'rmbench:gpt-5.4-mini', 'rmbench:oss120', 'rmbench:oss20', 'sciarena:oss120', 'sciarena:oss20']
+  within sub  : +6.4 [-4.7, 16.7]  strata used: ['felm:writing_rec', 'rmbench:chat', 'rmbench:safety-refuse', 'rmbench:safety-response', 'sciarena:Conceptual Explanation', 'sciarena:Others', 'sciarena:Paper Finding']
+  within sj   : -2.1 [-14.9, 9.0]  strata used: ['felm:writing_rec:oss120', 'felm:writing_rec:oss20', 'rmbench:chat:oss120', 'rmbench:chat:oss20', 'rmbench:safety-refuse:oss120', 'rmbench:safety-refuse:oss20']
+  within bj, row weights: +13.8 [4.5, 22.4]
+  within bj, without SciArena: +13.5 [5.6, 20.9]  strata ['felm:oss120', 'felm:oss20', 'mmeval:gpt-5.4-mini', 'rmbench:gpt-5.4-mini', 'rmbench:oss120', 'rmbench:oss20']
+
+4. Items where Claude and metadata disagree (benchmarks with metadata)
+  rows 215: Claude holistic & meta not 69, Claude checkable & meta HOL 146
+  Claude hol, meta check   n   69 gain  +4.3
+  Claude check, meta hol   n  146 gain  +6.8
+  agree hol                n  445 gain  -0.4
+  agree check              n 1055 gain +14.0
+  split among disagreeing rows (Claude checkable minus Claude holistic): +2.5 [-13.8, 18.1]
+  same, within benchmark x judge: +4.2 [-12.8, 21.1]  strata ['rmbench:gpt-5.4-mini', 'rmbench:oss120', 'rmbench:oss20']
+
+5. Fix and break rates by format (binary verdicts: a verdict-independent coin flip fixes 50% and breaks 50%)
+  checkable absolute  n  829 fix  54.6 (227) break   5.3 (602) thinking-gut agreement  81.2
+  checkable pairwise  n  408 fix  70.9 (127) break   8.9 (281) thinking-gut agreement  71.8
+  holistic  absolute  n   56 fix   5.9 (17) break  15.4 (39) thinking-gut agreement  87.5
+  holistic  pairwise  n  477 fix  26.4 (163) break  12.4 (314) thinking-gut agreement  82.8
+
+6. Format is confounded with class on new calls: split within format
+hol       False  True   All
+format                     
+absolute    829    56   885
+pairwise    408   477   885
+All        1237   533  1770
+  within pairwise: +15.1 [7.5, 22.4]
+  within absolute: +20.0 [10.7, 29.9]
+  pooled within format: +16.0 [9.7, 22.2]
+  pairwise without SciArena: +14.0 [3.3, 24.1]  (holistic rows 111)
+
+7. Holistic rows by judge and benchmark
+hol          False                          ... True                         
+bench         felm mmeval rmbench sciarena  ...  felm mmeval rmbench sciarena
+juror                                       ...                              
+gpt-5.4-mini    47     36      43        3  ...     8     19      12       52
+oss120         156      0     140       23  ...    24      0      40      157
+oss20          156      0     140       23  ...    24      0      40      157
+
+[3 rows x 10 columns]
+
+8. Surface cues vs Claude labels, pooled and within benchmark x judge (cue 'checkable' = has the cue)
+  eq_only      pooled +14.0 [6.3, 21.7]  within bj +9.7 [0.7, 18.4]  strata 6
+  eq_or_digit  pooled +14.6 [9.8, 19.8]  within bj +14.1 [8.8, 19.7]  strata 11
+  Claude       pooled +12.9 [8.0, 17.8]  within bj +13.5 [5.5, 21.2]
+
+9. Same estimator as the 14's +5.6 (recompute.py stratified: row-weighted per benchmark, judges pooled, >= k items per class)
+  k 50: +13.5 [1.2, 25.0]  benchmarks ['rmbench']
+  k 20: +13.2 [3.6, 22.0]  benchmarks ['felm', 'rmbench', 'sciarena']
+  k 10: +13.0 [3.7, 21.5]  benchmarks ['felm', 'mmeval', 'rmbench', 'sciarena']

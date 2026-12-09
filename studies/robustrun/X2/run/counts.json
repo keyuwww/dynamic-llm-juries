@@ -1,0 +1,382 @@
+{
+ "reads": {
+  "oss20|gut": {
+   "se_chk": {
+    "rows": 2000,
+    "distinct": 2000,
+    "unparsed": 0,
+    "cap": 2000,
+    "ledger": 0.4514,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 2466,
+    "distinct": 2466,
+    "unparsed": 0,
+    "cap": 2466,
+    "ledger": 0.4397,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 660,
+    "distinct": 660,
+    "unparsed": 0,
+    "cap": 660,
+    "ledger": 0.1465,
+    "mean_out": 1,
+    "errors": 0
+   }
+  },
+  "oss20|rsn": {
+   "se_chk": {
+    "rows": 1000,
+    "distinct": 1000,
+    "unparsed": 38,
+    "cap": 38,
+    "ledger": 0.5934,
+    "mean_out": 823,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 1233,
+    "distinct": 1233,
+    "unparsed": 36,
+    "cap": 35,
+    "ledger": 0.6151,
+    "mean_out": 718,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 330,
+    "distinct": 330,
+    "unparsed": 178,
+    "cap": 178,
+    "ledger": 0.5179,
+    "mean_out": 3000,
+    "errors": 0
+   }
+  },
+  "oss20|forced": {
+   "se_chk": {
+    "rows": 38,
+    "distinct": 38,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.0737,
+    "mean_out": 0,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 36,
+    "distinct": 36,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.0722,
+    "mean_out": 0,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 178,
+    "distinct": 178,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.4977,
+    "mean_out": 0,
+    "errors": 0
+   }
+  },
+  "oss20|rsn2": {
+   "se_chk": {
+    "rows": 100,
+    "distinct": 100,
+    "unparsed": 2,
+    "cap": 2,
+    "ledger": 0.0585,
+    "mean_out": 795,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 123,
+    "distinct": 123,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.0495,
+    "mean_out": 504,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 33,
+    "distinct": 33,
+    "unparsed": 12,
+    "cap": 12,
+    "ledger": 0.0445,
+    "mean_out": 2562,
+    "errors": 0
+   }
+  },
+  "oss120|gut": {
+   "se_chk": {
+    "rows": 2000,
+    "distinct": 2000,
+    "unparsed": 0,
+    "cap": 2000,
+    "ledger": 0.8277,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 2466,
+    "distinct": 2466,
+    "unparsed": 0,
+    "cap": 2466,
+    "ledger": 0.8062,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 660,
+    "distinct": 660,
+    "unparsed": 0,
+    "cap": 660,
+    "ledger": 0.2687,
+    "mean_out": 1,
+    "errors": 0
+   }
+  },
+  "oss120|rsn": {
+   "se_chk": {
+    "rows": 1000,
+    "distinct": 1000,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.7617,
+    "mean_out": 420,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 1233,
+    "distinct": 1233,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.7392,
+    "mean_out": 330,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 330,
+    "distinct": 330,
+    "unparsed": 100,
+    "cap": 100,
+    "ledger": 0.8406,
+    "mean_out": 2553,
+    "errors": 0
+   }
+  },
+  "oss120|forced": {
+   "smallmath": {
+    "rows": 100,
+    "distinct": 100,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.523,
+    "mean_out": 0,
+    "errors": 0
+   }
+  },
+  "oss120|rsn2": {
+   "se_chk": {
+    "rows": 100,
+    "distinct": 100,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.0793,
+    "mean_out": 449,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 123,
+    "distinct": 123,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.072,
+    "mean_out": 312,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 33,
+    "distinct": 33,
+    "unparsed": 11,
+    "cap": 11,
+    "ledger": 0.0864,
+    "mean_out": 2688,
+    "errors": 0
+   }
+  },
+  "q36|gut": {
+   "se_chk": {
+    "rows": 2000,
+    "distinct": 2000,
+    "unparsed": 0,
+    "cap": 2000,
+    "ledger": 1.3626,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 2466,
+    "distinct": 2466,
+    "unparsed": 0,
+    "cap": 2466,
+    "ledger": 1.2879,
+    "mean_out": 1,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 660,
+    "distinct": 660,
+    "unparsed": 0,
+    "cap": 660,
+    "ledger": 0.4469,
+    "mean_out": 1,
+    "errors": 0
+   }
+  },
+  "q36|rsn": {
+   "se_chk": {
+    "rows": 1000,
+    "distinct": 1000,
+    "unparsed": 34,
+    "cap": 34,
+    "ledger": 3.7491,
+    "mean_out": 2301,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 1233,
+    "distinct": 1233,
+    "unparsed": 6,
+    "cap": 6,
+    "ledger": 3.559,
+    "mean_out": 1774,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 330,
+    "distinct": 330,
+    "unparsed": 164,
+    "cap": 164,
+    "ledger": 2.4529,
+    "mean_out": 5064,
+    "errors": 0
+   }
+  },
+  "q36|forced": {
+   "se_chk": {
+    "rows": 34,
+    "distinct": 34,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.2709,
+    "mean_out": 0,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 6,
+    "distinct": 6,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.0478,
+    "mean_out": 0,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 164,
+    "distinct": 164,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 1.312,
+    "mean_out": 0,
+    "errors": 0
+   }
+  },
+  "q36|rsn2": {
+   "se_chk": {
+    "rows": 100,
+    "distinct": 100,
+    "unparsed": 3,
+    "cap": 3,
+    "ledger": 0.3989,
+    "mean_out": 2470,
+    "errors": 0
+   },
+   "se_hol": {
+    "rows": 123,
+    "distinct": 123,
+    "unparsed": 0,
+    "cap": 0,
+    "ledger": 0.3626,
+    "mean_out": 1820,
+    "errors": 0
+   },
+   "smallmath": {
+    "rows": 33,
+    "distinct": 33,
+    "unparsed": 13,
+    "cap": 13,
+    "ledger": 0.2345,
+    "mean_out": 4871,
+    "errors": 0
+   }
+  }
+ },
+ "completeness": {
+  "oss20|se_chk": {
+   "need": 1000,
+   "complete": 1000,
+   "missing": 0
+  },
+  "oss20|se_hol": {
+   "need": 1233,
+   "complete": 1233,
+   "missing": 0
+  },
+  "oss20|smallmath": {
+   "need": 330,
+   "complete": 330,
+   "missing": 0
+  },
+  "oss120|se_chk": {
+   "need": 1000,
+   "complete": 1000,
+   "missing": 0
+  },
+  "oss120|se_hol": {
+   "need": 1233,
+   "complete": 1233,
+   "missing": 0
+  },
+  "oss120|smallmath": {
+   "need": 330,
+   "complete": 330,
+   "missing": 0
+  },
+  "q36|se_chk": {
+   "need": 1000,
+   "complete": 1000,
+   "missing": 0
+  },
+  "q36|se_hol": {
+   "need": 1233,
+   "complete": 1233,
+   "missing": 0
+  },
+  "q36|smallmath": {
+   "need": 330,
+   "complete": 330,
+   "missing": 0
+  }
+ },
+ "errors": {}
+}

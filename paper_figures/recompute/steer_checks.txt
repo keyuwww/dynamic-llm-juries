@@ -1,0 +1,10 @@
+new calls: rows 1770, split +12.9 [8.1, 17.9] (frozen Track R: +12.9 [8.1, 18.0])
+development: rows 26197, split +8.7 [6.9, 10.5] (frozen: +8.7 [6.9, 10.5])
+
+fixed = gut wrong, thinking right; broken = gut right, thinking wrong. Share of calls, 95% question-cluster bootstrap.
+  new         checkable n  1237  fixed  214 = 17.3% [14.7, 19.9]  broken   57 = 4.6% [3.3, 6.0]  fixed minus broken +12.7 [9.8, 15.7]
+  new         holistic  n   533  fixed   44 = 8.3% [5.8, 10.8]  broken   45 = 8.4% [5.8, 11.2]  fixed minus broken -0.2 [-4.1, 3.7]
+  development checkable n 21484  fixed 3905 = 18.2% [17.3, 19.1]  broken 1647 = 7.7% [7.1, 8.3]  fixed minus broken +10.5 [9.4, 11.7]
+  development holistic  n  4713  fixed  424 = 9.0% [8.0, 10.0]  broken  339 = 7.2% [6.3, 8.1]  fixed minus broken +1.8 [0.5, 3.1]
+
+OK: frozen splits and AR5RN's counts reproduce. Wrote /Users/isaac.chang/Downloads/llm-juries-research/paper/v2/recompute/steer_fixbreak.csv

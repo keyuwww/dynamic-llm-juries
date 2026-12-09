@@ -1,0 +1,5 @@
+oss20 orig rows 201 parse % {'mmeval': 100.0, 'rmbench': 100.0, 'sciarena': 100.0} tokens {'B': 103, 'A': 98} paid $0.0294
+oss20 swap rows 201 parse % {'mmeval': 100.0, 'rmbench': 100.0, 'sciarena': 100.0} tokens {'B': 85, 'A': 116} paid $0.0297
+q36 orig rows 201 parse % {'mmeval': 100.0, 'rmbench': 100.0, 'sciarena': 100.0} tokens {'A': 86, 'B': 115} paid $0.0865
+q36 swap rows 201 parse % {'mmeval': 100.0, 'rmbench': 100.0, 'sciarena': 100.0} tokens {'B': 90, 'A': 111} paid $0.0865
+pilot ledger $0.2321 on 201 items; projected full ledger $2.289; projected real $2.09; gate parse>=95 all cells: True; cost ok: True

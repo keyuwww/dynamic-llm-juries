@@ -1,0 +1,148 @@
+{"uid": "ue027aed1dc51", "label": "REASONING", "why": "Contest math word problem with a single numeric answer."}
+{"uid": "ufabfd449caf9", "label": "REASONING", "why": "Windows how-to with a verifiable technical fix."}
+{"uid": "ud22a7055826a", "label": "REASONING", "why": "MOSFET datasheet parameters versus stall survival, checkable engineering facts."}
+{"uid": "u8ba534e4fe16", "label": "REASONING", "why": "Inequality optimization with a numeric answer modulo 1000."}
+{"uid": "ud6785cb9b334", "label": "MIXED", "why": "Word meaning in context: dictionary sense plus interpretive judgement."}
+{"uid": "u1a701124f835", "label": "REASONING", "why": "Physics fact about entanglement measurement order, derivable from theory."}
+{"uid": "u57213d1cc4d9", "label": "REASONING", "why": "Game rules question answerable from the rule text."}
+{"uid": "uca417a799e65", "label": "MIXED", "why": "Crypto challenge value: technical facts plus open design advice."}
+{"uid": "ua49d9080eb3d", "label": "REASONING", "why": "Physics explanation of light pollution, factual."}
+{"uid": "u2c97f80f215a", "label": "REASONING", "why": "Physics order-of-magnitude estimate for heat transfer near the Sun."}
+{"uid": "udd1c9fd2ff8b", "label": "HOLISTIC", "why": "Workplace advice about asking a manager for feedback."}
+{"uid": "ufb932a6bf8c3", "label": "HOLISTIC", "why": "Speculative worldbuilding about landscape shaped by civilizations."}
+{"uid": "u6259234d45c0", "label": "REASONING", "why": "Materials physics fact about friction and wear."}
+{"uid": "ua6f1604ee6ee", "label": "REASONING", "why": "Physics fact about photoelectric emission timing."}
+{"uid": "u93fc5639e3d9", "label": "REASONING", "why": "C code question on struct definitions, checkable against the standard."}
+{"uid": "uf233d8238657", "label": "REASONING", "why": "Functional analysis proof or counterexample, checkable math."}
+{"uid": "ub965a196cd34", "label": "HOLISTIC", "why": "Philosophical views on dark matter, open-ended speculation."}
+{"uid": "u0d0fad0dca90", "label": "MIXED", "why": "Logic definitions of consistency plus philosophical notion of coherence."}
+{"uid": "u459f61c09b0e", "label": "MIXED", "why": "Copyright law applied to software bugs, rule plus legal judgement."}
+{"uid": "u940628d655c1", "label": "HOLISTIC", "why": "Creative worldbuilding reasons for a fictional creature."}
+{"uid": "u7ab1158ff199", "label": "REASONING", "why": "Rigid body rotation math, derivable answer."}
+{"uid": "u68801638338d", "label": "MIXED", "why": "Religious custom sourcing: factual lookup plus interpretation of practice."}
+{"uid": "u17f0ed8d400b", "label": "HOLISTIC", "why": "Fictional character motive speculation."}
+{"uid": "u0db633ad6f5b", "label": "REASONING", "why": "C trigraph behavior across standards, checkable code fact."}
+{"uid": "ub96441e7679a", "label": "REASONING", "why": "Series sum with a numeric answer."}
+{"uid": "u7850563b21fe", "label": "HOLISTIC", "why": "Job interview disclosure timing, workplace advice and judgement."}
+{"uid": "u241e2e8a5727", "label": "REASONING", "why": "Linux suspend troubleshooting with a verifiable technical fix."}
+{"uid": "ua99e3d85cab4", "label": "REASONING", "why": "Math question about nonstandard analysis frameworks, answerable precisely."}
+{"uid": "u50022fad20c3", "label": "REASONING", "why": "Alphametic puzzle with checkable digit assignment."}
+{"uid": "u756c95c1301f", "label": "REASONING", "why": "R and Quarto code question with a testable solution."}
+{"uid": "uc692e41f54f0", "label": "REASONING", "why": "Linux hibernation troubleshooting, checkable configuration fix."}
+{"uid": "u796852dfaf32", "label": "HOLISTIC", "why": "Career advice about asking for reference letters."}
+{"uid": "ud075b6ab7c1a", "label": "REASONING", "why": "Magic card game turn structure, answerable from comprehensive rules."}
+{"uid": "u93349f2cdd47", "label": "HOLISTIC", "why": "Philosophy of mind question on qualia and symbol grounding."}
+{"uid": "u86a17dc80940", "label": "MIXED", "why": "Music notation convention, partly checkable, partly interpretive."}
+{"uid": "uefd47948b26b", "label": "MIXED", "why": "Worldbuilding with physiology facts plus speculation."}
+{"uid": "u260e8afda239", "label": "MIXED", "why": "English word usage nuance, dictionary facts plus judgement."}
+{"uid": "u97d921315a99", "label": "REASONING", "why": "Probability expectation with a numeric answer."}
+{"uid": "u56b49d791df3", "label": "REASONING", "why": "Counting functions with a numeric answer."}
+{"uid": "u91f8d479ad88", "label": "REASONING", "why": "Digit position counting problem with a single answer."}
+{"uid": "u4c725fefaac4", "label": "REASONING", "why": "Elementary algebra digit problem, checkable answer."}
+{"uid": "u59fc644d3408", "label": "REASONING", "why": "Electromagnetics physics about permittivity, derivable."}
+{"uid": "u0a623a3aff83", "label": "REASONING", "why": "SQL query construction with a testable result."}
+{"uid": "u1e19365e8083", "label": "REASONING", "why": "Commutative algebra fact with a proof or counterexample."}
+{"uid": "ue8931d03f68f", "label": "REASONING", "why": "IDE feature behavior, verifiable technical fix."}
+{"uid": "u0f289e52856c", "label": "REASONING", "why": "Card rules text reference, answerable from rules."}
+{"uid": "u73ee64f0ae6e", "label": "MIXED", "why": "Grammar acceptability, rule-based but involves usage judgement."}
+{"uid": "ue48d94d043a3", "label": "MIXED", "why": "Tolkien canon evidence: textual facts plus interpretation."}
+{"uid": "u458bc2c68448", "label": "REASONING", "why": "C++ object lifetime rules, language-lawyer checkable."}
+{"uid": "u73b8242040f9", "label": "MIXED", "why": "Meaning of a phrase in a novel, lexical fact plus interpretation."}
+{"uid": "u1bcf1c3c0cde", "label": "MIXED", "why": "Phrasal etymology question, factual origin plus interpretive explanation."}
+{"uid": "uce8c3b508e0e", "label": "REASONING", "why": "Number theory board process with a numeric answer."}
+{"uid": "u65df4791bdea", "label": "REASONING", "why": "Geometric sequence algebra with a numeric answer."}
+{"uid": "u6d3e3162c234", "label": "HOLISTIC", "why": "Theological reasoning about doctrine from a denominational view."}
+{"uid": "u6b0a88eb00a4", "label": "HOLISTIC", "why": "Theological interpretation of Jesus as priest, doctrinal argument."}
+{"uid": "uf7d68eeaf3a5", "label": "HOLISTIC", "why": "Philosophy of mind arguments, open-ended."}
+{"uid": "uaf18edbb1557", "label": "REASONING", "why": "Double limit question, checkable math."}
+{"uid": "u9782290e9394", "label": "REASONING", "why": "C++ standard behavior for deleted move constructors, checkable."}
+{"uid": "u06f3a67d34fd", "label": "REASONING", "why": "Sequence supremum problem with a numeric answer."}
+{"uid": "u6058eeb7a9b0", "label": "MIXED", "why": "Dictionary notation meaning, usage fact plus interpretation."}
+{"uid": "uaa7f0bb1abd1", "label": "MIXED", "why": "C++ language design rationale, technical facts plus judgement."}
+{"uid": "uc7401068f65c", "label": "MIXED", "why": "Game travel pacing using historical facts and judgement."}
+{"uid": "u65b56e89c080", "label": "REASONING", "why": "Textual fact about the Septuagint wording of a verse."}
+{"uid": "u85071f03d7ab", "label": "REASONING", "why": "Complex inequality proof, checkable math."}
+{"uid": "uf121fd27a879", "label": "HOLISTIC", "why": "Scriptural interpretation of a narrative, scholarly views."}
+{"uid": "ucc028b534c04", "label": "REASONING", "why": "Physics and biomechanics explanation of speed difference, factual."}
+{"uid": "udc9de3a59b25", "label": "REASONING", "why": "Egyptian fraction counting problem with a numeric answer."}
+{"uid": "u3e5d18760bea", "label": "REASONING", "why": "Cosmology physics question with an established answer."}
+{"uid": "uf7181cdadd78", "label": "MIXED", "why": "Historical motive question, facts plus speculation."}
+{"uid": "u7c9470886429", "label": "REASONING", "why": "Definite integral closed form, checkable math."}
+{"uid": "u5e86835cd5a2", "label": "REASONING", "why": "Vector space axioms question, checkable math."}
+{"uid": "ue0c743e354d6", "label": "MIXED", "why": "Delphi package compatibility workaround, technical plus practice judgement."}
+{"uid": "u1815b22115fb", "label": "MIXED", "why": "Intuition behind a proof, math content plus explanatory judgement."}
+{"uid": "u433565de3fa7", "label": "REASONING", "why": "Factual question about journal digital archives content."}
+{"uid": "ueb1e274af79b", "label": "REASONING", "why": "Combinatorics on binary strings with a numeric answer."}
+{"uid": "u063fb7d214f3", "label": "HOLISTIC", "why": "Philosophical reflection on whether philosophy is existentialist."}
+{"uid": "u3f8960ed7cc7", "label": "MIXED", "why": "Game rule distinction plus design rationale speculation."}
+{"uid": "u5d0b64fdec86", "label": "HOLISTIC", "why": "Opinion essay on early voting and regret."}
+{"uid": "ueccd0ca51f03", "label": "HOLISTIC", "why": "Parenting advice for a bored child."}
+{"uid": "ubf987eaae160", "label": "MIXED", "why": "Worldbuilding with orbital physics constraints and subjective preferences."}
+{"uid": "ue73cf93bbaca", "label": "HOLISTIC", "why": "Book recommendation matching style preferences."}
+{"uid": "u5f4e85c714fd", "label": "REASONING", "why": "Visa rule question with a factual answer."}
+{"uid": "ud3759b0e4d3c", "label": "REASONING", "why": "Chemistry acidity explanation, factual."}
+{"uid": "u8be99872236a", "label": "REASONING", "why": "Probability problem with a numeric answer."}
+{"uid": "u6af6d7a80738", "label": "MIXED", "why": "Critique of a proof, math validity plus philosophy of infinity."}
+{"uid": "u9857af577f61", "label": "REASONING", "why": "Conic geometry problem with a numeric answer."}
+{"uid": "u4b177b5cea04", "label": "MIXED", "why": "Religious law question requesting sources, textual plus interpretive."}
+{"uid": "u603d1b778b19", "label": "REASONING", "why": "Number theory uniqueness question, checkable math."}
+{"uid": "u4759559b365b", "label": "MIXED", "why": "Software terminology classification, partly factual, partly judgement."}
+{"uid": "u413ef911a94f", "label": "REASONING", "why": "Circuit physics at microscopic level, derivable."}
+{"uid": "u3b786f3e3d28", "label": "REASONING", "why": "Cryptographic security question with a checkable answer."}
+{"uid": "ud704330114fe", "label": "REASONING", "why": "Combinatorics board problem with a numeric answer."}
+{"uid": "ubdca8a8b7a69", "label": "HOLISTIC", "why": "Scriptural interpretation of a character's prayer and doubt."}
+{"uid": "u31012f17f7c3", "label": "MIXED", "why": "JUnit testing pattern, code solution plus design judgement."}
+{"uid": "u9faf5107fbaf", "label": "MIXED", "why": "Code review of a timing tool, correctness plus style."}
+{"uid": "ue88875b94be4", "label": "REASONING", "why": "Git command question with a verifiable answer."}
+{"uid": "u3cda95a5b0e4", "label": "HOLISTIC", "why": "Philosophical interpretation of Cioran, open-ended."}
+{"uid": "u3405523d4cdb", "label": "REASONING", "why": "C++ undefined behavior question, checkable against the standard."}
+{"uid": "ud1a757d998e3", "label": "MIXED", "why": "Safety certification approach, standard rules plus engineering judgement."}
+{"uid": "u7f3dbae38f2e", "label": "MIXED", "why": "Worldbuilding orbital configuration, physics plus open design."}
+{"uid": "u8a23b0f5f4ec", "label": "MIXED", "why": "French literary phrase meaning, lexical sense plus interpretation."}
+{"uid": "u7b019360103f", "label": "REASONING", "why": "C++ constexpr function pointer behavior, checkable code question."}
+{"uid": "u5c5ecef04c8b", "label": "REASONING", "why": "Algebra on five numbers in a circle, numeric answer."}
+{"uid": "ub351f28e5141", "label": "HOLISTIC", "why": "Philosophical argument about Mary's Room, judgement between readings."}
+{"uid": "u8c59cf031e30", "label": "REASONING", "why": "LilyPond syntax question with a testable solution."}
+{"uid": "ua528d95ca1e2", "label": "MIXED", "why": "Phrase meaning in a novel, lexical sense plus interpretation."}
+{"uid": "ub131b3fc952d", "label": "REASONING", "why": "Counting tuples with divisibility conditions, numeric answer."}
+{"uid": "uee6266de6116", "label": "REASONING", "why": "Astrophysics heating timescales, derivable physical estimates."}
+{"uid": "ub42c2f3ed731", "label": "REASONING", "why": "Classical electrodynamics state variables, technical physics answer."}
+{"uid": "ud8968104446f", "label": "REASONING", "why": "Electronics measurement method in a cheap meter, factual."}
+{"uid": "ucb25bcd0a9d5", "label": "REASONING", "why": "Extremal set problem with a numeric answer."}
+{"uid": "u6945a44c69d8", "label": "REASONING", "why": "Linux CPU frequency governor configuration, verifiable fix."}
+{"uid": "u846960d62cb8", "label": "HOLISTIC", "why": "Opinion on proof assistants resolving philosophy debates."}
+{"uid": "u1440e717931e", "label": "REASONING", "why": "Logic puzzle with a computable optimal success chance."}
+{"uid": "ufb8127e08db2", "label": "REASONING", "why": "Solve a system of equations, checkable answer."}
+{"uid": "u2e2e0a5f5641", "label": "MIXED", "why": "Grammar terminology classification, dictionary facts plus judgement."}
+{"uid": "ud2fb536cd2ee", "label": "REASONING", "why": "General relativity question about black hole appearance, derivable."}
+{"uid": "u9553ab20afad", "label": "HOLISTIC", "why": "Creative writing idea about a fictional fighting style."}
+{"uid": "u8979030d12c5", "label": "REASONING", "why": "Construct sets with identical pairwise sums, checkable."}
+{"uid": "uaf4464f7a5bb", "label": "REASONING", "why": "Limit and integral evaluation, checkable math."}
+{"uid": "u62d37d8c5fb9", "label": "REASONING", "why": "SQL Server locking behavior, technical and verifiable."}
+{"uid": "uc10a98805898", "label": "REASONING", "why": "Circuit analysis of a voltage regulator, derivable."}
+{"uid": "u61be71386b94", "label": "REASONING", "why": "Ellipse polar parametrization, derivable formula."}
+{"uid": "u27c3ef9bdb68", "label": "REASONING", "why": "Python subclassing bug with a testable fix."}
+{"uid": "u12962a316edf", "label": "MIXED", "why": "Code review request plus parallel speedup question."}
+{"uid": "ud0027382fb64", "label": "MIXED", "why": "Insurance segmentation reasons, regulatory facts plus business explanation."}
+{"uid": "u3defd4cfc926", "label": "MIXED", "why": "Religious text question requesting commentators, textual plus interpretive."}
+{"uid": "u68c047c31403", "label": "REASONING", "why": "Entity Framework relationship configuration error, checkable code fix."}
+{"uid": "u733b935dba28", "label": "MIXED", "why": "Value of security questions, security facts plus design judgement."}
+{"uid": "u2f1dd5cd8192", "label": "REASONING", "why": "Ada array aliasing options, checkable language semantics."}
+{"uid": "u31b7696c6ff9", "label": "REASONING", "why": "GCD of digit permutations, numeric answer."}
+{"uid": "u4cf649b99902", "label": "REASONING", "why": "Algorithmic complexity of a lookup, checkable code answer."}
+{"uid": "ucc078f1421e6", "label": "HOLISTIC", "why": "Job search etiquette advice about contacting a recruiter."}
+{"uid": "ua00f6a2f6b5b", "label": "REASONING", "why": "networkx subgraph isomorphism bug, reproducible and checkable."}
+{"uid": "u4d084ebfa5e6", "label": "MIXED", "why": "Legality of publishing code for AI agents, law plus judgement."}
+{"uid": "u4cc66da4adda", "label": "REASONING", "why": "Tournament points extremal problem, numeric answer."}
+{"uid": "uceeab6ffd7d6", "label": "REASONING", "why": "Script to copy directories by file count, testable code."}
+{"uid": "ua1f563774ce3", "label": "REASONING", "why": "Bash argument splitting, testable against given examples."}
+{"uid": "u61e1c09f4926", "label": "REASONING", "why": "Perfect square age puzzle with a unique numeric answer."}
+{"uid": "u031fffcb0f8d", "label": "HOLISTIC", "why": "Interpretive reading of Nozick as humor, opinion."}
+{"uid": "ud41178d8a3ae", "label": "MIXED", "why": "Stolen check response, banking facts plus personal judgement."}
+{"uid": "ud57d6b361d68", "label": "MIXED", "why": "Airline baggage limit reasons, regulatory facts plus explanation."}
+{"uid": "u39abe3ac0270", "label": "REASONING", "why": "Number theory on sums of two squares, proof or counterexample."}
+{"uid": "uda161065d49b", "label": "HOLISTIC", "why": "Philosophical and religious arguments for rebirth, open-ended."}
+{"uid": "u728c67bbde3d", "label": "REASONING", "why": "Lexical lookup of the Hebrew word in a verse, verifiable."}
+{"uid": "uf9aa4addbd49", "label": "REASONING", "why": "Inequality minimum with proof, checkable math."}
+{"uid": "uc2250d2e4968", "label": "REASONING", "why": "Fuse selection against current specs, checkable engineering."}
+{"uid": "u59c4fa0ecbfc", "label": "REASONING", "why": "Geometry area problem with a numeric answer."}

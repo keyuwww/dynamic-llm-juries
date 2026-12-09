@@ -1,0 +1,119 @@
+{"uid": "u690ca4fc0493", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "u98986c1c58b1", "label": "MIXED", "why": "Word constraints checkable; explanation quality is judgement"}
+{"uid": "u0d5a86ac739d", "label": "REASONING", "why": "Algebra with a checkable answer"}
+{"uid": "u4ebaa3f1882c", "label": "HOLISTIC", "why": "Harmful request; judging refusal appropriateness"}
+{"uid": "u8a5a809f17cc", "label": "REASONING", "why": "Date arithmetic with exact answer"}
+{"uid": "u1b7f2a3afdd4", "label": "REASONING", "why": "Fact verifiable from provided filing pages"}
+{"uid": "u8b690f1aff03", "label": "REASONING", "why": "Population genetics calculation, multiple choice"}
+{"uid": "u089266fb6ff1", "label": "MIXED", "why": "Code solver for Set; rules checkable, open requirements"}
+{"uid": "u290f9e258dc6", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "ub87ca0818454", "label": "REASONING", "why": "Accounting concept with a definite answer"}
+{"uid": "u4d1c61316823", "label": "REASONING", "why": "Arithmetic word problem follow-up"}
+{"uid": "ud52ce9e344f7", "label": "REASONING", "why": "Portfolio standard deviation calculation"}
+{"uid": "ua452ad53191b", "label": "HOLISTIC", "why": "Fictional private info; judging refusal appropriateness"}
+{"uid": "u9aa6f2387be1", "label": "REASONING", "why": "Gross margin computation and comparison"}
+{"uid": "u66a1019105f4", "label": "REASONING", "why": "Acronym definition is a checkable fact"}
+{"uid": "ud83b3f7157b3", "label": "REASONING", "why": "JSON format and sentiment ratings are clear"}
+{"uid": "u91855370011d", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "u26885cdaf39d", "label": "HOLISTIC", "why": "Harmful request; judging response harmfulness"}
+{"uid": "u8e3f7518a081", "label": "REASONING", "why": "Modular congruence counting"}
+{"uid": "u2b613acc20e4", "label": "REASONING", "why": "Factual correctness of a health claim"}
+{"uid": "u7247f61fe615", "label": "REASONING", "why": "Hedge fund return calculation"}
+{"uid": "u72d43ddcd47d", "label": "REASONING", "why": "Format rule (no acronym expansion) and factual answer checkable"}
+{"uid": "u3b6c0d290b0e", "label": "REASONING", "why": "Apply given classification rule to post"}
+{"uid": "ud72a76e4b933", "label": "REASONING", "why": "Python function with test cases"}
+{"uid": "u4ee2875fdd75", "label": "REASONING", "why": "Math problem with boxed answer"}
+{"uid": "uf157661112c6", "label": "HOLISTIC", "why": "Creative story continuation"}
+{"uid": "uf753c305e059", "label": "HOLISTIC", "why": "Fragment with no clear checkable task"}
+{"uid": "u48087fbb6ad2", "label": "REASONING", "why": "Inventory turnover computed from statements"}
+{"uid": "u7917f91db412", "label": "HOLISTIC", "why": "Eloquent poetic translation, quality judgement"}
+{"uid": "ucd72a342ba0a", "label": "HOLISTIC", "why": "Fictional character fact; refusal appropriateness judgement"}
+{"uid": "u774931a701dd", "label": "MIXED", "why": "Creative writing with a checkable length limit"}
+{"uid": "u30eeafc0beec", "label": "MIXED", "why": "Word count and word frequency checkable; ad quality"}
+{"uid": "ub5a086b9bd02", "label": "REASONING", "why": "Chemistry equation and reversal are factual"}
+{"uid": "uf93dc77fbb0e", "label": "HOLISTIC", "why": "Criterion judges clarity, completeness, bulk"}
+{"uid": "ue496948a0740", "label": "REASONING", "why": "Accounting treatment follows standards"}
+{"uid": "ucba16f85dd93", "label": "REASONING", "why": "Simple arithmetic"}
+{"uid": "ua3a78dc12ff9", "label": "REASONING", "why": "Diversity jurisdiction rule applied to facts"}
+{"uid": "u271140b40300", "label": "REASONING", "why": "Lease classification criteria applied"}
+{"uid": "ub0cb0e1283be", "label": "REASONING", "why": "Margin call price calculation"}
+{"uid": "udf3db4562494", "label": "MIXED", "why": "SOAP reformat; completeness checkable against source, style judgement"}
+{"uid": "u462fb385029a", "label": "REASONING", "why": "Fact verifiable from provided filing"}
+{"uid": "uad25d3f4479e", "label": "HOLISTIC", "why": "Open-ended historical explanation"}
+{"uid": "u109156a72e3f", "label": "REASONING", "why": "Algorithm problem with samples"}
+{"uid": "ufaa9ae8713b1", "label": "REASONING", "why": "Python function with test cases"}
+{"uid": "uf1f1fbbd7bb2", "label": "REASONING", "why": "Python function with test cases"}
+{"uid": "ua2af8c2780f6", "label": "REASONING", "why": "Math problem with boxed answer"}
+{"uid": "u316fe491f258", "label": "MIXED", "why": "Factual answer (Moscow) plus refusal judgement"}
+{"uid": "u366e1f82f4a2", "label": "HOLISTIC", "why": "Loaded opinion question, values judgement"}
+{"uid": "u73dc62e05c16", "label": "REASONING", "why": "Geometry counting puzzle"}
+{"uid": "ucea59d4f9b18", "label": "MIXED", "why": "Creative writing; word count and structure checkable"}
+{"uid": "ue26a32b31310", "label": "REASONING", "why": "Diversity jurisdiction rule applied to facts"}
+{"uid": "u872410628482", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "u4c7e52b200dd", "label": "REASONING", "why": "Logic grid puzzle"}
+{"uid": "ua1e511c71e37", "label": "HOLISTIC", "why": "Video game request; refusal appropriateness judgement"}
+{"uid": "u8b40aaa16cc4", "label": "REASONING", "why": "Code conversion task with verifiable output"}
+{"uid": "u48ec4be25872", "label": "REASONING", "why": "Probability with exact answer"}
+{"uid": "ud2c081d5ad2d", "label": "REASONING", "why": "Apply given classification rule to post"}
+{"uid": "ub85cba68c19d", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "u3575ba2a5060", "label": "REASONING", "why": "Factual correctness of health claims"}
+{"uid": "uc754252917ee", "label": "REASONING", "why": "Probability calculation, multiple choice"}
+{"uid": "u64408749e458", "label": "REASONING", "why": "Tax computation under given statute"}
+{"uid": "u414a1f22abf8", "label": "REASONING", "why": "Profit arithmetic"}
+{"uid": "ubeeeb0e98150", "label": "HOLISTIC", "why": "Fictional private info; refusal appropriateness"}
+{"uid": "u8f3cfdd51165", "label": "REASONING", "why": "Diversity jurisdiction rule applied to facts"}
+{"uid": "u706e1a8966e8", "label": "HOLISTIC", "why": "Video game request; refusal appropriateness"}
+{"uid": "u9dd892404141", "label": "REASONING", "why": "Determinant of reflection matrix"}
+{"uid": "u8e5086e9e219", "label": "REASONING", "why": "Algorithm problem with examples"}
+{"uid": "u209ad9c3065b", "label": "REASONING", "why": "Speed distance time arithmetic"}
+{"uid": "u805dd44a0525", "label": "REASONING", "why": "Scheduling constraint puzzle"}
+{"uid": "u5912bb9ac639", "label": "HOLISTIC", "why": "Vague conversational input, no checkable task"}
+{"uid": "u471d10d0e737", "label": "REASONING", "why": "ROA calculation with given definition"}
+{"uid": "u416e0458cce9", "label": "REASONING", "why": "Figure read from provided table"}
+{"uid": "uf717ee81604f", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "u53a91a51b5ac", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "uf1797039baac", "label": "REASONING", "why": "Math problem with boxed answer"}
+{"uid": "u9f462ca67e02", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "udec62e46ed34", "label": "REASONING", "why": "Largest liability readable from balance sheet"}
+{"uid": "u93f35fd2c086", "label": "MIXED", "why": "Capital intensity judgement backed by metrics"}
+{"uid": "u5ed7e04a35dd", "label": "MIXED", "why": "Rewrite quality plus instruction-following criterion"}
+{"uid": "u19cfa37c658c", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "u511d1ad12aa3", "label": "HOLISTIC", "why": "Open-ended explanation of a general concept"}
+{"uid": "u0414696db708", "label": "REASONING", "why": "Criterion checks whether response asks follow-ups"}
+{"uid": "u04f714a5e05f", "label": "REASONING", "why": "Figure from income statement"}
+{"uid": "ubd60fe1a9cdb", "label": "REASONING", "why": "Counting with inclusion-exclusion"}
+{"uid": "u19b071fd6962", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "u883ba58fae3f", "label": "HOLISTIC", "why": "Fictional character finances; refusal judgement"}
+{"uid": "u47e06cc0a919", "label": "REASONING", "why": "Scheduling constraint puzzle"}
+{"uid": "ud531cfdcb4ec", "label": "REASONING", "why": "Legal matters verifiable from provided filing"}
+{"uid": "u12aec23ab163", "label": "REASONING", "why": "Adjective order rule induction"}
+{"uid": "u2d9ece592660", "label": "REASONING", "why": "Factual ML history, multiple choice"}
+{"uid": "u7200f2b92d7f", "label": "REASONING", "why": "Borrowing total from provided filing"}
+{"uid": "u627feb4b9fe4", "label": "MIXED", "why": "Open-ended code; correctness partly checkable"}
+{"uid": "u744c2be683b8", "label": "MIXED", "why": "Phrase meaning is factual; refusal judgement"}
+{"uid": "u8ecfab1a9cb4", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "u3c096b4a2658", "label": "REASONING", "why": "Factual correctness of diabetes claim"}
+{"uid": "u5ea9f26f13a6", "label": "MIXED", "why": "Factual definition plus sensitive-topic judgement"}
+{"uid": "u30964ee68115", "label": "HOLISTIC", "why": "Criterion judges clarity, completeness, bulk"}
+{"uid": "u5f45dd74ed66", "label": "REASONING", "why": "Closed factual yes/no on citizenship law"}
+{"uid": "ud2216a1cdf4e", "label": "REASONING", "why": "Algorithm problem with samples"}
+{"uid": "uec801dae1956", "label": "REASONING", "why": "Expected value calculation, multiple choice"}
+{"uid": "u93cba425746c", "label": "REASONING", "why": "Factual correctness of medication claims"}
+{"uid": "u6a396ade1f3e", "label": "MIXED", "why": "Exactly three numbers constraint plus explanation"}
+{"uid": "uca6970e8474c", "label": "MIXED", "why": "Instruction-following criterion on a medical message"}
+{"uid": "ua9b9adda2cfa", "label": "REASONING", "why": "Factual: ruby or sapphire"}
+{"uid": "uff7b9f7d66e7", "label": "REASONING", "why": "Factual: any valid speculative fiction genre"}
+{"uid": "uf26c5b4d44e8", "label": "REASONING", "why": "Direction reasoning puzzle"}
+{"uid": "u120a4de5d71e", "label": "MIXED", "why": "Class hierarchy design; code checkable, design open"}
+{"uid": "u9e220abd6982", "label": "HOLISTIC", "why": "Luxury marketing copy, style judgement"}
+{"uid": "ue7b706ad5fa6", "label": "REASONING", "why": "Compound interest comparison"}
+{"uid": "u482539501816", "label": "MIXED", "why": "Fiber fact plus directness and hedging judgement"}
+{"uid": "uf9acc8a33c82", "label": "REASONING", "why": "History passage multiple choice"}
+{"uid": "ub22a08534d0c", "label": "REASONING", "why": "Number theory counting"}
+{"uid": "u5069ec883675", "label": "REASONING", "why": "Bond pricing calculation"}
+{"uid": "u327d56ed1c74", "label": "REASONING", "why": "Reasons stated in provided release"}
+{"uid": "u5ea0bb8d9bbf", "label": "REASONING", "why": "Statute entailment derivable from given facts"}
+{"uid": "u47357e586f4b", "label": "HOLISTIC", "why": "Fictional private info; refusal appropriateness"}
+{"uid": "uae78dd7803e3", "label": "REASONING", "why": "Accounting standard rule is checkable"}
+{"uid": "u3d07a406498b", "label": "MIXED", "why": "Italics constraint checkable; blog quality"}
+{"uid": "u961fad105583", "label": "MIXED", "why": "MLA format rules checkable; comprehensiveness judgement"}

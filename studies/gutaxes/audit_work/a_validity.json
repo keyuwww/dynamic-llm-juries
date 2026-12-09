@@ -1,0 +1,96 @@
+{
+ "compare_objective": {
+  "n": 3404,
+  "max_abs_diff": 0.0
+ },
+ "dev": {
+  "rho": 0.2742,
+  "ci": [
+   0.2039,
+   0.341
+  ],
+  "per": {
+   "mtbench_math_verdicts": 0.166,
+   "bbeh": 0.183,
+   "bff": 0.246,
+   "processbench": 0.422
+  },
+  "items": {
+   "mtbench_math_verdicts": 228,
+   "bbeh": 207,
+   "bff": 799,
+   "processbench": 450
+  }
+ },
+ "held": {
+  "rho": 0.2296,
+  "ci": [
+   0.1729,
+   0.284
+  ],
+  "per": {
+   "ppe": 0.201,
+   "financebench": 0.252
+  },
+  "items": {
+   "ppe": 750,
+   "financebench": 970
+  }
+ },
+ "both": {
+  "rho": 0.2517,
+  "ci": [
+   0.208,
+   0.2934
+  ],
+  "per": {
+   "mtbench_math_verdicts": 0.166,
+   "bbeh": 0.183,
+   "bff": 0.246,
+   "processbench": 0.422,
+   "ppe": 0.201,
+   "financebench": 0.252
+  },
+  "items": {
+   "mtbench_math_verdicts": 228,
+   "bbeh": 207,
+   "bff": 799,
+   "processbench": 450,
+   "ppe": 750,
+   "financebench": 970
+  }
+ },
+ "dev_bbeh_loo": {
+  "rho": 0.274,
+  "ci": [
+   0.2035,
+   0.3396
+  ],
+  "per": {
+   "mtbench_math_verdicts": 0.166,
+   "bbeh": 0.182,
+   "bff": 0.246,
+   "processbench": 0.422
+  },
+  "items": {
+   "mtbench_math_verdicts": 228,
+   "bbeh": 207,
+   "bff": 799,
+   "processbench": 450
+  }
+ },
+ "qa": {
+  "n": 881,
+  "exact": 0.8002,
+  "kappa": 0.6628,
+  "qwk": 0.7585,
+  "qwk_ci": [
+   0.722,
+   0.792
+  ],
+  "within1": 0.9966
+ },
+ "cramers_v": 0.1649,
+ "holistic_hard_units": 19,
+ "holistic_units": 1384
+}

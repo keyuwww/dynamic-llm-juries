@@ -1,0 +1,31 @@
+rows 1770 {('C1', 'oss120'): 720, ('C1', 'oss20'): 720, ('C3', 'gpt-5.4-mini'): 330}
+A. split by judge, and paired oss120 - oss20 on C1
+  oss120: checkable 13.0 holistic 4.1 split (np.float64(8.95), np.float64(2.51), np.float64(15.29))
+  oss20: checkable 14.2 holistic -4.1 split (np.float64(18.3), np.float64(11.59), np.float64(25.36))
+  split oss120 - oss20 (paired over questions): (np.float64(-9.35), np.float64(-17.61), np.float64(-1.72))
+  holistic gain oss120 - oss20: (np.float64(8.14), np.float64(1.66), np.float64(14.95))
+   holistic felm      oss20  -16.7  oss120    0.0  n/judge 24
+   holistic rmbench   oss20    2.5  oss120   10.0  n/judge 40
+   holistic sciarena  oss20   -3.8  oss120    3.2  n/judge 157
+B. cell-resampled split (source x judge x bench cells) 14 cells
+  all: (np.float64(12.88), np.float64(8.59), np.float64(17.34))
+  bench-resampled: (np.float64(12.88), np.float64(8.66), np.float64(20.64))
+  no SciArena, cell-resampled: (np.float64(13.99), np.float64(9.11), np.float64(21.44))
+C. split within gut-confidence quintiles (per rcell), stratified mean
+  quintile 0: gut acc ch 53.3 hol 50.5  gain ch 20.6 hol 0.0 (n hol 97)
+  quintile 1: gut acc ch 66.5 hol 61.6  gain ch 16.9 hol 1.8 (n hol 112)
+  quintile 2: gut acc ch 68.0 hol 70.9  gain ch 16.4 hol -2.7 (n hol 110)
+  quintile 3: gut acc ch 78.7 hol 72.7  gain ch 6.1 hol -0.9 (n hol 110)
+  quintile 4: gut acc ch 90.8 hol 74.0  gain ch 3.2 hol 1.0 (n hol 104)
+  stratified split: (np.float64(12.84), np.float64(7.81), np.float64(17.46))
+  stratified split, no SciArena: (np.float64(14.19), np.float64(6.58), np.float64(22.14))
+  gut-wrong calls only: split (np.float64(36.01), np.float64(26.72), np.float64(45.09))
+  gut-wrong, no SciArena: split (np.float64(30.36), np.float64(6.96), np.float64(52.53)) n hol 29
+D. holistic outside SciArena
+  felm      n= 56 gut  69.6 gain (np.float64(-8.93), np.float64(-18.04), np.float64(0.0))
+  mmeval    n= 19 gut 100.0 gain (np.float64(-10.53), np.float64(-26.32), np.float64(0.0))
+  rmbench   n= 92 gut  87.0 gain (np.float64(5.43), np.float64(-3.23), np.float64(15.38))
+  gut errors outside SciArena (holistic): 29
+E. length stops by class (thinking)
+  checkable=False: length 0.6%  unparsed 0.8%
+  checkable=True: length 1.3%  unparsed 1.5%

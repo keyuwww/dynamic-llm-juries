@@ -1,9 +1,0 @@
-benchmark,fold,part,seconds
-RewardBench2-NonSafety,-1,e5_encoding,109.15602946281433
-RewardBench2-NonSafety,0,features,21.778795957565308
-RewardBench2-NonSafety,0,A,13.832413673400879
-RewardBench2-NonSafety,0,B_per,5.358989000320435
-RewardBench2-NonSafety,0,C1,19.81695866584778
-RewardBench2-NonSafety,0,C2,5.247705459594727
-RewardBench2-NonSafety,0,C3,0.03132891654968262
-all,0,B_pooled,66.11131572723389

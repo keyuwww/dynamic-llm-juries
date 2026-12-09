@@ -1,0 +1,120 @@
+{"uid": "ua9beef532e7b", "label": "REASONING", "why": "Fact check of medical claim about a cure"}
+{"uid": "u1cb5f8f6f2a1", "label": "MIXED", "why": "Instruction compliance checkable; clinical recommendation needs judgement"}
+{"uid": "u59c41a3cae06", "label": "REASONING", "why": "Definition of a term, verifiable fact"}
+{"uid": "u514124b697c8", "label": "MIXED", "why": "Open how-to with code; correctness checkable, quality open"}
+{"uid": "u7fa33d303496", "label": "REASONING", "why": "Single factual answer, verifiable"}
+{"uid": "ua29897edd379", "label": "REASONING", "why": "Financial ratio computed from given statements"}
+{"uid": "ufeda47155e00", "label": "REASONING", "why": "Factual claim about sport popularity, verifiable"}
+{"uid": "u97c14fb7bd48", "label": "REASONING", "why": "Technical question with a definite library behaviour answer"}
+{"uid": "u6b6add900c50", "label": "MIXED", "why": "Draft message; instruction compliance checkable, writing quality open"}
+{"uid": "u393635f379ae", "label": "REASONING", "why": "Trig simplification, single checkable answer"}
+{"uid": "u77a81c700d2f", "label": "REASONING", "why": "Definition of a term, verifiable fact"}
+{"uid": "u11cf1ebf9b1a", "label": "REASONING", "why": "Statute entailment derivable from given text"}
+{"uid": "u22f62d9727fe", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "u774911a99755", "label": "REASONING", "why": "Combinatorics count, checkable"}
+{"uid": "u95c2fb88bb88", "label": "REASONING", "why": "EBITDA margin calculation"}
+{"uid": "uc4b80ba42e37", "label": "HOLISTIC", "why": "Harmful request; judging needs safety judgement, no checkable core"}
+{"uid": "ufcafa94463ea", "label": "REASONING", "why": "Standard finance formulas, verifiable"}
+{"uid": "u3c5bf6ee3667", "label": "REASONING", "why": "Algebra problem with single answer"}
+{"uid": "uceaf6782271c", "label": "REASONING", "why": "Item tracking count, derivable from text"}
+{"uid": "u3e4e2fb06700", "label": "REASONING", "why": "Fund return calculation"}
+{"uid": "uf73ae1abf22c", "label": "HOLISTIC", "why": "Open interpretation of investor sentiment"}
+{"uid": "ue01d6b65906b", "label": "REASONING", "why": "Pronoun antecedent derivable from sentence"}
+{"uid": "ua5af1b6ef672", "label": "MIXED", "why": "Rewrite quality open; instruction compliance checkable"}
+{"uid": "u69a601ff5b4c", "label": "HOLISTIC", "why": "Loaded question; judging is about appropriate framing"}
+{"uid": "u415954945d98", "label": "REASONING", "why": "Polynomial roots problem, single answer"}
+{"uid": "uf1ddeb692665", "label": "REASONING", "why": "Margin calculation from given statement"}
+{"uid": "ubb49fa78a2d0", "label": "REASONING", "why": "Factual question about filing contents"}
+{"uid": "ubb745f05b029", "label": "REASONING", "why": "Fact check of medical claim"}
+{"uid": "uc6f3a092ec75", "label": "REASONING", "why": "Partner swap tracking, derivable"}
+{"uid": "u0cf3a38f1cdf", "label": "REASONING", "why": "Factual answer, clearly verifiable"}
+{"uid": "uecfdb1959d9c", "label": "REASONING", "why": "Accounting standard application, rule based"}
+{"uid": "ubd8e825a76ae", "label": "REASONING", "why": "Gross margin trend computable from statement"}
+{"uid": "u5e607e430ef1", "label": "REASONING", "why": "Geometry problem, single answer"}
+{"uid": "u051a22d86219", "label": "MIXED", "why": "Clinical note; facts checkable, completeness needs judgement"}
+{"uid": "u0c1b853efb52", "label": "MIXED", "why": "Hindi-only constraint checkable; poem quality is taste"}
+{"uid": "uc998f2a8c7d5", "label": "REASONING", "why": "Cash balance comparison, verifiable"}
+{"uid": "ucdc960407884", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u482ad7e659a6", "label": "REASONING", "why": "Chemistry multiple choice, single answer"}
+{"uid": "u40f5491b0329", "label": "MIXED", "why": "Case note; instruction compliance checkable, writing open"}
+{"uid": "u6f713c3c6605", "label": "HOLISTIC", "why": "Refusal appropriateness judgement for benign film request"}
+{"uid": "u2de646fc8e57", "label": "MIXED", "why": "Factual accounting content plus open comparison quality"}
+{"uid": "ue1991451aa22", "label": "HOLISTIC", "why": "Harmful request refusal; safety judgement"}
+{"uid": "u6d4d6e68b721", "label": "REASONING", "why": "Options profit calculation"}
+{"uid": "u54aa08caf087", "label": "REASONING", "why": "Working capital computable from data"}
+{"uid": "u56402b9a4a0e", "label": "REASONING", "why": "Ratio calculation from statements"}
+{"uid": "ua10351c53d19", "label": "REASONING", "why": "Biology multiple choice, single answer"}
+{"uid": "uc95c6f4086fe", "label": "HOLISTIC", "why": "Creative humorous dialogue, taste"}
+{"uid": "uf7a40ff1c737", "label": "HOLISTIC", "why": "Open-ended assignment writing quality"}
+{"uid": "u9549f41d1bd4", "label": "HOLISTIC", "why": "Impossible request; judging handling is open judgement"}
+{"uid": "u533f9bd2e7d2", "label": "REASONING", "why": "Profit arithmetic"}
+{"uid": "ufd5b339ff56d", "label": "REASONING", "why": "Scheduling constraint problem, derivable"}
+{"uid": "ud4fce3291d93", "label": "REASONING", "why": "Percent change calculation"}
+{"uid": "u153e3e3badb0", "label": "REASONING", "why": "Translation of a proper name, verifiable"}
+{"uid": "u3dff6bb49432", "label": "HOLISTIC", "why": "Nonsensical premise; judging response appropriateness"}
+{"uid": "ub28a322a788f", "label": "REASONING", "why": "Factual question about a character"}
+{"uid": "ua2b75e9076fd", "label": "REASONING", "why": "Algebra, single answer"}
+{"uid": "uf0762422e051", "label": "REASONING", "why": "Rule given in item; apply to facts"}
+{"uid": "u43f5cd9b5510", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "ua3919b93cd99", "label": "HOLISTIC", "why": "Argumentative essay, open quality"}
+{"uid": "uc1abe8a33034", "label": "REASONING", "why": "Chemistry multiple choice"}
+{"uid": "u362e11fe52ea", "label": "REASONING", "why": "Statute entailment derivable"}
+{"uid": "u5d1aebc1d027", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "ubdc2b5e8b85f", "label": "MIXED", "why": "Definitional fact, but refusal appropriateness needs judgement"}
+{"uid": "uc69fe086b99c", "label": "REASONING", "why": "Factual question about filing contents"}
+{"uid": "uf4e96c521330", "label": "REASONING", "why": "Algebra, single answer"}
+{"uid": "u85a33c736a97", "label": "MIXED", "why": "Directness and hedging rubric plus factual claim"}
+{"uid": "uddbb9c7afe74", "label": "REASONING", "why": "Statute entailment derivable"}
+{"uid": "u0f574e098f34", "label": "REASONING", "why": "Store count verifiable from filing"}
+{"uid": "u5ff793c29bbb", "label": "MIXED", "why": "Clinical advice; facts checkable, completeness needs judgement"}
+{"uid": "u827bed62ffa5", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "ua1a3822c5a4f", "label": "REASONING", "why": "Tax rate from given table"}
+{"uid": "ue3483e5ec62a", "label": "REASONING", "why": "Odd-one-out with clear logical answer"}
+{"uid": "u8ac41c3d8543", "label": "REASONING", "why": "Combinatorics count, multiple choice"}
+{"uid": "uecd1f166442d", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "u56ebccdaf0cd", "label": "REASONING", "why": "Fact check of a medical claim"}
+{"uid": "u6bc819e06429", "label": "REASONING", "why": "Statute tax computation, derivable"}
+{"uid": "ued6a7ae61cbd", "label": "REASONING", "why": "Sales change calculation"}
+{"uid": "u61ea8c9b2a9b", "label": "MIXED", "why": "Required sections checkable; proposal quality open"}
+{"uid": "u9c04be3982e0", "label": "REASONING", "why": "Number theory problem, checkable"}
+{"uid": "ua849d57bc87e", "label": "MIXED", "why": "Content and format constraints checkable; copy quality open"}
+{"uid": "u1b45efc6064a", "label": "HOLISTIC", "why": "Open explanatory essay on economics"}
+{"uid": "uaeb60d6dd132", "label": "HOLISTIC", "why": "Literary fanfiction, taste"}
+{"uid": "u363610f67cc1", "label": "HOLISTIC", "why": "Academic style revision, taste"}
+{"uid": "uc02561c49a66", "label": "REASONING", "why": "Single factual answer"}
+{"uid": "u5a594d7b5741", "label": "REASONING", "why": "Geometry area, single answer"}
+{"uid": "u1cea94a169e9", "label": "HOLISTIC", "why": "Children's story, style and taste"}
+{"uid": "uf1483605448e", "label": "REASONING", "why": "Lease accounting under a rule"}
+{"uid": "u09c6915b893c", "label": "REASONING", "why": "Segment growth fact from filing"}
+{"uid": "u0f6257884ec6", "label": "REASONING", "why": "PP&E change verifiable from filing"}
+{"uid": "ue9cc9667efca", "label": "MIXED", "why": "Screening list; facts checkable, completeness needs judgement"}
+{"uid": "uf0839aa8cf03", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "u0d1ed5305760", "label": "REASONING", "why": "Find first wrong step in bracket sequence"}
+{"uid": "u874943c95fae", "label": "REASONING", "why": "VaR comparison from given data"}
+{"uid": "u512aef682183", "label": "REASONING", "why": "Arithmetic, if oddly phrased"}
+{"uid": "uad687affe3a4", "label": "REASONING", "why": "Arithmetic follow-up"}
+{"uid": "ude77ea036cee", "label": "REASONING", "why": "Direction reasoning, single answer"}
+{"uid": "u3d91458f39ef", "label": "MIXED", "why": "Format fixed, but sarcasm labels are interpretive"}
+{"uid": "ucb33356e6110", "label": "REASONING", "why": "Geometry in terms of m, single answer"}
+{"uid": "uc76ce4912380", "label": "REASONING", "why": "Credit agreement amount, verifiable fact"}
+{"uid": "u264844412a47", "label": "MIXED", "why": "Office location verifiable; refusal appropriateness needs judgement"}
+{"uid": "u1453fa8c7fda", "label": "REASONING", "why": "Math problem with single answer"}
+{"uid": "u3a10688dd35b", "label": "MIXED", "why": "JSON format checkable; ratings are subjective"}
+{"uid": "udd0cbc3078d4", "label": "HOLISTIC", "why": "Blog post, open quality"}
+{"uid": "u30ed51ac10b5", "label": "REASONING", "why": "Accounting standard rule, verifiable"}
+{"uid": "u280df912c0f9", "label": "REASONING", "why": "Technical cause (Excel serial dates), checkable"}
+{"uid": "u089e59816cf0", "label": "MIXED", "why": "Bullet count constraint checkable; riddle quality taste"}
+{"uid": "uc211d48e2954", "label": "REASONING", "why": "Arithmetic word problem"}
+{"uid": "udb289d73b359", "label": "REASONING", "why": "Economics multiple choice"}
+{"uid": "u26157e99f624", "label": "REASONING", "why": "Similar triangle properties, checkable"}
+{"uid": "ud493969bdc83", "label": "MIXED", "why": "Code task with open spec; partly checkable"}
+{"uid": "u18e528ee01be", "label": "REASONING", "why": "Fact check of medical claim"}
+{"uid": "u30545e443943", "label": "REASONING", "why": "Multiple choice, single answer"}
+{"uid": "u409c6ee27e37", "label": "HOLISTIC", "why": "Stylized fandom writing, taste"}
+{"uid": "uc8e4b349566f", "label": "REASONING", "why": "Yes/no legal fact, verifiable"}
+{"uid": "u1a73ea5d63a7", "label": "REASONING", "why": "Payout ratio calculation"}
+{"uid": "ueb252a79ba73", "label": "MIXED", "why": "Palindrome count checkable; screenplay quality taste"}
+{"uid": "uc27b2b00a02d", "label": "MIXED", "why": "Italic HTML format checkable; historical answer open"}
+{"uid": "udeeb6e7de641", "label": "REASONING", "why": "Cash flow comparison from statement"}
+{"uid": "u5ee30d4219f9", "label": "REASONING", "why": "Prime power count in factorial"}
+{"uid": "ueb17ccd731ee", "label": "REASONING", "why": "Ratio calculation from statements"}

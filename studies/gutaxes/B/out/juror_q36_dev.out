@@ -1,0 +1,104 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-25 14:57:10 q36 G0 start 542 jobs, blocks 0, resumed 0 2026-11-25 14:57:10 before q36 G0 meter_spend 77.961 program 21.890 GXB_ledger 3.2393 cap 35.00
+2026-11-25 14:59:08 q36 G0 q36__G0.jsonl 100/542; GXB ledger $3.260
+2026-11-25 14:59:11 q36 G0 q36__G0.jsonl 200/542; GXB ledger $3.318
+2026-11-25 14:59:13 q36 G0 q36__G0.jsonl 300/542; GXB ledger $3.396
+2026-11-25 14:59:15 q36 G0 q36__G0.jsonl 400/542; GXB ledger $3.481
+2026-11-25 14:59:18 q36 G0 q36__G0.jsonl 500/542; GXB ledger $3.572
+2026-11-25 14:59:20 q36 G0 q36__G0.jsonl 542/542; GXB ledger $3.601
+2026-11-25 14:59:20 q36 G0 done 542, off-class 0
+2026-11-25 14:59:20 q36 G0 2026-11-25 14:59:20 after q36 G0 meter_spend 78.435 program 22.364 GXB_ledger 3.6011 cap 35.00
+2026-11-25 14:59:20 q36 G1 start 542 jobs, blocks 542, resumed 0 2026-11-25 14:59:20 before q36 G1 meter_spend 78.435 program 22.364 GXB_ledger 3.6011 cap 35.00
+2026-11-25 14:59:22 q36 G1 q36__G1.jsonl 100/542; GXB ledger $3.646
+2026-11-25 14:59:24 q36 G1 q36__G1.jsonl 200/542; GXB ledger $3.699
+Traceback (most recent call last):
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/gutaxes/B/code/run.py", line 257, in <module>
+    elif a.cmd == "juror": cmd_juror(a.juror, a.stage, items)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/gutaxes/B/code/run.py", line 230, in cmd_juror
+    rows = K.batch(jb, path, C.TEAM, "sample", cap, parse, chunk=100 if C.CELLS[cell][0] == "gut" else 48,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 203, in batch
+    log(f"{os.path.basename(path)} {i}/{len(jobs)}; {team} ledger ${ledger.spent('tinker', team):.3f}")
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/tools/ledger.py", line 30, in spent
+    tot = json.load(open(TOT)) if os.path.exists(TOT) else {}
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ':' delimiter: line 296 column 10 (char 8195)
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-25 15:14:18 q36 G0 start 542 jobs, blocks 0, resumed 542 2026-11-25 15:14:18 before q36 G0 meter_spend 81.679 program 25.608 GXB_ledger 5.9031 cap 35.00
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 100/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 200/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 300/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 400/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 500/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 q36__G0.jsonl 542/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G0 done 542, off-class 0
+2026-11-25 15:14:18 q36 G0 2026-11-25 15:14:18 after q36 G0 meter_spend 81.679 program 25.608 GXB_ledger 5.9031 cap 35.00
+2026-11-25 15:14:18 q36 G1 start 542 jobs, blocks 542, resumed 300 2026-11-25 15:14:18 before q36 G1 meter_spend 81.679 program 25.608 GXB_ledger 5.9031 cap 35.00
+2026-11-25 15:14:18 q36 G1 q36__G1.jsonl 100/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G1 q36__G1.jsonl 200/542; GXB ledger $5.903
+2026-11-25 15:14:18 q36 G1 q36__G1.jsonl 300/542; GXB ledger $5.903
+2026-11-25 15:14:20 q36 G1 q36__G1.jsonl 400/542; GXB ledger $5.974
+2026-11-25 15:14:22 q36 G1 q36__G1.jsonl 500/542; GXB ledger $6.043
+2026-11-25 15:14:24 q36 G1 q36__G1.jsonl 542/542; GXB ledger $6.073
+2026-11-25 15:14:24 q36 G1 done 542, off-class 0
+2026-11-25 15:14:24 q36 G1 2026-11-25 15:14:24 after q36 G1 meter_spend 81.679 program 25.608 GXB_ledger 6.0727 cap 35.00
+2026-11-25 15:14:24 q36 Gpl start 514 jobs, blocks 514, resumed 0 2026-11-25 15:14:24 before q36 Gpl meter_spend 81.679 program 25.608 GXB_ledger 6.0727 cap 35.00
+2026-11-25 15:14:25 q36 Gpl q36__Gpl.jsonl 100/514; GXB ledger $6.095
+2026-11-25 15:14:26 q36 Gpl q36__Gpl.jsonl 200/514; GXB ledger $6.148
+2026-11-25 15:14:28 q36 Gpl q36__Gpl.jsonl 300/514; GXB ledger $6.228
+2026-11-25 15:14:30 q36 Gpl q36__Gpl.jsonl 400/514; GXB ledger $6.300
+2026-11-25 15:14:31 q36 Gpl q36__Gpl.jsonl 500/514; GXB ledger $6.369
+2026-11-25 15:14:31 q36 Gpl q36__Gpl.jsonl 514/514; GXB ledger $6.380
+2026-11-25 15:14:31 q36 Gpl done 514, off-class 0
+2026-11-25 15:14:31 q36 Gpl 2026-11-25 15:14:31 after q36 Gpl meter_spend 81.841 program 25.770 GXB_ledger 6.3804 cap 35.00
+2026-11-25 15:14:31 q36 R0 start 426 jobs, blocks 0, resumed 0 2026-11-25 15:14:31 before q36 R0 meter_spend 81.841 program 25.770 GXB_ledger 6.3804 cap 35.00
+2026-11-25 15:14:59 q36 R0 q36__R0.jsonl 48/426; GXB ledger $6.482
+2026-11-25 15:15:31 q36 R0 q36__R0.jsonl 96/426; GXB ledger $6.605
+2026-11-25 15:16:10 q36 R0 q36__R0.jsonl 144/426; GXB ledger $6.735
+2026-11-25 15:16:35 q36 R0 q36__R0.jsonl 192/426; GXB ledger $6.839
+2026-11-25 15:17:06 q36 R0 q36__R0.jsonl 240/426; GXB ledger $6.950
+2026-11-25 15:17:40 q36 R0 q36__R0.jsonl 288/426; GXB ledger $7.078
+2026-11-25 15:18:33 q36 R0 q36__R0.jsonl 336/426; GXB ledger $7.239
+2026-11-25 15:19:21 q36 R0 q36__R0.jsonl 384/426; GXB ledger $7.408
+2026-11-25 15:20:53 q36 R0 q36__R0.jsonl 426/426; GXB ledger $7.592
+2026-11-25 15:20:54 q36 R0 done 426, unparsed 1, length 1
+2026-11-25 15:20:54 q36 R0 2026-11-25 15:20:54 after q36 R0 meter_spend 82.582 program 26.511 GXB_ledger 7.6016 cap 35.00
+2026-11-25 15:20:54 q36 R1 start 426 jobs, blocks 426, resumed 0 2026-11-25 15:20:54 before q36 R1 meter_spend 82.582 program 26.511 GXB_ledger 7.6016 cap 35.00
+2026-11-25 15:21:12 q36 R1 q36__R1.jsonl 48/426; GXB ledger $7.658
+2026-11-25 15:21:31 q36 R1 q36__R1.jsonl 96/426; GXB ledger $7.718
+2026-11-25 15:22:02 q36 R1 q36__R1.jsonl 144/426; GXB ledger $7.799
+2026-11-25 15:22:23 q36 R1 q36__R1.jsonl 192/426; GXB ledger $7.892
+2026-11-25 15:22:45 q36 R1 q36__R1.jsonl 240/426; GXB ledger $7.992
+2026-11-25 15:23:16 q36 R1 q36__R1.jsonl 288/426; GXB ledger $8.110
+2026-11-25 15:23:57 q36 R1 q36__R1.jsonl 336/426; GXB ledger $8.248
+2026-11-25 15:24:35 q36 R1 q36__R1.jsonl 384/426; GXB ledger $8.394
+2026-11-25 15:25:33 q36 R1 q36__R1.jsonl 426/426; GXB ledger $8.549
+2026-11-25 15:25:33 q36 R1 done 426, unparsed 0, length 0
+2026-11-25 15:25:33 q36 R1 2026-11-25 15:25:33 after q36 R1 meter_spend 83.229 program 27.158 GXB_ledger 8.5489 cap 35.00
+2026-11-25 15:25:33 q36 Rpl start 412 jobs, blocks 412, resumed 0 2026-11-25 15:25:33 before q36 Rpl meter_spend 83.229 program 27.158 GXB_ledger 8.5489 cap 35.00
+2026-11-25 15:26:08 q36 Rpl q36__Rpl.jsonl 48/412; GXB ledger $8.668
+2026-11-25 15:26:39 q36 Rpl q36__Rpl.jsonl 96/412; GXB ledger $8.786
+2026-11-25 15:27:20 q36 Rpl q36__Rpl.jsonl 144/412; GXB ledger $8.904
+2026-11-25 15:28:04 q36 Rpl q36__Rpl.jsonl 192/412; GXB ledger $9.057
+2026-11-25 15:28:45 q36 Rpl q36__Rpl.jsonl 240/412; GXB ledger $9.213
+2026-11-25 15:29:43 q36 Rpl q36__Rpl.jsonl 288/412; GXB ledger $9.385
+2026-11-25 15:30:54 q36 Rpl q36__Rpl.jsonl 336/412; GXB ledger $9.607
+2026-11-25 15:32:09 q36 Rpl q36__Rpl.jsonl 384/412; GXB ledger $9.847
+2026-11-25 15:33:16 q36 Rpl q36__Rpl.jsonl 412/412; GXB ledger $10.014
+2026-11-25 15:33:19 q36 Rpl done 412, unparsed 4, length 4
+2026-11-25 15:33:19 q36 Rpl 2026-11-25 15:33:19 after q36 Rpl meter_spend 84.526 program 28.455 GXB_ledger 10.0575 cap 35.00
+2026-11-25 15:33:19 q36 all cells done dev

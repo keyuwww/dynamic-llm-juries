@@ -1,0 +1,132 @@
+{
+ "dev": {
+  "pooled": {
+   "cut_gut": 64,
+   "cut_rsn": 48,
+   "excess": [
+    3.16,
+    0.44,
+    6.09
+   ]
+  },
+  "financebench": {
+   "cut_gut": 65,
+   "cut_rsn": 43,
+   "excess": [
+    4.85,
+    1.54,
+    8.79
+   ]
+  },
+  "ppe": {
+   "cut_gut": 62,
+   "cut_rsn": 71,
+   "excess": [
+    -1.07,
+    -3.79,
+    1.56
+   ]
+  },
+  "gptoss": {
+   "cut_gut": 65,
+   "cut_rsn": 44,
+   "excess": [
+    4.37,
+    0.44,
+    8.51
+   ]
+  },
+  "qwen": {
+   "cut_gut": 62,
+   "cut_rsn": 57,
+   "excess": [
+    0.77,
+    -1.83,
+    2.95
+   ]
+  },
+  "gptoss:fb": {
+   "cut_gut": 67,
+   "cut_rsn": 38,
+   "excess": [
+    7.14,
+    2.56,
+    12.8
+   ]
+  },
+  "qwen:fb": {
+   "cut_gut": 60,
+   "cut_rsn": 57,
+   "excess": [
+    0.41,
+    -2.95,
+    3.37
+   ]
+  }
+ },
+ "conf": {
+  "pooled": {
+   "cut_gut": 62,
+   "cut_rsn": 61,
+   "excess": [
+    0.28,
+    -1.44,
+    1.74
+   ]
+  },
+  "financebench": {
+   "cut_gut": 61,
+   "cut_rsn": 53,
+   "excess": [
+    1.81,
+    -0.44,
+    3.82
+   ]
+  },
+  "ppe": {
+   "cut_gut": 66,
+   "cut_rsn": 97,
+   "excess": [
+    -4.13,
+    -5.72,
+    -2.7
+   ]
+  },
+  "gptoss": {
+   "cut_gut": 61,
+   "cut_rsn": 65,
+   "excess": [
+    -0.89,
+    -2.83,
+    0.77
+   ]
+  },
+  "qwen": {
+   "cut_gut": 67,
+   "cut_rsn": 52,
+   "excess": [
+    2.64,
+    0.04,
+    5.02
+   ]
+  },
+  "gptoss:fb": {
+   "cut_gut": 62,
+   "cut_rsn": 56,
+   "excess": [
+    1.24,
+    -1.03,
+    3.3
+   ]
+  },
+  "qwen:fb": {
+   "cut_gut": 59,
+   "cut_rsn": 45,
+   "excess": [
+    2.91,
+    -0.72,
+    6.82
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"wiretest": "PASS", "calls": 10, "example_choice": {"latency": 0.0001, "in_tok": 123, "jev_model": "jev-1.13.0", "probs": {"REASONING": 0.7, "HOLISTIC": 0.2, "MIXED": 0.1}}, "example_noul": {"latency

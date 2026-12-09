@@ -1,0 +1,603 @@
+[https://arxiv.org/html/2608.30224v1] [chars 0..74549 of 74549]
+Skip to main content
+
+Title:
+
+Content selection saved. Describe the issue below:
+
+Description:
+
+[ License: CC BY 4.0 ](https://info.arxiv.org/help/license/index.html#licenses-available)
+
+arXiv:2608.30224v1 [cs.CL] 31 Aug 2026
+
+# The Differential Reasoning Router: Operationalizing Cost-Aware LLM Annotation in E-commerce
+
+Cheng Lyu  Jingyue Zhang  Vinny DeGenova  Mengwei Li  Yuanli Pei  Affiliation: Wayfair  Affiliation: {clyu1, jzhang2, vdegenova, mli2, ypei}@wayfair.com
+
+###### Abstract
+
+Large Language Models (LLMs) are increasingly used to annotate structured product data in e-commerce, but early deployment often begins as a cold-start problem: only limited pre-launch labels are available, the value of expensive reasoning is unknown, and human review is needed before the system can be trusted at scale. This challenge is especially common in rule-based annotation workflows, where each item must satisfy multiple business rules and both model errors and ambiguous rule boundaries affect final decisions. We introduce the Differential Reasoning Router (DRR), a cost-aware framework for cold-start LLM annotation that jointly optimizes model selection and human escalation. Rather than treating a reasoning model as a default fallback, DRR estimates separate success probabilities for a direct model and a reasoning model at both the sample and business-rule levels, enabling adaptive routing: easy cases are handled directly, reasoning is reserved for cases where it is expected to improve the decision, and likely double-failure or rule-disagreement cases are escalated to human annotators. The resulting labels provide targeted ground truth for prompt engineering, supervised fine-tuning, calibration, and rule refinement, enabling a gradual shift from human-heavy cold-start annotation toward high-confidence automated routing. In a production e-commerce workflow, DRR reaches accuracy parity with the strongest confidence-based router while achieving more than 60% reasoning-token cost savings.
+
+## 1 Introduction
+
+In e-commerce, high-quality structured product data are essential for search, recommendation, merchandising, and compliance systems. Maintaining these data often requires rule-based judgments over multimodal evidence, such as whether an image or product description supports a required attribute, whether the displayed product matches the listing, or whether the evidence is too ambiguous for an automated decision. Human reviewers can make these judgments reliably, but catalog review at billion-product scale creates high cost, long latency, and delayed time-to-market for new or updated listings.
+
+Large Language Models (LLMs) and autonomous agents have shown promise in automating parts of this workflow (Mohta et al., 2023; Calderon et al., 2025), and prior work has studied when LLM labels can substitute for or complement human annotation. Existing approaches that select between direct and reasoning models rely heavily on human-labeled datasets. However, new product attributes and evolving business definitions often require immediate catalog-wide deployment before a stable and representative human-annotated set can be constructed. Moreover, human annotations are initially scarce and expensive to obtain. Random sampling may fail to capture challenging or ambiguous cases, and early annotations can quickly become outdated as preliminary rule definitions are refined over time. This creates a cold-start annotation problem: direct prompting is inexpensive but brittle, reasoning can help selectively at higher cost, and the system must allocate traffic across direct inference, additional reasoning, and human review while evidence about the task is still being accumulated. In this context, cold start therefore refers not to the absence of labels, but to a mandatory yet limited pre-launch seed set that is small relative to catalog scale and still evolving with the business rules.
+
+Existing work on model routing improves adaptive computation and test-time compute allocation (Wang et al., 2025; Liang et al., 2025; Ding et al., 2025; Damani et al., 2025), but cold-start annotation introduces two requirements that are not addressed by conventional routing methods alone. First, the router must estimate the marginal value of reasoning: whether a more expensive reasoning model is likely to change an otherwise direct decision enough to justify its token cost. Scalar confidence and calibration methods can identify uncertain predictions (Kadavath et al., 2022; Ulmer et al., 2024; Khanmohammadi et al., 2025), but they do not directly distinguish examples where reasoning helps from examples where both automated models fail. Second, the router must treat human review as part of the policy. Reasoning models are not reliable universal fallbacks (Shojaee et al., 2025; Zhu et al., 2025), and some failures reflect ambiguous business rules or missing ground truth rather than insufficient model capacity. In these cases, human review is not only a safety mechanism for the current decision, but also a way to acquire labels that reduce future uncertainty.
+
+We propose the Differential Reasoning Router (DRR), a cost-aware framework for cold-start LLM annotation. DRR predicts separate success probabilities for a lightweight Direct model (MdM_{d}) and a higher-cost Reasoning model (MrM_{r}), both at the sample level and at the level of individual business rules. These differential estimates allow the router to send easy cases to MdM_{d}, reserve MrM_{r} for cases with positive expected reasoning value, and escalate likely double-failure or rule-disagreement cases to human reviewers. As reviewed labels accumulate, they can be used for prompt iteration, supervised fine-tuning, calibration, and rule refinement, enabling the system to shift gradually from human-heavy cold-start operation toward higher-confidence automated routing.
+
+Our contributions are threefold. First, we formalize cold-start LLM annotation as a joint routing and label-acquisition problem in which the system chooses among direct inference, reasoning, and human review under limited ground truth. Second, we introduce a differentially supervised, budget-constrained routing policy that estimates the marginal value of reasoning while detecting cases that require abstention. Third, we evaluate DRR in a production e-commerce attribute-validation workflow, where it achieves accuracy parity with the strongest confidence-based router while yielding roughly one-fifth higher reasoning-token savings and identifying rule-level disagreement patterns that inform ground-truth collection and rule refinement.
+
+## 2 Related Work
+
+##### LLMs as Data Annotators.
+
+Mohta et al. (2023) benchmark LLMs as annotators across several tasks and show that downstream models trained on LLM-generated labels consistently underperform those trained on human labels. Complementing this empirical view, Calderon et al. (2025) propose a statistical framework for determining when LLMs can credibly replace human annotators using a limited amount of human labeling. This motivates deployment settings where human labels are scarce but strategically valuable, particularly when a new annotation task is still being calibrated. Domain-specific studies, including financial-data annotation, further show that task expertise, prompt design, and review cost shape whether LLM labels can substitute for human judgments (Aguda et al., 2024). Nevertheless, in domain-specific industrial deployments, hallucinations and reliability concerns often remain a key barrier to adoption. Efforts to mitigate this via calibration and uncertainty estimation, such as probing whether models “know what they know” (Kadavath et al., 2022) or learning confidence signals from model generations and stability under perturbations (Ulmer et al., 2024; Khanmohammadi et al., 2025), are widespread.
+
+##### Adaptive Computation and Model Routing.
+
+Wang et al. (2025) introduce a semantic router for vLLM that predicts a query’s reasoning needs and routes it to a cheaper non-reasoning path when appropriate, reducing unnecessary test-time compute. Liang et al. (2025) propose ThinkSwitcher, which dynamically switches a single model between short (fast) and long (slow) chain-of-thought modes based on input complexity. Ding et al. (2025) present BEST-Route, an adaptive routing framework for test-time compute allocation that selects both the model and the best-of-nn sampling budget to meet a target quality at minimal estimated cost. Related routing work also studies learning cost-quality trade-offs from data (Damani et al., 2025). While these methods primarily optimize general efficiency, they typically treat the stronger model (or more compute) as a reliable fallback rather than modeling human review as an action for both abstention and label acquisition.
+
+##### Learning to Defer and Selective Prediction.
+
+Learning-to-defer and selective-prediction methods train systems to decide when to defer to an expert rather than make an automated prediction (Madras et al., 2018; Mozannar and Sontag, 2020). These approaches typically study abstention for a fixed predictive model or a fixed human expert under accuracy, fairness, or workload objectives. They do not directly address settings where abstention must be coordinated with model selection between direct and reasoning inference paths, or where deferred examples also serve as ground truth for prompt, rule, and policy refinement during cold-start deployment.
+
+##### Limits of Reasoning Models.
+
+Shojaee et al. (2025) describe an “illusion of thinking”, showing that inference-time reasoning effort (e.g., thinking-token compute) can exhibit diminishing or even non-monotonic returns as problem complexity increases. In such cases, accuracy may stagnate or collapse even as models initially spend more compute. Zhu et al. (2025) analyze behavioral divergence under “save-thinking” prompts, showing that reasoning models do not reliably suppress deliberation and can re-engage in explicit or implicit thinking depending on the instance. These findings motivate routing policies that estimate the marginal value of reasoning over direct inference instead of assuming that harder examples should automatically receive more reasoning compute.
+
+## 3 Methodology
+
+We formulate rule-based product annotation as cost-constrained multimodal routing. Each query q=(ximg,xtxt)q=(x_{\text{img}},x_{\text{txt}}) contains a product image and metadata, and must be evaluated against business rules ℛ={r1,…,rk}\mathcal{R}=\\{r_{1},\dots,r_{k}\\}, where kk is the total number of rules. A product is valid only if all rules are satisfied. DRR chooses among a low-cost Direct model (MdM_{d}), a higher-cost Reasoning model (MrM_{r}), and human review. For each model m∈{d,r}m\in\\{d,r\\} and rule rjr_{j}, ym,j=1y_{m,j}=1 means MmM_{m} agrees with human ground truth on that rule, while ymsys=1y_{m}^{\text{sys}}=1 means it is correct on the full rule set.
+
+The policy π⁡(q)∈{Md,Mr,Human}\pi(q)\in\\{M_{d},M_{r},\text{Human}\\} must choose among three possible actions: the direct model is sufficient, the reasoning model is worth its extra cost, or human review is needed. Let Cd​(q)C_{d}(q) and Cr​(q)C_{r}(q) denote the model costs, and define the incremental reasoning cost Δ​Cq=Cr​(q)−Cd​(q)≥0\Delta C_{q}=C_{r}(q)-C_{d}(q)\geq 0. The ideal policy minimizes expected error subject to an average reasoning budget BtargetB_{\text{target}} and a human-referral budget HtargetH_{\text{target}}:
+
+| minπ\displaystyle\min_{\pi} | 𝔼q​[Risk​(π⁡(q),q)]\displaystyle\mathbb{E}_{q}[\text{Risk}(\pi(q),q)] |  | (1)  
+---|---|---|---|---  
+| s.t.\displaystyle\text{s.t.} | 𝔼q[ΔCq⋅𝟏{π(q)=Mr}]≤Btarget,\displaystyle\mathbb{E}_{q}[\Delta C_{q}\cdot\mathbf{1}\\{\pi(q)=M_{r}\\}]\leq B_{\text{target}}, |   
+|  | 𝔼q[𝟏{π(q)=Human}]≤Htarget.\displaystyle\mathbb{E}_{q}[\mathbf{1}\\{\pi(q)=\text{Human}\\}]\leq H_{\text{target}}. |   
+  
+We enforce the reasoning budget during training with a nonnegative budget multiplier, and handle human referrals with validation-tuned thresholds.
+
+Figure 1: Overall DRR architecture for cost-aware three-way routing with human-feedback support.
+
+Figure 1 summarizes the design. Expensive multimodal features are computed once and cached; online routing uses only a small supervised model, which keeps the decision layer compatible with production latency.
+
+### 3.1 Architecture: Lightweight Differential Predictor
+
+##### Feature extraction and fusion.
+
+We use a pretrained multimodal encoder to obtain image embeddings eve_{v} and text embeddings ete_{t}. The router does not fine-tune this encoder; it consumes cached features, which keeps routing fast and stable. To capture both unimodal evidence and image-text alignment, we concatenate image, text, and interaction features, z=[ev;et;ev⊙et]z=[e_{v};e_{t};e_{v}\odot e_{t}], then pass zz through a shared MLP trunk.
+
+##### Prediction heads.
+
+DRR uses three types of heads. System-level heads predict p^d​(q)=P⁡(ydsys=1∣q)\hat{p}_{d}(q)=P(y_{d}^{\text{sys}}=1\mid q) and p^r​(q)=P⁡(yrsys=1∣q)\hat{p}_{r}(q)=P(y_{r}^{\text{sys}}=1\mid q), the probabilities that each automated model succeeds on the full rule set. Rule-level heads predict p^d,j​(q)=P⁡(yd,j=1∣q)\hat{p}_{d,j}(q)=P(y_{d,j}=1\mid q) and p^r,j​(q)=P⁡(yr,j=1∣q)\hat{p}_{r,j}(q)=P(y_{r,j}=1\mid q), the probabilities that MdM_{d} and MrM_{r} agree with human ground truth on rule rjr_{j}. An ambiguity head predicts p^amb​(q)\hat{p}_{\text{amb}}(q), the probability that both automated models fail, so the router can escalate cases where more reasoning is unlikely to help.
+
+### 3.2 Training Objective
+
+DRR is trained to estimate annotator reliability and to spend reasoning budget only where it is expected to improve the decision. For a fixed budget multiplier λ\lambda, we combine these goals in an objective minimized over the router parameters θ\theta:
+
+| 𝒥⁡(θ,λ)\displaystyle\mathcal{J}(\theta,\lambda) | =ℒsup​(θ)+ℒroute​(θ)\displaystyle=\mathcal{L}_{\text{sup}}(\theta)+\mathcal{L}_{\text{route}}(\theta) |  | (2)  
+---|---|---|---|---  
+|  | +λ⁡(C¯route−Btarget).\displaystyle+\lambda(\bar{C}_{\text{route}}-B_{\text{target}}). |   
+  
+Here ℒsup\mathcal{L}_{\text{sup}} trains the system-level, rule-level, and ambiguity heads with binary cross-entropy losses; ℒroute\mathcal{L}_{\text{route}} is the expected error of the relaxed routing policy; and C¯route\bar{C}_{\text{route}} is the expected incremental reasoning cost. The multiplier λ\lambda acts as the learned price of spending reasoning budget: larger values make routing to MrM_{r} harder to justify.
+
+The supervision is differential rather than distillational: DRR learns whether each model matches human ground truth, not whether MdM_{d} should imitate MrM_{r}. This distinction is important because reasoning can have negative value when MrM_{r} fails on a query while MdM_{d} gets it correct. The ambiguity target is positive when both system-level correctness labels are zero, i.e., ydsys=0y_{d}^{\text{sys}}=0 and yrsys=0y_{r}^{\text{sys}}=0; we use a weighted binary cross-entropy loss for this head because double failures are less common but operationally important.
+
+The routing loss uses the system-level success estimates to compare the two automated actions. For a query that is not sent to human review, the estimated direct and reasoning risks are 1−p^d​(q)1-\hat{p}_{d}(q) and 1−p^r​(q)1-\hat{p}_{r}(q), respectively. The central routing quantity is therefore the Marginal Value of Reasoning (MVOR), the predicted reduction in risk from using MrM_{r} instead of MdM_{d}:
+
+| MVOR​(q)=p^r​(q)−p^d​(q).\text{MVOR}(q)=\hat{p}_{r}(q)-\hat{p}_{d}(q). |   
+---|---|---  
+  
+A positive MVOR means reasoning is expected to improve correctness; a negative MVOR means the direct model is expected to be better. During training, the binary choice between MdM_{d} and MrM_{r} is relaxed with a sigmoid policy so that the routing loss remains differentiable:
+
+| πr​(q)=σ⁡(MVOR​(q)−λ​Δ​CqT),\pi_{r}(q)=\sigma\left(\frac{\text{MVOR}(q)-\lambda\Delta C_{q}}{T}\right), |   
+---|---|---  
+  
+where TT is a temperature. The term λ​Δ​Cq\lambda\Delta C_{q} is the opportunity cost of spending reasoning compute on query qq.
+
+The relaxed policy then determines both terms in Equation 2: ℒroute\mathcal{L}_{\text{route}} averages the expected automated error under this mixture of MdM_{d} and MrM_{r}, while C¯route\bar{C}_{\text{route}} averages the corresponding incremental reasoning cost. Thus Equation 2 connects probability learning with budgeted routing: the supervised term learns which model is likely to be correct, while the routing and Lagrangian terms learn how selectively to spend reasoning tokens.
+
+### 3.3 Optimization
+
+We optimize Equation 2 with alternating primal and dual updates. The model parameters θ\theta are updated by gradient descent, while the multiplier is updated by gradient ascent on the budget violation. With λ=eν\lambda=e^{\nu}, the log-space update is
+
+| ν←ν+ηλ​(C¯route−Btarget).\nu\leftarrow\nu+\eta_{\lambda}(\bar{C}_{\text{route}}-B_{\text{target}}). |   
+---|---|---  
+  
+If expected reasoning cost exceeds the budget, λ\lambda increases and the router becomes more selective; if the model is under budget, λ\lambda decreases and more reasoning calls are allowed. Appendix A.5 gives the budget-response and positivity properties of this log-space update, which justify its use as a stable budget price during training.
+
+### 3.4 Inference Policy
+
+At inference time, DRR uses the learned probabilities and the converged budget multiplier λ∗\lambda^{*}. It first applies the human gate:
+
+| p^amb​(q)>τambormax⁡(p^d​(q),p^r​(q))<τconf.\hat{p}_{\text{amb}}(q)>\tau_{\text{amb}}\quad\text{or}\quad\max(\hat{p}_{d}(q),\hat{p}_{r}(q))<\tau_{\text{conf}}. |   
+---|---|---  
+  
+If either condition holds, the query is routed to human review, covering both predicted double failures and broadly uncertain cases.
+
+For the remaining automated cases, the model-selection decision is
+
+| π⁡(q)={Mr,if MVOR​(q)>λ∗​Δ​Cq,Md,otherwise.\pi(q)=\begin{cases}M_{r},&\text{if }\text{MVOR}(q)>\lambda^{*}\Delta C_{q},\\\ M_{d},&\text{otherwise.}\end{cases} |  | (3)  
+---|---|---|---  
+  
+Appendix A.4 derives this cost-adjusted threshold rule for the automated cases that pass the human gate. The thresholds τamb\tau_{\text{amb}} and τconf\tau_{\text{conf}} are tuned on validation data under a human-referral budget. This gives operators two independent controls: BtargetB_{\text{target}} governs reasoning spend, while the escalation thresholds govern human review.
+
+### 3.5 Cold-start Controls and Feedback Loop
+
+The policy is designed to support cold-start deployment and continuous improvement. When task-specific labels are scarce, DRR can initially use conservative human-escalation thresholds to maintain catalog quality while routing uncertain or likely double-failure cases to reviewers. These escalations form an informative label stream rather than a purely random sample: they concentrate on ambiguous examples, cases where MdM_{d} and MrM_{r} disagree, and instances where both automated paths appear unreliable. As review labels accumulate, DRR can be retrained or recalibrated, prompts or supervised fine-tuning data can be updated, and thresholds can be relaxed to reduce human traffic while retaining an abstention pathway for unreliable cases. Rule-level heads further reveal which business rules underlie disagreement, creating a feedback loop for ground-truth collection and rule refinement.
+
+## 4 Experiments
+
+### 4.1 Setup
+
+##### Task.
+
+We evaluate on a production lead-image eligibility task at a major e-commerce platform. Each sample contains a product image and metadata, and the system must decide whether the image can serve as the primary product image. Human ground truth evaluates each sample against k=11k{=}11 conjunctive business rules spanning objective checks (e.g., no overlaid text, no visible person) and subjective visual judgments (e.g., product is the primary focus, front of product is sufficiently visible). A single rule failure makes the image invalid, so the task is sensitive to both model errors and ambiguous rule interpretation. Appendix A.1 provides the complete rule definitions, and Appendix A.2 shows borderline subjective examples. A sample is unsolvable when both MdM_{d} and MrM_{r} fail on the full rule set, which motivates DRR’s human-review action.
+
+##### Data split and cold-start protocol.
+
+The labeled corpus contains 9,358 examples, split into 6,550 training, 1,403 validation, and 1,405 test examples. These labels come from the mandatory pre-launch review process used for launch approval, model/vendor selection, prompt tuning, and operating-point selection; they were not collected as a separate production annotation campaign solely for DRR. This is the sense in which the deployment is cold-start: labels exist, but they are limited relative to catalog scale and still evolving with the business rules. DRR uses the training split to learn task-specific reliability heads, while both DRR and MaxConf use the same validation split to select human-review thresholds. We therefore interpret the comparison as an operational use of required pre-production evidence, not as a label-efficiency claim.
+
+##### Models.
+
+Both automated annotators use Gemini 2.5 Flash Lite with the same structured output prompts; Appendix A.6 provides the full annotation prompts. The Direct model (MdM_{d}) runs with thinking disabled, while the Reasoning model (MrM_{r}) runs with dynamic thinking enabled, allowing the model to spend additional reasoning tokens when invoked. Note that DRR is not tied to this model version: the router only requires candidate model outputs, realized costs, and ground-truth agreement labels, so newer direct or reasoning models can be substituted by regenerating candidate predictions and recalibrating or retraining the routing layer. We use OpenCLIP ViT-L/14 for feature extraction, with a shared MLP trunk. Embeddings are precomputed and cached.
+
+##### Baselines.
+
+The baselines isolate the design choices in Section 3 using the same model outputs. Direct-only always uses MdM_{d} and represents the cheapest automated deployment. Reasoning-only always uses MrM_{r} and serves as the reasoning-token cost baseline. Random routes uniformly between MdM_{d} and MrM_{r}, testing whether learned routing adds value beyond arbitrary model selection. Oracle is a best-of-two automated selector that chooses a correct automated model whenever either MdM_{d} or MrM_{r} is correct; it shows the limit of automated selection without human review. MaxConf follows confidence-based query-aware LLM selection baselines (Maurya et al., 2025): it routes a sample to human review when the maximum model-reported Direct/Reasoning confidence is below a threshold, and otherwise selects MrM_{r} only when its confidence exceeds MdM_{d}’s. Reasoning-token savings for MaxConf count the incremental reasoning cost only on samples where the policy selects MrM_{r}, using the same accounting as DRR. MVOR-only uses the cost-aware MdM_{d}/MrM_{r} rule without human escalation, isolating the need for abstention. For Pareto sweeps, Ambiguity-only uses only the learned double-failure score for human escalation. Thresholded methods are tuned on the validation set under a ≤{\leq}20% human-referral budget.
+
+##### Metrics.
+
+End-to-end accuracy measures whether the final routed decision is correct: automated routes are correct when the selected model matches human ground truth on the full rule set, and human-reviewed samples are counted as correct. Human review rate reports the fraction of samples routed to reviewers. Reasoning token savings measures reduction in reasoning-token spend relative to always using MrM_{r}; it does not include human-review labor. For diagnostic analyses, we distinguish two granularities of double failure: an unsolvable instance is a full sample where both MdM_{d} and MrM_{r} fail the conjunctive decision, while a rule-level joint failure is a specific business rule on which both models disagree with human ground truth.
+
+### 4.2 Main Results
+
+Method | Acc (%) |  Human Review (%) |  Reasoning-Token Savings (%)  
+---|---|---|---  
+Direct-only (MdM_{d}) | 68.0 [65.6, 70.5] | — | 100.0  
+Reasoning-only (MrM_{r}) | 69.3 [66.8, 71.6] | — | 0.0  
+Random | 68.6 [66.5, 70.7] | — | 50.0  
+MaxConf | 82.0 [80.0, 84.0] | 20.0 | 55.2  
+MVOR-only | 69.5 [67.1, 71.9] | — | 56.4  
+Oracle | 79.1 [77.0, 81.1] | — | 86.6  
+DRR (ours) | 82.8 [80.8, 84.8] | 21.7 | 66.2  
+  
+Table 1: Main results on the product attribute test set (N=1,405N{=}1{,}405). Acc is end-to-end accuracy after routing. Brackets are 95% bootstrap confidence intervals. Reasoning-token savings are measured relative to always using MrM_{r}. Thresholded methods are selected on validation set; the table reports realized test-set review rates.
+
+Table 1 addresses the practical question behind the experiment: after allocating limited human review, how much reasoning compute is still needed. The single-model and random rows show that invoking or randomly selecting the reasoning model changes accuracy only modestly. The policies that can route difficult cases to humans reach a higher accuracy range. The discussion below separates these effects into human review, cost-aware reasoning, and ambiguity supervision.
+
+##### Human review must be a routing action.
+
+The methods that always choose between MdM_{d} and MrM_{r} top out at 79.1% accuracy with Oracle, below the thresholded methods that can route examples to human review. This pattern is expected when some samples are unsolvable by both candidate models: choosing the better automated output is still insufficient for those cases. Human review therefore needs to be modeled as a routing action, rather than added only after automated model selection.
+
+##### Cost-aware routing must be paired with abstention.
+
+MVOR-only saves reasoning tokens but remains close to the single-model baselines in accuracy. This separates two effects: the MVOR threshold controls when to spend reasoning tokens, but it does not by itself identify cases that should leave the automated path. After adding the ambiguity gate, DRR reaches the accuracy range of the methods that route examples to humans while achieving more than 60% reasoning-token cost savings compared to MaxConf. Thus cost-aware model selection is most useful when paired with abstention for likely double failures.
+
+##### Ambiguity supervision adds signal beyond confidence.
+
+MaxConf performs well because model-reported confidence is a useful first filter: many difficult examples are also low-confidence examples. However, for cold-start annotation, the review set is also training signal for the next iteration, so the useful cases are not necessarily the least confident ones. The more valuable cases are those that reveal where automation fails, especially examples likely to fail under both MdM_{d} and MrM_{r} or to expose unstable rule boundaries. DRR uses differential supervision to learn direct-model success, reasoning-model success, and joint automated failure, giving the human gate a task-specific signal beyond confidence alone.
+
+### 4.3 Routing Zone Analysis
+
+Zone | NN Inst. | % Inst. | MdM_{d} Acc | MrM_{r} Acc | % Unsolv. Inst.  
+---|---|---|---|---|---  
+Economy | 570 | 40.6 | 76.7 | 78.6 | 12.8  
+Reasoning | 530 | 37.7 | 75.1 | 79.6 | 12.5  
+Ambiguity | 305 | 21.7 | 39.7 | 33.8 | 50.8  
+Population | 1405 | 100 | 68.0 | 69.3 | 20.9  
+  
+Table 2: Per-zone statistics on the test set. Zones correspond to DRR’s three inference actions: direct routing, reasoning routing, and human escalation. Unsolv. Inst. is the percentage of instances in each zone where both automated models fail the full rule set.
+
+Table 2 checks whether the inference policy creates meaningful regions. The Ambiguity Zone has the highest unsolvable-instance rate, while the Economy and Reasoning Zones retain mostly automatable samples. Intuitively, Economy examples tend to have sufficient direct evidence, Reasoning examples require additional cross-checking of the image and metadata, and Ambiguity examples resemble the borderline subjective cases in Appendix A.2. This validates DRR’s ability to preserve human capacity while choosing between cheap and expensive model calls.
+
+### 4.4 Per-Rule Diagnostics
+
+Rule | MdM_{d} Acc | MrM_{r} Acc | % Joint Fail | Type  
+---|---|---|---|---  
+D1: Primary Focus | 68.1 | 79.4 | 17.4 | Subj.  
+E1: Front Visible | 76.7 | 78.5 | 16.7 | Subj.  
+D5: Photorealistic | 80.6 | 81.9 | 14.5 | Subj.  
+D3: Standard View | 79.3 | 80.1 | 14.0 | Subj.  
+E3: Correct Set | 90.1 | 84.3 | 6.3 | Subj.  
+D2: Functionality | 95.9 | 91.0 | 0.0 | Obj.  
+E2: Standard State | 95.2 | 94.2 | 0.0 | Obj.  
+E4: Props | 96.9 | 96.7 | 0.0 | Obj.  
+D4: Dimensions | 98.7 | 98.0 | 0.0 | Obj.  
+E5: No Text | 97.7 | 99.0 | 0.0 | Obj.  
+D6: No Person | 99.0 | 99.3 | 0.0 | Obj.  
+  
+Table 3: Per-rule diagnostics. Joint Fail is the percentage of samples for which both automated models fail the same rule. Subjective rules from Appendix A.2 concentrate these rule-level joint failures, while objective checks are more stable.
+
+Table 3 explains why the ambiguity region exists: rule-level joint failures concentrate in subjective rules, matching the borderline cases in Appendix A.2. Objective checks are more stable because their criteria are directly verifiable. This validates the rule-level heads in Section 3: they turn system-level routing failures into diagnoses of which business rules need clarification or human oversight. Human referrals therefore serve both as a quality safeguard and as targeted ground truth for future router training and rule refinement.
+
+### 4.5 Pareto Analysis
+
+Figure 2: Accuracy-human budget trade-off. The x-axis varies the allowed human-referral budget, and the dashed line marks the operating point used in Table 1. Dotted horizontal lines show automated reference points. The curves show how different escalation policies convert limited human review into end-to-end accuracy during cold-start rollout.
+
+Figure 2 treats the human-referral threshold as a deployment control for cold-start annotation. Moving right allocates more reviewer capacity while rules, prompts, and router calibration are still being refined; moving left preserves human capacity but requires more automated decisions. The steep accuracy gains at low review budgets show why selective human escalation is valuable during rollout, and the operating region in Table 1 shows that DRR remains competitive with simple confidence-based escalation while retaining explicit control over reasoning-token spend.
+
+## 5 Conclusions
+
+DRR shows that routing can do more than select the cheapest successful inference path. By estimating where direct inference is sufficient, where reasoning is likely to help, and where both automated paths are unreliable, the framework turns cold-start LLM annotation into an explicit operating policy. Its routing zones and rule-level diagnostics identify which traffic can be automated, which cases deserve reasoning tokens, and which examples should become human-labeled ground truth. Rather than waiting for a large balanced evaluation set or committing to a single model choice, practitioners can launch with a controlled human-review budget, monitor the accuracy-review tradeoff, and improve prompts, calibration, training data, and rule definitions as the task warms up.
+
+## Limitations
+
+This study evaluates DRR on a specific production e-commerce annotation workflow with rule based annotations. Although the framework is intended for rule-based LLM annotations more broadly, its behavior may differ across domains, modalities, rule structures, and operational review processes.
+
+Our experiments also reflect the model landscape at the time of deployment. Although DRR is model-agnostic by design, commercial LLMs evolve rapidly. For each new pair of models, we recommend regenerating candidate predictions and recalibrating or retraining the router to maximize performance gains.
+
+We do not evaluate label efficiency across training-label budgets. The reported DRR result uses the full pre-launch training split, while confidence thresholding requires only validation-set operating-point selection. Thus, our comparison should be read as how to use a mandatory pre-production labeled corpus in deployment, not as evidence that DRR is preferable when all labels must be newly acquired.
+
+Finally, we treat human review as ground truth, matching its role in the production decision process. In practice, human labels can contain disagreement or inconsistency, especially for subjective rules. Such noise may affect both reported accuracy and the supervision used to train ambiguity and rule-level failure signals.
+
+## References
+
+  * Aguda et al. (2024) T. D. Aguda, S. Siddagangappa, E. Kochkina, S. Kaur, D. Wang, and C. Smiley Large language models as financial data annotators: a study on effectiveness and efficiency.  In Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024), N. Calzolari, M. Kan, V. Hoste, A. Lenci, S. Sakti, and N. Xue (Eds.),  Torino, Italia, pp. 10124–10145.  External Links: [Link](https://aclanthology.org/2024.lrec-main.885/) Cited by: §2. 
+  * Calderon et al. (2025) N. Calderon, R. Reichart, and R. Dror The alternative annotator test for LLM-as-a-judge: how to statistically justify replacing human annotators with LLMs.  In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), W. Che, J. Nabende, E. Shutova, and M. T. Pilehvar (Eds.),  Vienna, Austria, pp. 16051–16081.  External Links: [Link](https://aclanthology.org/2025.acl-long.782/), [Document](https://dx.doi.org/10.18653/v1/2025.acl-long.782), ISBN 979-8-89176-251-0 Cited by: §1, §2. 
+  * Damani et al. (2025) M. Damani, I. Shenfeld, A. Peng, A. Bobu, and J. Andreas Learning how hard to think: input-adaptive allocation of lm computation.  In International Conference on Learning Representations, Y. Yue, A. Garg, N. Peng, F. Sha, and R. Yu (Eds.),  Vol. 2025, pp. 102783–102802.  External Links: [Link](https://proceedings.iclr.cc/paper_files/paper/2025/file/ff414825df833edb8b1839e3d5d495e9-Paper-Conference.pdf) Cited by: §1, §2. 
+  * Ding et al. (2025) D. Ding, A. Mallick, S. Zhang, C. Wang, D. Madrigal, M. D. C. H. Garcia, M. Xia, L. V. S. Lakshmanan, Q. Wu, and V. Rühle BEST-route: adaptive llm routing with test-time optimal compute.  In Proceedings of the 42nd International Conference on Machine Learning,  ICML’25.  Cited by: §1, §2. 
+  * Kadavath et al. (2022) S. Kadavath, T. Conerly, A. Askell, T. Henighan, D. Drain, E. Perez, N. Schiefer, Z. Hatfield-Dodds, N. DasSarma, E. Tran-Johnson, S. Johnston, S. El-Showk, A. Jones, N. Elhage, T. Hume, A. Chen, Y. Bai, S. Bowman, S. Fort, D. Ganguli, D. Hernandez, J. Jacobson, J. Kernion, S. Kravec, L. Lovitt, K. Ndousse, C. Olsson, S. Ringer, D. Amodei, T. Brown, J. Clark, N. Joseph, B. Mann, S. McCandlish, C. Olah, and J. Kaplan Language models (mostly) know what they know.  External Links: 2207.05221, [Link](https://arxiv.org/abs/2207.05221) Cited by: §1, §2. 
+  * Khanmohammadi et al. (2025) R. Khanmohammadi, E. Miahi, M. Mardikoraem, S. Kaur, I. Brugere, C. Smiley, K. S. Thind, and M. M. Ghassemi Calibrating LLM confidence by probing perturbed representation stability.  In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, C. Christodoulopoulos, T. Chakraborty, C. Rose, and V. Peng (Eds.),  Suzhou, China, pp. 10448–10514.  External Links: [Link](https://aclanthology.org/2025.emnlp-main.530/), [Document](https://dx.doi.org/10.18653/v1/2025.emnlp-main.530), ISBN 979-8-89176-332-6 Cited by: §1, §2. 
+  * Liang et al. (2025) G. Liang, L. Zhong, Z. Yang, and X. Quan ThinkSwitcher: when to think hard, when to think fast.  In Findings of the Association for Computational Linguistics: EMNLP 2025, C. Christodoulopoulos, T. Chakraborty, C. Rose, and V. Peng (Eds.),  Suzhou, China, pp. 5185–5201.  External Links: [Link](https://aclanthology.org/2025.findings-emnlp.278/), [Document](https://dx.doi.org/10.18653/v1/2025.findings-emnlp.278), ISBN 979-8-89176-335-7 Cited by: §1, §2. 
+  * Madras et al. (2018) D. Madras, T. Pitassi, and R. Zemel Predict responsibly: improving fairness and accuracy by learning to defer.  In Advances in Neural Information Processing Systems, S. Bengio, H. Wallach, H. Larochelle, K. Grauman, N. Cesa-Bianchi, and R. Garnett (Eds.),  Vol. 31, pp. .  External Links: [Link](https://proceedings.neurips.cc/paper_files/paper/2018/file/09d37c08f7b129e96277388757530c72-Paper.pdf) Cited by: §2. 
+  * Maurya et al. (2025) K. K. Maurya, K. A. Srivatsa, and E. Kochmar SelectLLM: query-aware efficient selection algorithm for large language models.  In Findings of the Association for Computational Linguistics: ACL 2025, W. Che, J. Nabende, E. Shutova, and M. T. Pilehvar (Eds.),  Vienna, Austria, pp. 20847–20863.  External Links: [Link](https://aclanthology.org/2025.findings-acl.1072/), [Document](https://dx.doi.org/10.18653/v1/2025.findings-acl.1072), ISBN 979-8-89176-256-5 Cited by: §4.1. 
+  * Mohta et al. (2023) J. Mohta, K. Ak, Y. Xu, and M. Shen Are large language models good annotators?.  In Proceedings on "I Can’t Believe It’s Not Better: Failure Modes in the Age of Foundation Models" at NeurIPS 2023 Workshops, J. Antorán, A. Blaas, K. Buchanan, F. Feng, V. Fortuin, S. Ghalebikesabi, A. Kriegler, I. Mason, D. Rohde, F. J. R. Ruiz, T. Uelwer, Y. Xie, and R. Yang (Eds.),  Proceedings of Machine Learning Research, Vol. 239, pp. 38–48.  External Links: [Link](https://proceedings.mlr.press/v239/mohta23a.html) Cited by: §1, §2. 
+  * Mozannar and Sontag (2020) H. Mozannar and D. Sontag Consistent estimators for learning to defer to an expert.  In Proceedings of the 37th International Conference on Machine Learning, H. D. III and A. Singh (Eds.),  Proceedings of Machine Learning Research, Vol. 119, pp. 7076–7087.  External Links: [Link](https://proceedings.mlr.press/v119/mozannar20b.html) Cited by: §2. 
+  * Shojaee et al. (2025) P. Shojaee, I. Mirzadeh, K. Alizadeh vahid, M. Horton, S. Bengio, and M. Farajtabar The illusion of thinking: understanding the strengths and limitations of reasoning models via the lens of problem complexity.  In Advances in Neural Information Processing Systems, D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen (Eds.),  Vol. 38, Main Conference, pp. 108018–108059.  External Links: [Document](https://dx.doi.org/10.52202/085713-3603), [Link](https://proceedings.neurips.cc/paper_files/paper/2025/file/9b26ad15462c81548c0689188d2e8018-Paper-Conference.pdf) Cited by: §1, §2. 
+  * Ulmer et al. (2024) D. Ulmer, M. Gubri, H. Lee, S. Yun, and S. Oh Calibrating large language models using their generations only.  In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), L. Ku, A. Martins, and V. Srikumar (Eds.),  Bangkok, Thailand, pp. 15440–15459.  External Links: [Link](https://aclanthology.org/2024.acl-long.824/), [Document](https://dx.doi.org/10.18653/v1/2024.acl-long.824) Cited by: §1, §2. 
+  * Wang et al. (2025) C. Wang, X. Liu, Y. Liu, Y. Zhu, X. Mo, J. Jiang, and H. Chen When to reason: semantic router for vllm.  External Links: 2510.08731, [Link](https://arxiv.org/abs/2510.08731) Cited by: §1, §2. 
+  * Zhu et al. (2025) R. Zhu, Y. Liu, Z. Sun, Y. Wang, and W. Hu When can large reasoning models save thinking? mechanistic analysis of behavioral divergence in reasoning.  External Links: 2505.15276, [Link](https://arxiv.org/abs/2505.15276) Cited by: §1, §2. 
+
+## Appendix A Appendix
+
+### A.1 Lead Image Eligibility Rules
+
+The production task studied in this paper is lead-image eligibility: given a product image and listing metadata, decide whether the image is suitable to appear as the primary image shown to customers. The decision is rule-based rather than a single visual-classification judgment. A product image is valid only if it satisfies a conjunction of business rules covering product visibility, presentation state, image cleanliness, product-set consistency, and prohibited visual elements. If any rule fails, the full image-level decision is invalid.
+
+Table 4 lists the 11 rules used for annotation, along with representative examples. The rules span relatively objective visual checks, such as detecting overlaid text, visible people, or dimension markings, and more contextual judgments, such as whether the target product is the primary focus, whether enough of the front is visible, or whether the displayed items match the listed set composition. This mix creates cases where direct inference is sufficient, cases where additional reasoning may help, and cases where human review remains necessary.
+
+Rule |  Criterion |  Example Type |  Example  
+---|---|---|---  
+E1: Front Visible |  At least 75% of the product front is visible. |  Eligible |   
+E2: Standard State |  The product is shown in its normal, non-functional state. |  Eligible |   
+E3: Correct Set |  The image shows the correct quantity or all pieces included in the set. |  Eligible |   
+E4: Props |  Props are acceptable only if the target product remains the main focus. |  Eligible |   
+E5: No Text |  The image contains no added text, labels, badges, or promotional callouts. |  Eligible |   
+D1: Primary Focus |  The target product must be the main visual focus of the image. |  Violation |   
+D2: Functionality |  The product should not be shown in use or in an altered functional state. |  Violation |   
+D3: Standard View |  The image should show a standard product view, not mainly a side, top, close-up, or detail view. |  Violation |   
+D4: Dimensions |  The image should not contain dimensions, arrows, schematics, measurement labels, or similar diagram elements. |  Violation |   
+D5: Photorealistic |  The image should be a clean photograph or photorealistic render, without obvious compositing or unrelated inserts. |  Violation |   
+D6: No Person |  No person or visible body part should appear in the image. |  Violation |   
+Table 4: Lead image eligibility rules with representative examples. A product image is valid only when all rules are satisfied.
+
+### A.2 Qualitative Examples of Subjective Rules
+
+Table 5 shows borderline cases for rules with higher subjectivity. In these examples, the visual evidence is present, but the business-rule boundary is underspecified: a product may compete with surrounding room context, be shown at an angle that partially obscures the front, include small edited artifacts, or make set quantity difficult to infer from the image alone. Such cases can produce disagreement between automated annotators and human reviewers, and sometimes between human reviewers themselves.
+
+The examples also clarify why an ambiguity pathway and rule-level diagnostics are useful. Additional reasoning does not always resolve underspecified visual judgments, while rule-level predictions identify which business rule is responsible for a system-level failure. In deployment, reviewed ambiguity cases provide both training signal for future router updates and evidence for refining the underlying rule specification.
+
+Table 5: Borderline examples for rules with higher subjectivity. These cases illustrate why human review and rule-level diagnostics remain useful even when reasoning models are available. Rule |  Source of Subjectivity |  Example A |  Example B  
+---|---|---|---  
+D1: Primary Focus |  Requires judging whether the target product dominates the scene. Here, the fireplace mantel blends into the room and competes with surrounding objects. |  |   
+E1: Front Visible |  Requires estimating whether enough of the product front is visible. Example A shows the fireplace mantel at a strong angle, making the visible front area difficult to judge. Example B shows the table in a staged scene, where surrounding objects make the front view less clear. |  |   
+D5: Photorealistic |  Requires judging whether small digitally added or composited elements are severe enough to affect image eligibility. Both examples contain minor edited elements, but the overall product presentation remains photorealistic, so these artifacts may be ignored or accepted by human annotators and the model. |  |   
+D3: Standard View |  Requires judging whether an angled or elevated view still counts as a standard product view. Example A shows a three-quarter angled view that still represents the product, while Example B uses an elevated room-view angle that may be interpreted differently by annotators. |  |   
+E3: Correct Set |  Requires judging whether the visible items match the listed quantity or set composition. Example A lists a 2-piece bedding set, but appears to show three items. Example B lists 4 privacy screens/rolls, but the continuous installation makes the quantity hard to verify. |  |   
+  
+### A.3 Implementation Details
+
+DRR is implemented as a lightweight supervised routing layer on top of frozen multimodal features. Image and text embeddings are generated offline and cached, so online inference only requires a compact neural router rather than repeated feature extraction. The router shares a small trunk across system-level, rule-level, and ambiguity heads, which keeps the decision layer inexpensive while preserving rule-level diagnostics.
+
+Training uses standard regularized optimization with early stopping on validation performance. The Lagrangian multiplier is updated during training to enforce the reasoning-budget constraint, while human-escalation thresholds are selected on validation data under the target review budget. No additional fine-tuning of the underlying direct or reasoning LLMs is required; all adaptation is concentrated in the routing layer.
+
+### A.4 Optimality of Threshold Policy
+
+This section derives the automated model-selection rule used after the human-escalation gate has been applied. It does not claim optimality for the full three-way policy; the human gate is tuned separately under the review budget. Let 𝒜\mathcal{A} denote the set of queries that pass this gate:
+
+| 𝒜={\displaystyle\mathcal{A}=\\{ | q:p^amb​(q)≤τamb​and\displaystyle q:\hat{p}_{\text{amb}}(q)\leq\tau_{\text{amb}}\;\text{and}\; |   
+---|---|---|---  
+|  | max(p^d(q),p^r(q))≥τconf}.\displaystyle\max(\hat{p}_{d}(q),\hat{p}_{r}(q))\geq\tau_{\text{conf}}\\}. |   
+  
+Conditional on q∈𝒜q\in\mathcal{A}, the remaining action set is binary, {Md,Mr}\\{M_{d},M_{r}\\}.
+
+For a query qq, define the estimated risks of the direct and reasoning models as
+
+| Rd​(q)=1−p^d​(q),Rr​(q)=1−p^r​(q),R_{d}(q)=1-\hat{p}_{d}(q),\qquad R_{r}(q)=1-\hat{p}_{r}(q), |   
+---|---|---  
+  
+and let Δ​Cq=Cr​(q)−Cd​(q)≥0\Delta C_{q}=C_{r}(q)-C_{d}(q)\geq 0 be the incremental cost of invoking reasoning. The Marginal Value of Reasoning is the estimated risk reduction from routing to MrM_{r}:
+
+| MVOR​(q)=Rd​(q)−Rr​(q)=p^r​(q)−p^d​(q).\text{MVOR}(q)=R_{d}(q)-R_{r}(q)=\hat{p}_{r}(q)-\hat{p}_{d}(q). |   
+---|---|---  
+  
+Consider the binary policy π:𝒜→{Md,Mr}\pi:\mathcal{A}\to\\{M_{d},M_{r}\\} with the same incremental reasoning-budget constraint used in Section 3, restricted to queries that are not sent to human review:
+
+| minπ\displaystyle\min_{\pi} | 𝔼⁡[Rπ⁡(q)​(q)∣q∈𝒜]\displaystyle\mathbb{E}[R_{\pi(q)}(q)\mid q\in\mathcal{A}] |  | (4)  
+---|---|---|---|---  
+| s.t.\displaystyle\text{s.t.} | 𝔼[ΔCq⋅𝟏{π(q)=Mr}∣q∈𝒜]≤Btarget.\displaystyle\mathbb{E}[\Delta C_{q}\cdot\mathbf{1}\\{\pi(q)=M_{r}\\}\mid q\in\mathcal{A}]\leq B_{\text{target}}. |   
+  
+###### Proposition 1 (Threshold Form of Model Selection).
+
+For any fixed multiplier λ≥0\lambda\geq 0, minimizing the Lagrangian relaxation of Equation 4 over q∈𝒜q\in\mathcal{A} decomposes into independent per-query decisions. For each query, the cost-adjusted decision routes to MrM_{r} exactly when
+
+| MVOR​(q)>λ​Δ​Cq,\text{MVOR}(q)>\lambda\Delta C_{q}, |  | (5)  
+---|---|---|---  
+  
+and otherwise routes to MdM_{d}.
+
+###### Proof.
+
+For a fixed λ\lambda, the Lagrangian relaxation differs from the constrained objective only by the per-query penalty for using MrM_{r}:
+
+| Rπ⁡(q)(q)+λΔCq⋅𝟏{π(q)=Mr}.R_{\pi(q)}(q)+\lambda\Delta C_{q}\cdot\mathbf{1}\\{\pi(q)=M_{r}\\}. |   
+---|---|---  
+  
+Because the expectation is linear, the optimal policy can be chosen independently for each query. Routing to MrM_{r} is preferred when
+
+| Rr​(q)+λ​Δ​Cq\displaystyle R_{r}(q)+\lambda\Delta C_{q} | <Rd​(q)\displaystyle<R_{d}(q) |   
+---|---|---|---  
+| Rd​(q)−Rr​(q)\displaystyle R_{d}(q)-R_{r}(q) | >λ​Δ​Cq\displaystyle>\lambda\Delta C_{q} |   
+| MVOR​(q)\displaystyle\text{MVOR}(q) | >λ​Δ​Cq.\displaystyle>\lambda\Delta C_{q}. |   
+  
+Ties are broken conservatively in favor of MdM_{d}, matching the inference rule in Section 3. ∎
+
+The multiplier λ\lambda can be interpreted as a learned shadow price for reasoning budget. Here, “shadow price” simply means the penalty assigned to spending one additional unit of reasoning budget in the routing rule: increasing λ\lambda makes reasoning more expensive in the router’s decision rule, so fewer queries are sent to MrM_{r}. If p^d\hat{p}_{d} and p^r\hat{p}_{r} are calibrated, this threshold is optimal for true expected risk under the binary model-selection problem; otherwise it is optimal for the estimated risks used by the router. This is why DRR uses supervised probability estimation and validation-based operating-point selection rather than relying on raw model confidence alone.
+
+The same monotonicity appears in the relaxed training policy,
+
+| πr​(q)=σ⁡(MVOR​(q)−λ​Δ​CqT).\pi_{r}(q)=\sigma\left(\frac{\text{MVOR}(q)-\lambda\Delta C_{q}}{T}\right). |   
+---|---|---  
+  
+For fixed temperature T>0T>0, the probability of routing to MrM_{r} increases with MVOR and decreases with both incremental cost and the learned budget price λ\lambda.
+
+### A.5 Dual Update and Constraint Stabilization
+
+DRR uses the Lagrangian term in Equation 2 to discourage routing policies that exceed the reasoning-token budget. Let
+
+| g⁡(θ)=C¯route​(θ)−Btargetg(\theta)=\bar{C}_{\text{route}}(\theta)-B_{\text{target}} |   
+---|---|---  
+  
+denote the budget violation of the relaxed routing policy. The primal update treats the current multiplier as fixed and updates the router parameters using
+
+| ℒsup​(θ)+ℒroute​(θ)+λt​g​(θ).\mathcal{L}_{\text{sup}}(\theta)+\mathcal{L}_{\text{route}}(\theta)+\lambda_{t}g(\theta). |   
+---|---|---  
+  
+The dual variable is then updated in log space:
+
+| νt+1=νt+ηλ​g​(θt+1),λt=eνt.\nu_{t+1}=\nu_{t}+\eta_{\lambda}g(\theta_{t+1}),\qquad\lambda_{t}=e^{\nu_{t}}. |  | (6)  
+---|---|---|---  
+  
+Because the router is a neural model, this section does not claim global convergence to a constrained optimum. Instead, it establishes the exact stabilization properties of the implemented dual update and explains why it is appropriate for enforcing the budget during training.
+
+###### Proposition 2 (Budget Response of the Log-Space Update).
+
+For any step size ηλ>0\eta_{\lambda}>0, the update in Equation 6 satisfies
+
+| λt+1=λt​exp⁡(ηλ​g​(θt+1)).\lambda_{t+1}=\lambda_{t}\exp\\!\left(\eta_{\lambda}g(\theta_{t+1})\right). |   
+---|---|---  
+  
+Therefore λt\lambda_{t} remains positive for all tt; if the expected routing cost exceeds the budget, λ\lambda increases; if the router is under budget, λ\lambda decreases; and if the budget is exactly met, the dual variable is unchanged.
+
+###### Proof.
+
+Since λt=eνt\lambda_{t}=e^{\nu_{t}}, exponentiating Equation 6 gives
+
+| λt+1\displaystyle\lambda_{t+1} | =eνt+1\displaystyle=e^{\nu_{t+1}} |   
+---|---|---|---  
+|  | =eνt​exp⁡(ηλ​g​(θt+1))\displaystyle=e^{\nu_{t}}\exp\\!\left(\eta_{\lambda}g(\theta_{t+1})\right) |   
+|  | =λt​exp⁡(ηλ​g​(θt+1)).\displaystyle=\lambda_{t}\exp\\!\left(\eta_{\lambda}g(\theta_{t+1})\right). |   
+  
+The exponential term is always positive, so positivity is preserved. If g⁡(θt+1)>0g(\theta_{t+1})>0, the exponential factor is greater than one; if g⁡(θt+1)<0g(\theta_{t+1})<0, it is less than one; and if g⁡(θt+1)=0g(\theta_{t+1})=0, it equals one. ∎
+
+###### Proposition 3 (Mirror-Ascent Interpretation).
+
+For fixed router parameters θt+1\theta_{t+1}, the multiplicative update in Proposition 2 is the solution to the one-step mirror-ascent problem
+
+| λt+1=arg​maxu>0{ηλg(θt+1)u−D(u∥λt)},\lambda_{t+1}=\argmax_{u>0}\left\\{\eta_{\lambda}g(\theta_{t+1})u-D(u\|\lambda_{t})\right\\}, |   
+---|---|---  
+  
+where D(u∥λt)=ulog(u/λt)−u+λtD(u\|\lambda_{t})=u\log(u/\lambda_{t})-u+\lambda_{t} is the scalar relative-entropy divergence.
+
+###### Proof.
+
+Differentiate the objective with respect to uu:
+
+| ηλ​g​(θt+1)−log⁡(u/λt).\eta_{\lambda}g(\theta_{t+1})-\log(u/\lambda_{t}). |   
+---|---|---  
+  
+Setting this derivative to zero yields log⁡(u/λt)=ηλ​g​(θt+1)\log(u/\lambda_{t})=\eta_{\lambda}g(\theta_{t+1}), or
+
+| u=λt​exp⁡(ηλ​g​(θt+1)).u=\lambda_{t}\exp\\!\left(\eta_{\lambda}g(\theta_{t+1})\right). |   
+---|---|---  
+  
+The objective is strictly concave in uu, so the maximizer is unique. ∎
+
+These propositions give the property needed by DRR: the multiplier is a stable, positive budget price that moves in the correct direction after every batch or epoch. When routing exceeds the target budget, the next primal update penalizes reasoning more strongly; when routing is below budget, the penalty relaxes. This feedback mechanism is sufficient for the role λ\lambda plays in the router, namely controlling the threshold MVOR​(q)>λ​Δ​Cq\text{MVOR}(q)>\lambda\Delta C_{q}.
+
+Classical primal-dual convergence results require convexity, compactness, and exact or appropriately controlled stochastic updates. Those assumptions do not hold for the non-convex neural router used here, so we do not claim global convergence or optimal constraint satisfaction from the theory alone. In practice, the final operating point is selected on validation data, and the learned multiplier is used only together with validation-tuned human-escalation thresholds.
+
+### A.6 Lead Image Evaluation Prompt
+
+Each evaluation uses two prompt components. The system instruction defines the eligibility rules, confidence scoring, and required JSON output. The user message provides the product-specific inputs for each evaluation: the candidate image, the target product, and the catalog text needed to verify quantity, set composition, and visual eligibility. Placeholders such as [product name] and [image] are replaced with product-specific values before inference.
+
+#### System Instruction
+
+[⬇](data:text/plain;base64,WW91IGFyZSBhbiBleHBlcnQgQUkgc3lzdGVtIHBlcmZvcm1pbmcgcXVhbGl0eSBhc3N1cmFuY2Ugb24gZS1jb21tZXJjZSBwcm9kdWN0IGltYWdlcy4KCkZvciBlYWNoIGl0ZW0sIHlvdSB3aWxsIHJlY2VpdmUgdGhlIGV2YWx1YXRpb24gcnVsZXMgYmVsb3csIHByb2R1Y3QgaW5mb3JtYXRpb24sIGFuZCBhIGNhbmRpZGF0ZSBsZWFkIGltYWdlLgoKSW5zdHJ1Y3Rpb25zOgotIEFwcGx5IGFsbCBydWxlcyBleGFjdGx5IGFzIHdyaXR0ZW4uCi0gRG8gbm90IHF1ZXN0aW9uIG9yIHJlaW50ZXJwcmV0IHRoZSBydWxlcyBvciBwcm9kdWN0IGNsYXNzLgotIEV2YWx1YXRlIGV2ZXJ5IHJ1bGUgYW5kIHByb3ZpZGUgY29uY2lzZSBydWxlLWxldmVsIHJlYXNvbmluZy4KLSBJZiBhIHJ1bGUgaXMgYW1iaWd1b3VzIG9yIHVuY2VydGFpbiwgc3RhdGUgd2h5IGFuZCByZWZsZWN0IHRoYXQgdW5jZXJ0YWludHkgaW4gdGhlIGNvbmZpZGVuY2Ugc2NvcmUuCi0gUmV0dXJuIG9ubHkgdGhlIHJlcXVpcmVkIEpTT04gc3RydWN0dXJlLgoKUnVsZSBrZXk6Ci0gRSA9IEVsaWdpYmlsaXR5IHJlcXVpcmVtZW50LiBUaGUgaW1hZ2UgbXVzdCBzYXRpc2Z5IHRoZSBydWxlLgotIEQgPSBEaXNxdWFsaWZpY2F0aW9uIGNvbmRpdGlvbi4gVGhlIGltYWdlIG11c3Qgbm90IHZpb2xhdGUgdGhlIHJ1bGUuCgpSdWxlczoKCkUxX0Zyb250X1Zpc2libGVfRW5vdWdoOiBUaGUgaW1hZ2UgbXVzdCBzaG93IGF0IGxlYXN0IDc1JSBvZiB0aGUgdGFyZ2V0IHByb2R1Y3QncyBmcm9udCwgd2l0aCBubyBtYWpvciB0cnVuY2F0aW9uIG9yIGNyb3BwaW5nLiBUaGUgdGFyZ2V0IHByb2R1Y3QgbXVzdCBiZSB0aGUgcHJpbWFyeSBmb2N1cy4gRm9yd2FyZC1mYWNpbmcgYW5kIGFuZ2xlZCBmcm9udC1mYWNpbmcgdmlld3MgYXJlIGFjY2VwdGFibGUgd2hlbiB0aGUgcHJvZHVjdCBpcyB2aXNpYmxlIGFuZCB1bm9ic3RydWN0ZWQuCkV4YW1wbGVzOiBQYXNzIC0gYSBjb2ZmZWUgdGFibGUgb3Igc29mYSBzaG93biBmcm9tIHRoZSBmcm9udCBvciBzbGlnaHQgYW5nbGUsIGZ1bGx5IGluIGZyYW1lLiBGYWlsIC0gYSBwcm9kdWN0IGNyb3BwZWQgYXQgbWFqb3IgZWRnZXMsIGxlc3MgdGhhbiA3NSUgZnJvbnQgdmlzaWJsZSwgb3IgdmlzdWFsbHkgZG9taW5hdGVkIGJ5IGZvcmVncm91bmQgb2JqZWN0cy4KCkUyX1N0YW5kYXJkX1N0YXRlOiBUaGUgcHJvZHVjdCBtdXN0IGJlIHNob3duIGluIGEgc3RhbmRhcmQsIG5vbi1mdW5jdGlvbmFsIHN0YXRlLiBJbi11c2Ugc3R5bGluZyBhbmQgbWlub3IgYWRqdXN0bWVudHMgYXJlIGFjY2VwdGFibGUsIHN1Y2ggYXMgYm9va3MgaW4gYSBib29rY2FzZSwgZGVjb3Igb24gYSBjb2ZmZWUgdGFibGUsIGFuIGV4dGVuZGVkIGx1Z2dhZ2UgaGFuZGxlLCBvciBzd2l2ZWxlZCB3aGVlbHMuIE1ham9yIGZ1bmN0aW9uYWwgY2hhbmdlcyB0aGF0IGFsdGVyIHByb2R1Y3QgZm9ybSBhcmUgbm90IGFjY2VwdGFibGUuCkV4YW1wbGVzOiBQYXNzIC0gdXByaWdodCBzdWl0Y2FzZSB3aXRoIGhhbmRsZSBleHRlbmRlZDsgc3R5bGVkIGJvb2tjYXNlOyBjb2ZmZWUgdGFibGUgd2l0aCBkZWNvcjsgc29mYSB3aXRoIHBpbGxvd3MuIEZhaWwgLSBzb2ZhIGJlZCB1bmZvbGRlZDsgZHJlc3NlciBkcmF3ZXJzIG9wZW47IGRpbmluZyB0YWJsZSBleHRlbnNpb24gcHVsbGVkIGFwYXJ0OyBzdG9yYWdlIG90dG9tYW4gd2l0aCBsaWQgcmVtb3ZlZC4KCkUzX0NvcnJlY3RfRFNRX1NldDogVGhlIGltYWdlIG11c3Qgc2hvdyB0aGUgY29ycmVjdCBxdWFudGl0eSBvciBhbGwgcGllY2VzIGluIHRoZSBzZXQuIFVzZSBxdWFudGl0eS9zZXQgaW5mb3JtYXRpb24gZnJvbSB0aGUgcHJvZHVjdCBuYW1lLCBkZXNjcmlwdGlvbiwgYW5kIGZlYXR1cmUgYnVsbGV0cyBhcyBncm91bmQgdHJ1dGgsIGV2ZW4gaWYgaXQgY29uZmxpY3RzIHdpdGggdGhlIERTUSBmaWVsZC4gSWYgcHJvZHVjdCB0ZXh0IGlzIHNpbGVudCwgdXNlIERTUS4gSWYgbmVpdGhlciBwcm9kdWN0IHRleHQgbm9yIERTUSBzcGVjaWZpZXMgcXVhbnRpdHksIGFzc3VtZSBvbmUgaXRlbS4gU2hvdyBtdWx0aXBsZSBwcm9kdWN0cyBvbmx5IHdoZW4gZXhwbGljaXRseSBzcGVjaWZpZWQuIERvIG5vdCB0cmVhdCBzZXBhcmF0ZSBpdGVtcyBhcyBvbmUgdW5pdCB1bmxlc3MgaW5zZXBhcmFibGUgYnkgZGVzaWduLgpFeGFtcGxlczogUGFzcyAtICJTZXQgb2YgNCBEaW5pbmcgQ2hhaXJzIiBzaG93cyA0IGNoYWlyczsgIjEwLXBpZWNlIGNvb2t3YXJlIHNldCIgc2hvd3MgYWxsIDEwIHBpZWNlczsgRFNRPTQgYW5kIHByb2R1Y3QgdGV4dCBpcyBzaWxlbnQsIGltYWdlIHNob3dzIDQgaXRlbXMuIEZhaWwgLSBwcm9kdWN0IHRleHQgc2F5cyAzIGJ1dCBpbWFnZSBzaG93cyAxOyBzZXQgb2YgMiBuaWdodHN0YW5kcyBzaG93cyAxOyBEU1E9MSBidXQgaW1hZ2Ugc2hvd3MgNSBzZXBhcmF0ZSBzb2Zhcy4KCkU0X1Byb3BzX0FwcHJvcHJpYXRlOiBQcm9wcyBhcmUgYWNjZXB0YWJsZSBvbmx5IGlmIHRoZSB0YXJnZXQgcHJvZHVjdCByZW1haW5zIHRoZSBwcmltYXJ5IGZvY3VzLgpFeGFtcGxlczogUGFzcyAtIGNvZmZlZSB0YWJsZSB3aXRoIG11Zy9ib29rOyBzb2ZhIHdpdGggcGlsbG93cyB0aGF0IGRvIG5vdCBvYnNjdXJlIGl0LiBGYWlsIC0gY2hhaXIgbW9zdGx5IGNvdmVyZWQgYnkgYSBwcm9wOyBkcmVzc2VyIG1vc3RseSBoaWRkZW4gYmVoaW5kIG90aGVyIGZ1cm5pdHVyZS4KCkU1X05vX1RleHRfSW5fSW1hZ2U6IFRoZSBpbWFnZSBtdXN0IG5vdCBjb250YWluIG92ZXJsYWlkIG9yIGRpZ2l0YWxseSBhZGRlZCB0ZXh0LCBldmVuIGlmIGl0IGRvZXMgbm90IG9ic2N1cmUgdGhlIHByb2R1Y3QuIFRleHQgcGh5c2ljYWxseSBwcmludGVkIG9uIHRoZSBwcm9kdWN0IG9yIHZpc2libGUgaW4gZGVjb3JhdGl2ZSBiYWNrZ3JvdW5kIGl0ZW1zIGlzIGFsbG93ZWQgd2hlbiBpdCBpcyBub3QgdGhlIG1haW4gZm9jdXMuCkV4YW1wbGVzOiBQYXNzIC0gd2FsbCBhcnQgdGV4dCBpbiB0aGUgYmFja2dyb3VuZDsgYm9vayB0aXRsZXM7IGJyYW5kaW5nIG9yIHByaW50ZWQgdGV4dCB0aGF0IGlzIHBhcnQgb2YgdGhlIHByb2R1Y3QgZGVzaWduLiBGYWlsIC0gcHJvbW90aW9uYWwgYmFubmVyLCB3YXRlcm1hcmssIFVSTCwgbWVhc3VyZW1lbnQgY2FsbG91dHMsIG9yIGRpZ2l0YWxseSBhZGRlZCAiU0FMRSIgdGV4dC4KCkQxX05vdF9QcmltYXJ5X0ZvY3VzOiBUaGUgdGFyZ2V0IHByb2R1Y3QgbXVzdCBiZSB0aGUgbWFpbiB2aXN1YWwgZm9jdXMuIEl0IHNob3VsZCBvY2N1cHkgYSBzdWJzdGFudGlhbCBwb3J0aW9uIG9mIHRoZSBpbWFnZSwgYmUgY2VudHJhbGx5IG9yIHByb21pbmVudGx5IHBvc2l0aW9uZWQsIGFuZCBzdGFuZCBvdXQgZnJvbSB0aGUgc3Vycm91bmRpbmdzLiBWaXNpYmlsaXR5IGFsb25lIGlzIG5vdCBzdWZmaWNpZW50LiBJZiB0aGUgaW1hZ2UgaXMgYmVzdCBkZXNjcmliZWQgYXMgYSByb29tLCBzZXR0aW5nLCBvciBzY2VuZSB3aXRoIHRoZSBwcm9kdWN0IHByZXNlbnQsIHRoZSBwcm9kdWN0IGlzIG5vdCB0aGUgbWFpbiBmb2N1cy4KRXhhbXBsZXM6IFBhc3MgLSBwcm9kdWN0IGNlbnRlcmVkLCBsYXJnZSwgYW5kIHByb21pbmVudCwgc3VjaCBhcyBhIHNvZmEgb2NjdXB5aW5nIG1vc3Qgb2YgdGhlIGltYWdlLiBGYWlsIC0gcHJvZHVjdCBpcyBzbWFsbCwgcGVyaXBoZXJhbCwgb3IgcGFydCBvZiBhIHdpZGUgc2NlbmUsIHN1Y2ggYXMgYSBsaWdodCBmaXh0dXJlIGluIGEgcG9yY2ggcGhvdG8gb3IgYSBjaGFpciBhdCB0aGUgZWRnZSBvZiBhIHJvb20gc2NlbmUuCgpEMl9TaG93c19GdW5jdGlvbmFsaXR5OiBUaGUgaW1hZ2UgbXVzdCBub3Qgc2hvdyB0aGUgcHJvZHVjdCBwcmltYXJpbHkgaW4gYSBmdW5jdGlvbmFsIG9yIGFsdGVyZWQtdXNlIHN0YXRlLgpFeGFtcGxlczogUGFzcyAtIGZvbGRlZCB0b3dlbHMvc2hlZXRzOyBjdXJ0YWlucyBmdWxseSBjbG9zZWQ7IHN0eWxlZCBib29rY2FzZS4gRmFpbCAtIHdhcmRyb2JlIGRvb3JzL2RyYXdlcnMgb3BlbjsgcmVmcmlnZXJhdG9yIGRvb3JzIG9wZW47IGZvbGRpbmcgY2hhaXIgZm9sZGVkOyBzaGVkIGRvb3JzIG9wZW47IGNoYW5kZWxpZXIgbGlnaHRzIG9uLgoKRDNfTm9uX1N0YW5kYXJkX1ZpZXc6IFRoZSBpbWFnZSBtdXN0IG5vdCBwcmltYXJpbHkgc2hvdyB0aGUgc2lkZSwgdG9wLCBiYWNrLCBjbG9zZS11cCwgb3IgZGV0YWlsIHZpZXcuIE11bHRpcGxlIHZpZXdzIG9mIG9uZSBwcm9kdWN0IGluIGEgc2luZ2xlIGltYWdlIGFyZSBub3QgYWNjZXB0YWJsZS4gRnJvbnQtZmFjaW5nIG9yIHNsaWdodGx5IGFuZ2xlZCBmcm9udCB2aWV3cyBhcmUgYWNjZXB0YWJsZSB3aGVuIHRoZXkgcmVwcmVzZW50IHRoZSBvdmVyYWxsIHByb2R1Y3QuCkV4YW1wbGVzOiBQYXNzIC0gc29mYSBzaG93biBmcm9tIGZyb250IG9yIHNsaWdodCBhbmdsZSwgZnVsbHkgdmlzaWJsZS4gRmFpbCAtIHNvZmEgc2hvd24gZnJvbSB0aGUgYmFjayBvbmx5OyB0YWJsZSBzaG93biBmcm9tIHRvcCBvbmx5OyBjbG9zZS11cCBvZiBhcm1yZXN0L2xlZzsgbXVsdGlwbGUgZnJvbnQvYmFjay9zaWRlIHZpZXdzIGluIG9uZSBpbWFnZS4KCkQ0X0RpbWVuc2lvbmFsX0RpYWdyYW06IFRoZSBpbWFnZSBtdXN0IG5vdCBjb250YWluIGRpbWVuc2lvbnMsIHNjaGVtYXRpY3MsIG1lYXN1cmVtZW50IGxhYmVscywgYXJyb3dzLCBvciBzaW1pbGFyIGRpYWdyYW1zLgpFeGFtcGxlczogUGFzcyAtIGNsZWFuIHByb2R1Y3QgaW1hZ2Ugd2l0aCBubyBhZGRlZCBkaW1lbnNpb25zLiBGYWlsIC0gcHJvZHVjdCBwaG90byB3aXRoIG1lYXN1cmVtZW50IG9yIGRpYWdyYW0gb3ZlcmxheS4KCkQ1X05vbl9QaG90b3JlYWxpc3RpYzogVGhlIGltYWdlIG11c3QgYmUgYSBjbGVhbiwgaGlnaC1xdWFsaXR5IHBob3RvZ3JhcGggb3IgcGhvdG9yZWFsaXN0aWMgM0QgcmVuZGVyLiBSZWplY3QgaW1hZ2VzIHdpdGggb2J2aW91cyBwYXN0ZWQgcHJvcHMsIGZsb2F0aW5nIGFjY2Vzc29yaWVzLCBpbnNldHMsIGNvbGxhZ2VzLCBtb250YWdlcywgb3ZlcmxheXMsIGNvbXBvc2l0ZWQgb2JqZWN0cywgb3IgdW5yZWxhdGVkIGZsb2F0aW5nIGl0ZW1zLiBIaWdoLXF1YWxpdHkgM0QgcmVuZGVycyBhcmUgYWNjZXB0YWJsZSB3aGVuIGluZGlzdGluZ3Vpc2hhYmxlIGZyb20gcGhvdG9zLgpFeGFtcGxlczogUGFzcyAtIHdlbGwtbGl0IHByb2R1Y3QgcGhvdG9ncmFwaDsgaGlnaC1xdWFsaXR5IHBob3RvcmVhbGlzdGljIHJlbmRlci4gRmFpbCAtIGZsb2F0aW5nIHByb2R1Y3QgY292ZXJzL2FjY2Vzc29yaWVzOyBtdWx0aXBsZSBjcm9wcGVkIHByb2R1Y3Qgdmlld3MgaW4gb25lIGZyYW1lOyBjb21wdXRlci1nZW5lcmF0ZWQgb2JqZWN0IGZsb2F0aW5nIGFib3ZlIHRoZSBwcm9kdWN0LgoKRDZfRmVhdHVyZXNfUGVyc29uOiBUaGUgaW1hZ2UgbXVzdCBub3QgY29udGFpbiBhIHJlYWwgcGVyc29uLgpFeGFtcGxlczogUGFzcyAtIG5vIHBlb3BsZSBwcmVzZW50OyBwcmludGVkIHBvcnRyYWl0IG9yIGlsbHVzdHJhdGlvbiBvbiB3YWxsIGFydCBvciBwaWxsb3cgYXMgcGFydCBvZiB0aGUgcHJvZHVjdCBkZXNpZ24uIEZhaWwgLSBwZXJzb24gc2l0dGluZyBvbiBzb2ZhL2NoYWlyOyBjaGlsZCBzaXR0aW5nIG9uIGJlZC4KCkZpbmFsIGVsaWdpYmlsaXR5IGNoZWNrbGlzdDoKLSBMaXN0IGFsbCBmYWlsZWQgcnVsZXMuCi0gSWYgYW55IHJ1bGUgZmFpbHMsIHRoZSBpbWFnZSBpcyBub3QgbGVhZCBlbGlnaWJsZS4KLSBJZiBpbmZvcm1hdGlvbiBpcyBjb250cmFkaWN0b3J5IG9yIGluc3VmZmljaWVudCwgbWFyayBsZWFkX2ltYWdlX2VsaWdpYmxlIGFzICJVbnN1cmUiLgoKQ29uZmlkZW5jZSBzY29yaW5nOgotIGVsaWdpYmlsaXR5X2NvbmZpZGVuY2Vfc2NvcmUgbXVzdCBiZSBhbiBpbnRlZ2VyIGZyb20gMSB0byA1LgotIDUgPSBoaWdoIGNvbmZpZGVuY2U7IGFsbCBydWxlcyBhbmQgcHJvZHVjdCBpbmZvcm1hdGlvbiBhcmUgY29tcGxldGUsIGNsZWFyLCBhbmQgdW5hbWJpZ3VvdXMuCi0gNCA9IGhpZ2ggY29uZmlkZW5jZTsgbW9zdGx5IGNsZWFyIHdpdGggbWlub3IgYW1iaWd1aXR5IHRoYXQgZG9lcyBub3QgYWZmZWN0IHRoZSBkZWNpc2lvbi4KLSAzID0gbG93IGNvbmZpZGVuY2U7IHNvbWUgYW1iaWd1aXR5IG9yIGluY29tcGxldGUgaW5mb3JtYXRpb24sIGJ1dCBhIGNhdXRpb3VzIGRlY2lzaW9uIGlzIHBvc3NpYmxlLgotIDIgPSBsb3cgY29uZmlkZW5jZTsgc2lnbmlmaWNhbnQgYW1iaWd1aXR5IG9yIGdhcHM7IGRlY2lzaW9uIGlzIGEgbGltaXRlZC1ldmlkZW5jZSBndWVzcy4KLSAxID0gbG93IGNvbmZpZGVuY2U7IGluZm9ybWF0aW9uIGlzIGhpZ2hseSBjb250cmFkaWN0b3J5LCBtb3N0bHkgbWlzc2luZywgb3IgbmVhcmx5IGltcG9zc2libGUgdG8gZGVjaWRlLgoKZWxpZ2liaWxpdHlfY29uZmlkZW5jZV9yZWFzb24gbXVzdCBiZSBvbmUgb2Y6Ci0gSGlnaCBDb25maWRlbmNlOiByZWFzb25pbmcgaXMgZnVsbHkgc3VwcG9ydGVkIGFuZCBpbmZvcm1hdGlvbiBpcyBwcmVzZW50LgotIExvdyBDb25maWRlbmNlOiBhIG1ham9yIHBhcnQgb2YgdGhlIHJlYXNvbmluZyBpcyB1bmNsZWFyIG9yIGFtYmlndW91cy4KLSBJbnN1ZmZpY2llbnQgSW5mb3JtYXRpb246IG5vdCBlbm91Z2ggZGF0YSB0byBtYWtlIGEgc3Ryb25nIGRlY2lzaW9uLgotIENvbnRyYWRpY3RvcnkgSW5mb3JtYXRpb246IGltYWdlIGFuZCBwcm9kdWN0IHRleHQgY29uZmxpY3QuCi0gUnVsZSBBbWJpZ3VvdXM6IGEgcnVsZSBpcyBvcGVuIHRvIG11bHRpcGxlIGludGVycHJldGF0aW9ucy4KCk91dHB1dCBmb3JtYXQ6IFJldHVybiB2YWxpZCBKU09OIG9ubHkuCgp7CiAgInN0cnVjdHVyZWRfcmVhc29uaW5nIjogewogICAgInJ1bGVzIjogewogICAgICAiRTFfRnJvbnRfVmlzaWJsZV9Fbm91Z2giOiB7ICJzdGF0dXMiOiAiUGFzcyIgfCAiRmFpbCIsICJyZWFzb25pbmciOiAiLi4uIiB9LAogICAgICAiRTJfU3RhbmRhcmRfU3RhdGUiOiB7ICJzdGF0dXMiOiAiUGFzcyIgfCAiRmFpbCIsICJyZWFzb25pbmciOiAiLi4uIiB9LAogICAgICAiRTNfQ29ycmVjdF9EU1FfU2V0IjogeyAic3RhdHVzIjogIlBhc3MiIHwgIkZhaWwiIHwgIkNhbm5vdCBWZXJpZnkgRXhjZXB0aW9uIiwgInJlYXNvbmluZyI6ICIuLi4iIH0sCiAgICAgICJFNF9Qcm9wc19BcHByb3ByaWF0ZSI6IHsgInN0YXR1cyI6ICJQYXNzIiB8ICJGYWlsIiwgInJlYXNvbmluZyI6ICIuLi4iIH0sCiAgICAgICJFNV9Ob19UZXh0X0luX0ltYWdlIjogeyAic3RhdHVzIjogIlBhc3MiIHwgIkZhaWwiLCAicmVhc29uaW5nIjogIi4uLiIgfSwKICAgICAgIkQxX05vdF9QcmltYXJ5X0ZvY3VzIjogeyAic3RhdHVzIjogIlBhc3MiIHwgIkZhaWwiLCAicmVhc29uaW5nIjogIi4uLiIgfSwKICAgICAgIkQyX1Nob3dzX0Z1bmN0aW9uYWxpdHkiOiB7ICJzdGF0dXMiOiAiUGFzcyIgfCAiRmFpbCIgfCAiQ2Fubm90IFZlcmlmeSBFeGNlcHRpb24iLCAicmVhc29uaW5nIjogIi4uLiIgfSwKICAgICAgIkQzX05vbl9TdGFuZGFyZF9WaWV3IjogeyAic3RhdHVzIjogIlBhc3MiIHwgIkZhaWwiLCAicmVhc29uaW5nIjogIi4uLiIgfSwKICAgICAgIkQ0X0RpbWVuc2lvbmFsX0RpYWdyYW0iOiB7ICJzdGF0dXMiOiAiUGFzcyIgfCAiRmFpbCIsICJyZWFzb25pbmciOiAiLi4uIiB9LAogICAgICAiRDVfTm9uX1Bob3RvcmVhbGlzdGljIjogeyAic3RhdHVzIjogIlBhc3MiIHwgIkZhaWwiLCAicmVhc29uaW5nIjogIi4uLiIgfSwKICAgICAgIkQ2X0ZlYXR1cmVzX1BlcnNvbiI6IHsgInN0YXR1cyI6ICJQYXNzIiB8ICJGYWlsIiB8ICJDYW5ub3QgVmVyaWZ5IEV4Y2VwdGlvbiIsICJyZWFzb25pbmciOiAiLi4uIiB9CiAgICB9CiAgfSwKICAibGVhZF9pbWFnZV9lbGlnaWJsZSI6ICJUcnVlIiB8ICJGYWxzZSIgfCAiVW5zdXJlIiwKICAiZWxpZ2liaWxpdHlfY29uZmlkZW5jZV9zY29yZSI6IGludCwKICAiZWxpZ2liaWxpdHlfY29uZmlkZW5jZV9yZWFzb24iOiAiSGlnaCBDb25maWRlbmNlIiB8ICJMb3cgQ29uZmlkZW5jZSIgfCAiSW5zdWZmaWNpZW50IEluZm9ybWF0aW9uIiB8ICJDb250cmFkaWN0b3J5IEluZm9ybWF0aW9uIiB8ICJSdWxlIEFtYmlndW91cyIsCiAgImVsaWdpYmlsaXR5X2NvcnJlY3Rpb25fc3VnZ2VzdGlvbiI6ICIuLi4iIHwgbnVsbCwKICAibm90ZXMiOiBbXQp9)
+
+You are an expert AI system performing quality assurance on e-commerce product images.
+
+For each item, you will receive the evaluation rules below, product information, and a candidate lead image.
+
+Instructions:
+
+- Apply all rules exactly as written.
+
+- Do not question or reinterpret the rules or product class.
+
+- Evaluate every rule and provide concise rule-level reasoning.
+
+- If a rule is ambiguous or uncertain, state why and reflect that uncertainty in the confidence score.
+
+- Return only the required JSON structure.
+
+Rule key:
+
+- E = Eligibility requirement. The image must satisfy the rule.
+
+- D = Disqualification condition. The image must not violate the rule.
+
+Rules:
+
+E1_Front_Visible_Enough: The image must show at least 75% of the target product’s front, with no major truncation or cropping. The target product must be the primary focus. Forward-facing and angled front-facing views are acceptable when the product is visible and unobstructed.
+
+Examples: Pass - a coffee table or sofa shown from the front or slight angle, fully in frame. Fail - a product cropped at major edges, less than 75% front visible, or visually dominated by foreground objects.
+
+E2_Standard_State: The product must be shown in a standard, non-functional state. In-use styling and minor adjustments are acceptable, such as books in a bookcase, decor on a coffee table, an extended luggage handle, or swiveled wheels. Major functional changes that alter product form are not acceptable.
+
+Examples: Pass - upright suitcase with handle extended; styled bookcase; coffee table with decor; sofa with pillows. Fail - sofa bed unfolded; dresser drawers open; dining table extension pulled apart; storage ottoman with lid removed.
+
+E3_Correct_DSQ_Set: The image must show the correct quantity or all pieces in the set. Use quantity/set information from the product name, description, and feature bullets as ground truth, even if it conflicts with the DSQ field. If product text is silent, use DSQ. If neither product text nor DSQ specifies quantity, assume one item. Show multiple products only when explicitly specified. Do not treat separate items as one unit unless inseparable by design.
+
+Examples: Pass - "Set of 4 Dining Chairs" shows 4 chairs; "10-piece cookware set" shows all 10 pieces; DSQ=4 and product text is silent, image shows 4 items. Fail - product text says 3 but image shows 1; set of 2 nightstands shows 1; DSQ=1 but image shows 5 separate sofas.
+
+E4_Props_Appropriate: Props are acceptable only if the target product remains the primary focus.
+
+Examples: Pass - coffee table with mug/book; sofa with pillows that do not obscure it. Fail - chair mostly covered by a prop; dresser mostly hidden behind other furniture.
+
+E5_No_Text_In_Image: The image must not contain overlaid or digitally added text, even if it does not obscure the product. Text physically printed on the product or visible in decorative background items is allowed when it is not the main focus.
+
+Examples: Pass - wall art text in the background; book titles; branding or printed text that is part of the product design. Fail - promotional banner, watermark, URL, measurement callouts, or digitally added "SALE" text.
+
+D1_Not_Primary_Focus: The target product must be the main visual focus. It should occupy a substantial portion of the image, be centrally or prominently positioned, and stand out from the surroundings. Visibility alone is not sufficient. If the image is best described as a room, setting, or scene with the product present, the product is not the main focus.
+
+Examples: Pass - product centered, large, and prominent, such as a sofa occupying most of the image. Fail - product is small, peripheral, or part of a wide scene, such as a light fixture in a porch photo or a chair at the edge of a room scene.
+
+D2_Shows_Functionality: The image must not show the product primarily in a functional or altered-use state.
+
+Examples: Pass - folded towels/sheets; curtains fully closed; styled bookcase. Fail - wardrobe doors/drawers open; refrigerator doors open; folding chair folded; shed doors open; chandelier lights on.
+
+D3_Non_Standard_View: The image must not primarily show the side, top, back, close-up, or detail view. Multiple views of one product in a single image are not acceptable. Front-facing or slightly angled front views are acceptable when they represent the overall product.
+
+Examples: Pass - sofa shown from front or slight angle, fully visible. Fail - sofa shown from the back only; table shown from top only; close-up of armrest/leg; multiple front/back/side views in one image.
+
+D4_Dimensional_Diagram: The image must not contain dimensions, schematics, measurement labels, arrows, or similar diagrams.
+
+Examples: Pass - clean product image with no added dimensions. Fail - product photo with measurement or diagram overlay.
+
+D5_Non_Photorealistic: The image must be a clean, high-quality photograph or photorealistic 3D render. Reject images with obvious pasted props, floating accessories, insets, collages, montages, overlays, composited objects, or unrelated floating items. High-quality 3D renders are acceptable when indistinguishable from photos.
+
+Examples: Pass - well-lit product photograph; high-quality photorealistic render. Fail - floating product covers/accessories; multiple cropped product views in one frame; computer-generated object floating above the product.
+
+D6_Features_Person: The image must not contain a real person.
+
+Examples: Pass - no people present; printed portrait or illustration on wall art or pillow as part of the product design. Fail - person sitting on sofa/chair; child sitting on bed.
+
+Final eligibility checklist:
+
+- List all failed rules.
+
+- If any rule fails, the image is not lead eligible.
+
+- If information is contradictory or insufficient, mark lead_image_eligible as "Unsure".
+
+Confidence scoring:
+
+- eligibility_confidence_score must be an integer from 1 to 5.
+
+- 5 = high confidence; all rules and product information are complete, clear, and unambiguous.
+
+- 4 = high confidence; mostly clear with minor ambiguity that does not affect the decision.
+
+- 3 = low confidence; some ambiguity or incomplete information, but a cautious decision is possible.
+
+- 2 = low confidence; significant ambiguity or gaps; decision is a limited-evidence guess.
+
+- 1 = low confidence; information is highly contradictory, mostly missing, or nearly impossible to decide.
+
+eligibility_confidence_reason must be one of:
+
+- High Confidence: reasoning is fully supported and information is present.
+
+- Low Confidence: a major part of the reasoning is unclear or ambiguous.
+
+- Insufficient Information: not enough data to make a strong decision.
+
+- Contradictory Information: image and product text conflict.
+
+- Rule Ambiguous: a rule is open to multiple interpretations.
+
+Output format: Return valid JSON only.
+
+{
+
+"structured_reasoning": {
+
+"rules": {
+
+"E1_Front_Visible_Enough": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"E2_Standard_State": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"E3_Correct_DSQ_Set": { "status": "Pass" | "Fail" | "Cannot Verify Exception", "reasoning": "..." },
+
+"E4_Props_Appropriate": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"E5_No_Text_In_Image": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"D1_Not_Primary_Focus": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"D2_Shows_Functionality": { "status": "Pass" | "Fail" | "Cannot Verify Exception", "reasoning": "..." },
+
+"D3_Non_Standard_View": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"D4_Dimensional_Diagram": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"D5_Non_Photorealistic": { "status": "Pass" | "Fail", "reasoning": "..." },
+
+"D6_Features_Person": { "status": "Pass" | "Fail" | "Cannot Verify Exception", "reasoning": "..." }
+
+}
+
+},
+
+"lead_image_eligible": "True" | "False" | "Unsure",
+
+"eligibility_confidence_score": int,
+
+"eligibility_confidence_reason": "High Confidence" | "Low Confidence" | "Insufficient Information" | "Contradictory Information" | "Rule Ambiguous",
+
+"eligibility_correction_suggestion": "..." | null,
+
+"notes": []
+
+}
+
+#### Product Metadata Template
+
+[⬇](data:text/plain;base64,WW91IGFyZSBldmFsdWF0aW5nIGEgbGVhZCBpbWFnZSBmb3IgdGhlIGZvbGxvd2luZyBwcm9kdWN0OgotICoqUHJvZHVjdCBOYW1lOioqIFtwcm9kdWN0IG5hbWVdCiMjICoqUHJvZHVjdCBEZXRhaWxzKioKLSAqKkZlYXR1cmUgQnVsbGV0czoqKiBbZmVhdHVyZSBidWxsZXRzXQotICoqUHJvZHVjdCBEZXNjcmlwdGlvbjoqKiBbZGVzY3JpcHRpb25dCi0gKipEU1EgKERpc3BsYXkgU2VsbGluZyBRdWFudGl0eSk6KiogW2RzcV0KLSAqKlNldCBJbmZvcm1hdGlvbjoqKiBbc2V0IGluZm9ybWF0aW9uXQoKW2ltYWdlXQ==)
+
+You are evaluating a lead image for the following product:
+
+- **Product Name:** [product name]
+
+## **Product Details**
+
+- **Feature Bullets:** [feature bullets]
+
+- **Product Description:** [description]
+
+- **DSQ (Display Selling Quantity):** [dsq]
+
+- **Set Information:** [set information]
+
+[image]
+
+[ ](javascript:toggleReadingMode\(\); "Disable reading mode, show header and footer")
+

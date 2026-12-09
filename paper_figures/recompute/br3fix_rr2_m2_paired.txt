@@ -1,0 +1,6 @@
+Claude own set ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']: +4.17 [+1.41, +6.99]
+mock own set (13): +1.13 [-1.47, +4.00]
+mock on Claude's set ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']: +1.74 [-0.48, +3.77]
+Claude on common ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']: +4.17 [+1.41, +6.99]
+mock on common: +1.74 [-0.48, +3.77]
+PAIRED mock minus Claude, common set: -2.43 [-6.03, +1.04]

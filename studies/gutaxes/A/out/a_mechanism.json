@@ -1,0 +1,271 @@
+{
+ "objective_terciles": {
+  "rows": 4139,
+  "A1_objective": [
+   -3.42,
+   -9.35,
+   2.44
+  ],
+  "A1_rating_same_rows": [
+   8.46,
+   2.54,
+   14.75
+  ],
+  "per_bench_objective": [
+   {
+    "bench": "financebench",
+    "n_hi": 714,
+    "n_lo": 894,
+    "used": true,
+    "weight": 714,
+    "gain_hi": 2.52,
+    "gain_lo": 8.61,
+    "diff": [
+     -6.09,
+     -13.94,
+     1.84
+    ]
+   },
+   {
+    "bench": "ppe",
+    "n_hi": 579,
+    "n_lo": 602,
+    "used": true,
+    "weight": 579,
+    "gain_hi": 18.65,
+    "gain_lo": 18.77,
+    "diff": [
+     -0.12,
+     -8.71,
+     8.43
+    ]
+   }
+  ],
+  "per_bench_rating": [
+   {
+    "bench": "financebench",
+    "n_hi": 525,
+    "n_lo": 627,
+    "used": true,
+    "weight": 525,
+    "gain_hi": 10.67,
+    "gain_lo": 2.55,
+    "diff": [
+     8.11,
+     1.52,
+     15.15
+    ]
+   },
+   {
+    "bench": "ppe",
+    "n_hi": 321,
+    "n_lo": 717,
+    "used": true,
+    "weight": 321,
+    "gain_hi": 18.38,
+    "gain_lo": 9.34,
+    "diff": [
+     9.04,
+     -2.07,
+     20.3
+    ]
+   }
+  ],
+  "gain_by_objective_tercile": {
+   "financebench:EASY": [
+    8.61,
+    2.22,
+    14.56
+   ],
+   "financebench:HARD": [
+    2.52,
+    -1.62,
+    7.8
+   ],
+   "financebench:MEDIUM": [
+    11.48,
+    6.05,
+    16.67
+   ],
+   "ppe:EASY": [
+    18.77,
+    12.13,
+    24.75
+   ],
+   "ppe:HARD": [
+    18.65,
+    12.44,
+    24.87
+   ],
+   "ppe:MEDIUM": [
+    17.15,
+    9.87,
+    24.11
+   ]
+  }
+ },
+ "legalbench_4_vs_2": {
+  "rows": 810,
+  "n4": 387,
+  "n2": 423,
+  "gain4": [
+   50.65,
+   47.29,
+   54.01
+  ],
+  "gain2": [
+   47.52,
+   43.74,
+   51.3
+  ],
+  "diff": [
+   3.13,
+   -1.89,
+   8.17
+  ],
+  "hard_share4": 0.0,
+  "hard_share2": 0.0,
+  "easy_share4": 0.14,
+  "easy_share2": 0.879
+ },
+ "ambiguity": {
+  "amb_group": {
+   "split": {
+    "rows": 480,
+    "gain": [
+     3.96,
+     -5.82,
+     13.99
+    ],
+    "hard_share": 0.167,
+    "easy_share": 0.2
+   },
+   "two_plus_unsure": {
+    "rows": 896,
+    "gain": [
+     -5.13,
+     -12.99,
+     2.24
+    ],
+    "hard_share": 0.152,
+    "easy_share": 0.259
+   },
+   "unanimous": {
+    "rows": 2196,
+    "gain": [
+     4.14,
+     -0.32,
+     8.4
+    ],
+    "hard_share": 0.169,
+    "easy_share": 0.366
+   }
+  },
+  "amb_hs3_abs_pref": {
+   "1.0": {
+    "rows": 375,
+    "gain": [
+     4.0,
+     -2.69,
+     10.58
+    ],
+    "hard_share": 0.032,
+    "easy_share": 0.344
+   },
+   "2.0": {
+    "rows": 564,
+    "gain": [
+     3.9,
+     -0.54,
+     8.38
+    ],
+    "hard_share": 0.08,
+    "easy_share": 0.191
+   },
+   "3.0": {
+    "rows": 261,
+    "gain": [
+     3.07,
+     -3.7,
+     9.41
+    ],
+    "hard_share": 0.034,
+    "easy_share": 0.287
+   }
+  },
+  "amb_wpb_gap": {
+   "1.0": {
+    "rows": 723,
+    "gain": [
+     -1.24,
+     -5.98,
+     3.39
+    ],
+    "hard_share": 0.017,
+    "easy_share": 0.008
+   },
+   "2.0": {
+    "rows": 240,
+    "gain": [
+     2.92,
+     -5.69,
+     11.11
+    ],
+    "hard_share": 0.037,
+    "easy_share": 0.0
+   },
+   "3.0": {
+    "rows": 24,
+    "gain": [
+     -20.83,
+     -44.44,
+     11.11
+    ],
+    "hard_share": 0.0,
+    "easy_share": 0.25
+   }
+  },
+  "mtbench_tie": {
+   "any tie": {
+    "rows": 606,
+    "gain": [
+     6.11,
+     1.38,
+     11.05
+    ],
+    "hard_share": 0.04
+   },
+   "no tie": {
+    "rows": 2781,
+    "gain": [
+     6.15,
+     3.77,
+     8.63
+    ],
+    "hard_share": 0.015
+   }
+  }
+ },
+ "control_processbench_q36_solve": {
+  "False": {
+   "rows": 1320,
+   "A1": [
+    8.33,
+    -3.27,
+    20.7
+   ],
+   "n_hard": 141,
+   "n_easy": 564
+  },
+  "True": {
+   "rows": 120,
+   "A1": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "n_hard": 18,
+   "n_easy": 69
+  }
+ }
+}

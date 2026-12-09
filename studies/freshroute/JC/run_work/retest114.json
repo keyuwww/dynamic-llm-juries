@@ -1,0 +1,40 @@
+{
+ "choice": {
+  "n": 200,
+  "answered": 200,
+  "failed": 0,
+  "in_tok": 143507,
+  "usd": 0.00718,
+  "in_tok_mean": 717.5,
+  "lat_p50": 0.0204,
+  "lat_p95": 0.037,
+  "models": [
+   "jev-1.14.0"
+  ],
+  "labels": {
+   "HOLISTIC": 36,
+   "MIXED": 18,
+   "REASONING": 146
+  },
+  "probs_sum_ok": true
+ },
+ "noul": {
+  "n": 200,
+  "answered": 200,
+  "failed": 0,
+  "in_tok": 113307,
+  "usd": 0.00567,
+  "in_tok_mean": 566.5,
+  "lat_p50": 0.0201,
+  "lat_p95": 0.0284,
+  "models": [
+   "jev-1.14.0"
+  ],
+  "p_check_in_range": true
+ },
+ "spend_logged_usd": 0.52053,
+ "via": "shopify",
+ "requested_model": "jev-latest",
+ "served_pin": "jev-1.14.0",
+ "ledger_JCRUN_usd": 0.520534
+}

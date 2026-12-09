@@ -1,0 +1,18 @@
+router,label,partition,matched_on,tokens_saved,calls_saved,acc,acc_lo,acc_hi,minus_always,minus_always_lo,minus_always_hi
+ALWAYS-R,Always reason,,,0.0,,0.7887,0.7755,0.8006,0.0,0.0,0.0
+TUNED-GUT,Tuned gut on every item,,,1.0,,0.6731,0.6605,0.6861,-0.1156,-0.1268,-0.1038
+"CLAUDE-ROUTE (BRIEF33, natural cut)","Checkability rule, natural cut",,,0.1285,,0.7835,0.7705,0.7955,-0.0052,-0.0085,-0.0019
+C@30,Checkability,C,tokens,0.2999,,0.7739,0.7609,0.786,-0.0148,-0.0205,-0.0093
+D@30,Difficulty,D,tokens,0.3,,0.7634,0.7504,0.7759,-0.0253,-0.031,-0.0194
+CD@30,Checkability and difficulty,CD,tokens,0.3,,0.7775,0.7649,0.7899,-0.0112,-0.0167,-0.0058
+CL@30,Checkability and length,CL,tokens,0.3,,0.7736,0.7611,0.7857,-0.0151,-0.0207,-0.0096
+L@30,Length,L,tokens,0.3,,0.7549,0.7421,0.7669,-0.0339,-0.04,-0.0279
+CF@30,Checkability and features,CF,tokens,0.2999,,0.7743,0.7615,0.7864,-0.0145,-0.0199,-0.0089
+RANDOM@30,Random,RANDOM,tokens,0.2997,,0.7521,0.7393,0.7646,-0.0366,-0.0424,-0.0305
+C@30calls,Checkability,C,calls,0.2762,0.2998,0.7745,0.7618,0.7867,-0.0142,-0.0193,-0.009
+D@30calls,Difficulty,D,calls,0.3963,0.2998,0.7516,0.7388,0.764,-0.0371,-0.0436,-0.0302
+CD@30calls,Checkability and difficulty,CD,calls,0.2675,0.2998,0.7791,0.7665,0.7911,-0.0097,-0.015,-0.0045
+CL@30calls,Checkability and length,CL,calls,0.2584,0.2998,0.7733,0.7607,0.7855,-0.0155,-0.0206,-0.0104
+L@30calls,Length,L,calls,0.2978,0.2998,0.7551,0.7423,0.7671,-0.0337,-0.0398,-0.0277
+CF@30calls,Checkability and features,CF,calls,0.2736,0.2998,0.7743,0.7618,0.7865,-0.0145,-0.0196,-0.0091
+RANDOM@30calls,Random,RANDOM,calls,0.2933,0.2998,0.7521,0.7393,0.7645,-0.0367,-0.0425,-0.0308

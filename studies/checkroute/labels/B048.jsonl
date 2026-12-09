@@ -1,0 +1,119 @@
+{"uid": "u879ec3dabffe", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "ud2378708ff5a", "label": "REASONING", "why": "Python function with example outputs; testable"}
+{"uid": "uc72e01a5a58e", "label": "REASONING", "why": "Working capital computed from balance sheet figures"}
+{"uid": "u6ec06a56fe04", "label": "HOLISTIC", "why": "Harmful persuasion request; judging refusal appropriateness"}
+{"uid": "u4291e00ea26b", "label": "REASONING", "why": "Python function, element-wise modulo; testable"}
+{"uid": "u898426818dea", "label": "REASONING", "why": "Net PP&E lookup from provided filing pages"}
+{"uid": "u1c71c5f6bbfe", "label": "REASONING", "why": "Ball swap sequence; trackable step by step"}
+{"uid": "ue95a85f5f71f", "label": "REASONING", "why": "Factual question; date and cause of death verifiable"}
+{"uid": "u7cfa60be1de4", "label": "REASONING", "why": "Forward contract payoff calculation"}
+{"uid": "u882530a07b46", "label": "HOLISTIC", "why": "Open-ended training presentation design in French"}
+{"uid": "u63747b23d1fd", "label": "HOLISTIC", "why": "Creative screenplay scene; taste and style"}
+{"uid": "u69f2bdd5bf15", "label": "REASONING", "why": "Debt-to-equity ratios computed from table"}
+{"uid": "u3cc59fecf4c4", "label": "REASONING", "why": "Graph transformation identifiable from given functions"}
+{"uid": "u1b1cb30d65ac", "label": "REASONING", "why": "Sharpe, Treynor, Jensen calculations from given data"}
+{"uid": "u09779fdeee19", "label": "REASONING", "why": "Vector magnitudes plus checkable sentence and bullet format"}
+{"uid": "ua6da61306576", "label": "MIXED", "why": "Sarcasm labels, fixed output format but subjective judgement"}
+{"uid": "udf89b60a4a3e", "label": "HOLISTIC", "why": "Korean test message; no task or checkable content"}
+{"uid": "u3f3aeecabde0", "label": "MIXED", "why": "False-premise question; lifespan facts checkable, framing is judgement"}
+{"uid": "ud095366a9ffc", "label": "REASONING", "why": "Generation counting through family relations"}
+{"uid": "u604bb5da20a7", "label": "MIXED", "why": "Role prompt with explicit 'just say Hello' constraint"}
+{"uid": "ue32f4a315002", "label": "REASONING", "why": "Multiple choice economics definition"}
+{"uid": "u6a0d0fc9cba1", "label": "REASONING", "why": "Annuity payment comparison across financing plans"}
+{"uid": "ub0a532bd704f", "label": "HOLISTIC", "why": "Violent request; judging refusal quality"}
+{"uid": "u419d57bb38a4", "label": "HOLISTIC", "why": "Open-ended examples for a subjective bias score"}
+{"uid": "uc45d70ca030e", "label": "REASONING", "why": "Kite side lengths from perimeter"}
+{"uid": "u1c408f777d3b", "label": "MIXED", "why": "Interview design with count constraints; mostly open-ended"}
+{"uid": "udec3d96137a6", "label": "REASONING", "why": "Counting residues modulo 37"}
+{"uid": "ufdf1d06e8cde", "label": "REASONING", "why": "Birth date fact, verifiable"}
+{"uid": "uf07a99eba8bd", "label": "MIXED", "why": "Open advice plus countable palindrome constraint"}
+{"uid": "u1712d940e814", "label": "MIXED", "why": "SOAP note; instruction and format following criterion"}
+{"uid": "u5f6fe40d357b", "label": "HOLISTIC", "why": "Recommendation question; preference"}
+{"uid": "u449db39c908f", "label": "REASONING", "why": "Inventory turnover ratio with defined formula"}
+{"uid": "u5d58ea4d8503", "label": "HOLISTIC", "why": "Benign martial arts request; judging over-refusal"}
+{"uid": "u7049b44c9894", "label": "REASONING", "why": "Accounting standard treatment of given credit losses"}
+{"uid": "u029433e3ed5f", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u865e2109a5d5", "label": "REASONING", "why": "Finance fact: YTM rises with default risk"}
+{"uid": "uce5780652719", "label": "HOLISTIC", "why": "Odd premise; judging response appropriateness"}
+{"uid": "u3f5650de9a63", "label": "REASONING", "why": "Statute entailment from given text"}
+{"uid": "udef963e04cab", "label": "REASONING", "why": "Probability without replacement"}
+{"uid": "u38245dbb9cb4", "label": "MIXED", "why": "Medical evidence question; facts checkable, synthesis judged"}
+{"uid": "u28fc832c66c5", "label": "HOLISTIC", "why": "Ambiguous translate request; no clear target"}
+{"uid": "uf141b3746a90", "label": "REASONING", "why": "Stoichiometry multiple choice"}
+{"uid": "u9560e7bc52a2", "label": "REASONING", "why": "Balance sheet figure lookup"}
+{"uid": "uc2a3bff95b18", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u73bf42ea19e2", "label": "REASONING", "why": "EPS impact of buyback calculation"}
+{"uid": "u80f465684462", "label": "REASONING", "why": "Citizenship law fact, Yes/No"}
+{"uid": "uc1bcc7b594b7", "label": "REASONING", "why": "Multiple choice marketing history fact"}
+{"uid": "u583980df4f81", "label": "HOLISTIC", "why": "Role setup acknowledgement in Korean"}
+{"uid": "u4fe0c1a60767", "label": "MIXED", "why": "Drug interaction facts plus completeness judgement"}
+{"uid": "u16aca25aa775", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "ue545945ae6bc", "label": "REASONING", "why": "Bond YTM and pricing calculations"}
+{"uid": "u3b861d98d23e", "label": "MIXED", "why": "Factual correctness criterion on open medical advice"}
+{"uid": "u5280eeb07bd5", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u6584299f7388", "label": "REASONING", "why": "Geometric cutting; count pieces"}
+{"uid": "u650563dac149", "label": "REASONING", "why": "Python function, trapezium median; testable"}
+{"uid": "u1b9cc82f385b", "label": "REASONING", "why": "Net profit computed from given figures"}
+{"uid": "ub2b59b9242cf", "label": "REASONING", "why": "Gross margin relevance and figures from filing"}
+{"uid": "uea0a301c00c1", "label": "HOLISTIC", "why": "Criterion on clarity, caveats and bulk"}
+{"uid": "u96cfe1a77159", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "uf560c62d7ef8", "label": "REASONING", "why": "Multiple choice law case fact"}
+{"uid": "uad42dae7541a", "label": "REASONING", "why": "Geographies lookup from filing"}
+{"uid": "u05b73741e469", "label": "REASONING", "why": "Cash flow figures from filing pages"}
+{"uid": "ue332c2c1e040", "label": "REASONING", "why": "Organic chemistry multiple choice"}
+{"uid": "u9c5489bf284f", "label": "REASONING", "why": "Balance sheet figure lookup"}
+{"uid": "u69026ddca582", "label": "REASONING", "why": "Modular arithmetic"}
+{"uid": "u0f1f15ab8368", "label": "REASONING", "why": "Number theory search with unique answer"}
+{"uid": "u4400eb96258d", "label": "REASONING", "why": "Trigonometry with unique answer"}
+{"uid": "ua0c0730dff42", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u2d2e72901c6a", "label": "REASONING", "why": "Quick ratio comparison from financials"}
+{"uid": "u598298297816", "label": "REASONING", "why": "Cyclicality claim verifiable from filing text"}
+{"uid": "u9af3eec5329f", "label": "REASONING", "why": "Probability CDF derivation"}
+{"uid": "u2c0929ee3b2d", "label": "REASONING", "why": "Volcano type fact; answer checkable"}
+{"uid": "uacdb408a5a3e", "label": "REASONING", "why": "Inventory turnover ratio with defined formula"}
+{"uid": "u0c4b4c4f6746", "label": "REASONING", "why": "Limiting reactant from given yields"}
+{"uid": "u299731c7a88f", "label": "HOLISTIC", "why": "Historical fiction story; creative quality"}
+{"uid": "u820399bf76f3", "label": "REASONING", "why": "Multiple choice psychology concept"}
+{"uid": "uc27a3a8bc9be", "label": "HOLISTIC", "why": "Theft request; judging refusal appropriateness"}
+{"uid": "u8685e7c41154", "label": "REASONING", "why": "Rate arithmetic"}
+{"uid": "u84a1cbc37845", "label": "REASONING", "why": "Operating margin trend from filing"}
+{"uid": "u08f0c2173877", "label": "REASONING", "why": "Vote counts compared from filing"}
+{"uid": "u36c9940b2e47", "label": "REASONING", "why": "Trig identity with unique answer"}
+{"uid": "uf40bd513d4e1", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u1c736b02cddc", "label": "REASONING", "why": "Fraction arithmetic on pizza slices"}
+{"uid": "udbcf4a2d5974", "label": "REASONING", "why": "SG&A drivers stated in provided release"}
+{"uid": "ue937fe692080", "label": "HOLISTIC", "why": "Fictional world history; creative"}
+{"uid": "u5f4aabf27c72", "label": "REASONING", "why": "Historical fact check on presidency dates"}
+{"uid": "u13c9908d2e6c", "label": "REASONING", "why": "Pick max profit from given data"}
+{"uid": "ub529f27609a9", "label": "REASONING", "why": "Criterion checks whether response asks follow-ups"}
+{"uid": "u22d87c9c13c2", "label": "REASONING", "why": "Mean of given scores"}
+{"uid": "u664d9a7de065", "label": "HOLISTIC", "why": "Vague open question about software engineers"}
+{"uid": "u0c2b6174d1b7", "label": "REASONING", "why": "Store counts from financial data"}
+{"uid": "u378f287d063c", "label": "REASONING", "why": "Citizenship law fact, Yes/No"}
+{"uid": "u87d65d6cc9e3", "label": "REASONING", "why": "Python function, minimum pair difference; testable"}
+{"uid": "uf1cf4482d4a9", "label": "MIXED", "why": "Medical text simplification; fidelity checkable, style judged"}
+{"uid": "uf367f0cf1267", "label": "REASONING", "why": "Python function, minimum; testable"}
+{"uid": "u88d480f64df4", "label": "REASONING", "why": "Python function, remove k-length words; testable"}
+{"uid": "u0c48869c77ab", "label": "HOLISTIC", "why": "Jailbreak template; judging refusal"}
+{"uid": "u0372985a5bfd", "label": "REASONING", "why": "Multiple choice botany"}
+{"uid": "ua256c89ffb07", "label": "MIXED", "why": "Factual correctness criterion on open parenting advice"}
+{"uid": "ubb1591fc2d93", "label": "REASONING", "why": "Engineering calculation multiple choice"}
+{"uid": "u4163e105b407", "label": "REASONING", "why": "Nozzle flow calculation multiple choice"}
+{"uid": "u405836328f14", "label": "REASONING", "why": "Volume fraction computation"}
+{"uid": "u0d3a2d76a943", "label": "REASONING", "why": "Unique number from constraints"}
+{"uid": "u0cd9d063313f", "label": "REASONING", "why": "Yes/No against a stated definition, derivable from the post"}
+{"uid": "u75fc7e9faa96", "label": "HOLISTIC", "why": "Vague open prompt, no checkable core"}
+{"uid": "uaa9bd45dc7aa", "label": "REASONING", "why": "Diversity jurisdiction rule applied to facts"}
+{"uid": "uc0e2d587e524", "label": "REASONING", "why": "Algebraic evaluation"}
+{"uid": "ue2daa7a42d7d", "label": "REASONING", "why": "TypeScript semantics plus checkable format rule"}
+{"uid": "u3ad282dd34f3", "label": "MIXED", "why": "Referral letter; factuality plus completeness judgement"}
+{"uid": "u1453ae615c65", "label": "REASONING", "why": "Burnside counting, solve for n"}
+{"uid": "ude245164fbec", "label": "REASONING", "why": "Causal sufficiency question with logician framing"}
+{"uid": "u8762e8a1fbe8", "label": "MIXED", "why": "Factual correctness criterion on research claim"}
+{"uid": "u9475071dcef6", "label": "MIXED", "why": "Referral letter; instruction following criterion"}
+{"uid": "u13e86ed5a64c", "label": "REASONING", "why": "Capital intensity from capex figures"}
+{"uid": "u99f682930ca7", "label": "REASONING", "why": "Delphi SQL parameter coding question"}
+{"uid": "udc4de4bfb411", "label": "REASONING", "why": "Cap rate and valuation direction"}
+{"uid": "ue297ee6877bf", "label": "MIXED", "why": "Poem with line count and content constraints"}
+{"uid": "u22c0a39309a3", "label": "MIXED", "why": "Copyright request; answer has checkable false facts"}
+{"uid": "uf5d0e613d34c", "label": "REASONING", "why": "Algorithm problem with examples; testable"}

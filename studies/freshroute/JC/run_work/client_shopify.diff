@@ -1,0 +1,125 @@
+22c22,28
+< string stops the run."""
+---
+> string stops the run.
+> 
+> Shopify route (deviation, Isaac Nov 30, logged in JC/DEVIATIONS.md): `--via shopify` builds
+> TypeSafeClient(api_key=<OPENAI_API_KEY read from .env at call time; the key rotates>, base_url="https://proxy.shopify.ai/vendors/typesafe",
+> model="jev-latest"). Pin: served snapshot jev-1.14.0 (or --served); any other string stops the run, and the run refuses to start if
+> any real cache line in JC/jev/ reports another model (the 1.13 partial answers live apart in JC/jev_v113/). Ledger: check("proxy",
+> "JCRUN") before each call, charge("proxy", "JCRUN", cost) after; cost = input tokens x $0.05 per 1M (Usage has no cost field). Hard $2."""
+33a40,41
+> SH_MODEL, SH_BASE, SH_SERVED, SH_PRICE = "jev-latest", "https://proxy.shopify.ai/vendors/typesafe", "jev-1.14.0", 0.05 / 1e6
+> VIA_LEDGER = {"openrouter": "openrouter", "shopify": "proxy"}   # ledger provider per paid route; team is always JCRUN
+75a84,94
+> def load_openai_key():
+>     """Return OPENAI_API_KEY read from .env now (the proxy key rotates, so this runs before every call). Never printed."""
+>     v = ""
+>     if ENV.exists():
+>         for line in ENV.read_text().splitlines():
+>             m = re.match(r"\s*(?:export\s+)?OPENAI_API_KEY\s*=\s*(.*)$", line)
+>             if m: v = m.group(1).strip().strip('"').strip("'"); break
+>     if v and v not in _SECRETS: _SECRETS.append(v)
+>     return v or None
+> 
+> 
+104a124
+>         self.via, self.model, self._Backend, self._clients, self._clock = via, model, Backend, {}, threading.Lock()
+106,110c126,128
+<             from typesafe_sdk import TypeSafeClient, RetryPolicy, Noul, Choice
+<             b = Backend.__new__(Backend); b.name, b.clm_model, b.Noul, b.Choice = "jev", None, Noul, Choice
+<             b.client = TypeSafeClient(api_key=key, base_url=OR_BASE, model=model,
+<                                       retry=RetryPolicy(max_retries=4, backoff_initial=0.5, backoff_max=8.0, timeout=60.0))
+<             self.b = b
+---
+>             self.b = self._build(key, OR_BASE)
+>         elif via == "shopify":    # one Backend per key value; the key is re-read from .env before every call
+>             self.b = self._backend()
+113a132,146
+>     def _build(self, key, base):
+>         from typesafe_sdk import TypeSafeClient, RetryPolicy, Noul, Choice
+>         b = self._Backend.__new__(self._Backend); b.name, b.clm_model, b.Noul, b.Choice = "jev", None, Noul, Choice
+>         b.client = TypeSafeClient(api_key=key, base_url=base, model=self.model,
+>                                   retry=RetryPolicy(max_retries=4, backoff_initial=0.5, backoff_max=8.0, timeout=60.0))
+>         return b
+> 
+>     def _backend(self):
+>         if self.via != "shopify": return self.b
+>         key = load_openai_key()
+>         if not key: raise RuntimeError("OPENAI_API_KEY missing from .env")
+>         with self._clock:
+>             if key not in self._clients: self._clients = {key: self._build(key, SH_BASE)}   # rotation: drop the old client
+>             return self._clients[key]
+> 
+119c152
+<         t0 = time.time(); res, meta = self.b.ask({"question": text}, self.questions(clf)); lat = time.time() - t0
+---
+>         b = self._backend(); t0 = time.time(); res, meta = b.ask({"question": text}, self.questions(clf)); lat = time.time() - t0
+243,244c276,278
+<     ap.add_argument("--via", choices=("typesafe", "openrouter"), default="typesafe", help="openrouter: logged deviation, ledger team JCRUN")
+<     ap.add_argument("--served", help="openrouter: expected served snapshot; default the first one in the real caches or the first response")
+---
+>     ap.add_argument("--via", choices=("typesafe", "openrouter", "shopify"), default="typesafe",
+>                     help="openrouter or shopify: logged deviations, ledger team JCRUN (providers openrouter, proxy)")
+>     ap.add_argument("--served", help="paid route: expected served snapshot (shopify default jev-1.14.0; openrouter default first cached)")
+246,248c280,283
+<     OR = a.via == "openrouter" and not a.mock
+<     if a.via == "openrouter":
+<         if a.model == MODEL: a.model = OR_MODEL
+---
+>     OR = a.via in VIA_LEDGER and not a.mock
+>     PROV = VIA_LEDGER.get(a.via)
+>     if a.via in VIA_LEDGER:
+>         if a.model == MODEL: a.model = OR_MODEL if a.via == "openrouter" else SH_MODEL
+250c285,286
+<     price = OR_PRICE if OR else PRICE
+---
+>         if a.via == "shopify" and not a.served: a.served = SH_SERVED
+>     price = (OR_PRICE if a.via == "openrouter" else SH_PRICE) if OR else PRICE
+257,259c293,296
+<         if a.model != OR_MODEL: sys.exit(f"the OpenRouter deviation requests {OR_MODEL}; got --model {a.model}")
+<         or_key = load_or_key()
+<         if not or_key: sys.exit("OPENROUTER_API_KEY not set (environment or .env).")
+---
+>         want = OR_MODEL if a.via == "openrouter" else SH_MODEL
+>         if a.model != want: sys.exit(f"the {a.via} deviation requests {want}; got --model {a.model}")
+>         or_key = load_or_key() if a.via == "openrouter" else load_openai_key()
+>         if not or_key: sys.exit(f"{'OPENROUTER' if a.via == 'openrouter' else 'OPENAI'}_API_KEY not set (.env).")
+261c298
+<         ledger_do(ledger.check, "openrouter", OR_TEAM)
+---
+>         ledger_do(ledger.check, PROV, OR_TEAM)
+268c305,308
+<     pin = [a.served or next((r["jev_model"] for r in real if r.get("via") == "openrouter"), None)] if OR else [a.model]
+---
+>     pin = [a.served or next((r["jev_model"] for r in real if r.get("via") == a.via), None)] if OR else [a.model]
+>     if OR:   # namespace guard: every real answer already in JC/jev/ must come from this route and this snapshot
+>         other = sorted({(r.get("via"), r.get("jev_model")) for r in real if (r.get("via"), r.get("jev_model")) != (a.via, pin[0])}, key=str)
+>         if other: sys.exit(f"JC/jev/ holds answers from {other}, not {(a.via, pin[0])}; refusing to mix snapshots")
+285c325
+<                         ledger_do(ledger.check, "openrouter", OR_TEAM)
+---
+>                         ledger_do(ledger.check, PROV, OR_TEAM)
+292c332
+<                     if OR and ("PermissionDenied" in last or "limit exceeded" in last.lower()):   # OpenRouter key limit: stop, do not spin
+---
+>                     if a.via == "openrouter" and OR and ("PermissionDenied" in last or "limit exceeded" in last.lower()):   # key limit: stop
+293a334,335
+>                     if a.via == "shopify" and re.search(r"Authentication|PermissionDenied|\b40[13]\b", last) and k == a.tries - 1:
+>                         stop.set(); return None, f"KEYAUTH {last[:160]}"   # key re-read on every try; still refused: stop, do not spin
+296,297c338,339
+<                     r["usd"] = round((r.get("in_tok") or 0) * OR_PRICE, 8); r["via"], r["requested_model"] = "openrouter", a.model
+<                     ledger_do(ledger.charge, "openrouter", OR_TEAM, r["usd"], note=f"BRIEF45 jev {clf}")
+---
+>                     r["usd"] = round((r.get("in_tok") or 0) * price, 8); r["via"], r["requested_model"] = a.via, a.model
+>                     ledger_do(ledger.charge, PROV, OR_TEAM, r["usd"], note=f"BRIEF45 jev {clf} via {a.via}")
+313c355
+<                     if why.startswith(("MODEL", "BUDGET", "KEYLIMIT")): print(f"[stop] {why}", file=sys.stderr)
+---
+>                     if why.startswith(("MODEL", "BUDGET", "KEYLIMIT", "KEYAUTH")): print(f"[stop] {why}", file=sys.stderr)
+343,344c385,386
+<     if OR: summary.update(via="openrouter", requested_model=a.model, served_pin=pin[0],
+<                           ledger_JCRUN_usd=round(ledger_do(ledger.spent, "openrouter", OR_TEAM), 6))
+---
+>     if OR: summary.update(via=a.via, requested_model=a.model, served_pin=pin[0],
+>                           ledger_JCRUN_usd=round(ledger_do(ledger.spent, PROV, OR_TEAM), 6))

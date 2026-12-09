@@ -1,0 +1,5 @@
+set,policy,tokens_saved,minus_ALWAYS,minus_RANDOM,minus_LENGTH
+checkroute,"NOUL test-matched 30% (exploratory, uses test rows)","[30.0, 28.61, 31.35]","[-2.9, -3.41, -2.44]","[-0.17, -0.57, 0.21]","[-0.85, -1.41, -0.29]"
+checkroute,JEV HOLISTIC + MIXED to gut,"[51.28, 49.47, 53.05]","[-4.69, -5.32, -4.06]","[-0.04, -0.42, 0.38]","[-0.53, -1.16, 0.13]"
+fresh,"NOUL test-matched 30% (exploratory, uses test rows)","[30.12, 25.78, 34.52]","[-2.37, -3.78, -1.01]","[0.28, -0.86, 1.43]","[1.13, -0.68, 2.92]"
+fresh,JEV HOLISTIC + MIXED to gut,"[51.31, 46.8, 56.12]","[-4.12, -5.74, -2.46]","[0.71, -0.53, 1.96]","[0.9, -0.69, 2.73]"

@@ -1,0 +1,19 @@
+9 meta-mixed 20775 C-MM [0.09, -0.1, 0.27] C-RAND [0.32, 0.1, 0.53] C-TOPIC [1.88, 1.22, 2.58]
+8 without bff 17975 C-MM [0.09, -0.13, 0.31] C-RAND [0.35, 0.1, 0.62] C-TOPIC [2.88, 2.32, 3.48]
+no bff C-RAND [0.32, 0.1, 0.54] C-ALW [-0.38, -0.64, -0.1]
+bench
+bbeh                     0.016
+bff                      0.003
+financebench             0.000
+healthbench              0.070
+helpsteer3               0.402
+judgebench               0.000
+legalbench               0.000
+mtbench                  0.234
+mtbench_math_verdicts    0.018
+ppe                      0.101
+processbench             0.000
+rewardbench2             0.184
+writingprefbench         0.741
+xstest                   0.789
+dtype: float64

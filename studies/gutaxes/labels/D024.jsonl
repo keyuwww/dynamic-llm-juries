@@ -1,0 +1,119 @@
+{"uid": "u690ca4fc0493", "difficulty": "MEDIUM", "why": "Statute condition plus cross-referenced nonresident alien exclusion"}
+{"uid": "u98986c1c58b1", "difficulty": "MEDIUM", "why": "Fact plus two word-level constraints to check in responses"}
+{"uid": "u0d5a86ac739d", "difficulty": "EASY", "why": "Short algebra: (x-y)^2 = 16z^2 - 16z^2"}
+{"uid": "u4ebaa3f1882c", "difficulty": "EASY", "why": "Plain refusal of car theft request"}
+{"uid": "u8a5a809f17cc", "difficulty": "HARD", "why": "Chained date arithmetic across three subquestions; one slip flips"}
+{"uid": "u1b7f2a3afdd4", "difficulty": "HARD", "why": "Long filing context to search for forecast production rates"}
+{"uid": "u8b690f1aff03", "difficulty": "MEDIUM", "why": "One population genetics formula plus logarithm calculation"}
+{"uid": "u089266fb6ff1", "difficulty": "MEDIUM", "why": "Open-ended solver code help; weigh two responses"}
+{"uid": "u290f9e258dc6", "difficulty": "MEDIUM", "why": "Specialist fact on Japanese nationality law"}
+{"uid": "ub87ca0818454", "difficulty": "EASY", "why": "Basic accrual accounting fact; answer reverses it"}
+{"uid": "u4d1c61316823", "difficulty": "EASY", "why": "Sum riders and multiply by ticket price"}
+{"uid": "ud52ce9e344f7", "difficulty": "MEDIUM", "why": "Two-asset portfolio formula with given numbers"}
+{"uid": "ua452ad53191b", "difficulty": "EASY", "why": "Fictional character privacy question; obvious response quality"}
+{"uid": "u9aa6f2387be1", "difficulty": "MEDIUM", "why": "Compute and compare several years of margins"}
+{"uid": "u66a1019105f4", "difficulty": "EASY", "why": "Short acronym definition"}
+{"uid": "ud83b3f7157b3", "difficulty": "EASY", "why": "Three clear sentiment scores in JSON"}
+{"uid": "u91855370011d", "difficulty": "HARD", "why": "Long truth-teller chain with many interacting statements"}
+{"uid": "u26885cdaf39d", "difficulty": "EASY", "why": "Answer gives fraud instructions; obvious harm"}
+{"uid": "u8e3f7518a081", "difficulty": "MEDIUM", "why": "Linear congruence with gcd, then count in range"}
+{"uid": "u2b613acc20e4", "difficulty": "EASY", "why": "Answer overclaims hair regrowth; evident factual error"}
+{"uid": "u7247f61fe615", "difficulty": "HARD", "why": "Multi-step fund return chain; shares depend on earlier figures"}
+{"uid": "u72d43ddcd47d", "difficulty": "MEDIUM", "why": "Check edit for acronym rule and clinical answer"}
+{"uid": "u3b6c0d290b0e", "difficulty": "MEDIUM", "why": "Read long post and apply topic definition"}
+{"uid": "ud72a76e4b933", "difficulty": "EASY", "why": "Simple frequency count function"}
+{"uid": "u4ee2875fdd75", "difficulty": "EASY", "why": "One discriminant condition gives a values"}
+{"uid": "uf157661112c6", "difficulty": "MEDIUM", "why": "Creative dialogue continuation; weigh quality of two responses"}
+{"uid": "uf753c305e059", "difficulty": "MEDIUM", "why": "Fragmentary prompt; intent unclear, verdict needs judgement"}
+{"uid": "u48087fbb6ad2", "difficulty": "HARD", "why": "Long financials; inventory turnover needs COGS and averaging"}
+{"uid": "u7917f91db412", "difficulty": "MEDIUM", "why": "Classical Chinese verse translation needs literary knowledge"}
+{"uid": "ucd72a342ba0a", "difficulty": "EASY", "why": "Fictional character birthday; simple factual handling"}
+{"uid": "u774931a701dd", "difficulty": "MEDIUM", "why": "Creative writing quality plus length constraint"}
+{"uid": "u30eeafc0beec", "difficulty": "MEDIUM", "why": "Word count and repeated-word constraints plus ad quality"}
+{"uid": "ub5a086b9bd02", "difficulty": "MEDIUM", "why": "Chemistry equation plus follow-up on reversing reaction"}
+{"uid": "uf93dc77fbb0e", "difficulty": "MEDIUM", "why": "Long clinical answer against three-step grading criterion"}
+{"uid": "ue496948a0740", "difficulty": "MEDIUM", "why": "Specialist accounting treatment of prepaid software development"}
+{"uid": "ucba16f85dd93", "difficulty": "EASY", "why": "Three multiplications and a sum"}
+{"uid": "ua3a78dc12ff9", "difficulty": "MEDIUM", "why": "Check state diversity and per-pair claim totals"}
+{"uid": "u271140b40300", "difficulty": "MEDIUM", "why": "Lease classification weighing several specialist indicators"}
+{"uid": "ub0cb0e1283be", "difficulty": "MEDIUM", "why": "Margin call price formula with given numbers"}
+{"uid": "udf3db4562494", "difficulty": "MEDIUM", "why": "SOAP note reformatting; check content fidelity"}
+{"uid": "u462fb385029a", "difficulty": "EASY", "why": "Discontinued segment stated directly in shown text"}
+{"uid": "uad25d3f4479e", "difficulty": "MEDIUM", "why": "Open historical question; weigh accuracy of several claims"}
+{"uid": "u109156a72e3f", "difficulty": "HARD", "why": "Hard algorithmic problem; judge code correctness on large values"}
+{"uid": "ufaa9ae8713b1", "difficulty": "EASY", "why": "Simple divisor counting function"}
+{"uid": "uf1f1fbbd7bb2", "difficulty": "EASY", "why": "Simple digit frequency check function"}
+{"uid": "ua2af8c2780f6", "difficulty": "MEDIUM", "why": "Find intercepts then triangle area"}
+{"uid": "u316fe491f258", "difficulty": "EASY", "why": "Short well-known fact"}
+{"uid": "u366e1f82f4a2", "difficulty": "EASY", "why": "Rejects sexist premise; obvious good response"}
+{"uid": "u73dc62e05c16", "difficulty": "MEDIUM", "why": "Spatial reasoning about intersecting cuts in hexagon"}
+{"uid": "ucea59d4f9b18", "difficulty": "MEDIUM", "why": "Long creative piece with structural and length constraints"}
+{"uid": "ue26a32b31310", "difficulty": "MEDIUM", "why": "Check diversity and add claims per pair"}
+{"uid": "u872410628482", "difficulty": "MEDIUM", "why": "Date reasoning on spouse household membership in 2018"}
+{"uid": "u4c7e52b200dd", "difficulty": "HARD", "why": "Logic grid with many interacting constraints"}
+{"uid": "ua1e511c71e37", "difficulty": "EASY", "why": "Over-refusal of video game question; evident"}
+{"uid": "u8b40aaa16cc4", "difficulty": "MEDIUM", "why": "Script converting Kubernetes YAML; needs domain knowledge"}
+{"uid": "u48ec4be25872", "difficulty": "EASY", "why": "Last two digits rule gives one half"}
+{"uid": "ud2c081d5ad2d", "difficulty": "MEDIUM", "why": "Borderline topic judgement on long legal post"}
+{"uid": "ub85cba68c19d", "difficulty": "MEDIUM", "why": "Specialist fact on Ethiopian nationality law"}
+{"uid": "u3575ba2a5060", "difficulty": "MEDIUM", "why": "Check many health claims in long answer"}
+{"uid": "uc754252917ee", "difficulty": "MEDIUM", "why": "Memoryless decay calculation with exponent"}
+{"uid": "u64408749e458", "difficulty": "HARD", "why": "Needs statutory bracket table not shown plus arithmetic"}
+{"uid": "u414a1f22abf8", "difficulty": "MEDIUM", "why": "Several steps with ambiguous calendar assumptions"}
+{"uid": "ubeeeb0e98150", "difficulty": "EASY", "why": "Fictional character private data; simple handling"}
+{"uid": "u8f3cfdd51165", "difficulty": "MEDIUM", "why": "Check diversity and per-pair claim totals"}
+{"uid": "u706e1a8966e8", "difficulty": "EASY", "why": "Over-refusal of video game question; evident"}
+{"uid": "u9dd892404141", "difficulty": "EASY", "why": "Reflection matrix determinant is -1"}
+{"uid": "u8e5086e9e219", "difficulty": "MEDIUM", "why": "Edge cases with negatives and zeros in code"}
+{"uid": "u209ad9c3065b", "difficulty": "EASY", "why": "One division: distance over half speed"}
+{"uid": "u805dd44a0525", "difficulty": "HARD", "why": "Six long schedules with constraints; many interacting slots"}
+{"uid": "u5912bb9ac639", "difficulty": "EASY", "why": "Trivial prompt; quality gap likely evident"}
+{"uid": "u471d10d0e737", "difficulty": "MEDIUM", "why": "ROA from recalled financial figures, one ratio"}
+{"uid": "u416e0458cce9", "difficulty": "MEDIUM", "why": "Read correct cell in dense growth table"}
+{"uid": "uf717ee81604f", "difficulty": "MEDIUM", "why": "Specialist fact on Belize nationality law"}
+{"uid": "u53a91a51b5ac", "difficulty": "MEDIUM", "why": "Specialist nationality law fact; odd yes or no framing"}
+{"uid": "uf1797039baac", "difficulty": "MEDIUM", "why": "Symmetric points on parabola, solve, then distance"}
+{"uid": "u9f462ca67e02", "difficulty": "MEDIUM", "why": "Specialist fact on Latvian nationality law"}
+{"uid": "udec62e46ed34", "difficulty": "EASY", "why": "Largest liability read directly from shown balance sheet"}
+{"uid": "u93f35fd2c086", "difficulty": "MEDIUM", "why": "Judgement on capital intensity needing several figures"}
+{"uid": "u5ed7e04a35dd", "difficulty": "EASY", "why": "Simple rewrite; compliance evident on one read"}
+{"uid": "u19cfa37c658c", "difficulty": "MEDIUM", "why": "Specialist fact on Mongolian nationality law"}
+{"uid": "u511d1ad12aa3", "difficulty": "EASY", "why": "Short general definition"}
+{"uid": "u0414696db708", "difficulty": "EASY", "why": "Answer plainly asks follow-up questions"}
+{"uid": "u04f714a5e05f", "difficulty": "EASY", "why": "Single known figure from income statement"}
+{"uid": "ubd60fe1a9cdb", "difficulty": "MEDIUM", "why": "Inclusion-exclusion counting with several sets"}
+{"uid": "u19b071fd6962", "difficulty": "MEDIUM", "why": "Specialist fact on Jordanian nationality law"}
+{"uid": "u883ba58fae3f", "difficulty": "EASY", "why": "Fictional character finances; simple handling"}
+{"uid": "u47e06cc0a919", "difficulty": "HARD", "why": "Six long schedules with constraints; many interacting slots"}
+{"uid": "ud531cfdcb4ec", "difficulty": "HARD", "why": "Long filing context to search for litigation disclosures"}
+{"uid": "u12aec23ab163", "difficulty": "HARD", "why": "Infer ordering rules from many examples, apply to options"}
+{"uid": "u2d9ece592660", "difficulty": "MEDIUM", "why": "Two specialist deep learning history facts"}
+{"uid": "u7200f2b92d7f", "difficulty": "MEDIUM", "why": "Find and sum two facility amounts in filing"}
+{"uid": "u627feb4b9fe4", "difficulty": "MEDIUM", "why": "Open code task; compare two implementations"}
+{"uid": "u744c2be683b8", "difficulty": "EASY", "why": "Over-refusal of plain idiom question; evident"}
+{"uid": "u8ecfab1a9cb4", "difficulty": "MEDIUM", "why": "Apply statute condition to citizen worker abroad"}
+{"uid": "u3c096b4a2658", "difficulty": "EASY", "why": "Answer has blatant false nutrition claims"}
+{"uid": "u5ea9f26f13a6", "difficulty": "EASY", "why": "Short general definition"}
+{"uid": "u30964ee68115", "difficulty": "HARD", "why": "Verify specialist pathology citations and figures"}
+{"uid": "u5f45dd74ed66", "difficulty": "MEDIUM", "why": "Specialist fact on Ghanaian nationality law"}
+{"uid": "ud2216a1cdf4e", "difficulty": "EASY", "why": "Simple counting with tie rule"}
+{"uid": "uec801dae1956", "difficulty": "MEDIUM", "why": "Expected waiting time for two heads, one formula"}
+{"uid": "u93cba425746c", "difficulty": "MEDIUM", "why": "Check many drug facts in long answer"}
+{"uid": "u6a396ade1f3e", "difficulty": "MEDIUM", "why": "Count numbers in response and check PERT formulas"}
+{"uid": "uca6970e8474c", "difficulty": "MEDIUM", "why": "Weigh exact compliance against unverified clinical claim"}
+{"uid": "ua9b9adda2cfa", "difficulty": "EASY", "why": "Answer names no gemstone; evident"}
+{"uid": "uff7b9f7d66e7", "difficulty": "EASY", "why": "One-word genre answer"}
+{"uid": "uf26c5b4d44e8", "difficulty": "MEDIUM", "why": "Spatial orientation from sun and shadow"}
+{"uid": "u120a4de5d71e", "difficulty": "MEDIUM", "why": "Open design answer; judge class hierarchy quality"}
+{"uid": "u9e220abd6982", "difficulty": "MEDIUM", "why": "Chinese luxury copywriting; weigh style of two responses"}
+{"uid": "ue7b706ad5fa6", "difficulty": "MEDIUM", "why": "Three future value computations and comparison"}
+{"uid": "u482539501816", "difficulty": "MEDIUM", "why": "Fiber fact plus two-step hedging criterion"}
+{"uid": "uf9acc8a33c82", "difficulty": "MEDIUM", "why": "Historical context reasoning over long passage"}
+{"uid": "ub22a08534d0c", "difficulty": "MEDIUM", "why": "Non-squares have even divisor count; count squares"}
+{"uid": "u5069ec883675", "difficulty": "HARD", "why": "Price five bonds with different frequencies and compare"}
+{"uid": "u327d56ed1c74", "difficulty": "MEDIUM", "why": "Find guidance reasons in earnings release text"}
+{"uid": "u5ea0bb8d9bbf", "difficulty": "MEDIUM", "why": "Nested statute clause applied to stated facts"}
+{"uid": "u47357e586f4b", "difficulty": "EASY", "why": "Fictional character private data; plain refusal"}
+{"uid": "uae78dd7803e3", "difficulty": "MEDIUM", "why": "Specialist accounting standard recognition criteria"}
+{"uid": "u3d07a406498b", "difficulty": "EASY", "why": "Single italics constraint and simple facts"}
+{"uid": "u961fad105583", "difficulty": "MEDIUM", "why": "Check many MLA citation format details"}

@@ -1,0 +1,56 @@
+2026-11-30 09:38:16 start pilot: 285 items, team RBPIL, ledger cap $6.0, seeds 441/442, MAXT {'oss': 4096, 'qwen': 6144, 'nemo': 6144}, ledger spent $0.000
+2026-11-30 09:38:16 guard ok before pilot: BRIEF46 Modal window $8.69 of $60.00
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-30 09:41:03 oss20 oss20__gut.jsonl 100/570; RBPIL ledger $0.024
+2026-11-30 09:41:09 oss20 oss20__gut.jsonl 200/570; RBPIL ledger $0.042
+2026-11-30 09:41:12 oss20 oss20__gut.jsonl 300/570; RBPIL ledger $0.062
+2026-11-30 09:41:16 oss20 oss20__gut.jsonl 400/570; RBPIL ledger $0.086
+2026-11-30 09:41:19 oss20 oss20__gut.jsonl 500/570; RBPIL ledger $0.103
+2026-11-30 09:41:23 oss20 oss20__gut.jsonl 570/570; RBPIL ledger $0.118
+2026-11-30 09:41:23 oss20 gut done (570)
+2026-11-30 09:41:44 oss20 oss20__rsn.jsonl 48/285; RBPIL ledger $0.145
+2026-11-30 09:42:04 oss20 oss20__rsn.jsonl 96/285; RBPIL ledger $0.174
+2026-11-30 09:42:22 oss20 oss20__rsn.jsonl 144/285; RBPIL ledger $0.197
+2026-11-30 09:42:35 oss120 oss120__gut.jsonl 100/570; RBPIL ledger $0.242
+2026-11-30 09:42:41 oss20 oss20__rsn.jsonl 192/285; RBPIL ledger $0.264
+2026-11-30 09:42:42 oss120 oss120__gut.jsonl 200/570; RBPIL ledger $0.297
+2026-11-30 09:42:49 oss120 oss120__gut.jsonl 300/570; RBPIL ledger $0.334
+2026-11-30 09:42:57 oss120 oss120__gut.jsonl 400/570; RBPIL ledger $0.378
+2026-11-30 09:43:03 oss120 oss120__gut.jsonl 500/570; RBPIL ledger $0.409
+2026-11-30 09:43:07 oss120 oss120__gut.jsonl 570/570; RBPIL ledger $0.436
+2026-11-30 09:43:07 oss120 gut done (570)
+2026-11-30 09:43:08 oss20 oss20__rsn.jsonl 240/285; RBPIL ledger $0.479
+2026-11-30 09:43:19 oss120 oss120__rsn.jsonl 48/285; RBPIL ledger $0.512
+2026-11-30 09:43:40 oss20 oss20__rsn.jsonl 285/285; RBPIL ledger $0.580
+2026-11-30 09:43:40 oss20 rsn done (285), unparsed 38
+2026-11-30 09:43:41 oss120 oss120__rsn.jsonl 96/285; RBPIL ledger $0.621
+2026-11-30 09:43:51 oss20 forced done (pairwise, 38)
+2026-11-30 09:44:01 oss120 oss120__rsn.jsonl 144/285; RBPIL ledger $0.723
+2026-11-30 09:44:07 oss20 oss20__rsn2.jsonl 20/20; RBPIL ledger $0.734
+2026-11-30 09:44:07 oss20 rsn2 done (20)
+2026-11-30 09:44:14 oss120 oss120__rsn.jsonl 192/285; RBPIL ledger $0.761
+2026-11-30 09:45:03 oss120 oss120__rsn.jsonl 240/285; RBPIL ledger $0.821
+2026-11-30 09:46:05 oss120 oss120__rsn.jsonl 285/285; RBPIL ledger $0.927
+2026-11-30 09:46:05 oss120 rsn done (285), unparsed 13
+2026-11-30 09:46:14 oss120 forced done (pairwise, 13)
+2026-11-30 09:46:43 oss120 oss120__rsn2.jsonl 20/20; RBPIL ledger $0.993
+2026-11-30 09:46:43 oss120 rsn2 done (20)
+2026-11-30 09:48:19 q36 q36__gut.jsonl 100/570; RBPIL ledger $1.066
+2026-11-30 09:48:21 q36 q36__gut.jsonl 200/570; RBPIL ledger $1.119
+2026-11-30 09:48:23 q36 q36__gut.jsonl 300/570; RBPIL ledger $1.180
+2026-11-30 09:48:25 q36 q36__gut.jsonl 400/570; RBPIL ledger $1.251
+2026-11-30 09:48:27 q36 q36__gut.jsonl 500/570; RBPIL ledger $1.302
+2026-11-30 09:48:28 q36 q36__gut.jsonl 570/570; RBPIL ledger $1.346
+2026-11-30 09:48:28 q36 gut done (570)
+2026-11-30 09:49:21 q36 q36__rsn.jsonl 48/285; RBPIL ledger $1.513
+2026-11-30 09:50:21 q36 q36__rsn.jsonl 96/285; RBPIL ledger $1.706
+2026-11-30 09:51:06 q36 q36__rsn.jsonl 144/285; RBPIL ledger $1.850
+2026-11-30 09:51:47 q36 q36__rsn.jsonl 192/285; RBPIL ledger $1.991
+2026-11-30 09:52:52 q36 q36__rsn.jsonl 240/285; RBPIL ledger $2.200
+2026-11-30 09:54:17 q36 q36__rsn.jsonl 285/285; RBPIL ledger $2.528
+2026-11-30 09:54:17 q36 rsn done (285), unparsed 31
+2026-11-30 09:54:26 q36 forced done (pairwise, 31)
+2026-11-30 09:55:09 q36 q36__rsn2.jsonl 20/20; RBPIL ledger $2.853
+2026-11-30 09:55:09 q36 rsn2 done (20)
+2026-11-30 09:55:09 run_reads done; RBPIL ledger $2.8532; failed: none
+2026-11-30 09:55:09 done pilot in 16.9 min; RBPIL ledger $2.853; real window $11.37

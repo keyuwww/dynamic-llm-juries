@@ -1,0 +1,12 @@
+830
+CLAUDE-MM [0.56, -0.86, 1.91]
+CLAUDE-META [0.24, -1.35, 1.7]
+CLAUDE-RANDOM [1.23, 0.08, 2.34]
+META-RANDOM@CLAUDE [0.99, -0.26, 2.24]
+META tok share 0.1310605432016816 claude 0.12003885938710035
+rows differing claude vs meta 0.2
+label       HOLISTIC  MIXED  REASONING
+meta_class                            
+CHECK              0      0        352
+HOL               79     63         34
+OTHER             69    104        129

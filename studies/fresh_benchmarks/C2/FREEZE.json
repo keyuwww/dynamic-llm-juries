@@ -1,0 +1,24 @@
+{
+ "written": "2026-11-25 01:32:34",
+ "note": "written before any C2 judge read; fake-data analysis run in out_fake/",
+ "item_table": {
+  "overturn/gutpaper/promote/C2/data/items.jsonl": "3dac4a6bec83acfceb5db3550ebc032c6ce305f89a8094c8817727cef51ab459",
+  "overturn/gutpaper/promote/C2/data/item_table.parquet": "a7ddec786c741584b5088087a9f97be44a7f3614a88c3e223b61041774da06a1",
+  "overturn/gutpaper/promote/C2/data/filter_counts.json": "7e8fa07150d7a226c44b1c34631f0d858c049fa697ccc0734ecadc8105c74184"
+ },
+ "prompt_builder": {
+  "overturn/sweep/kit/kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "overturn/research/OV07_work/run_new.py": "4725f8157e27a750c589ca93e537a959acd0d3ef90fb94575f3e5bea5dc295f4",
+  "overturn/v2/lib/sampling.py": "a64745a680848f0e396740dfbfc887f32764652b4b66b3a585dcbabe25dfd65a"
+ },
+ "build_script": {
+  "overturn/gutpaper/promote/C2/build.py": "f3d3ff47055f241acb585c70562fb2b283c9287937ec1293a7fd333621e76e4a"
+ },
+ "run_script": {
+  "overturn/gutpaper/promote/C2/run.py": "ad5cfdbf159d4bcead4f497251ece17f3ea3d05fe67433612ceb4e87d7f0a2c0"
+ },
+ "analysis_script": {
+  "overturn/gutpaper/promote/C2/analyze.py": "cf100875a6a7874af741edcdb199e19d128800527e8124d2acc0ad9bebe81f8b"
+ },
+ "fake_results": "CONFIRMED"
+}

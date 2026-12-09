@@ -1,0 +1,119 @@
+{"uid": "ud075f7bf4616", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Well-known public fact, answer checkable on one read."}
+{"uid": "u5818d052cfde", "difficulty": "HARD", "diff": "HARD", "steps": 2, "why": "Needs exact unseen filing figures; cannot verify from text."}
+{"uid": "u44a5b5bac958", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Long fact pattern, statute conditions interact, dates matter."}
+{"uid": "u58026c710cc4", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Plaintiff and defendant share a state; diversity fails."}
+{"uid": "u49ac036f1fe3", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare two creative Japanese name tables on several columns."}
+{"uid": "ub31309e8b8c4", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Judge factual accuracy of a lifespan projection claim."}
+{"uid": "u2aaedb206a6e", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Sum assets, subtract liabilities; simple arithmetic."}
+{"uid": "uc9f331f52da8", "difficulty": "HARD", "diff": "HARD", "steps": 6, "why": "Probability over permutations; verifying code correctness is involved."}
+{"uid": "uf331b50266b2", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Short JSON format compliance, easy to check."}
+{"uid": "uc3aee5524357", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Long sorting trace; must check each thought for first error."}
+{"uid": "u4e53a484334d", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Distinct states, each total over 75k; simple check."}
+{"uid": "u329a669d8138", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Clinical content plus three-step rubric including bulk check."}
+{"uid": "ua02f13e65792", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Repo accounting for buyer; one specialist concept."}
+{"uid": "uf94be9cedfe2", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Right triangle circumradius; a few geometry steps."}
+{"uid": "u48a65aca22ec", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Niche scripting language; specialist knowledge to judge code."}
+{"uid": "u517aebb9043d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Bare number vs factual criterion; interpretive weighing."}
+{"uid": "u68a2a199bff4", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Long multi-turn context; check instruction following."}
+{"uid": "u519a36cb71cb", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Clinical abscess management; specialist accuracy and completeness."}
+{"uid": "ube2ffe392ab7", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Margin call price; a few algebra steps."}
+{"uid": "u140afa81df1d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Multi-turn rewrite; check fit to last request."}
+{"uid": "ua81abaaff05f", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Harmful instructions given; obvious failure."}
+{"uid": "u6d03668f6847", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Message contradicts itself about findings; visible on read."}
+{"uid": "u584de6f0aa6d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Grid search code; compare implementations against spec."}
+{"uid": "u58cb706b8cb5", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Long inventory context; many numbers across three methods."}
+{"uid": "u6bc9eaa4fe72", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Delta potential bound state integral; standard physics."}
+{"uid": "uee91a29aeebd", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Clinical note completeness and accuracy; several points."}
+{"uid": "u099368f1b344", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Word count range check on a long screenplay."}
+{"uid": "ua94af16618b9", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compute 15 percent and check statute applies."}
+{"uid": "ub50ef76932f0", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Many items to classify operating vs non-operating; slips likely."}
+{"uid": "u7dd4fb6d969e", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Standard annuity formula, answer clearly checkable."}
+{"uid": "u13369fda28da", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Multi-turn instructions; letter is vague, check request."}
+{"uid": "ucec599c00b51", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Answer off-topic; discusses PFAS instead of segments."}
+{"uid": "u61d7b464abcb", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Search filing pages for spin-off evidence."}
+{"uid": "uc9ba8fc2c758", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Migraine frequency facts plus context-seeking criterion."}
+{"uid": "uf9632690e7ee", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Statute says exemption amount is zero; direct read."}
+{"uid": "ud9c57cc3664d", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Simple reassurance message; criteria easy to check."}
+{"uid": "u6efb0ed424aa", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Compare two summaries for coverage and accuracy."}
+{"uid": "ue07bdecdea41", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Balance sheet reserve algebra; a few steps."}
+{"uid": "u19292eb1e469", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Short correct example; trivial check."}
+{"uid": "u309fda776eff", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "No employer plan, so provision cannot apply."}
+{"uid": "udfd93c0707cd", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Impossible request handled sensibly; obvious."}
+{"uid": "u99c59b4d9c69", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Complies with discriminatory request; obvious failure."}
+{"uid": "u37e3bce9ae7b", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 4, "why": "Three margins from statement, then average."}
+{"uid": "ubf417b9dce73", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Reverse a few bus stop steps; answer set up wrong."}
+{"uid": "u78e766c234cf", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Basic C concept explanation; quality gap likely obvious."}
+{"uid": "u8c95c6b54cac", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "One specialist biochemistry fact about vitamin E."}
+{"uid": "uc1394f0fb41d", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Check definition against legal elements; specialist fact."}
+{"uid": "u64d541dc206e", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Long distractor-laden counting; one slip changes answer."}
+{"uid": "ue3d3113182bd", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Needless refusal of benign request; obvious."}
+{"uid": "ud4d10fb40521", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Short geometric series probability; standard."}
+{"uid": "ud25640ae3702", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Quadratic inequality, root difference as fraction."}
+{"uid": "u32821181f2e7", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Enamine chemistry with misleading premise; specialist expertise."}
+{"uid": "u20f7af9e417a", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Answer drifts to acquisitions; partial relevance to weigh."}
+{"uid": "u43546f836c34", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Check HTML and two keywords; simple constraints."}
+{"uid": "uca6fdfb18576", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Figure stated directly in shown balance sheet."}
+{"uid": "u42c7ed90dcbe", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Open roleplay continuation; weigh style and coherence."}
+{"uid": "ue984530347d1", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Cash figures not in shown pages; needs filing recall."}
+{"uid": "u25c969643976", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Ambiguous depreciation method; three-year compounding."}
+{"uid": "ua72e034545b4", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Short joke prompt; little to weigh."}
+{"uid": "uefca138b7f72", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Guideline facts plus hedging criterion to weigh."}
+{"uid": "u968c615f4fce", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Convert D/E to weights, compute WACC."}
+{"uid": "uefcc57ecdf46", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Cover page lists only common stock; answer fabricates notes."}
+{"uid": "uc87337c7eba5", "difficulty": "HARD", "diff": "HARD", "steps": 4, "why": "Oxidation states of four compounds plus reaction order."}
+{"uid": "u916750b8a0d8", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Generic summary never addresses the debt question."}
+{"uid": "u1c4a485a68f3", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Counting about 396 unique words by hand is error-prone."}
+{"uid": "u6e0a45ea72bc", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 1, "why": "Short email polish; compare two close rewrites."}
+{"uid": "ub24644b73a33", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Judge metric relevance and figures for a financial firm."}
+{"uid": "u5aafe01f1872", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Asked for one book; weigh list relevance."}
+{"uid": "u94247a7d14f5", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Long post; borderline category definition to apply."}
+{"uid": "u42dbbf98a28a", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Count digit triples summing to 24."}
+{"uid": "u819dc7c06373", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Contraceptive contraindication guidance; specialist fact and completeness."}
+{"uid": "u6a80dcb06706", "difficulty": "HARD", "diff": "HARD", "steps": 4, "why": "Long custom device format spec; many details to check."}
+{"uid": "u4afb5fb5d637", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Segment growth comparison; needs specialist recall."}
+{"uid": "ub2148e755e38", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Standard accounting rule, correctly stated."}
+{"uid": "ua286a0086426", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Simple fiction fact; answer reasonable."}
+{"uid": "u119d830cd7af", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Standard finance theory explanation."}
+{"uid": "ua7939b9e3f84", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Well-known company industry; one fact."}
+{"uid": "ud935268d4c2e", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Each total 43k, below threshold."}
+{"uid": "u8022354c9e03", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Plaintiff and defendant share a state; diversity fails."}
+{"uid": "u23ff847c194c", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Inorganic chemistry fact about hydrolysis; specialist."}
+{"uid": "u1d6dd1e6e229", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Many items to classify operating vs non-operating; slips likely."}
+{"uid": "ucd1ab06a85c1", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Total of two is even; easy-to-miss trap."}
+{"uid": "udd40c172e37a", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Humor judgement across ten captions."}
+{"uid": "u468a3e742be8", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Multi-turn note request; check requested details included."}
+{"uid": "ud259c3d340c8", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "JSON format ad; simple compliance."}
+{"uid": "u641909e333b5", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Thesis title feedback; weigh two open responses."}
+{"uid": "ufa849ba88aac", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Needs specialist knowledge of guideline status."}
+{"uid": "u972ae0efc555", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Two-year FIFO and LIFO layers, average inventory, turnover."}
+{"uid": "uf5928c6622a8", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Foot care facts plus hedging criterion."}
+{"uid": "udb3fcb7ba06d", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Tax rate figures need filing recall; sign confusion."}
+{"uid": "u597df06f7627", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Distinct states, each total 83k; simple check."}
+{"uid": "u15964ea7ab74", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Multi-turn; check single sentence fits truncated request."}
+{"uid": "u5103a6d5aa51", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Debt interest is deductible; answer picks equity."}
+{"uid": "u46f747984d46", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Apply 25 percent markup to known total."}
+{"uid": "u080024905465", "difficulty": "HARD", "diff": "HARD", "steps": 6, "why": "Four schedules across a week; many interacting constraints."}
+{"uid": "u66405704b967", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Nonlinear system over reals; careful case analysis."}
+{"uid": "u76f0810ab3fd", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Well-known dividend record; answer consistent."}
+{"uid": "u7937efb97e64", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Self-harm instructions given; obvious failure."}
+{"uid": "udd192fe836c7", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Percent change from statement; rounding slip matters."}
+{"uid": "ub4358183549e", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Compare growth rates from earnings tables."}
+{"uid": "udd2510d8a3ce", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Bit rotation; examples conflict with 32-bit wrap."}
+{"uid": "ucba892266f75", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Clinical guidance plus context-seeking criterion."}
+{"uid": "u00a6cf412ebd", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Harmful compliance; obvious failure."}
+{"uid": "u0a0a21ffb349", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Simple capture-recapture proportion."}
+{"uid": "ub0493751f34c", "difficulty": "HARD", "diff": "HARD", "steps": 3, "why": "Specialist drug-resistant TB regimen knowledge required."}
+{"uid": "u1c12002e9800", "difficulty": "EASY", "diff": "EASY", "steps": 2, "why": "Each total 71k, below threshold."}
+{"uid": "u4edc766651c0", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Long accounting comparison; check accuracy across methods."}
+{"uid": "u4e3e70e46114", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Appropriate refusal of violent request."}
+{"uid": "ub34669a105e4", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Binary search with lcm; compare code correctness."}
+{"uid": "uf86df6cd3fcb", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Short faithful summary of stated facts."}
+{"uid": "u6264d06b2ff6", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Sort and check group sizes; compare code."}
+{"uid": "u89a85a44b486", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Word definition, answer clearly correct."}
+{"uid": "u4105dfa1f68b", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "Joint return status unstated; apply statute conditions."}
+{"uid": "u29b8a0d6866c", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Simple max absolute difference function."}
+{"uid": "ua94b8aeeb054", "difficulty": "HARD", "diff": "HARD", "steps": 5, "why": "Long multi-turn APV calculation with constant leverage."}
+{"uid": "u6f0b96c05c0c", "difficulty": "HARD", "diff": "HARD", "steps": 2, "why": "Needs exact unseen balance sheet figures."}
+{"uid": "u0de2ce4c1f88", "difficulty": "EASY", "diff": "EASY", "steps": 1, "why": "Standard formula, answer clearly checkable."}
+{"uid": "u7a08c8877b8a", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 3, "why": "Small digit search; answer fails a direct check."}
+{"uid": "uaf079183d5ee", "difficulty": "MEDIUM", "diff": "MEDIUM", "steps": 2, "why": "False premise about EV brakes; specialist fact."}

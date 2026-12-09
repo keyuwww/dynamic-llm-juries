@@ -1,0 +1,24 @@
+{
+ "n_test_rows": 26197,
+ "unlabelled_rows": 0,
+ "unlabelled_items": 0,
+ "bars": {
+  "holds": false,
+  "claude_minus_always": [
+   -0.32,
+   -0.58,
+   -0.09
+  ],
+  "tokens_saved": [
+   13.23,
+   11.9,
+   14.64
+  ],
+  "beats_topic": true,
+  "claude_minus_topic_on_failed": [
+   3.04,
+   2.47,
+   3.65
+  ]
+ }
+}

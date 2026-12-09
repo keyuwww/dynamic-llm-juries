@@ -1,0 +1,37 @@
+{
+ "questions": 7908,
+ "question_tokens_o200k": 1487717,
+ "question_tokens_mean": 188.1,
+ "calibration": {
+  "source": "overturn/pivot/team/repo/experiments/jev_bff/jev_bff_results/items.csv",
+  "n_calls": 915,
+  "fit_intercept": 273.0,
+  "fit_slope": 1.0836,
+  "ratio_billed_to_counted": 1.3206,
+  "r2": 0.9752,
+  "billed_mean": 1521.0,
+  "counted_mean": 1151.8
+ },
+ "choice": {
+  "counted_tokens": 3170625,
+  "counted_mean": 400.9,
+  "est_billed_tokens": 5594573,
+  "est_usd_full": 0.235,
+  "est_usd_raw_count": 0.1332,
+  "est_usd_pilot40": 0.00122
+ },
+ "noul": {
+  "counted_tokens": 2237481,
+  "counted_mean": 282.9,
+  "est_billed_tokens": 4583418,
+  "est_usd_full": 0.1925,
+  "est_usd_raw_count": 0.094,
+  "est_usd_pilot40": 0.001
+ },
+ "est_usd_main": 0.4275,
+ "est_usd_retest": 0.0108,
+ "est_usd_para": 0.0058,
+ "est_usd_total": 0.4441,
+ "est_usd_total_2x_margin": 0.8881,
+ "cap_usd": 5.0
+}

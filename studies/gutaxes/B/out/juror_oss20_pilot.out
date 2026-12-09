@@ -1,0 +1,40 @@
+2026-11-25 14:31:39 oss20 G0 start 240 jobs, blocks 0, resumed 0 2026-11-25 14:31:39 before oss20 G0 meter_spend 74.681 program 18.610 GXB_ledger 0.0000 cap 35.00
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-25 14:34:07 oss20 G0 oss20__G0.jsonl 100/240; GXB ledger $0.018
+2026-11-25 14:34:11 oss20 G0 oss20__G0.jsonl 200/240; GXB ledger $0.175
+2026-11-25 14:34:16 oss20 G0 oss20__G0.jsonl 240/240; GXB ledger $0.348
+2026-11-25 14:34:16 oss20 G0 done 240, off-class 0
+2026-11-25 14:34:16 oss20 G0 2026-11-25 14:34:16 after oss20 G0 meter_spend 75.155 program 19.084 GXB_ledger 0.3477 cap 35.00
+2026-11-25 14:34:16 oss20 G1 start 240 jobs, blocks 240, resumed 0 2026-11-25 14:34:16 before oss20 G1 meter_spend 75.155 program 19.084 GXB_ledger 0.3760 cap 35.00
+2026-11-25 14:34:21 oss20 G1 oss20__G1.jsonl 100/240; GXB ledger $0.540
+2026-11-25 14:34:25 oss20 G1 oss20__G1.jsonl 200/240; GXB ledger $0.565
+2026-11-25 14:34:27 oss20 G1 oss20__G1.jsonl 240/240; GXB ledger $0.574
+2026-11-25 14:34:27 oss20 G1 done 240, off-class 0
+2026-11-25 14:34:27 oss20 G1 2026-11-25 14:34:27 after oss20 G1 meter_spend 75.155 program 19.084 GXB_ledger 0.5741 cap 35.00
+2026-11-25 14:34:27 oss20 Gpl start 216 jobs, blocks 216, resumed 0 2026-11-25 14:34:27 before oss20 Gpl meter_spend 75.155 program 19.084 GXB_ledger 0.5741 cap 35.00
+2026-11-25 14:34:29 oss20 Gpl oss20__Gpl.jsonl 100/216; GXB ledger $0.592
+2026-11-25 14:34:30 oss20 Gpl oss20__Gpl.jsonl 200/216; GXB ledger $0.617
+2026-11-25 14:34:31 oss20 Gpl oss20__Gpl.jsonl 216/216; GXB ledger $0.621
+2026-11-25 14:34:31 oss20 Gpl done 216, off-class 0
+2026-11-25 14:34:31 oss20 Gpl 2026-11-25 14:34:31 after oss20 Gpl meter_spend 75.155 program 19.084 GXB_ledger 0.6209 cap 35.00
+2026-11-25 14:34:31 oss20 R0 start 150 jobs, blocks 0, resumed 0 2026-11-25 14:34:31 before oss20 R0 meter_spend 75.155 program 19.084 GXB_ledger 0.6209 cap 35.00
+2026-11-25 14:34:51 oss20 R0 oss20__R0.jsonl 48/150; GXB ledger $0.876
+2026-11-25 14:35:14 oss20 R0 oss20__R0.jsonl 96/150; GXB ledger $1.055
+2026-11-25 14:35:55 oss20 R0 oss20__R0.jsonl 144/150; GXB ledger $1.347
+2026-11-25 14:36:11 oss20 R0 oss20__R0.jsonl 150/150; GXB ledger $1.352
+2026-11-25 14:36:14 oss20 R0 done 150, unparsed 2, length 2
+2026-11-25 14:36:14 oss20 R0 2026-11-25 14:36:14 after oss20 R0 meter_spend 75.629 program 19.558 GXB_ledger 1.3590 cap 35.00
+2026-11-25 14:36:14 oss20 R1 start 150 jobs, blocks 150, resumed 0 2026-11-25 14:36:14 before oss20 R1 meter_spend 75.629 program 19.558 GXB_ledger 1.3590 cap 35.00
+2026-11-25 14:36:19 oss20 R1 oss20__R1.jsonl 48/150; GXB ledger $1.371
+2026-11-25 14:36:31 oss20 R1 oss20__R1.jsonl 96/150; GXB ledger $1.456
+2026-11-25 14:37:10 oss20 R1 oss20__R1.jsonl 144/150; GXB ledger $1.789
+2026-11-25 14:37:15 oss20 R1 oss20__R1.jsonl 150/150; GXB ledger $1.825
+2026-11-25 14:37:17 oss20 R1 done 150, unparsed 2, length 2
+2026-11-25 14:37:17 oss20 R1 2026-11-25 14:37:17 after oss20 R1 meter_spend 75.867 program 19.796 GXB_ledger 1.8364 cap 35.00
+2026-11-25 14:37:17 oss20 Rpl start 138 jobs, blocks 138, resumed 0 2026-11-25 14:37:17 before oss20 Rpl meter_spend 75.867 program 19.796 GXB_ledger 1.8364 cap 35.00
+2026-11-25 14:37:25 oss20 Rpl oss20__Rpl.jsonl 48/138; GXB ledger $1.875
+2026-11-25 14:37:46 oss20 Rpl oss20__Rpl.jsonl 96/138; GXB ledger $1.932
+2026-11-25 14:38:26 oss20 Rpl oss20__Rpl.jsonl 138/138; GXB ledger $2.151
+2026-11-25 14:38:27 oss20 Rpl done 138, unparsed 1, length 1
+2026-11-25 14:38:27 oss20 Rpl 2026-11-25 14:38:27 after oss20 Rpl meter_spend 76.103 program 20.032 GXB_ledger 2.1548 cap 35.00
+2026-11-25 14:38:27 oss20 all cells done pilot

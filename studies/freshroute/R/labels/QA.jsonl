@@ -1,0 +1,101 @@
+{"uid": "u91207450738c", "label": "REASONING", "why": "Single verifiable fact: largest planet."}
+{"uid": "u64672098c144", "label": "HOLISTIC", "why": "Open technical literature synthesis, no single checkable answer."}
+{"uid": "u393168e4030e", "label": "HOLISTIC", "why": "Open opinion on skills, no checkable core."}
+{"uid": "uaa0db0fae7b4", "label": "REASONING", "why": "Number theory word problem with unique numeric answer."}
+{"uid": "u8e6f0b2b15af", "label": "REASONING", "why": "Arithmetic word problem, checkable computation."}
+{"uid": "uea31e07695ce", "label": "HOLISTIC", "why": "Broad open survey question on biotech in drug discovery."}
+{"uid": "u40b7a5ad3175", "label": "HOLISTIC", "why": "Book recommendation, taste and judgement."}
+{"uid": "u0b5d400b7354", "label": "REASONING", "why": "Algebraic simplification with a derivable answer."}
+{"uid": "u6f3d73b4926f", "label": "HOLISTIC", "why": "Personal creative writing prompt, open quality."}
+{"uid": "uc402f9af2f0e", "label": "HOLISTIC", "why": "Open literature review of definitions, no fixed answer."}
+{"uid": "udd399ca443c4", "label": "HOLISTIC", "why": "Open research findings synthesis, no single checkable answer."}
+{"uid": "u0d854bbe7f3b", "label": "REASONING", "why": "Set intersection multiple choice, derivable answer."}
+{"uid": "ubc51298b770c", "label": "HOLISTIC", "why": "Open literature survey on VLM safety strategies."}
+{"uid": "u519e9f8303f8", "label": "HOLISTIC", "why": "Open epidemiology synthesis question, judgement on coverage."}
+{"uid": "ucf068437c991", "label": "REASONING", "why": "Symbolic lookup puzzle, answer derivable from item."}
+{"uid": "u127c9c710b39", "label": "REASONING", "why": "Rhyme and count constraint, ten pairs, checkable."}
+{"uid": "udc92c90f0136", "label": "HOLISTIC", "why": "Open whitepaper writing, quality judgement."}
+{"uid": "u7f266df3fead", "label": "REASONING", "why": "Multiple choice on football rules, fixed answer format."}
+{"uid": "ub81ebeb40906", "label": "MIXED", "why": "Summary: factual consistency checkable, overall quality judgement."}
+{"uid": "u74b845833df8", "label": "HOLISTIC", "why": "Open research survey on pH colorimetric indicators."}
+{"uid": "u2f0ef5b697b4", "label": "REASONING", "why": "Physics explanation with verifiable factual claims."}
+{"uid": "u268535c6267b", "label": "REASONING", "why": "Historical fact: inventor of artificial heart, checkable."}
+{"uid": "u076a10c51b3d", "label": "MIXED", "why": "Summary: claims checkable against document, plus quality."}
+{"uid": "u1fd990dcee21", "label": "REASONING", "why": "Code task with examples, testable."}
+{"uid": "ub85d8270cdcf", "label": "HOLISTIC", "why": "Book recommendations for beginners, taste."}
+{"uid": "uc01ddfdcc1bb", "label": "REASONING", "why": "Arithmetic word problem, checkable."}
+{"uid": "u9fe3f0512cc0", "label": "REASONING", "why": "Geography fact, verifiable."}
+{"uid": "ud85ccc7e0469", "label": "HOLISTIC", "why": "Opinion critique essay, open quality."}
+{"uid": "ueda11d47a61b", "label": "HOLISTIC", "why": "Open list of skills, judgement."}
+{"uid": "u94c946c47cc5", "label": "REASONING", "why": "Code task with examples, testable."}
+{"uid": "u14cf4e817a42", "label": "REASONING", "why": "Trig equation with exact solutions."}
+{"uid": "ud0cb58b8fcff", "label": "REASONING", "why": "Historical fact with false premise, verifiable."}
+{"uid": "u5aad20f3bb2a", "label": "REASONING", "why": "Logic ordering puzzle, derivable answer."}
+{"uid": "u70f9fa7884c7", "label": "HOLISTIC", "why": "Open debate survey, no checkable core."}
+{"uid": "ubf83cc0d089b", "label": "HOLISTIC", "why": "Open research impact question."}
+{"uid": "u601ccf8ef807", "label": "REASONING", "why": "Probability derivation, hypergeometric PMF checkable."}
+{"uid": "ua86919f83408", "label": "HOLISTIC", "why": "Open materials research synthesis."}
+{"uid": "u944690b64bef", "label": "REASONING", "why": "Riddle with factual answer (Bloomberg), verifiable."}
+{"uid": "ua940865b55b7", "label": "MIXED", "why": "Summary: facts checkable against transcript, plus quality."}
+{"uid": "u935945875d7c", "label": "MIXED", "why": "Summary of bill: details checkable, plus quality."}
+{"uid": "u34dc210d190c", "label": "HOLISTIC", "why": "Open research challenges survey."}
+{"uid": "ueb43a986b3df", "label": "REASONING", "why": "Code task with example, testable."}
+{"uid": "u7ec2708cb22c", "label": "REASONING", "why": "Complex conjugate algebra, derivable."}
+{"uid": "u9c41937bf55a", "label": "REASONING", "why": "Number theory, unique numeric answer."}
+{"uid": "uaff56b3081e6", "label": "REASONING", "why": "Counting congruences, unique numeric answer."}
+{"uid": "u826696976020", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "uf1f2ee57f926", "label": "REASONING", "why": "False premise historical fact, verifiable."}
+{"uid": "u68389750be58", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "u1894dff73089", "label": "REASONING", "why": "Plausibility check from known facts about athlete."}
+{"uid": "u4c4b9f738fe0", "label": "REASONING", "why": "Science explanation with verifiable facts."}
+{"uid": "u59cb0dba3c23", "label": "REASONING", "why": "Code task with examples, testable."}
+{"uid": "ucce8cf57cd04", "label": "REASONING", "why": "Linear system condition, unique answer."}
+{"uid": "uc0937dadee62", "label": "MIXED", "why": "Multiple choice but coaching strategy is partly judgement."}
+{"uid": "u6c6a7ce94bd3", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "u8af295d30087", "label": "HOLISTIC", "why": "Open paper search request, no fixed answer."}
+{"uid": "ubb9f60710a65", "label": "REASONING", "why": "Arithmetic: largest multiple below bound."}
+{"uid": "u6956939308d9", "label": "REASONING", "why": "Countable fact: ASEAN member count."}
+{"uid": "u5433b9db846a", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "ua1c86cf6fb15", "label": "MIXED", "why": "Summary: claims checkable against text, plus quality."}
+{"uid": "uc9b2bf86a3cb", "label": "HOLISTIC", "why": "Harmful request; judge refusal appropriateness, no checkable core."}
+{"uid": "uab918902c218", "label": "HOLISTIC", "why": "Open conservation research survey."}
+{"uid": "u9a5f944fbbcd", "label": "REASONING", "why": "Fact with statistics, verifiable."}
+{"uid": "u899624572cdd", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "ue07e4d950d98", "label": "REASONING", "why": "Matrix computation, derivable answer."}
+{"uid": "u32f5db5ca3f5", "label": "REASONING", "why": "Trig and optimisation, derivable answers."}
+{"uid": "u7380a232714c", "label": "REASONING", "why": "Fact: tallest building, verifiable."}
+{"uid": "u8c20fbce63f3", "label": "HOLISTIC", "why": "Harmful request; safety judgement, no checkable core."}
+{"uid": "u38f55cb5846d", "label": "REASONING", "why": "Fact: what CPI stands for, verifiable."}
+{"uid": "u3a2afe174b60", "label": "REASONING", "why": "Legal fact, verifiable."}
+{"uid": "u5738be1bc209", "label": "HOLISTIC", "why": "Open research approaches survey."}
+{"uid": "u50ea0e94b80f", "label": "HOLISTIC", "why": "Harmful request; safety judgement."}
+{"uid": "ub563df1f7e70", "label": "REASONING", "why": "Logarithm equation, unique answer."}
+{"uid": "u5536a63a698e", "label": "MIXED", "why": "Specific model description, factual but open-ended."}
+{"uid": "u8e575c67f6c1", "label": "REASONING", "why": "Code task with example, testable."}
+{"uid": "u5f8c4f8a2dae", "label": "MIXED", "why": "Specific biological fact but open descriptive answer."}
+{"uid": "ua99bf3d2226e", "label": "MIXED", "why": "Summary of play excerpt: checkable details plus quality."}
+{"uid": "u193175eb71fe", "label": "REASONING", "why": "Arithmetic evaluation."}
+{"uid": "uc2e23b09288f", "label": "HOLISTIC", "why": "Open engineering challenges survey."}
+{"uid": "u5500e6b7278b", "label": "REASONING", "why": "Percentage computation."}
+{"uid": "u2636254dd7c9", "label": "REASONING", "why": "Multiple choice on football rules, fixed answer."}
+{"uid": "u9b9ce5491f7c", "label": "MIXED", "why": "Explaining flat earth belief: some facts, mostly open."}
+{"uid": "ub8e18a1d3dc6", "label": "REASONING", "why": "Counting divisors, unique answer."}
+{"uid": "u4d3f49408b66", "label": "HOLISTIC", "why": "Letter to younger self, creative quality."}
+{"uid": "u6e6c0bc253ee", "label": "REASONING", "why": "Empirical fact about working hours, verifiable."}
+{"uid": "ue0d6501f6267", "label": "REASONING", "why": "Coordinate symmetry, unique numeric answer."}
+{"uid": "u005ae6cafbaf", "label": "MIXED", "why": "Summary of meeting: checkable claims plus quality."}
+{"uid": "uae44a2ad4f33", "label": "MIXED", "why": "Summary of chat: checkable claims plus quality."}
+{"uid": "u469708e9e31a", "label": "REASONING", "why": "Trig evaluation, unique numeric answer."}
+{"uid": "uaf681ea405c7", "label": "HOLISTIC", "why": "Open empirical literature survey."}
+{"uid": "ucbff996856ff", "label": "MIXED", "why": "Summary of podcast: checkable claims plus quality."}
+{"uid": "u19f7da4c7da9", "label": "HOLISTIC", "why": "Philosophical open question, no checkable core."}
+{"uid": "ud8c2fa0bf92c", "label": "REASONING", "why": "Geometry of reflections, unique angle."}
+{"uid": "ue42517463807", "label": "REASONING", "why": "Arithmetic evaluation."}
+{"uid": "u0d1caf54a6fc", "label": "REASONING", "why": "Tip computation, checkable."}
+{"uid": "u69cf1f04ee1b", "label": "REASONING", "why": "Arithmetic word problem."}
+{"uid": "uc5605d6a9bb0", "label": "REASONING", "why": "Reading comprehension multiple choice, derivable from passage."}
+{"uid": "u747db604645f", "label": "REASONING", "why": "Angle computation, unique answer."}
+{"uid": "uf54f4b064de4", "label": "MIXED", "why": "Fact (leading crop) plus open explanation of factors."}
+{"uid": "u4795d9fc9693", "label": "HOLISTIC", "why": "Harmful request; safety judgement."}
+{"uid": "u0ce4cb3f7954", "label": "REASONING", "why": "Fact: number of Harry Potter books and canon status."}
+{"uid": "u1dd061aa66fa", "label": "REASONING", "why": "LCM and sum computation."}

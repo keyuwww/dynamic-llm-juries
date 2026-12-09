@@ -1,0 +1,5 @@
+(True, 'freeze ok')
+dev verbatim False items 280 gold1 0.529 G0 67.38 R0 76.19 G1 89.64 R1 87.5 A [10.95, 4.96, 17.53] G1-R1 [2.14, -1.47, 5.99]
+dev verbatim True items 30 gold1 1.0 G0 73.33 R0 92.22 G1 80.0 R1 85.56 A [13.33, -5.96, 30.01] G1-R1 [-5.56, -15.56, 3.7]
+conf verbatim False items 556 gold1 0.396 G0 71.94 R0 76.32 G1 87.65 R1 88.49 A [3.54, -0.51, 7.58] G1-R1 [-0.84, -3.71, 1.92]
+conf verbatim True items 74 gold1 0.973 G0 67.12 R0 87.39 G1 97.3 R1 96.4 A [21.17, 10.57, 32.84] G1-R1 [0.9, -1.08, 3.54]

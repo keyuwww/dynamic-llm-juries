@@ -1,0 +1,28 @@
+{
+ "n": 81,
+ "read": 81,
+ "matches_jev": 21,
+ "matches_claude": 60,
+ "by_set": {
+  "checkroute": {
+   "n": 51,
+   "matches_jev": 12,
+   "matches_claude": 39
+  },
+  "fresh": {
+   "n": 30,
+   "matches_jev": 9,
+   "matches_claude": 21
+  }
+ },
+ "by_direction": {
+  "jev=HOLISTIC claude=REASONING": {
+   "n": 44,
+   "reader_sides_jev": 11
+  },
+  "jev=REASONING claude=HOLISTIC": {
+   "n": 37,
+   "reader_sides_jev": 10
+  }
+ }
+}

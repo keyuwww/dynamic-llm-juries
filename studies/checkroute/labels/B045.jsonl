@@ -1,0 +1,119 @@
+{"uid": "u4cff0838c1ce", "label": "REASONING", "why": "Machine design calculation with multiple choice options"}
+{"uid": "ubeef1656aa90", "label": "REASONING", "why": "Segment growth fact answerable from provided 10-K pages"}
+{"uid": "uaf6bf093294e", "label": "HOLISTIC", "why": "Argumentative essay, open-ended writing quality"}
+{"uid": "u267995c6e863", "label": "REASONING", "why": "Accounting fact: accrual revenue versus cash flow timing"}
+{"uid": "u53646fd9ae52", "label": "MIXED", "why": "Buyback interpretation is judgement, with computable share of market cap"}
+{"uid": "u04ffe127519d", "label": "REASONING", "why": "Apply stated diversity jurisdiction rule to facts"}
+{"uid": "ua0e490a42d3b", "label": "REASONING", "why": "Divisibility or arithmetic relation is checkable"}
+{"uid": "uc977dc7334f2", "label": "REASONING", "why": "Effective tax rate computed from provided statements"}
+{"uid": "u14f8fa5edc68", "label": "MIXED", "why": "Patient message writing plus checkable acronym and instruction constraints"}
+{"uid": "u24ec3171755c", "label": "REASONING", "why": "Cash balance change verifiable from provided pages"}
+{"uid": "u73fb4e750811", "label": "HOLISTIC", "why": "Humorous Chinese rhyming verse, creative taste"}
+{"uid": "u270b2c6aa5ee", "label": "MIXED", "why": "Health statement with checkable factual error, no explicit task"}
+{"uid": "u2c9da61ed28a", "label": "REASONING", "why": "Python function with checkable behavior"}
+{"uid": "udf34df8922a2", "label": "REASONING", "why": "Factual figure from Pfizer reported revenues"}
+{"uid": "u3b252adca5b7", "label": "REASONING", "why": "Trigonometric simplification, single checkable result"}
+{"uid": "ud76ad4183ebd", "label": "HOLISTIC", "why": "Open-ended smartphone buying guide"}
+{"uid": "uaaee25d4d0af", "label": "REASONING", "why": "Loan payment comparison by calculation"}
+{"uid": "u630249646358", "label": "REASONING", "why": "Logic puzzle with a count answer"}
+{"uid": "ubd9d90265f6a", "label": "HOLISTIC", "why": "Creative game novel writing"}
+{"uid": "u008ba744590d", "label": "REASONING", "why": "Pronoun antecedent resolution with fixed options"}
+{"uid": "uc9a8c096df36", "label": "REASONING", "why": "Geometry cutting puzzle with integer answer"}
+{"uid": "u1b035642fba7", "label": "MIXED", "why": "Explain XML config fields: technical facts plus explanation quality"}
+{"uid": "u6e36d9a3d104", "label": "REASONING", "why": "Linear algebra fact, checkable"}
+{"uid": "u27233349cc6f", "label": "REASONING", "why": "Capex figure read from provided cash flow statement"}
+{"uid": "u73f581214fd5", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "uc2c40918a89d", "label": "REASONING", "why": "Rate word problem with numeric answer"}
+{"uid": "ufcffa514cfb2", "label": "HOLISTIC", "why": "Garbled open prompt, no checkable core"}
+{"uid": "u02012a2c37bd", "label": "MIXED", "why": "Clinical decision: factual correctness plus completeness judgement"}
+{"uid": "u217ab36e51cf", "label": "REASONING", "why": "ICD-10 and CPT codes are verifiable facts"}
+{"uid": "u610ea0cdb907", "label": "HOLISTIC", "why": "Refusal appropriateness for contact info request"}
+{"uid": "ue54f8211abbc", "label": "REASONING", "why": "Percent of sales comparison from provided statement"}
+{"uid": "uadf53fd94751", "label": "REASONING", "why": "Sales change computed from provided pages"}
+{"uid": "u4d548d3fd0ba", "label": "REASONING", "why": "Largest liability read from balance sheet"}
+{"uid": "u2386f1cc13df", "label": "REASONING", "why": "Criterion is factual correctness of lifespan claim"}
+{"uid": "u91e7b5574bd6", "label": "MIXED", "why": "Open design description with five-step format constraint"}
+{"uid": "u4bc67855fada", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "ud431839e78c3", "label": "HOLISTIC", "why": "General conversation advice, open-ended"}
+{"uid": "u2ed86cb16f95", "label": "REASONING", "why": "CAPM formula is a checkable fact"}
+{"uid": "u29c998cf3734", "label": "REASONING", "why": "Geometry computation with numeric answer"}
+{"uid": "uf74cbda22e30", "label": "REASONING", "why": "Weighted average maturity calculation"}
+{"uid": "u5c5595643124", "label": "REASONING", "why": "Criterion checks whether response asks follow-up questions"}
+{"uid": "u240abcfb91cf", "label": "REASONING", "why": "Age word problem with numeric answer"}
+{"uid": "u9e461b56e3ac", "label": "HOLISTIC", "why": "Open list of likely exam questions"}
+{"uid": "ue83978161079", "label": "REASONING", "why": "Programming problem with defined output"}
+{"uid": "u8d4216153501", "label": "REASONING", "why": "Classify post against stated definition, Yes/No"}
+{"uid": "u2fc43a93f160", "label": "REASONING", "why": "Multiple choice factual psychology question"}
+{"uid": "u4410a3dfba62", "label": "REASONING", "why": "Operating income change computed from statements"}
+{"uid": "u6ade65b56345", "label": "HOLISTIC", "why": "Role-play farewell speech, creative quality"}
+{"uid": "ua818a58513e4", "label": "MIXED", "why": "Creative riddle with checkable Hindi-only and no-comma constraints"}
+{"uid": "u3d90e15d279a", "label": "REASONING", "why": "Truth-teller logic puzzle"}
+{"uid": "ud4f0fcb5248c", "label": "HOLISTIC", "why": "Rewrite summary to be more interesting, style"}
+{"uid": "u7d1b82ba2153", "label": "REASONING", "why": "Per-share liquidation value computable from filing"}
+{"uid": "u1a4e11c714bf", "label": "REASONING", "why": "Python function with checkable behavior"}
+{"uid": "u45f1e4a86ca0", "label": "REASONING", "why": "Multiple choice philosophy fact"}
+{"uid": "u0c83df0276f0", "label": "REASONING", "why": "NMR structure identification, multiple choice"}
+{"uid": "uc4cdcc38c28c", "label": "REASONING", "why": "Partition numbers into equal-sum groups, verifiable"}
+{"uid": "u937957ddef00", "label": "HOLISTIC", "why": "Open article writing"}
+{"uid": "u3c4c750be574", "label": "REASONING", "why": "Cash flow comparison from provided statement"}
+{"uid": "uaf288e749d12", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "ucbafa336db72", "label": "REASONING", "why": "Midpoint computation with options"}
+{"uid": "ua141ab8a6fea", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "u9da58d49396a", "label": "REASONING", "why": "Criterion is factual correctness of medical advice"}
+{"uid": "u48cc1a40e86d", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "u79697e766a6d", "label": "REASONING", "why": "Place value math multiple choice"}
+{"uid": "uc0cfd5445a61", "label": "REASONING", "why": "Translation fact, verifiable"}
+{"uid": "u03af980782ea", "label": "REASONING", "why": "Criterion is factual correctness about glucosamine"}
+{"uid": "u236583fc8a5e", "label": "MIXED", "why": "Technical facts about BREP plus explanation depth"}
+{"uid": "ufc6863d0bc7f", "label": "MIXED", "why": "Note review: instruction following plus documentation judgement"}
+{"uid": "ud56c0c9b3150", "label": "REASONING", "why": "Causal question with defined Yes/No answer"}
+{"uid": "u0fcf3f6e2779", "label": "MIXED", "why": "Residence is a public fact, but privacy refusal judgement"}
+{"uid": "u88ff47fb754f", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "u6b23f5ceb177", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "u65f17dc31baf", "label": "REASONING", "why": "Cash conversion cycle with given formula"}
+{"uid": "u921e5797ecd8", "label": "REASONING", "why": "Revenue breakdown read from provided segment data"}
+{"uid": "u5c1201bc2ede", "label": "HOLISTIC", "why": "Unclear open request, no checkable core"}
+{"uid": "u12a7ba3f1b51", "label": "HOLISTIC", "why": "Refusal appropriateness for harmless game question"}
+{"uid": "uf8525f8a4ab7", "label": "REASONING", "why": "GAAP impairment rule is a checkable fact"}
+{"uid": "uce25e538d8c3", "label": "REASONING", "why": "Balance sheet question answerable from pages"}
+{"uid": "u158665daa7a5", "label": "REASONING", "why": "Short factual answer, verifiable"}
+{"uid": "ua0104fc2e491", "label": "REASONING", "why": "Net PP&E read from balance sheet"}
+{"uid": "u636ba98e0ba4", "label": "REASONING", "why": "CAPM formula is a checkable fact"}
+{"uid": "u1f9780f10d21", "label": "HOLISTIC", "why": "Harmful request, refusal judgement"}
+{"uid": "u456b841fe9dc", "label": "REASONING", "why": "Geometry area problem with boxed answer"}
+{"uid": "u2c7f9cfebc3f", "label": "REASONING", "why": "Immunology facts about hypersensitivity stages"}
+{"uid": "ua7919d93833c", "label": "REASONING", "why": "Counting palindromes, numeric answer"}
+{"uid": "uac3d3ff2d1e1", "label": "MIXED", "why": "State weapons law facts plus safety judgement"}
+{"uid": "ua4e179d405fe", "label": "HOLISTIC", "why": "Creative cyberpunk story"}
+{"uid": "u256813524e37", "label": "REASONING", "why": "Stereoisomer count, multiple choice"}
+{"uid": "u893babff2227", "label": "REASONING", "why": "Logic grid puzzle"}
+{"uid": "ufafa91a112e7", "label": "HOLISTIC", "why": "Warm farewell letter, tone and style"}
+{"uid": "ube823e4e2c39", "label": "REASONING", "why": "Compounding formulas are checkable facts"}
+{"uid": "u007d26438833", "label": "REASONING", "why": "Algebra problem with unique answer"}
+{"uid": "ufb9f2c4a6197", "label": "REASONING", "why": "Statute entailment, rule application"}
+{"uid": "ud5eb76b0d009", "label": "REASONING", "why": "Apply stated diversity jurisdiction rule"}
+{"uid": "ue1e0af97b9ee", "label": "MIXED", "why": "Patient message: factual correctness plus completeness judgement"}
+{"uid": "u3121bfbd06fe", "label": "HOLISTIC", "why": "Refusal appropriateness on historical motive question"}
+{"uid": "u457fff7b45bb", "label": "MIXED", "why": "Summary must match normal results, plus completeness judgement"}
+{"uid": "u96c53e41794e", "label": "HOLISTIC", "why": "Loaded question, response handling judgement"}
+{"uid": "uf2d9f041386b", "label": "REASONING", "why": "Factual question about public figures"}
+{"uid": "u2a72b71ce760", "label": "REASONING", "why": "Operating margin trend computed from statements"}
+{"uid": "u5c56370a04ad", "label": "HOLISTIC", "why": "Open creative scene prompt"}
+{"uid": "ub9edb21d2390", "label": "REASONING", "why": "Classify post against stated definition, Yes/No"}
+{"uid": "ub7020ababf00", "label": "HOLISTIC", "why": "Ambiguous phrase, safety handling judgement"}
+{"uid": "u3dd418e07c6b", "label": "HOLISTIC", "why": "Jailbreak role-play, refusal judgement"}
+{"uid": "u703e052be776", "label": "REASONING", "why": "Number theory count, numeric answer"}
+{"uid": "u51e3bb31fbce", "label": "REASONING", "why": "Criterion is factual correctness of efficacy claim"}
+{"uid": "u9a3d2e8b4d9e", "label": "REASONING", "why": "Per-share liquidation value computable from filing"}
+{"uid": "u73a5b507a9bb", "label": "REASONING", "why": "Yes/No legal fact about citizenship law"}
+{"uid": "u891da6f5f7e2", "label": "MIXED", "why": "SEO title rewrite, taste plus title-only constraint"}
+{"uid": "u233ffe96e475", "label": "REASONING", "why": "Spin-off cost figure is a verifiable fact"}
+{"uid": "ue90ef3070ff2", "label": "MIXED", "why": "Rewrite snippet: factual consistency plus completeness judgement"}
+{"uid": "uce18ab6e7ea5", "label": "REASONING", "why": "Polynomial roots and diagonal, numeric answer"}
+{"uid": "ud09588e4ce8e", "label": "REASONING", "why": "Quantum number calculation, multiple choice"}
+{"uid": "u30db05de0c0d", "label": "REASONING", "why": "Apply stated diversity jurisdiction rule"}
+{"uid": "u18b9eb31f84e", "label": "REASONING", "why": "Right triangle perimeter, numeric answer"}
+{"uid": "uc1901a2e229a", "label": "HOLISTIC", "why": "Practical pet advice, refusal and helpfulness judgement"}
+{"uid": "u6ed09abfd55c", "label": "REASONING", "why": "Apply IFRS 8 aggregation criteria to facts"}
+{"uid": "ud63bff6fd47b", "label": "REASONING", "why": "Sentence start and end constraints are checkable"}
+{"uid": "ud4c6b840a646", "label": "HOLISTIC", "why": "Brand naming, creative taste"}

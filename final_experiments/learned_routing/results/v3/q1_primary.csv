@@ -1,6 +1,0 @@
-benchmark,method,baseline,diff_pp,ci_low_pp,ci_high_pp,n_items,n_groups,verdict
-BBEH,C_best,AB_best,0.10869565217390686,-2.0652173913043526,2.1739130434782594,920,460,inconclusive
-JudgeBench,C_best,AB_best,0.4838709677419395,-0.8143654584969531,1.9231540930979172,620,528,limited potential from combining
-RewardBench2,C_best,AB_best,-0.38888888888889417,-1.3888888888888842,0.666666666666671,1800,450,limited potential from combining
-RewardBench2-NonSafety,C_best,AB_best,0.2647345687613267,-0.09884227389078847,0.6259038004423633,7177,1413,limited potential from combining
-POOLED (equal weight),C_best,AB_best,0.11710307494706973,-0.5922925067610101,0.7913701830237017,10517,2851,limited potential from combining

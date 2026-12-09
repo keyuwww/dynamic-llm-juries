@@ -1,0 +1,302 @@
+2026-11-30 09:56:43 start main: 2563 items, team RBX2, ledger cap $24.0, seeds 441/442, MAXT {'oss': 4096, 'qwen': 6144, 'nemo': 6144}, ledger spent $0.000
+2026-11-30 09:56:43 guard ok before main: BRIEF46 Modal window $11.55 of $60.00
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+2026-11-30 09:56:48 q36 q36__gut.jsonl 100/5126; RBX2 ledger $0.063
+2026-11-30 09:56:50 q36 q36__gut.jsonl 200/5126; RBX2 ledger $0.115
+2026-11-30 09:56:52 q36 q36__gut.jsonl 300/5126; RBX2 ledger $0.181
+2026-11-30 09:56:54 q36 q36__gut.jsonl 400/5126; RBX2 ledger $0.238
+2026-11-30 09:56:56 q36 q36__gut.jsonl 500/5126; RBX2 ledger $0.299
+2026-11-30 09:56:58 q36 q36__gut.jsonl 600/5126; RBX2 ledger $0.363
+2026-11-30 09:57:00 q36 q36__gut.jsonl 700/5126; RBX2 ledger $0.423
+2026-11-30 09:57:02 q36 q36__gut.jsonl 800/5126; RBX2 ledger $0.479
+2026-11-30 09:57:04 q36 q36__gut.jsonl 900/5126; RBX2 ledger $0.541
+2026-11-30 09:57:06 q36 q36__gut.jsonl 1000/5126; RBX2 ledger $0.608
+2026-11-30 09:57:08 q36 q36__gut.jsonl 1100/5126; RBX2 ledger $0.650
+2026-11-30 09:57:09 q36 q36__gut.jsonl 1200/5126; RBX2 ledger $0.699
+2026-11-30 09:57:11 q36 q36__gut.jsonl 1300/5126; RBX2 ledger $0.746
+2026-11-30 09:57:12 q36 q36__gut.jsonl 1400/5126; RBX2 ledger $0.792
+2026-11-30 09:57:14 q36 q36__gut.jsonl 1500/5126; RBX2 ledger $0.842
+2026-11-30 09:57:16 q36 q36__gut.jsonl 1600/5126; RBX2 ledger $0.895
+2026-11-30 09:57:18 q36 q36__gut.jsonl 1700/5126; RBX2 ledger $0.940
+2026-11-30 09:57:19 q36 q36__gut.jsonl 1800/5126; RBX2 ledger $0.989
+2026-11-30 09:57:21 q36 q36__gut.jsonl 1900/5126; RBX2 ledger $1.038
+2026-11-30 09:57:23 q36 q36__gut.jsonl 2000/5126; RBX2 ledger $1.083
+2026-11-30 09:57:24 q36 q36__gut.jsonl 2100/5126; RBX2 ledger $1.125
+2026-11-30 09:57:26 q36 q36__gut.jsonl 2200/5126; RBX2 ledger $1.172
+2026-11-30 09:57:27 q36 q36__gut.jsonl 2300/5126; RBX2 ledger $1.223
+2026-11-30 09:57:29 q36 q36__gut.jsonl 2400/5126; RBX2 ledger $1.282
+2026-11-30 09:57:31 q36 q36__gut.jsonl 2500/5126; RBX2 ledger $1.335
+2026-11-30 09:57:33 q36 q36__gut.jsonl 2600/5126; RBX2 ledger $1.394
+2026-11-30 09:57:35 q36 q36__gut.jsonl 2700/5126; RBX2 ledger $1.454
+2026-11-30 09:57:37 q36 q36__gut.jsonl 2800/5126; RBX2 ledger $1.511
+2026-11-30 09:57:39 q36 q36__gut.jsonl 2900/5126; RBX2 ledger $1.572
+2026-11-30 09:57:41 q36 q36__gut.jsonl 3000/5126; RBX2 ledger $1.632
+2026-11-30 09:57:43 q36 q36__gut.jsonl 3100/5126; RBX2 ledger $1.695
+2026-11-30 09:57:45 q36 q36__gut.jsonl 3200/5126; RBX2 ledger $1.760
+2026-11-30 09:57:47 q36 q36__gut.jsonl 3300/5126; RBX2 ledger $1.815
+2026-11-30 09:57:49 q36 q36__gut.jsonl 3400/5126; RBX2 ledger $1.873
+2026-11-30 09:57:51 q36 q36__gut.jsonl 3500/5126; RBX2 ledger $1.938
+2026-11-30 09:57:53 q36 q36__gut.jsonl 3600/5126; RBX2 ledger $1.995
+2026-11-30 09:57:54 q36 q36__gut.jsonl 3700/5126; RBX2 ledger $2.039
+2026-11-30 09:57:56 q36 q36__gut.jsonl 3800/5126; RBX2 ledger $2.088
+2026-11-30 09:57:58 q36 q36__gut.jsonl 3900/5126; RBX2 ledger $2.134
+2026-11-30 09:57:59 q36 q36__gut.jsonl 4000/5126; RBX2 ledger $2.183
+2026-11-30 09:58:01 q36 q36__gut.jsonl 4100/5126; RBX2 ledger $2.233
+2026-11-30 09:58:03 q36 q36__gut.jsonl 4200/5126; RBX2 ledger $2.283
+2026-11-30 09:58:05 q36 q36__gut.jsonl 4300/5126; RBX2 ledger $2.332
+2026-11-30 09:58:06 q36 q36__gut.jsonl 4400/5126; RBX2 ledger $2.379
+2026-11-30 09:58:08 q36 q36__gut.jsonl 4500/5126; RBX2 ledger $2.426
+2026-11-30 09:58:10 q36 q36__gut.jsonl 4600/5126; RBX2 ledger $2.471
+2026-11-30 09:58:11 q36 q36__gut.jsonl 4700/5126; RBX2 ledger $2.514
+2026-11-30 09:58:13 q36 q36__gut.jsonl 4800/5126; RBX2 ledger $2.563
+2026-11-30 09:58:15 q36 q36__gut.jsonl 4900/5126; RBX2 ledger $2.616
+2026-11-30 09:58:16 q36 q36__gut.jsonl 5000/5126; RBX2 ledger $2.671
+2026-11-30 09:58:18 q36 q36__gut.jsonl 5100/5126; RBX2 ledger $2.732
+2026-11-30 09:58:19 q36 q36__gut.jsonl 5126/5126; RBX2 ledger $2.745
+2026-11-30 09:58:19 q36 gut done (5126)
+2026-11-30 09:58:43 oss20 oss20__gut.jsonl 100/5126; RBX2 ledger $2.765
+2026-11-30 09:58:46 oss20 oss20__gut.jsonl 200/5126; RBX2 ledger $2.783
+2026-11-30 09:58:48 oss20 oss20__gut.jsonl 300/5126; RBX2 ledger $2.805
+2026-11-30 09:58:52 oss20 oss20__gut.jsonl 400/5126; RBX2 ledger $2.824
+2026-11-30 09:58:56 oss20 oss20__gut.jsonl 500/5126; RBX2 ledger $2.844
+2026-11-30 09:58:59 oss20 oss20__gut.jsonl 600/5126; RBX2 ledger $2.865
+2026-11-30 09:59:03 oss20 oss20__gut.jsonl 700/5126; RBX2 ledger $2.885
+2026-11-30 09:59:07 oss20 oss20__gut.jsonl 800/5126; RBX2 ledger $2.903
+2026-11-30 09:59:09 q36 q36__rsn.jsonl 48/2563; RBX2 ledger $3.046
+2026-11-30 09:59:10 oss20 oss20__gut.jsonl 900/5126; RBX2 ledger $3.066
+2026-11-30 09:59:14 oss20 oss20__gut.jsonl 1000/5126; RBX2 ledger $3.088
+2026-11-30 09:59:18 oss20 oss20__gut.jsonl 1100/5126; RBX2 ledger $3.103
+2026-11-30 09:59:21 oss20 oss20__gut.jsonl 1200/5126; RBX2 ledger $3.120
+2026-11-30 09:59:24 oss20 oss20__gut.jsonl 1300/5126; RBX2 ledger $3.136
+2026-11-30 09:59:27 oss20 oss20__gut.jsonl 1400/5126; RBX2 ledger $3.151
+2026-11-30 09:59:31 oss120 oss120__gut.jsonl 100/5126; RBX2 ledger $3.189
+2026-11-30 09:59:31 oss20 oss20__gut.jsonl 1500/5126; RBX2 ledger $3.206
+2026-11-30 09:59:35 oss120 oss120__gut.jsonl 200/5126; RBX2 ledger $3.239
+2026-11-30 09:59:38 oss20 oss20__gut.jsonl 1600/5126; RBX2 ledger $3.256
+2026-11-30 09:59:41 oss120 oss120__gut.jsonl 300/5126; RBX2 ledger $3.296
+2026-11-30 09:59:42 oss20 oss20__gut.jsonl 1700/5126; RBX2 ledger $3.312
+2026-11-30 09:59:44 oss120 oss120__gut.jsonl 400/5126; RBX2 ledger $3.347
+2026-11-30 09:59:46 oss20 oss20__gut.jsonl 1800/5126; RBX2 ledger $3.364
+2026-11-30 09:59:46 oss20 FAILED JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-30 09:59:50 oss120 oss120__gut.jsonl 500/5126; RBX2 ledger $3.400
+2026-11-30 09:59:56 oss120 oss120__gut.jsonl 600/5126; RBX2 ledger $3.439
+2026-11-30 10:00:01 oss120 oss120__gut.jsonl 700/5126; RBX2 ledger $3.475
+2026-11-30 10:00:04 q36 q36__rsn.jsonl 96/2563; RBX2 ledger $3.647
+2026-11-30 10:00:06 oss120 oss120__gut.jsonl 800/5126; RBX2 ledger $3.682
+2026-11-30 10:00:11 oss120 oss120__gut.jsonl 900/5126; RBX2 ledger $3.719
+2026-11-30 10:00:16 oss120 oss120__gut.jsonl 1000/5126; RBX2 ledger $3.760
+2026-11-30 10:00:20 oss120 oss120__gut.jsonl 1100/5126; RBX2 ledger $3.786
+2026-11-30 10:00:26 oss120 oss120__gut.jsonl 1200/5126; RBX2 ledger $3.817
+2026-11-30 10:00:31 oss120 oss120__gut.jsonl 1300/5126; RBX2 ledger $3.846
+2026-11-30 10:00:34 oss120 oss120__gut.jsonl 1400/5126; RBX2 ledger $3.875
+2026-11-30 10:00:39 oss120 oss120__gut.jsonl 1500/5126; RBX2 ledger $3.906
+2026-11-30 10:00:42 oss120 oss120__gut.jsonl 1600/5126; RBX2 ledger $3.939
+2026-11-30 10:00:46 oss120 oss120__gut.jsonl 1700/5126; RBX2 ledger $3.967
+2026-11-30 10:00:50 q36 q36__rsn.jsonl 144/2563; RBX2 ledger $4.100
+2026-11-30 10:00:51 oss120 oss120__gut.jsonl 1800/5126; RBX2 ledger $4.130
+2026-11-30 10:00:55 oss120 oss120__gut.jsonl 1900/5126; RBX2 ledger $4.161
+2026-11-30 10:00:58 oss120 oss120__gut.jsonl 2000/5126; RBX2 ledger $4.189
+2026-11-30 10:01:03 oss120 oss120__gut.jsonl 2100/5126; RBX2 ledger $4.215
+2026-11-30 10:01:06 oss120 oss120__gut.jsonl 2200/5126; RBX2 ledger $4.245
+2026-11-30 10:01:09 oss120 oss120__gut.jsonl 2300/5126; RBX2 ledger $4.276
+2026-11-30 10:01:13 oss120 oss120__gut.jsonl 2400/5126; RBX2 ledger $4.312
+2026-11-30 10:01:18 oss120 oss120__gut.jsonl 2500/5126; RBX2 ledger $4.344
+2026-11-30 10:01:23 oss120 oss120__gut.jsonl 2600/5126; RBX2 ledger $4.379
+2026-11-30 10:01:28 oss120 oss120__gut.jsonl 2700/5126; RBX2 ledger $4.416
+2026-11-30 10:01:32 oss120 oss120__gut.jsonl 2800/5126; RBX2 ledger $4.450
+2026-11-30 10:01:38 oss120 oss120__gut.jsonl 2900/5126; RBX2 ledger $4.488
+2026-11-30 10:01:40 oss120 oss120__gut.jsonl 3000/5126; RBX2 ledger $4.525
+2026-11-30 10:01:45 oss120 oss120__gut.jsonl 3100/5126; RBX2 ledger $4.563
+2026-11-30 10:01:48 q36 q36__rsn.jsonl 192/2563; RBX2 ledger $4.745
+2026-11-30 10:01:50 oss120 oss120__gut.jsonl 3200/5126; RBX2 ledger $4.784
+2026-11-30 10:01:55 oss120 oss120__gut.jsonl 3300/5126; RBX2 ledger $4.818
+2026-11-30 10:01:57 oss120 oss120__gut.jsonl 3400/5126; RBX2 ledger $4.854
+2026-11-30 10:02:01 oss120 oss120__gut.jsonl 3500/5126; RBX2 ledger $4.893
+2026-11-30 10:02:04 oss120 oss120__gut.jsonl 3600/5126; RBX2 ledger $4.928
+2026-11-30 10:02:09 oss120 oss120__gut.jsonl 3700/5126; RBX2 ledger $4.956
+2026-11-30 10:02:13 oss120 oss120__gut.jsonl 3800/5126; RBX2 ledger $4.986
+2026-11-30 10:02:20 oss120 oss120__gut.jsonl 3900/5126; RBX2 ledger $5.014
+2026-11-30 10:02:22 oss120 oss120__gut.jsonl 4000/5126; RBX2 ledger $5.046
+2026-11-30 10:02:26 oss120 oss120__gut.jsonl 4100/5126; RBX2 ledger $5.077
+2026-11-30 10:02:30 oss120 oss120__gut.jsonl 4200/5126; RBX2 ledger $5.107
+2026-11-30 10:02:33 oss120 oss120__gut.jsonl 4300/5126; RBX2 ledger $5.138
+2026-11-30 10:02:37 oss120 oss120__gut.jsonl 4400/5126; RBX2 ledger $5.167
+2026-11-30 10:02:41 oss120 oss120__gut.jsonl 4500/5126; RBX2 ledger $5.197
+2026-11-30 10:02:45 oss120 oss120__gut.jsonl 4600/5126; RBX2 ledger $5.225
+2026-11-30 10:02:46 q36 q36__rsn.jsonl 240/2563; RBX2 ledger $5.400
+2026-11-30 10:02:49 oss120 oss120__gut.jsonl 4700/5126; RBX2 ledger $5.427
+2026-11-30 10:02:52 oss120 oss120__gut.jsonl 4800/5126; RBX2 ledger $5.457
+2026-11-30 10:02:57 oss120 oss120__gut.jsonl 4900/5126; RBX2 ledger $5.489
+2026-11-30 10:03:01 oss120 oss120__gut.jsonl 5000/5126; RBX2 ledger $5.523
+2026-11-30 10:03:05 oss120 oss120__gut.jsonl 5100/5126; RBX2 ledger $5.559
+2026-11-30 10:03:07 oss120 oss120__gut.jsonl 5126/5126; RBX2 ledger $5.567
+2026-11-30 10:03:07 oss120 gut done (5126)
+2026-11-30 10:03:28 oss120 oss120__rsn.jsonl 48/2563; RBX2 ledger $5.599
+2026-11-30 10:03:40 q36 q36__rsn.jsonl 288/2563; RBX2 ledger $5.769
+2026-11-30 10:03:43 oss120 oss120__rsn.jsonl 96/2563; RBX2 ledger $5.804
+2026-11-30 10:03:56 oss120 oss120__rsn.jsonl 144/2563; RBX2 ledger $5.833
+2026-11-30 10:04:09 oss120 oss120__rsn.jsonl 192/2563; RBX2 ledger $5.864
+2026-11-30 10:04:25 oss120 oss120__rsn.jsonl 240/2563; RBX2 ledger $5.897
+2026-11-30 10:04:38 oss120 oss120__rsn.jsonl 288/2563; RBX2 ledger $5.929
+2026-11-30 10:04:39 q36 q36__rsn.jsonl 336/2563; RBX2 ledger $6.112
+2026-11-30 10:04:56 oss120 oss120__rsn.jsonl 336/2563; RBX2 ledger $6.147
+2026-11-30 10:05:11 oss120 oss120__rsn.jsonl 384/2563; RBX2 ledger $6.182
+2026-11-30 10:05:29 oss120 oss120__rsn.jsonl 432/2563; RBX2 ledger $6.214
+2026-11-30 10:05:30 q36 q36__rsn.jsonl 384/2563; RBX2 ledger $6.375
+2026-11-30 10:05:45 oss120 oss120__rsn.jsonl 480/2563; RBX2 ledger $6.405
+2026-11-30 10:05:57 oss120 oss120__rsn.jsonl 528/2563; RBX2 ledger $6.439
+2026-11-30 10:06:12 oss120 oss120__rsn.jsonl 576/2563; RBX2 ledger $6.472
+2026-11-30 10:06:26 q36 q36__rsn.jsonl 432/2563; RBX2 ledger $6.634
+2026-11-30 10:06:29 oss120 oss120__rsn.jsonl 624/2563; RBX2 ledger $6.669
+2026-11-30 10:06:40 oss120 oss120__rsn.jsonl 672/2563; RBX2 ledger $6.698
+2026-11-30 10:06:59 oss120 oss120__rsn.jsonl 720/2563; RBX2 ledger $6.730
+2026-11-30 10:07:11 q36 q36__rsn.jsonl 480/2563; RBX2 ledger $6.866
+2026-11-30 10:07:12 oss120 oss120__rsn.jsonl 768/2563; RBX2 ledger $6.892
+2026-11-30 10:07:27 oss120 oss120__rsn.jsonl 816/2563; RBX2 ledger $6.926
+2026-11-30 10:07:53 oss120 oss120__rsn.jsonl 864/2563; RBX2 ledger $6.963
+2026-11-30 10:08:01 q36 q36__rsn.jsonl 528/2563; RBX2 ledger $7.119
+2026-11-30 10:08:15 oss120 oss120__rsn.jsonl 912/2563; RBX2 ledger $7.153
+2026-11-30 10:08:31 oss120 oss120__rsn.jsonl 960/2563; RBX2 ledger $7.187
+2026-11-30 10:08:52 oss120 oss120__rsn.jsonl 1008/2563; RBX2 ledger $7.223
+2026-11-30 10:08:58 q36 q36__rsn.jsonl 576/2563; RBX2 ledger $7.399
+2026-11-30 10:09:02 oss120 oss120__rsn.jsonl 1056/2563; RBX2 ledger $7.423
+2026-11-30 10:09:10 oss120 oss120__rsn.jsonl 1104/2563; RBX2 ledger $7.446
+2026-11-30 10:09:19 oss120 oss120__rsn.jsonl 1152/2563; RBX2 ledger $7.489
+2026-11-30 10:09:30 oss120 oss120__rsn.jsonl 1200/2563; RBX2 ledger $7.547
+2026-11-30 10:09:47 oss120 oss120__rsn.jsonl 1248/2563; RBX2 ledger $7.663
+2026-11-30 10:09:50 q36 q36__rsn.jsonl 624/2563; RBX2 ledger $7.845
+2026-11-30 10:09:58 oss120 oss120__rsn.jsonl 1296/2563; RBX2 ledger $7.910
+2026-11-30 10:10:09 oss120 oss120__rsn.jsonl 1344/2563; RBX2 ledger $7.997
+2026-11-30 10:10:18 oss120 oss120__rsn.jsonl 1392/2563; RBX2 ledger $8.061
+2026-11-30 10:10:29 oss120 oss120__rsn.jsonl 1440/2563; RBX2 ledger $8.145
+2026-11-30 10:10:39 q36 q36__rsn.jsonl 672/2563; RBX2 ledger $8.320
+2026-11-30 10:10:41 oss120 oss120__rsn.jsonl 1488/2563; RBX2 ledger $8.366
+2026-11-30 10:10:50 oss120 oss120__rsn.jsonl 1536/2563; RBX2 ledger $8.427
+2026-11-30 10:11:00 oss120 oss120__rsn.jsonl 1584/2563; RBX2 ledger $8.506
+2026-11-30 10:11:10 oss120 oss120__rsn.jsonl 1632/2563; RBX2 ledger $8.575
+2026-11-30 10:11:18 oss120 oss120__rsn.jsonl 1680/2563; RBX2 ledger $8.635
+2026-11-30 10:11:27 oss120 oss120__rsn.jsonl 1728/2563; RBX2 ledger $8.686
+2026-11-30 10:11:31 q36 q36__rsn.jsonl 720/2563; RBX2 ledger $8.843
+2026-11-30 10:11:36 oss120 oss120__rsn.jsonl 1776/2563; RBX2 ledger $8.868
+2026-11-30 10:11:47 oss120 oss120__rsn.jsonl 1824/2563; RBX2 ledger $8.918
+2026-11-30 10:11:56 oss120 oss120__rsn.jsonl 1872/2563; RBX2 ledger $8.945
+2026-11-30 10:12:06 oss120 oss120__rsn.jsonl 1920/2563; RBX2 ledger $9.001
+2026-11-30 10:12:17 oss120 oss120__rsn.jsonl 1968/2563; RBX2 ledger $9.027
+2026-11-30 10:12:20 q36 q36__rsn.jsonl 768/2563; RBX2 ledger $9.162
+2026-11-30 10:12:28 oss120 oss120__rsn.jsonl 2016/2563; RBX2 ledger $9.215
+2026-11-30 10:12:38 oss120 oss120__rsn.jsonl 2064/2563; RBX2 ledger $9.236
+2026-11-30 10:12:49 oss120 oss120__rsn.jsonl 2112/2563; RBX2 ledger $9.288
+2026-11-30 10:12:59 oss120 oss120__rsn.jsonl 2160/2563; RBX2 ledger $9.314
+2026-11-30 10:13:10 oss120 oss120__rsn.jsonl 2208/2563; RBX2 ledger $9.366
+2026-11-30 10:13:16 q36 q36__rsn.jsonl 816/2563; RBX2 ledger $9.539
+2026-11-30 10:13:58 oss120 oss120__rsn.jsonl 2256/2563; RBX2 ledger $9.681
+2026-11-30 10:14:13 q36 q36__rsn.jsonl 864/2563; RBX2 ledger $9.855
+2026-11-30 10:14:57 oss120 oss120__rsn.jsonl 2304/2563; RBX2 ledger $10.025
+2026-11-30 10:15:04 q36 q36__rsn.jsonl 912/2563; RBX2 ledger $10.184
+2026-11-30 10:15:58 q36 q36__rsn.jsonl 960/2563; RBX2 ledger $10.428
+2026-11-30 10:16:01 oss120 oss120__rsn.jsonl 2352/2563; RBX2 ledger $10.535
+2026-11-30 10:16:52 q36 q36__rsn.jsonl 1008/2563; RBX2 ledger $10.770
+2026-11-30 10:17:02 oss120 oss120__rsn.jsonl 2400/2563; RBX2 ledger $10.874
+2026-11-30 10:17:26 q36 q36__rsn.jsonl 1056/2563; RBX2 ledger $11.049
+2026-11-30 10:18:00 q36 q36__rsn.jsonl 1104/2563; RBX2 ledger $11.216
+2026-11-30 10:18:04 oss120 oss120__rsn.jsonl 2448/2563; RBX2 ledger $11.315
+2026-11-30 10:18:36 q36 q36__rsn.jsonl 1152/2563; RBX2 ledger $11.483
+2026-11-30 10:19:01 oss120 oss120__rsn.jsonl 2496/2563; RBX2 ledger $11.596
+2026-11-30 10:19:20 q36 q36__rsn.jsonl 1200/2563; RBX2 ledger $11.756
+2026-11-30 10:19:53 q36 q36__rsn.jsonl 1248/2563; RBX2 ledger $11.916
+2026-11-30 10:20:04 oss120 oss120__rsn.jsonl 2544/2563; RBX2 ledger $12.042
+2026-11-30 10:20:31 q36 q36__rsn.jsonl 1296/2563; RBX2 ledger $12.199
+2026-11-30 10:20:46 oss120 oss120__rsn.jsonl 2563/2563; RBX2 ledger $12.265
+2026-11-30 10:20:46 oss120 rsn done (2563), unparsed 100
+2026-11-30 10:21:04 q36 q36__rsn.jsonl 1344/2563; RBX2 ledger $12.561
+2026-11-30 10:21:19 oss120 forced done (pairwise, 100)
+2026-11-30 10:21:34 oss120 oss120__rsn2.jsonl 48/256; RBX2 ledger $12.799
+2026-11-30 10:21:36 q36 q36__rsn.jsonl 1392/2563; RBX2 ledger $12.926
+2026-11-30 10:21:48 oss120 oss120__rsn2.jsonl 96/256; RBX2 ledger $12.961
+2026-11-30 10:21:58 oss120 oss120__rsn2.jsonl 144/256; RBX2 ledger $13.006
+2026-11-30 10:22:07 oss120 oss120__rsn2.jsonl 192/256; RBX2 ledger $13.050
+2026-11-30 10:22:07 q36 q36__rsn.jsonl 1440/2563; RBX2 ledger $13.175
+2026-11-30 10:22:49 q36 q36__rsn.jsonl 1488/2563; RBX2 ledger $13.343
+2026-11-30 10:22:55 oss120 oss120__rsn2.jsonl 240/256; RBX2 ledger $13.403
+2026-11-30 10:23:23 q36 q36__rsn.jsonl 1536/2563; RBX2 ledger $13.577
+2026-11-30 10:23:36 oss120 oss120__rsn2.jsonl 256/256; RBX2 ledger $13.642
+2026-11-30 10:23:36 oss120 rsn2 done (256)
+2026-11-30 10:23:59 q36 q36__rsn.jsonl 1584/2563; RBX2 ledger $13.802
+2026-11-30 10:24:28 q36 q36__rsn.jsonl 1632/2563; RBX2 ledger $13.947
+2026-11-30 10:25:04 q36 q36__rsn.jsonl 1680/2563; RBX2 ledger $14.104
+2026-11-30 10:25:42 q36 q36__rsn.jsonl 1728/2563; RBX2 ledger $14.296
+2026-11-30 10:26:16 q36 q36__rsn.jsonl 1776/2563; RBX2 ledger $14.473
+2026-11-30 10:27:03 q36 q36__rsn.jsonl 1824/2563; RBX2 ledger $14.737
+2026-11-30 10:27:52 q36 q36__rsn.jsonl 1872/2563; RBX2 ledger $14.946
+2026-11-30 10:28:28 q36 q36__rsn.jsonl 1920/2563; RBX2 ledger $15.185
+2026-11-30 10:29:26 q36 q36__rsn.jsonl 1968/2563; RBX2 ledger $15.580
+2026-11-30 10:30:08 q36 q36__rsn.jsonl 2016/2563; RBX2 ledger $15.888
+2026-11-30 10:31:04 q36 q36__rsn.jsonl 2064/2563; RBX2 ledger $16.056
+2026-11-30 10:31:52 q36 q36__rsn.jsonl 2112/2563; RBX2 ledger $16.236
+2026-11-30 10:33:02 q36 q36__rsn.jsonl 2160/2563; RBX2 ledger $16.373
+2026-11-30 10:33:43 q36 q36__rsn.jsonl 2208/2563; RBX2 ledger $16.485
+2026-11-30 10:36:06 q36 q36__rsn.jsonl 2256/2563; RBX2 ledger $16.708
+2026-11-30 10:38:25 q36 q36__rsn.jsonl 2304/2563; RBX2 ledger $17.010
+2026-11-30 10:40:02 q36 q36__rsn.jsonl 2352/2563; RBX2 ledger $17.303
+2026-11-30 10:41:36 q36 q36__rsn.jsonl 2400/2563; RBX2 ledger $17.587
+2026-11-30 10:43:16 q36 q36__rsn.jsonl 2448/2563; RBX2 ledger $17.883
+2026-11-30 10:44:51 q36 q36__rsn.jsonl 2496/2563; RBX2 ledger $18.152
+2026-11-30 10:46:29 q36 q36__rsn.jsonl 2544/2563; RBX2 ledger $18.440
+2026-11-30 10:47:53 q36 q36__rsn.jsonl 2563/2563; RBX2 ledger $18.567
+2026-11-30 10:47:53 q36 rsn done (2563), unparsed 204
+2026-11-30 10:48:45 q36 forced done (pairwise, 204)
+2026-11-30 10:50:01 q36 q36__rsn2.jsonl 48/256; RBX2 ledger $20.129
+2026-11-30 10:51:25 q36 q36__rsn2.jsonl 96/256; RBX2 ledger $20.310
+2026-11-30 10:52:22 q36 q36__rsn2.jsonl 144/256; RBX2 ledger $20.436
+2026-11-30 10:53:20 q36 q36__rsn2.jsonl 192/256; RBX2 ledger $20.568
+2026-11-30 10:54:44 q36 q36__rsn2.jsonl 240/256; RBX2 ledger $20.772
+2026-11-30 10:55:59 q36 q36__rsn2.jsonl 256/256; RBX2 ledger $20.868
+2026-11-30 10:55:59 q36 rsn2 done (256)
+2026-11-30 10:55:59 run_reads done; RBX2 ledger $20.8685; failed: ['oss20']
+Traceback (most recent call last):
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/robustrun/X2/run_x2.py", line 53, in <module>
+    log(f"done {stage} in {(time.time() - t0) / 60:.1f} min; {team} ledger ${res['spent']:.3f}; real window ${real_spent()[0]:.2f}")
+    ^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/robustrun/X2/run_x2.py", line 48, in main
+    t0 = time.time()
+          ^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 255, in run_reads
+    if errs: raise next(iter(errs.values()))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 245, in one
+    try: _juror(j, its, team, cap, out, reads, instr, timeout, lambda s: say(f"{j} {s}"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 266, in _juror
+    batch([job(x, "gut") for x in gx], raw_path(out, j, "gut"), team, "sample", cap, gp, chunk=100, timeout=timeout, log=log,
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 205, in batch
+    if isinstance(e, NO_RETRY) or att >= retries: raise e
+                                                  ^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/sweep/kit/kit.py", line 196, in go
+    try: box["r"] = S.run_batch(sl, path, team, kind, chunk=chunk, retries=0, cap=cap, parse=parse, log=None, **params)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/v2/lib/sampling.py", line 148, in run_batch
+    rows = _call(ch, team, kind, parse, params); break
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/v2/lib/sampling.py", line 167, in _call
+    outs = T.sample_raw(model, ps, team, **{k: v for k, v in params.items() if k in
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/tools/tinker_llm.py", line 154, in sample_raw
+    ledger.check(PROV, team, est)
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/tools/ledger.py", line 48, in check
+    if spent(provider) + est > cap["global"]:
+       ^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/tools/ledger.py", line 38, in spent
+    tot = json.load(open(TOT)) if os.path.exists(TOT) else {}
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

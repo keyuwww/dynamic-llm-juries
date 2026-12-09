@@ -1,0 +1,38 @@
+{
+ "n_test_rows": 1770,
+ "unlabelled_rows": 0,
+ "unlabelled_items": 0,
+ "unlabelled_share": 0.0,
+ "bars": {
+  "A_within_1pt": "unresolved",
+  "claude_minus_always": [
+   0.06,
+   -1.07,
+   1.18
+  ],
+  "B_vs_random": "beats",
+  "claude_minus_random": [
+   0.89,
+   0.12,
+   1.67
+  ],
+  "tokens_saved": [
+   27.94,
+   24.18,
+   31.98
+  ],
+  "C_saves_30pct": false,
+  "random_tokens_saved_at_claude_acc": [
+   0.0,
+   0.0,
+   11.11
+  ],
+  "routing_works": false,
+  "secondary_vs_metadata_on_mixed_type": "unresolved",
+  "claude_minus_metadata_mixed_type": [
+   0.24,
+   -1.35,
+   1.7
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "n": 309,
+ "agree2": 0.9223300970873787,
+ "kappa2": 0.7572027239392353,
+ "kappa2_ci": [
+  0.6524673133698862,
+  0.8457093943933233
+ ],
+ "agree3": 0.8122977346278317,
+ "kappa3": 0.6784137807285124,
+ "kappa3_ci": [
+  0.6023814702044367,
+  0.7486674511975635
+ ],
+ "confusion": {
+  "REASONING|REASONING": 158,
+  "REASONING|MIXED": 1,
+  "REASONING|HOLISTIC": 0,
+  "MIXED|REASONING": 33,
+  "MIXED|MIXED": 44,
+  "MIXED|HOLISTIC": 0,
+  "HOLISTIC|REASONING": 6,
+  "HOLISTIC|MIXED": 18,
+  "HOLISTIC|HOLISTIC": 49
+ },
+ "flips2": [
+  "u9d2ffa62bb34",
+  "u602349dfeb78",
+  "u3ea3a994b1a9",
+  "u96cd3ab3993b",
+  "u0b419329174d",
+  "u1676db1ecad6",
+  "u7d66e305af05",
+  "ua621b3e5e542",
+  "ud7e02275d445",
+  "u2e226e75b5e4",
+  "uf9fb224ffcff",
+  "u2cf17f0d7cba",
+  "uf22665d3bd5e",
+  "uac44008b4db7",
+  "u6e2ecf5cee2e",
+  "u78b017504d13",
+  "u8f105aaadc5e",
+  "u80872c696dbb",
+  "u9d3805fc7bc4",
+  "uf7f626f538a4",
+  "u8d4cde3231d4",
+  "u0b959fcf8324",
+  "uc126d8788ed8",
+  "ubb7f6cc98d45"
+ ]
+}

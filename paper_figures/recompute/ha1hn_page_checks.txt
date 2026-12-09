@@ -1,0 +1,42 @@
+HA1HN independent recompute of page numbers (post hoc)
+
+NEW: test calls 1770, cal cells 8 with [30] labels each, unlabelled test uids 0, jurors {'oss20': 720, 'oss120': 720, 'gpt-5.4-mini': 330}
+  checkable n 1237  tuned +71.38 [+68.21, +74.45]  reasoned +84.07 [+81.41, +86.59]  gain +12.69 [+9.75, +15.80]  fixed 214  broken 57  gut errors 354
+  holistic  n  533  tuned +66.23 [+61.41, +71.26]  reasoned +66.04 [+60.79, +71.43]  gain -0.19 [-4.26, +3.82]  fixed 44  broken 45  gut errors 180
+  split (checkable minus holistic gain) +12.88 [+7.89, +17.83]
+  judge gpt-5.4-mini  n  330  split +9.89 [+1.13, +19.44]
+  judge oss120        n  720  split +8.95 [+2.26, +15.65]
+  judge oss20         n  720  split +18.30 [+10.58, +25.18]
+  without SciArena  n 1355  split +13.99 [+7.21, +20.82]  holistic fixed 9 broken 11 of 167
+  holistic fixed minus broken, share of calls -0.19 [-3.98, +3.51]
+  holistic share of calls 0.301; holistic calls on SciArena 366 of 533
+  gpt-5.4-mini cut-offs: all zero (untuned) = True, cells with a cut ['oss120', 'oss20']
+
+DEV: test calls 26197, cal labels per cell min 30 median 30 max 48, unlabelled test uids 0, jurors {'oss20': 8435, 'oss120': 8435, 'q36': 8434, 'nemoS': 893}, benchmarks 14
+  checkable n 21484  gain +10.51 [+9.38, +11.66]  fixed 3905  broken 1647  fixed minus broken +10.51 [+9.34, +11.60]  fix rate 61.3%  break rate 10.9%
+  holistic  n  4713  gain +1.80 [+0.45, +3.07]  fixed 424  broken 339  fixed minus broken +1.80 [+0.53, +3.15]  fix rate 34.4%  break rate 9.7%
+  holistic share of calls 0.180
+
+TILES: built calls 26197 (tile 26,197), new calls 1770 (tile 1,770), total 27967, Nemotron calls 893, benchmarks 14 + 6, judges ['gpt-5.4-mini', 'nemoS', 'oss120', 'oss20', 'q36']
+  distinct labelled uids: dev 8608 of 8608, new 1007 of 1114, sum 9615; inventory set_units {'built': 7323, 'new': 1007}
+  overturn/checkroute/data/ana_reliability.json: n 881 kappa_2way 0.8322
+  overturn/freshroute/R/out/ana_reliability.json: n 101 kappa_2way 0.8752
+
+ROUTING new pooled: CLAUDE [0.06, -1.07, 1.18] saves [27.94, 24.18, 31.98], METADATA [-0.45, -1.7, 0.84] saves [31.06, 27.38, 35.17], RANDOM [-0.84, -1.85, 0.11] saves [27.94, 24.96, 31.27], CLAUDE minus RANDOM [0.89, 0.12, 1.67]
+JC summary.json top keys: ['mock', 'thresholds', 'dev_rows', 'dev_rows_without_p_check', 'checkroute', 'fresh', 'handcheck']
+JC routing.csv columns: ['set', 'group', 'n_rows', 'n_items', 'n_q', 'acc_ALWAYS-R', 'acc_TUNED-GUT', 'acc_JEV-ROUTE', 'acc_NOUL-30', 'acc_CLAUDE-ROUTE', 'acc_METADATA', 'acc_ORACLE-SUBSET', 'acc_RANDOM@JEV', 'acc_META-MATCHED@JEV']
+Empty DataFrame
+Columns: [set, group, n_rows, n_items, n_q, acc_ALWAYS-R, acc_TUNED-GUT, acc_JEV-ROUTE, acc_NOUL-30, acc_CLAUDE-ROUTE, acc_METADATA, acc_ORACLE-SUBSET, acc_RANDOM@JEV, acc_META-MATCHED@JEV, acc_LENGTH@JEV, acc_RANDOM@NOUL, acc_META-MATCHED@NOUL, acc_LENGTH@NOUL, acc_RANDOM@CLAUDE, acc_META-MATCHED@CLAUDE, acc_LENGTH@CLAUDE, JEV-ROUTE_minus_ALWAYS-R, JEV-ROUTE_minus_RANDOM@JEV, JEV-ROUTE_minus_CLAUDE-ROUTE, JEV-ROUTE_minus_METADATA, JEV-ROUTE_minus_META-MATCHED@JEV, JEV-ROUTE_minus_LENGTH@JEV, LENGTH@JEV_minus_ALWAYS-R, META-MATCHED@JEV_minus_RANDOM@JEV, NOUL-30_minus_ALWAYS-R, NOUL-30_minus_RANDOM@NOUL, NOUL-30_minus_CLAUDE-ROUTE, NOUL-30_minus_METADATA, NOUL-30_minus_META-MATCHED@NOUL, NOUL-30_minus_LENGTH@NOUL, LENGTH@NOUL_minus_ALWAYS-R, META-MATCHED@NOUL_minus_RANDOM@NOUL, CLAUDE-ROUTE_minus_ALWAYS-R, CLAUDE-ROUTE_minus_RANDOM@CLAUDE, CLAUDE-ROUTE_minus_METADATA, CLAUDE-ROUTE_minus_META-MATCHED@CLAUDE, CLAUDE-ROUTE_minus_LENGTH@CLAUDE, LENGTH@CLAUDE_minus_ALWAYS-R, META-MATCHED@CLAUDE_minus_RANDOM@CLAUDE, TUNED-GUT_minus_ALWAYS-R, tokens_saved_ALWAYS-R, calls_saved_ALWAYS-R, tokens_saved_TUNED-GUT, calls_saved_TUNED-GUT, tokens_saved_JEV-ROUTE, calls_saved_JEV-ROUTE, tokens_saved_NOUL-30, calls_saved_NOUL-30, tokens_saved_CLAUDE-ROUTE, calls_saved_CLAUDE-ROUTE, tokens_saved_METADATA, calls_saved_METADATA, tokens_saved_RANDOM@JEV, calls_saved_RANDOM@JEV, tokens_saved_META-MATCHED@JEV, calls_saved_META-MATCHED@JEV, tokens_saved_LENGTH@JEV, calls_saved_LENGTH@JEV, tokens_saved_RANDOM@NOUL, calls_saved_RANDOM@NOUL, tokens_saved_META-MATCHED@NOUL, calls_saved_META-MATCHED@NOUL, tokens_saved_LENGTH@NOUL, calls_saved_LENGTH@NOUL, tokens_saved_RANDOM@CLAUDE, calls_saved_RANDOM@CLAUDE, tokens_saved_META-MATCHED@CLAUDE, calls_saved_META-MATCHED@CLAUDE, tokens_saved_LENGTH@CLAUDE, calls_saved_LENGTH@CLAUDE, unclassified_rows_jev, no_p_check_rows]
+Index: []
+
+DIFFICULTY gutaxes/A a_contrasts: D@30 - C@30 [-1.05, -1.77, -0.29], CD@30 - C@30 [0.37, 0.02, 0.71], C@30 - RANDOM@30 [2.18, 1.52, 2.86]; a_summary n_rows 13967
+  item_class difficulty  items  reads   tuned  reasoned    gain  gain_lo  gain_hi
+0   holistic       easy    542   1626  0.7552    0.7798  0.0246   0.0025   0.0454
+1   holistic     medium    269    807  0.7076    0.7435  0.0359  -0.0025   0.0734
+2   holistic       hard     10     30  0.6667    0.8000  0.1333  -0.1000   0.3667
+3   holistic        all    821   2463  0.7385    0.7682  0.0296   0.0106   0.0493
+4  checkable       easy   1386   4158  0.7557    0.8805  0.1248   0.1056   0.1435
+5  checkable     medium   1909   5726  0.6179    0.7689  0.1511   0.1327   0.1706
+6  checkable       hard    540   1620  0.5568    0.6543  0.0975   0.0565   0.1376
+7  checkable        all   3835  11504  0.6591    0.7931  0.1340   0.1209   0.1480
+EXPERT ANSWER b_conf_summary keys: ['set', 'pooled', 'pooled_raw_gut', 'by_family', 'by_bench', 'by_juror', 'by_chk', 'by_klass', 'mechanism', 'tokens_R1_over_R0']

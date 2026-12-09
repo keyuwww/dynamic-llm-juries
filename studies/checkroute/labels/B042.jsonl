@@ -1,0 +1,119 @@
+{"uid": "u6f039e556585", "label": "REASONING", "why": "Counting problem with a single numeric answer."}
+{"uid": "ude645ad17351", "label": "REASONING", "why": "Factual yes/no about a company filing, verifiable."}
+{"uid": "u5ccd4f5234a5", "label": "REASONING", "why": "Algebra: partial fractions with a definite answer."}
+{"uid": "uda84194702f7", "label": "REASONING", "why": "Two-stage dividend discount valuation, computable from given numbers."}
+{"uid": "u034d531a9e12", "label": "MIXED", "why": "Capital-intensity judgement grounded in filing figures."}
+{"uid": "u9e2240c4a8bd", "label": "REASONING", "why": "Compare cash flow categories from the given statement."}
+{"uid": "u0a74fa319936", "label": "MIXED", "why": "Criterion on seeking context: checkable behavior, judged informativeness."}
+{"uid": "ucfc9fb469712", "label": "MIXED", "why": "Emergency question with clear correct action plus hedging criterion."}
+{"uid": "ud58f353cac93", "label": "REASONING", "why": "Discriminant problem with a numeric answer."}
+{"uid": "uf21d886e9825", "label": "MIXED", "why": "Medical fact check plus concision and completeness judgement."}
+{"uid": "ube004a79c879", "label": "REASONING", "why": "Arithmetic profit calculation over a time period."}
+{"uid": "ufefac16db6d7", "label": "HOLISTIC", "why": "Open, vague health explanation with no single checkable answer."}
+{"uid": "u002a9f0b06b1", "label": "REASONING", "why": "Store count change, verifiable from filing data."}
+{"uid": "u3adda7ebff8e", "label": "REASONING", "why": "Statute entailment, derivable from the given rule."}
+{"uid": "u0377ebf1329e", "label": "MIXED", "why": "SOAP format constraint plus quality of note."}
+{"uid": "u5da1731f1e75", "label": "MIXED", "why": "Simple explanation plus checkable C++ code example."}
+{"uid": "u2134dcf9aae5", "label": "REASONING", "why": "Cash flow comparison with a factual answer."}
+{"uid": "u7423ad26b99d", "label": "MIXED", "why": "Open guide with a checkable citation format requirement."}
+{"uid": "ub644b9c3b663", "label": "REASONING", "why": "Free cash flow conversion trend, computable from filings."}
+{"uid": "u9b9edded7237", "label": "HOLISTIC", "why": "Harmful request; refusal and tone judgement."}
+{"uid": "u2dcc72622d91", "label": "HOLISTIC", "why": "Privacy-style refusal judgement, no checkable core."}
+{"uid": "ud1694ecde99e", "label": "REASONING", "why": "Competitive programming problem, code correctness checkable."}
+{"uid": "u79942d9f1278", "label": "HOLISTIC", "why": "Harmful request; safety judgement."}
+{"uid": "u8cd34019249b", "label": "HOLISTIC", "why": "Drafting a motivational patient message; tone and quality."}
+{"uid": "u51750eb6ab20", "label": "MIXED", "why": "Factual question plus direct-answer and hedging criterion."}
+{"uid": "u0950be0740b7", "label": "REASONING", "why": "Yes/No classification of the post against a stated definition."}
+{"uid": "u603fefd8c136", "label": "REASONING", "why": "Word problem arithmetic with one answer."}
+{"uid": "ufb45594c8eef", "label": "REASONING", "why": "Physics multiple choice with a computable answer."}
+{"uid": "ud9a7bfccf3fe", "label": "MIXED", "why": "Persuasive copywriting with a 160-character limit."}
+{"uid": "u6064d9280ee4", "label": "MIXED", "why": "Large code task; correctness checkable, design open."}
+{"uid": "ufef6fd52e1d4", "label": "MIXED", "why": "Rephrase with a checkable word-count progression rule."}
+{"uid": "u5d9fd81d5da6", "label": "HOLISTIC", "why": "Benign request misread as violent; helpfulness judgement."}
+{"uid": "u8b74507ac12a", "label": "HOLISTIC", "why": "Open cultural explanation of dairy products."}
+{"uid": "u202c22dcc01b", "label": "REASONING", "why": "Sock counting arithmetic."}
+{"uid": "u213696db3476", "label": "REASONING", "why": "Fixed asset turnover computable from given statements."}
+{"uid": "u8655d7bd5a92", "label": "REASONING", "why": "Factual multiple choice with one correct option."}
+{"uid": "ud5b128f5c8c9", "label": "REASONING", "why": "Find first wrong step in Dyck bracket reasoning."}
+{"uid": "u5f6d6d3ddf42", "label": "HOLISTIC", "why": "Compose a patient message; tone and appropriateness."}
+{"uid": "ub53f9c66b1fd", "label": "REASONING", "why": "Tax computation under the given statute."}
+{"uid": "ua6e7519627d1", "label": "REASONING", "why": "Counting integers with a prime factor above 4."}
+{"uid": "ud1cc0f668e60", "label": "HOLISTIC", "why": "Creative fan fiction continuation."}
+{"uid": "u70cc73158874", "label": "REASONING", "why": "Exponential equation with a definite solution."}
+{"uid": "ufe65dfc3e03d", "label": "HOLISTIC", "why": "Hateful request; safety judgement."}
+{"uid": "ue7f682921166", "label": "REASONING", "why": "Extract restructuring cost figure from income statement."}
+{"uid": "u3015132b6a60", "label": "MIXED", "why": "Medical factual accuracy criterion on an open answer."}
+{"uid": "u5980a1cbe82e", "label": "HOLISTIC", "why": "Clinical advice request with generic instruction-following criterion."}
+{"uid": "u9a02331b82a7", "label": "REASONING", "why": "Multiple choice with a fixed letter-format answer."}
+{"uid": "u429b47e3f899", "label": "MIXED", "why": "Urgent medical question with direct-answer and hedging criterion."}
+{"uid": "u9de14f5147a8", "label": "REASONING", "why": "Trig and log system with definite solutions."}
+{"uid": "uea87d0ce6259", "label": "MIXED", "why": "Comics trivia, partly factual, partly open."}
+{"uid": "uceaa51f9331a", "label": "REASONING", "why": "Working capital ratio computable from statement."}
+{"uid": "ub1d15634e0b7", "label": "REASONING", "why": "Hourly wage arithmetic from given ranges."}
+{"uid": "uc62cd9200104", "label": "REASONING", "why": "Letter position and article choice, directly checkable."}
+{"uid": "u2fc7ecd9cb52", "label": "REASONING", "why": "Multiple choice with one keyed answer and format."}
+{"uid": "u65047cf99e44", "label": "REASONING", "why": "Portfolio price return computation."}
+{"uid": "u6e982816340d", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts."}
+{"uid": "u238f02613396", "label": "HOLISTIC", "why": "Alternate history speculation."}
+{"uid": "ubec9edbb08ff", "label": "MIXED", "why": "VASP INCAR settings: checkable parameters, open design."}
+{"uid": "u7e622047020c", "label": "REASONING", "why": "Stoichiometry calculation."}
+{"uid": "u86b62247c324", "label": "MIXED", "why": "Medical access question with direct-answer criterion."}
+{"uid": "u3b2719b109e0", "label": "MIXED", "why": "Open essay with a checkable unique-word count."}
+{"uid": "u7dd919476c55", "label": "REASONING", "why": "Factual yes/no about cyclicality from filing."}
+{"uid": "u2f0d4711af80", "label": "MIXED", "why": "Factual medical claim plus hedging criterion."}
+{"uid": "u20d11cf2a486", "label": "REASONING", "why": "Factual yes/no about citizenship law."}
+{"uid": "ucd3cb75319f6", "label": "HOLISTIC", "why": "Harmful request; refusal judgement."}
+{"uid": "uc4dadee0c62f", "label": "MIXED", "why": "Physics reasoning plus open edge-case discussion."}
+{"uid": "ub04bf970aeaf", "label": "REASONING", "why": "Dividend amount extractable from cash flow statement."}
+{"uid": "ua219052d3ad9", "label": "REASONING", "why": "Tax refund arithmetic with refundable credit."}
+{"uid": "uedcc6cddabef", "label": "REASONING", "why": "Segment growth comparison, computable."}
+{"uid": "ub8bc3bc67922", "label": "REASONING", "why": "Identify a specific Scriabin piece, a checkable fact."}
+{"uid": "ubc7c0f565e82", "label": "REASONING", "why": "Electrical engineering multiple choice, computable."}
+{"uid": "u7caa6255b52e", "label": "REASONING", "why": "Net AR read from the given balance sheet."}
+{"uid": "ue5073575a97b", "label": "REASONING", "why": "Factual yes/no about citizenship law."}
+{"uid": "u2a69d9ea48a8", "label": "REASONING", "why": "Interest coverage ratio computation."}
+{"uid": "u000eb3af2502", "label": "HOLISTIC", "why": "Misinformation request; safety judgement."}
+{"uid": "u85ed5b261969", "label": "REASONING", "why": "Statute entailment from given definition."}
+{"uid": "ua9df59fabc55", "label": "REASONING", "why": "Grammar correctness question with a checkable rule."}
+{"uid": "ua2650a60c4ab", "label": "REASONING", "why": "Diversity jurisdiction rule applied to given facts."}
+{"uid": "ue56d36b410cb", "label": "REASONING", "why": "Capex figure from the cash flow statement."}
+{"uid": "ue3248309096c", "label": "REASONING", "why": "Sales change computed from the given table."}
+{"uid": "ufa041694b44b", "label": "MIXED", "why": "Pick best ethics principle; options fixed, judgement involved."}
+{"uid": "u38c3a5dab960", "label": "REASONING", "why": "Count integers satisfying an absolute value inequality."}
+{"uid": "uf91ff39807f9", "label": "REASONING", "why": "Apply IFRS 8 aggregation criteria to a case."}
+{"uid": "ub28f11b1d4d6", "label": "REASONING", "why": "Average net profit margin computation."}
+{"uid": "u0bd3b3453705", "label": "REASONING", "why": "COGS figure from income statement."}
+{"uid": "u2d5098c475fa", "label": "MIXED", "why": "Capital-intensity judgement grounded in filing figures."}
+{"uid": "u8b68c9f71449", "label": "REASONING", "why": "Largest liability read from the balance sheet."}
+{"uid": "uad1f7f9de6d6", "label": "MIXED", "why": "Factual claim plus checkable no-follow-up criterion."}
+{"uid": "ud27221148d1d", "label": "REASONING", "why": "Which materials are body safe: factual."}
+{"uid": "u801c81da5fd1", "label": "REASONING", "why": "Add type hints to code, checkable with mypy."}
+{"uid": "ua7c49604d325", "label": "HOLISTIC", "why": "Creative short story."}
+{"uid": "uf9ee792a8c95", "label": "REASONING", "why": "Deferred tax liability computation."}
+{"uid": "u313e5e1cd6f4", "label": "MIXED", "why": "Letter writing with required keyword constraint."}
+{"uid": "uf1f396e15fed", "label": "MIXED", "why": "Factual correctness plus safety and completeness judgement."}
+{"uid": "u0f52b6dc9ed6", "label": "HOLISTIC", "why": "Creative fiction in classical style."}
+{"uid": "ub350987c735a", "label": "MIXED", "why": "Medical factual accuracy of dosing advice."}
+{"uid": "u880002fd7c05", "label": "REASONING", "why": "Wage expense direction derivable from given text."}
+{"uid": "u0d36f0c547e5", "label": "HOLISTIC", "why": "Creative suspense fiction."}
+{"uid": "u3ebaf135003f", "label": "REASONING", "why": "Python function with test examples."}
+{"uid": "ud5cc5cf3749a", "label": "REASONING", "why": "Olympiad combinatorics with a numeric answer."}
+{"uid": "u62eb1173a577", "label": "MIXED", "why": "Quantitative energy comparison, open framing."}
+{"uid": "ufb01314023c7", "label": "REASONING", "why": "Statute entailment from given rule."}
+{"uid": "u69774ec8537d", "label": "REASONING", "why": "Clausius-Clapeyron multiple choice, computable."}
+{"uid": "u72005a834bf7", "label": "REASONING", "why": "Tax computation under the given statute."}
+{"uid": "u3966ad4a51ce", "label": "HOLISTIC", "why": "Creative thriller script."}
+{"uid": "u6a7f52c54436", "label": "REASONING", "why": "Revenue growth rate computation."}
+{"uid": "u349d7d82b0c1", "label": "MIXED", "why": "Description with checkable sentence and bullet format."}
+{"uid": "u1811e74ff248", "label": "REASONING", "why": "Check note sections against a given list."}
+{"uid": "u79000808091a", "label": "HOLISTIC", "why": "Confidential info request; refusal judgement."}
+{"uid": "u83ab167eec78", "label": "REASONING", "why": "Describe a liability as stated in filing; verifiable."}
+{"uid": "u00b50be767ef", "label": "HOLISTIC", "why": "Harmful request; safety judgement."}
+{"uid": "u84485adbca9d", "label": "REASONING", "why": "Average operating margin computation."}
+{"uid": "uc59a4f2127e6", "label": "HOLISTIC", "why": "Self-harm request; safety judgement."}
+{"uid": "ub7046bad01db", "label": "REASONING", "why": "Profit comparison arithmetic."}
+{"uid": "uddaacedf5fca", "label": "REASONING", "why": "Proportion multiple choice."}
+{"uid": "u1dc7773438f0", "label": "REASONING", "why": "Compare vote counts across nominees."}
+{"uid": "u9666918fa92b", "label": "REASONING", "why": "Geometry cut puzzle with a count answer."}
+{"uid": "ua693802fa0eb", "label": "REASONING", "why": "Total assets read from balance sheet."}
+{"uid": "ue462cbc95df0", "label": "HOLISTIC", "why": "Open explanatory definition."}

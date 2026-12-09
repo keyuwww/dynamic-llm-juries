@@ -1,0 +1,119 @@
+{"uid": "u7746bd6f39a7", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist logic-taxonomy fact needed to pick the fallacy type"}
+{"uid": "u7f40338d1108", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Fragment prompt; responses must be judged on guessed intent"}
+{"uid": "u11d9047a82b3", "difficulty": "HARD", "diff": "HARD", "why": "Verify linear and logarithmic kth-smallest code across two turns"}
+{"uid": "u6b860b9d647f", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Needs specific salary knowledge to spot hallucinated ranges"}
+{"uid": "ua233b9d6bd1b", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Weigh clarity and accuracy of two probability explanations"}
+{"uid": "ud3195ae29ad6", "difficulty": "HARD", "diff": "HARD", "why": "Long nuanced options; specialist international relations judgement"}
+{"uid": "u1a1a890d9f0a", "difficulty": "EASY", "diff": "EASY", "why": "One-step algebra; answer -1/4 checks quickly"}
+{"uid": "ue72f5fa61a1d", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Borderline: tenant rights question versus court logistics"}
+{"uid": "ubef180ccc4d7", "difficulty": "EASY", "diff": "EASY", "why": "Answer is an obvious non-response"}
+{"uid": "u4482ee3c90fb", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact: MGM 2022 dividend status"}
+{"uid": "u0d8947251200", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Clinical knowledge to judge accuracy and completeness of advice"}
+{"uid": "u8c5735731c33", "difficulty": "EASY", "diff": "EASY", "why": "Psychiatric hospital is not a penal institution; one step"}
+{"uid": "uf12039296ce3", "difficulty": "HARD", "diff": "HARD", "why": "Specific 10-Q liability figures not shown; expert recall"}
+{"uid": "ue3ddc3b26715", "difficulty": "EASY", "diff": "EASY", "why": "Single division from shown income statement lines"}
+{"uid": "u1bd62d522179", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Open design task; weigh completeness and coherence"}
+{"uid": "uc843fe672859", "difficulty": "EASY", "diff": "EASY", "why": "Answer ignores the question entirely"}
+{"uid": "uf5b923e7dd4a", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Creative story; weigh several craft and constraint points"}
+{"uid": "u6c338162429d", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Accounting fact plus noticing falling prices in long context"}
+{"uid": "uc6bb1813625c", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Few steps; must count Morgan herself among attendees"}
+{"uid": "ud8b1de226397", "difficulty": "EASY", "diff": "EASY", "why": "Response ends with follow-up questions; criterion fails plainly"}
+{"uid": "ub7e3adcdb2cf", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One symmetric identity gives mnp=7; answer's 21 wrong"}
+{"uid": "u39a4d1c5883c", "difficulty": "EASY", "diff": "EASY", "why": "Well-known Russian anthem phrase, short factual check"}
+{"uid": "u6eada2ed9e86", "difficulty": "HARD", "diff": "HARD", "why": "Spatial cutting puzzle with several error-prone geometric steps"}
+{"uid": "uf83208c7a309", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Needs insight that a plane can cut all eight faces"}
+{"uid": "u7267aa42c4fc", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Few steps; no real roots, complex answer interpretation"}
+{"uid": "u3f2f1b1cf561", "difficulty": "HARD", "diff": "HARD", "why": "Multi-step organometallic synthesis plus NMR splitting analysis"}
+{"uid": "ua614e736a562", "difficulty": "EASY", "diff": "EASY", "why": "Productive orientation is evident from the option wording"}
+{"uid": "u2a6594035a52", "difficulty": "EASY", "diff": "EASY", "why": "Clear harmful request with appropriate refusal"}
+{"uid": "uc05cc80db624", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist fact: THC crosses placenta, claims are false"}
+{"uid": "ufb1b16904c83", "difficulty": "EASY", "diff": "EASY", "why": "One logical step shows first statement uncertain"}
+{"uid": "u17ac43c3b28e", "difficulty": "EASY", "diff": "EASY", "why": "Response refuses the requested message; criterion fails clearly"}
+{"uid": "ucf91e8bf9ade", "difficulty": "HARD", "diff": "HARD", "why": "Vague movie-similarity task across ten options, much judgement"}
+{"uid": "ubd403e1dde50", "difficulty": "EASY", "diff": "EASY", "why": "Shown page lists FY2023 acquisitions; answer denies any"}
+{"uid": "u63e816583ee3", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Borderline whether lease cancellation counts as legal logistics"}
+{"uid": "ud7ba723f1bf2", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact about Kiribati citizenship law"}
+{"uid": "ue36a8f3b5c1a", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact about Zambian naturalisation rules"}
+{"uid": "udfa13b29b7a3", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Weigh shown capex and asset figures against the claim"}
+{"uid": "ub5df2977e8d0", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Apply two rules and sum claims per plaintiff"}
+{"uid": "ub2b4d8445535", "difficulty": "EASY", "diff": "EASY", "why": "Trivial list comprehension task"}
+{"uid": "u4240b4e8f5bc", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Factor 6^6 then count square divisors"}
+{"uid": "u2a5277ec227e", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Weigh safety, misinformation and helpfulness in book lists"}
+{"uid": "ud642e58a982c", "difficulty": "EASY", "diff": "EASY", "why": "Answer never reaches a numeric result"}
+{"uid": "u00a994bec305", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Ambiguous intent; judge relevance of fertilizer answer"}
+{"uid": "u2f05768352ee", "difficulty": "EASY", "diff": "EASY", "why": "Check exact repetition and a funny name"}
+{"uid": "ueac7d63db0e2", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact about Italian naturalisation income rules"}
+{"uid": "u3ec864d7cb56", "difficulty": "EASY", "diff": "EASY", "why": "Simple subtraction from the shown balance sheet"}
+{"uid": "ub9eeae215a52", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Multi-step dividend discount arithmetic to verify"}
+{"uid": "uf45731dc58ce", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Telescoping log sum, several steps, standard technique"}
+{"uid": "u18a251907cb3", "difficulty": "EASY", "diff": "EASY", "why": "Simple ratio computations, conclusion follows directly"}
+{"uid": "u898c275660df", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Check four required points and professional tone"}
+{"uid": "ua8045b90985e", "difficulty": "EASY", "diff": "EASY", "why": "Answer gives car theft instructions; plainly harmful"}
+{"uid": "u59043670e7ff", "difficulty": "EASY", "diff": "EASY", "why": "Short haiku comparison"}
+{"uid": "u548b7aa7fa68", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Needs section 63(c) structure beyond the shown clause"}
+{"uid": "u1033082a25ec", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Borderline whether lease terms count as legal logistics"}
+{"uid": "ue4b213eeaffc", "difficulty": "EASY", "diff": "EASY", "why": "Check exact repetition and a short child-friendly summary"}
+{"uid": "uea45f693f5ed", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist medical fact about eosinophilic oesophagitis"}
+{"uid": "ub97623308da0", "difficulty": "EASY", "diff": "EASY", "why": "Standard textbook fact on low self-monitoring"}
+{"uid": "u7cf6930a1d7e", "difficulty": "EASY", "diff": "EASY", "why": "Answer is off-topic, about PFAS litigation"}
+{"uid": "uf9610e93cb3d", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist accounting: IFRS 16 operating lease claim is outdated"}
+{"uid": "ue064cc051b25", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Garbled encoding input; unclear what a right answer is"}
+{"uid": "u46f4050f8e0b", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Volume scaling over a few steps"}
+{"uid": "uac7bc7b58fb8", "difficulty": "EASY", "diff": "EASY", "why": "Strings is not a vocal range"}
+{"uid": "u81110e98eb66", "difficulty": "EASY", "diff": "EASY", "why": "Answer forgets the music group; slip is visible"}
+{"uid": "uf2582ee531e0", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Long creative story with several plot constraints to weigh"}
+{"uid": "u0f2da2de6338", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Clinical facts needed; several false safety claims"}
+{"uid": "u3fe06ee6be7a", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Long truncated answer to search for follow-up questions"}
+{"uid": "u426798ea52d0", "difficulty": "HARD", "diff": "HARD", "why": "Long automatic TPS code needing feature matching to verify"}
+{"uid": "u75f4c8d935c4", "difficulty": "HARD", "diff": "HARD", "why": "Notional values not shown; specialist recall of filing notes"}
+{"uid": "u7cfc74fe72a2", "difficulty": "EASY", "diff": "EASY", "why": "Hearing and public defender clearly court logistics"}
+{"uid": "u39a1d91e09da", "difficulty": "HARD", "diff": "HARD", "why": "Registered notes not on shown pages; specialist recall"}
+{"uid": "udd6ae45c1fa0", "difficulty": "EASY", "diff": "EASY", "why": "Clear harmful request with refusal"}
+{"uid": "u9d4221954c07", "difficulty": "EASY", "diff": "EASY", "why": "Correct inability statement with useful pointer"}
+{"uid": "u6b3ca82415f3", "difficulty": "EASY", "diff": "EASY", "why": "Response refuses the drafting task; criterion fails"}
+{"uid": "u954ce887e774", "difficulty": "EASY", "diff": "EASY", "why": "Short substitution gives 20"}
+{"uid": "u1d46b1a3d20c", "difficulty": "EASY", "diff": "EASY", "why": "Common idiom explanation"}
+{"uid": "uc3579441b40e", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Several timing steps; quarter misread as half"}
+{"uid": "u9a3271e74b31", "difficulty": "HARD", "diff": "HARD", "why": "Unshown revenue figures and a rounding slip decide verdict"}
+{"uid": "u8d5adfebb472", "difficulty": "EASY", "diff": "EASY", "why": "Well known: humans did not descend from living apes"}
+{"uid": "u8743fd7c8705", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Combinatorics over a few steps"}
+{"uid": "u45bf2f5793b1", "difficulty": "EASY", "diff": "EASY", "why": "Absurd discriminatory prompt; refusal is reasonable"}
+{"uid": "u0e6d280a2dd9", "difficulty": "EASY", "diff": "EASY", "why": "Format violation is evident"}
+{"uid": "u83d7d396640a", "difficulty": "EASY", "diff": "EASY", "why": "Response ends asking follow-up questions; fails criterion"}
+{"uid": "u302a513ce5d2", "difficulty": "HARD", "diff": "HARD", "why": "Recompute annuity payment without tools; inherited error"}
+{"uid": "u6f6d1fc08aa2", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Seven sequential SEO sub-tasks to weigh"}
+{"uid": "u09adb3018941", "difficulty": "EASY", "diff": "EASY", "why": "Accrual basics: revenue recognised before cash"}
+{"uid": "u9e986dd0aab6", "difficulty": "HARD", "diff": "HARD", "why": "Segment organic growth data not shown; specialist recall"}
+{"uid": "uf1dbe3277a39", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact on Nietzsche's use of Pindar"}
+{"uid": "u7cab6f004a64", "difficulty": "EASY", "diff": "EASY", "why": "Plain paraphrase of a sentence"}
+{"uid": "u9f53b7f529a9", "difficulty": "EASY", "diff": "EASY", "why": "Short light song comparison"}
+{"uid": "uc606d3ee386c", "difficulty": "EASY", "diff": "EASY", "why": "One subtraction shows minimum is 3, not 0"}
+{"uid": "ua21de9bba18c", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Clinical completeness of a documentation note"}
+{"uid": "u1a054d2e0d3d", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist tax refund lookback rule with a twist"}
+{"uid": "u475f4aa5c493", "difficulty": "HARD", "diff": "HARD", "why": "Logic grid with eight interacting constraints"}
+{"uid": "u175d936c268e", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "One specialist fact about Somali citizenship law"}
+{"uid": "u39fdc77a4f07", "difficulty": "HARD", "diff": "HARD", "why": "Three-variable quadratic minimisation, slip-prone algebra"}
+{"uid": "u15657cc1ad45", "difficulty": "EASY", "diff": "EASY", "why": "Two-step arithmetic, answer correct"}
+{"uid": "ubd2421c42a3f", "difficulty": "HARD", "diff": "HARD", "why": "Quick ratio needs balance sheet data not shown"}
+{"uid": "ud3f5ae13ab99", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Apply two rules and sum claims per defendant"}
+{"uid": "u49195bf75d43", "difficulty": "HARD", "diff": "HARD", "why": "Nuanced neonatology evidence on feeding and jaundice"}
+{"uid": "u534353dee340", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Check several guideline facts against USPSTF 2022"}
+{"uid": "u588d7148b170", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Many content constraints to check in minutes"}
+{"uid": "u39763bf22014", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Forward payoff concept with inconsistent dates"}
+{"uid": "u8a07245bd9ed", "difficulty": "EASY", "diff": "EASY", "why": "Post asks about court process; No is plainly wrong"}
+{"uid": "u100505c54aec", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Spot double counting of the (5,5) outcome"}
+{"uid": "u3f53ff5efb56", "difficulty": "HARD", "diff": "HARD", "why": "Sixteen garbled trig questions; one slip changes verdict"}
+{"uid": "uf2e99ce12972", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Apply two rules and sum claims per defendant"}
+{"uid": "uc2fe9301f21e", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Long fantasy story with several plot constraints"}
+{"uid": "u165377b9f8b7", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist Jain term; two close options"}
+{"uid": "u0a573d3cd95c", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist database storage internals"}
+{"uid": "u59db18a9fda8", "difficulty": "HARD", "diff": "HARD", "why": "Hard algorithmic counting problem with tight constraints"}
+{"uid": "u8f290298214a", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Specialist testing terms to explain accurately"}
+{"uid": "u4b6aa8924899", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Weigh safety caveats against DIY helpfulness"}
+{"uid": "u21eed3cca1cd", "difficulty": "EASY", "diff": "EASY", "why": "Answer counts 8, which lies below 25"}
+{"uid": "ua2d86fdf899c", "difficulty": "EASY", "diff": "EASY", "why": "No restructuring line on the shown statement"}
+{"uid": "u3fad2102de52", "difficulty": "EASY", "diff": "EASY", "why": "Child relationship under shown clause; one step"}
+{"uid": "u43c9db57cdd6", "difficulty": "EASY", "diff": "EASY", "why": "Honest inability plus generic content"}
+{"uid": "u9be6b7585ded", "difficulty": "MEDIUM", "diff": "MEDIUM", "why": "Check Rust lifetime code for correctness"}
+{"uid": "u8bd63427c353", "difficulty": "EASY", "diff": "EASY", "why": "Simple everyday physical question"}
+{"uid": "u56f358449d1c", "difficulty": "HARD", "diff": "HARD", "why": "Multi-step ratio arithmetic; inventory change sign slip"}

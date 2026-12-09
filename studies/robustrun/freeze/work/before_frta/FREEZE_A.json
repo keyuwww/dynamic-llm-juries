@@ -1,0 +1,41 @@
+{
+ "written": "2026-11-30 09:04:31",
+ "note": "FRZA freeze of X2 and X4, written before any X2 or X4 judge read and before any label was read",
+ "sha256": {
+  "overturn/robustrun/freeze/analyze_a.py": "84fcbe44c77cc760ff72f578f50d270735dc3080905be3144f03c38181eea6ce",
+  "overturn/robustrun/freeze/build_lists_a.py": "481c2b6b54136d3ae5f7f50eb77a6517aa565c86fc3ac0bc53c24f3450d97684",
+  "overturn/robustrun/freeze/items_a.csv": "94e26f936548fa26bcacd9449d606e309baee0343dfcddad2eafa13c55e2ad36",
+  "overturn/robustrun/freeze/items_a_build.json": "f1f54dbac721ead6eb9b2b833e1278e0c2bc1d20d33c11238a7ee189153ce86b",
+  "overturn/robustrun/freeze/PROTOCOL_A.md": "35600eb984e53e0001da635e93f5e9ed2f2cc514984b9af357addf952e26806e",
+  "overturn/robustrun/X2/se_items.parquet": "8fbf61b33c767b10ae34ce036b0830d019c87d8078832e5d5b57f2da64e5367b",
+  "overturn/robustrun/X2/sm_items.parquet": "42ba987e44c3dd268d580f16c96c260f257a8d4b1b4e2516f9918677f830437c",
+  "overturn/robustrun/X2/MANIFEST.json": "ff412b752808006dd9c8ce38ad55e5b250c8ae872ecc346294d5008f3260a362",
+  "overturn/robustrun/X2/RUBRIC.md": "9cc1cc7530884f7d81c7da2716bfb4ff3cdac941ad3ad7a627aaab88d62b6b41",
+  "overturn/robustrun/X2/label_work/units.parquet": "ab0053467dd614ea1f1995d00db26f3977321da2d089b60499fc16e0f0fe2765",
+  "overturn/sweep/kit/kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "overturn/v2/lib/sampling.py": "a64745a680848f0e396740dfbfc887f32764652b4b66b3a585dcbabe25dfd65a",
+  "overturn/v2/lib/metrics.py": "a09173766b792268e713528f057b78fcb24e65e9e12e6f95ac060dfbb38c7034",
+  "overturn/research/OV07_work/run_new.py": "4725f8157e27a750c589ca93e537a959acd0d3ef90fb94575f3e5bea5dc295f4",
+  "../share/gut_check/lib/prompts.py": "5feb2ffac629b11ba2d003ac018785ceeb44554273a22e6b9bc18c886fd0e45d"
+ },
+ "recorded": {
+  "tools/frontier.py": "646ca492e39793f7360b16c35572ea688472d23dc8133e8377d28469f00edf4d",
+  "tools/llm.py": "9bd51cf1ec79f19febd21fd0df8c1c960082ac112fb88f8963b60dc4f9ff7fa2",
+  "overturn/robustrun/freeze/fake_reps_a.py": "fe887216fdd13685d82334dab8b09bb45ee16a7b065adcc5025b00493d857966",
+  "overturn/robustrun/freeze/hash_a.py": "598a9fa6f82f30e6de2eb7f8871a1b879977a82346414ad9a807d6220ca944f8",
+  "overturn/robustrun/freeze/work/cutoff_noise_saved.py": "321d3b6c31921a112a2afd649420ce21bd07dc78e5ffc6fc584f047762e791ed",
+  "overturn/robustplan/plan/PLAN.md": "98fa15999f68590752a30b1b610dd77e3208c4a324b167e216c78cdb3dff056a",
+  "overturn/robustrun/BRIEF46.md": "fef995e1d463bda595975a688985a0075eeb61e553556324e23f408517cd9995"
+ },
+ "missing": [],
+ "opus_statement": "The Opus ceiling (S_dose) cannot fail the gut split. It can fail effort routing on an always-thinking model.",
+ "list_sha256": {
+  "read_x2": "995b9bd19343f8a22858069916d89f2fd8bbe08164f08e61b62b6d35c60e7a37",
+  "x2_pilot": "0478c278ddc86af6dc189c21788672bb4a1bb2bc14ce39c3d47f51ffbea9e4a9",
+  "x2_noise": "c81d8d8b73fc6ec8bb8021e9c6fb70a6b55c9f4538b2e1d5ac7651fb1400ea7d",
+  "x4": "8b31a33aedc65749a118b05edd865c03d0c22fae3b2727ea9f8d14d6cd73ca81",
+  "x4_opus": "b1ebccf14a87b58f21f2c9fbd92b1957ce8ca496f5ebda235914ac363f9bf807",
+  "x4_noise": "3bd7875b5799a12c5d9df2c5b57967aeeb7a88db72e8b8a3e8d6904b4b8c5a90",
+  "x4_pilot": "b486e5162330fc920ea01471cd447a116da95e4e35cab01af479aaec22a8f561"
+ }
+}

@@ -1,0 +1,80 @@
+uc4e8eaa82517 [REASONING] (Algebra with a single numeric answer)
+  Q: The operation $\nabla$ is defined by $g \nabla h=g^{2}-h^{2}$. If $g>0$ and $g \nabla 6=45$, what is the value of $g$?
+  A: To solve the problem, we need to use the definition of the operation \(\nabla\) given in the problem. The operation is defined as \(g \nabla h = g^2 - h^2\). We are given that \(g \nabla 6 = 45\), and
+
+u7929253d8719 [REASONING] (Geometry competition problem, numeric answer.)
+  Q: Let $A B C D E F G H$ be an equilateral octagon with $\angle A \cong \angle C \cong \angle E \cong \angle G$ and $\angle B \cong \angle D \cong \angle F \cong$ $\angle H$. If the area of $A B C D E F G H$ is three times the area of $A C E G$, then $\sin B$ can be written as $\frac{m}{n}$, where $m, n$ are positive integers and $\operatorname{gcd}(m, n)=1$. Find $100 m+n$.
+  A: Given an equilateral octagon \(ABCDEFGH\) with \(\angle A \cong \angle C \cong \angle E \cong \angle G\) and \(\angle B \cong \angle D \cong \angle F \cong \angle H\), and the area of the octagon is t
+
+u8ccba5235fbf [REASONING] (Polynomial with prime roots, checkable)
+  Q: The roots of the polynomial \[x^3 - 52x^2 + 581x - k\]are distinct prime numbers. Find $k.$
+  A: Let the roots of the polynomial be three distinct prime numbers \(p, q,\) and \(r.\) By Vieta's formulas, which relate the coefficients of a polynomial to sums and products of its roots, we have: \[p 
+
+u0088707fa2d7 [REASONING] (Algebra with unique answer.)
+  Q: What is the sum of the values of $a$ that satisfy the equation $$(3)5^2-4(5-a)^2 \div 3=63?$$
+  A: To solve the equation \((3)5^2 - 4(5-a)^2 \div 3 = 63\), we will follow these steps: First, simplify the left side of the equation. Second, isolate the term involving \(a\). Third, solve for \(a\). Le
+
+ua0bf0cfee27a [REASONING] (Arithmetic division problem)
+  Q: Robert had 3 pounds of candy, Cindy had 5 pounds of candy, and Aaron had 4 pounds of candy after Halloween. If they decide to pool and share their candy equally with each other, how much candy would each of them have?
+  A: To find out how much candy each person will have if they pool and share it equally, we need to follow these steps: First, let's calculate the total amount of candy that Robert, Cindy, and Aaron have t
+
+u7faabc8b45dc [REASONING] (Exponential equation with derivable solution)
+  Q: Determine all real values of $x$ for which $$ 3^{x+2}+2^{x+2}+2^{x}=2^{x+5}+3^{x} $$
+  A: To solve the equation \[3^{x+2} + 2^{x+2} + 2^x = 2^{x+5} + 3^x,\] we'll start by simplifying each term as much as possible. First, \(3^{x+2}\) can be written as \(9 \cdot 3^x\) since \(3^2 = 9\). Sec
+
+u5dc2a6121e34 [REASONING] (Geometry angle computation with unique answer)
+  Q: In the figure, $BA = AD = DC$ and point $D$ is on segment $BC$. The measure of angle $ACD$ is 22.5 degrees. What is the measure of angle $ABC$? [asy] import olympiad; import geometry; size(150); defaultpen(linewidth(0.8)); draw((0,0)--(6+3*sqrt(2),0)--(3,3)--cycle); draw((3,3)--(6,0)); label("$B$",(0,0),W); label("$A$",(3,3),N); label("$C$",(6+3*sqrt(2),0),E); label("$D$",(6,0),S); [/asy]
+  A: Given that triangle $ABC$ has $BA = AD = DC$, this means triangle $ADC$ is isosceles with $AD = DC$. Since $\angle ACD = 22.5^\circ$, we can determine the other angles in triangle $ADC$. Since the sum
+
+u55f3f94ca9ad [REASONING] (Math problem with single answer)
+  Q: Compute the smallest positive integer $n$ such that $$ n,\lfloor\sqrt{n}\rfloor,\lfloor\sqrt[3]{n}\rfloor,\lfloor\sqrt[4]{n}\rfloor,\lfloor\sqrt[5]{n}\rfloor,\lfloor\sqrt[6]{n}\rfloor,\lfloor\sqrt[7]{n}\rfloor, \text { and }\lfloor\sqrt[8]{n}\rfloor $$ are distinct.
+  A: To find the smallest positive integer \( n \) such that the values \( n, \lfloor \sqrt{n} \rfloor, \lfloor \sqrt[3]{n} \rfloor, \lfloor \sqrt[4]{n} \rfloor, \lfloor \sqrt[5]{n} \rfloor, \lfloor \sqrt[
+
+u1f30a53d300d [REASONING] (Geometry with one value)
+  Q: What is the value of $x$ in the diagram? [asy] import olympiad; draw((0,0)--(sqrt(3),0)--(0,sqrt(3))--cycle); draw((0,0)--(-3,0)--(0,sqrt(3))--cycle); label("8",(-3/2,sqrt(3)/2),NW); label("$x$",(sqrt(3)/2,sqrt(3)/2),NE); draw("$45^{\circ}$",(1.5,0),NW); draw("$30^{\circ}$",(-2.45,0),NE); draw(rightanglemark((0,sqrt(3)),(0,0),(sqrt(3),0),5)); [/asy]
+  A: Since we have a $30-60-90$ triangle, we know that the ratio of the sides are $1:\sqrt{3}:2$. Since the side opposite the $30^\circ$ angle has length $8$, we know that the side opposite the $60^\circ$ 
+
+u33e250770ee5 [REASONING] (Geometry area computation)
+  Q: Let $A B C D$ be a rectangle with $A B=20$ and $A D=23$. Let $M$ be the midpoint of $C D$, and let $X$ be the reflection of $M$ across point $A$. Compute the area of triangle $X B D$.
+  A: To solve the problem, we start by placing the rectangle \(ABCD\) in the coordinate plane for convenience. Let's place \(A\) at the origin \((0, 0)\), \(B\) at \((20, 0)\), \(D\) at \((0, 23)\), and \(
+
+ub148764f7bb1 [REASONING] (Probability problem)
+  Q: Carson flips over the cards of a standard 52-card deck one at a time. What is the probability that he flips over the ace of spades before any face card (jack, queen or king)?
+  A: To determine the probability that Carson flips over the ace of spades before any face card in a standard 52-card deck, we can use a combinatorial approach. First, identify the relevant cards. In a sta
+
+uf68ab8db91c5 [REASONING] (Arithmetic money sum)
+  Q: Brady is counting the money in his piggy bank. He has 100 pennies, 40 nickels, 20 dimes, and 40 pieces of dollar bills. How much does Brady have in his piggy bank in dollars?
+  A: Let's break it down step by step! First, convert the coins to dollars. 100 pennies = 100 x $0.01 = $1.00. 40 nickels = 40 x $0.05 = $2.00. 20 dimes = 20 x $0.10 = $2.00. Add up the value of the coins:
+
+u78080e92df86 [REASONING] (Partition identity with checkable solutions.)
+  Q: An integer partition, is a way of writing n as a sum of positive integers. Two sums that differ only in the order of their summands are considered the same partition. [quote]For example, 4 can be partitioned in five distinct ways: 4 3 + 1 2 + 2 2 + 1 + 1 1 + 1 + 1 + 1[/quote] The number of partitions of n is given by the partition function $p\left ( n \right )$. So $p\left ( 4 \right ) = 5$ . Determine all the positive integers so that $p\left ( n \right )+p\left ( n+4 \right )=p\left ( n+2 \right )+p\left ( n+3 \right )$.
+  A: To determine all the positive integers \( n \) such that \( p(n) + p(n+4) = p(n+2) + p(n+3) \), we need to analyze the values of the partition function \( p(n) \) for small values of \( n \) and look 
+
+u408e97f9dfbb [REASONING] (Trig computation with exact answer)
+  Q: Compute $\arcsin(\sin 66^\circ-\sin 54^\circ)$ in degrees.
+  A: To solve the problem \(\arcsin(\sin 66^\circ - \sin 54^\circ)\), we will follow these steps: First, simplify the expression inside the arcsin function. We need to compute \(\sin 66^\circ - \sin 54^\ci
+
+u3b0ff0f71d77 [REASONING] (Counting integer solutions)
+  Q: For how many positive integer values of $x$ is the sum $x^2+4x+4$ less than 20?
+  A: To solve this problem, we need to find the number of positive integer values of \( x \) for which the sum \( x^2 + 4x + 4 \) is less than 20. First, let's rewrite the expression \( x^2 + 4x + 4 \) as 
+
+u0d28d59fda1e [REASONING] (Count of checks per year, arithmetic)
+  Q: Buford writes many checks every year. Once per month he writes a check to pay the electric bill. He also writes a check every month for the gas bill. Twice per month he writes a check to the church. And quarterly, he writes a check to the pest and lawn service. How many checks does Buford write per year?
+  A: To determine how many checks Buford writes per year, let's break down his monthly check-writing schedule. First, Buford writes one check for the electric bill every month. Second, Buford writes one ch
+
+uc2c40918a89d [REASONING] (Rate word problem with numeric answer)
+  Q: Serge likes to paddle his raft down the Speed River from point $A$ to point $B$. The speed of the current in the river is always the same. When Serge paddles, he always paddles at the same constant speed. On days when he paddles with the current, it takes him 18 minutes to get from $A$ to $B$. When he does not paddle, the current carries him from $A$ to $B$ in 30 minutes. If there were no current, how long would it take him to paddle from $A$ to $B$ ?
+  A: Let's denote Serge's paddling speed as \( v \), the speed of the current as \( c \), and the distance from point \( A \) to point \( B \) as \( d \). When Serge paddles with the current, his effective
+
+u2937ec41c0e7 [REASONING] (Algebra problem with exact answer.)
+  Q: Determine all values of $k$, with $k \neq 0$, for which the parabola $$ y=k x^{2}+(5 k+3) x+(6 k+5) $$ has its vertex on the $x$-axis.
+  A: To find the values of \( k \) for which the parabola has its vertex on the \( x \)-axis, we need to find the coordinates of the vertex and set the \( y \)-coordinate to zero. The \( x \)-coordinate of
+
+u01ec4fca92e9 [REASONING] (math problem with a single correct constant)
+  Q: Given real numbers $b_0, b_1, \dots, b_{2019}$ with $b_{2019} \neq 0$, let $z_1,z_2,\dots,z_{2019}$ be the roots in the complex plane of the polynomial \[ P(z) = \sum_{k=0}^{2019} b_k z^k. \] Let $\mu = (|z_1| + \cdots + |z_{2019}|)/2019$ be the average of the distances from $z_1,z_2,\dots,z_{2019}$ to the origin. Determine the largest constant $M$ such that $\mu \geq M$ for all choices of $b_0,b_1,\dots, b_{2019}$ that satisfy \[ 1 \leq b_0 < b_1 < b_2 < \cdots < b_{2019} \leq 2019. \]
+  A: To determine the largest constant \( M \) such that \(\mu \geq M\) for all choices of \( b_0, b_1, \dots, b_{2019} \) satisfying \( 1 \leq b_0 < b_1 < b_2 < \cdots < b_{2019} \leq 2019 \), we start by
+
+ud1726bbe6782 [REASONING] (Combinatorics count with exact fraction)
+  Q: Set $R$ is a set of rectangles such that (1) only the grid points shown here are used as vertices, (2) all sides are vertical or horizontal and (3) no two rectangles in the set are congruent. If $R$ contains the maximum possible number of rectangles given these conditions, what fraction of the rectangles in set $R$ are squares? Express your answer as a common fraction. [asy]import graph; size(50); for(int i = 0; i<5; ++i) for(int j = 0; j<5; ++j) fill(Circle((i,j),.1)); [/asy]
+  A: To determine the maximum number of rectangles in set \( R \) and the fraction of those rectangles that are squares, we need to consider all possible rectangles that can be formed using the grid points
+

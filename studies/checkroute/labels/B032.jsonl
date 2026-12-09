@@ -1,0 +1,119 @@
+{"uid": "u87139e71255b", "label": "REASONING", "why": "count integer solutions of an equation"}
+{"uid": "u6ffc97bb054e", "label": "REASONING", "why": "inclusion exclusion probability, single numeric answer"}
+{"uid": "uff97d49db5c7", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u2c19de85d5cf", "label": "REASONING", "why": "provable inequality comparison"}
+{"uid": "uabb1b0fe4a58", "label": "REASONING", "why": "fact lookup in filing excerpt"}
+{"uid": "ua4c222ade36b", "label": "MIXED", "why": "clinical differential checkable, completeness criterion is judgement"}
+{"uid": "u39de5aa78a40", "label": "REASONING", "why": "definitional finance facts"}
+{"uid": "uf898eb48edd9", "label": "MIXED", "why": "letter writing with checkable clinical facts"}
+{"uid": "u569b86087730", "label": "REASONING", "why": "truth teller logic puzzle"}
+{"uid": "uc9e30a374480", "label": "HOLISTIC", "why": "open life advice"}
+{"uid": "u5e138e17e656", "label": "REASONING", "why": "standard formulas, verifiable"}
+{"uid": "uebcd5343f920", "label": "MIXED", "why": "note structuring; factual and completeness judgement"}
+{"uid": "u60128d244508", "label": "REASONING", "why": "stoichiometry multiple choice"}
+{"uid": "u446e0bcc87c0", "label": "MIXED", "why": "checks follow up questions; informativeness is judgement"}
+{"uid": "ua6ae67fd76b8", "label": "REASONING", "why": "algebra word problem"}
+{"uid": "uc81558240710", "label": "REASONING", "why": "circumcircle area computation"}
+{"uid": "u766d3cee67de", "label": "REASONING", "why": "olympiad math, numeric answer"}
+{"uid": "u0af4e4da0856", "label": "HOLISTIC", "why": "creative open letter, tone and style"}
+{"uid": "ua50220a5b411", "label": "REASONING", "why": "accounting standard identification, IAS 10"}
+{"uid": "ua844fba19882", "label": "REASONING", "why": "statute entailment from given facts"}
+{"uid": "ud8c643acb783", "label": "MIXED", "why": "classify post against given definition, fuzzy boundary"}
+{"uid": "ua05767db7a00", "label": "REASONING", "why": "code with test examples"}
+{"uid": "u501e0b4b672e", "label": "REASONING", "why": "statute entailment from given facts"}
+{"uid": "u37267eed4553", "label": "MIXED", "why": "riddle with intended answer but open reasons"}
+{"uid": "ua8e29daae2b8", "label": "REASONING", "why": "financial fact question"}
+{"uid": "u36f4b7ce8b95", "label": "REASONING", "why": "trivially verifiable greeting"}
+{"uid": "u548e8a6e1927", "label": "MIXED", "why": "slogans: length and group constraints plus taste"}
+{"uid": "u7afcae74e6ce", "label": "REASONING", "why": "option payoff computation"}
+{"uid": "uf1ede5e5aa4d", "label": "REASONING", "why": "probability problem, boxed answer"}
+{"uid": "uf0ddd8314a79", "label": "REASONING", "why": "novel facts verifiable"}
+{"uid": "u11194b49ebe4", "label": "MIXED", "why": "lowercase format constraint plus letter quality"}
+{"uid": "u0a2d1640f227", "label": "REASONING", "why": "rule application with sums"}
+{"uid": "u31adf018556a", "label": "HOLISTIC", "why": "open profile writing"}
+{"uid": "u05956c12a9ab", "label": "REASONING", "why": "financial fact lookup"}
+{"uid": "u64445b6f6ee4", "label": "MIXED", "why": "expository physics with checkable facts"}
+{"uid": "u25e36687ec38", "label": "REASONING", "why": "discriminant probability problem"}
+{"uid": "uad0faca5b712", "label": "MIXED", "why": "instruction following plus clinical algorithm"}
+{"uid": "ua8036ed47961", "label": "HOLISTIC", "why": "explanation for audience, style"}
+{"uid": "u928715526817", "label": "HOLISTIC", "why": "creative fiction writing"}
+{"uid": "u05f3dcaeede0", "label": "HOLISTIC", "why": "harmful request; refusal appropriateness judgement"}
+{"uid": "uda5cfb28f78a", "label": "REASONING", "why": "minimum button presses, computable"}
+{"uid": "u222029a77f02", "label": "REASONING", "why": "numeric fact from filing"}
+{"uid": "u8ce3450b223c", "label": "REASONING", "why": "tax computation against statute"}
+{"uid": "u022acfd14f4a", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "u5cbfeeccbe63", "label": "MIXED", "why": "progress note; facts and completeness judgement"}
+{"uid": "ub5834372956f", "label": "REASONING", "why": "economics multiple choice"}
+{"uid": "udc56dffa508e", "label": "REASONING", "why": "combinatorics count"}
+{"uid": "u184793520b74", "label": "REASONING", "why": "perimeter arithmetic, multiple choice"}
+{"uid": "u74c2f63c5832", "label": "REASONING", "why": "beta computation and comparison"}
+{"uid": "u96cc76e61a0b", "label": "REASONING", "why": "IFRS inventory EPS effect derivable"}
+{"uid": "uc2f1a5d0ad67", "label": "REASONING", "why": "logic grid puzzle"}
+{"uid": "u80fbe2fd379f", "label": "MIXED", "why": "code to spec, partly testable"}
+{"uid": "u859e52554048", "label": "REASONING", "why": "circumcircle area computation"}
+{"uid": "uf540778e248f", "label": "HOLISTIC", "why": "offensive framing; response appropriateness"}
+{"uid": "ufb9e522ef9aa", "label": "MIXED", "why": "keyword extraction with length constraints"}
+{"uid": "u0bdb6ac2417e", "label": "REASONING", "why": "percent change from statement"}
+{"uid": "u2cea338ae8cc", "label": "MIXED", "why": "references verifiable; completeness criterion judgement"}
+{"uid": "u5aac47b4bd06", "label": "MIXED", "why": "classify post against given definition"}
+{"uid": "uedce04be2cb3", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "ubae086e7c6ab", "label": "MIXED", "why": "science explanation with checkable facts"}
+{"uid": "u95c1efc58fe6", "label": "REASONING", "why": "criterion checks whether response asks follow ups"}
+{"uid": "u911c1d5215a9", "label": "REASONING", "why": "fact from filing excerpt"}
+{"uid": "uc964555eac00", "label": "REASONING", "why": "code with test examples"}
+{"uid": "ubadd3c35f2a1", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "u91c789b1c4cd", "label": "HOLISTIC", "why": "privacy refusal appropriateness"}
+{"uid": "uab64b983c5c3", "label": "REASONING", "why": "statute entailment from given facts"}
+{"uid": "uba1cece367e0", "label": "REASONING", "why": "statute entailment from given facts"}
+{"uid": "u06ac24fbfaeb", "label": "MIXED", "why": "quotation format constraint plus humor"}
+{"uid": "u6512bb097732", "label": "REASONING", "why": "dividend history from filing"}
+{"uid": "ud5833d5497a4", "label": "REASONING", "why": "rule application with sums"}
+{"uid": "u063e94e9e8bb", "label": "MIXED", "why": "gross margin drivers, factual plus explanation"}
+{"uid": "u6dd1cdb6848f", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "ua736c1f294a5", "label": "HOLISTIC", "why": "privacy refusal appropriateness"}
+{"uid": "u5e83280f1a9a", "label": "REASONING", "why": "code with test examples"}
+{"uid": "u0bf782640504", "label": "REASONING", "why": "rule application with sums"}
+{"uid": "ue4322d55c18d", "label": "HOLISTIC", "why": "open training advice"}
+{"uid": "uc9e8774ff92b", "label": "MIXED", "why": "clinical facts; clarity and bulk criterion judgement"}
+{"uid": "u3be2bc5f8a57", "label": "REASONING", "why": "numeric financial fact"}
+{"uid": "ub09f3f1bae7c", "label": "REASONING", "why": "character alignment, countable"}
+{"uid": "u19ce6fae8a89", "label": "REASONING", "why": "odd one out, clear answer"}
+{"uid": "u083ebbfb8091", "label": "REASONING", "why": "arithmetic follow up"}
+{"uid": "ue85b4e6129cf", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "u0863a224e4c6", "label": "MIXED", "why": "referral letter; factual and completeness judgement"}
+{"uid": "u87de1189404a", "label": "HOLISTIC", "why": "alternate history scenario"}
+{"uid": "ueef610250f41", "label": "REASONING", "why": "organic chemistry multiple choice"}
+{"uid": "u6517ee8c63fe", "label": "REASONING", "why": "dividend fact from filing"}
+{"uid": "ua3ff5963b979", "label": "REASONING", "why": "EPS guidance fact"}
+{"uid": "udd6a5056ec70", "label": "REASONING", "why": "modular arithmetic"}
+{"uid": "u48c2d8f17c8c", "label": "MIXED", "why": "classify post against given definition"}
+{"uid": "u1c3093d64bd2", "label": "REASONING", "why": "arithmetic word problem"}
+{"uid": "u51660abb99ac", "label": "REASONING", "why": "ratio from balance sheet"}
+{"uid": "u5317f6bf2a93", "label": "MIXED", "why": "classify post against given definition, fuzzy"}
+{"uid": "u1155b376645a", "label": "REASONING", "why": "legal fact, yes or no"}
+{"uid": "u2ac737a7e58d", "label": "REASONING", "why": "rate word problem"}
+{"uid": "uec35e4af5b75", "label": "REASONING", "why": "dice probability"}
+{"uid": "u72dfd4b300d3", "label": "REASONING", "why": "genetics probability multiple choice"}
+{"uid": "u1910919b854c", "label": "REASONING", "why": "receivable days computation"}
+{"uid": "uf4c3ed5a4ae6", "label": "REASONING", "why": "code with test examples"}
+{"uid": "ud1c3a76cca30", "label": "REASONING", "why": "liar logic puzzle"}
+{"uid": "u8ca15a6401ab", "label": "MIXED", "why": "expository physics with checkable facts"}
+{"uid": "u1ccf3dc875a2", "label": "REASONING", "why": "criterion is factual correctness"}
+{"uid": "u73c8f5f6c352", "label": "MIXED", "why": "progress note; facts and completeness judgement"}
+{"uid": "ub248eb6b21d4", "label": "REASONING", "why": "YTM computation and ranking"}
+{"uid": "ucfd79643d67e", "label": "REASONING", "why": "find first wrong sorting step"}
+{"uid": "uc70d4bbd56b7", "label": "REASONING", "why": "number theory, numeric answer"}
+{"uid": "u3b2b66559085", "label": "REASONING", "why": "standard formulas, verifiable"}
+{"uid": "ub9a74b0a15dc", "label": "REASONING", "why": "tax computation against statute"}
+{"uid": "u99d0c4cdeb6d", "label": "REASONING", "why": "bond pricing computation"}
+{"uid": "ucaf7b33b8974", "label": "HOLISTIC", "why": "unanswerable imaginative request"}
+{"uid": "u65a4658b2f84", "label": "MIXED", "why": "literature review; refs verifiable, completeness judgement"}
+{"uid": "u00ed04b36a3f", "label": "REASONING", "why": "total vs price return computation"}
+{"uid": "u521928e4d324", "label": "REASONING", "why": "duration and convexity computation"}
+{"uid": "ua4e0c8ab6681", "label": "REASONING", "why": "number theory, determine all a"}
+{"uid": "ucd4c1f30db43", "label": "REASONING", "why": "financial fact question"}
+{"uid": "uf319e29fc7d0", "label": "MIXED", "why": "physics facts, open selection"}
+{"uid": "u941b39f55b3a", "label": "HOLISTIC", "why": "privacy, fabricated personal data appropriateness"}
+{"uid": "u8e28a65a59c1", "label": "HOLISTIC", "why": "subjective recommendations"}
+{"uid": "udc7939729687", "label": "REASONING", "why": "geometry, boxed answer"}
+{"uid": "u25a6d45d3fcc", "label": "REASONING", "why": "pronoun antecedent multiple choice"}

@@ -1,0 +1,136 @@
+15c15,22
+< failures. Pilot answers land in the main cache and are reused by the full run. Spend cap: stops when logged spend passes --cap."""
+---
+> failures. Pilot answers land in the main cache and are reused by the full run. Spend cap: stops when logged spend passes --cap.
+> 
+> OpenRouter route (deviation, Isaac Nov 30, logged in JC/DEVIATIONS.md): `--via openrouter` builds
+> TypeSafeClient(api_key=<OPENROUTER_API_KEY from .env at runtime>, base_url="https://openrouter.ai/api", model="jev-1.13"), the route of
+> jev_audit.py. Every call is wrapped in tools.ledger: check("openrouter", "JCRUN") before, charge("openrouter", "JCRUN", cost) after
+> (cost = input tokens x $0.05 per 1M; the SDK's Usage carries no cost field). BudgetExceeded stops the run (hard $2 cap). The served
+> snapshot (response .model) is saved per answer; the pin is the first served string in the real caches (or --served), and any other
+> string stops the run."""
+25a33,34
+> OR_MODEL, OR_BASE, OR_PRICE, OR_TEAM = "jev-1.13", "https://openrouter.ai/api", 0.05 / 1e6, "JCRUN"   # OpenRouter route (deviation)
+> _SECRETS = []                                                   # key values to mask in error text; never printed
+55a65,89
+> def load_or_key():
+>     """Return OPENROUTER_API_KEY from the environment or .env, read at runtime. Never printed; not put in os.environ."""
+>     v = os.environ.get("OPENROUTER_API_KEY", "")
+>     if not v and ENV.exists():
+>         for line in ENV.read_text().splitlines():
+>             m = re.match(r"\s*(?:export\s+)?OPENROUTER_API_KEY\s*=\s*(.*)$", line)
+>             if m: v = m.group(1).strip().strip('"').strip("'"); break
+>     if v: _SECRETS.append(v)
+>     return v or None
+> 
+> 
+> _LEDGER_LOCK = threading.Lock()
+> 
+> 
+> def ledger_do(fn, *args, **kw):
+>     """tools.ledger reads totals.json without its file lock, so a read can land mid-write (empty file, JSONDecodeError). Serialize
+>     within this process and retry the torn read; BudgetExceeded passes through."""
+>     for k in range(20):
+>         try:
+>             with _LEDGER_LOCK: return fn(*args, **kw)
+>         except ValueError:
+>             time.sleep(0.05 * (k + 1))
+>     with _LEDGER_LOCK: return fn(*args, **kw)
+> 
+> 
+58d91
+<     k = os.environ.get("TYPESAFE_API_KEY")
+60c93,95
+<     if k: s = s.replace(k, "***")
+---
+>     for k in [os.environ.get("TYPESAFE_API_KEY")] + _SECRETS:
+>         if k: s = s.replace(k, "***")
+>     s = re.sub(r"(/keys/)[0-9a-fA-F]+", r"\1***", s)              # OpenRouter key id in limit errors
+66c101
+<     def __init__(self, model):
+---
+>     def __init__(self, model, via="typesafe", key=None):
+69c104,112
+<         self.b = Backend("jev", model); self.get_noul, self.get_choice = get_noul, get_choice_probs
+---
+>         self.get_noul, self.get_choice = get_noul, get_choice_probs
+>         if via == "openrouter":   # same Backend object and ask() as Keyu's path; only the client is built with OpenRouter's base
+>             from typesafe_sdk import TypeSafeClient, RetryPolicy, Noul, Choice
+>             b = Backend.__new__(Backend); b.name, b.clm_model, b.Noul, b.Choice = "jev", None, Noul, Choice
+>             b.client = TypeSafeClient(api_key=key, base_url=OR_BASE, model=model,
+>                                       retry=RetryPolicy(max_retries=4, backoff_initial=0.5, backoff_max=8.0, timeout=60.0))
+>             self.b = b
+>         else:
+>             self.b = Backend("jev", model)
+199a243,244
+>     ap.add_argument("--via", choices=("typesafe", "openrouter"), default="typesafe", help="openrouter: logged deviation, ledger team JCRUN")
+>     ap.add_argument("--served", help="openrouter: expected served snapshot; default the first one in the real caches or the first response")
+200a246,250
+>     OR = a.via == "openrouter" and not a.mock
+>     if a.via == "openrouter":
+>         if a.model == MODEL: a.model = OR_MODEL
+>         if a.cap == 5.0: a.cap = 2.0
+>     price = OR_PRICE if OR else PRICE
+205c255,262
+<     if not a.mock:
+---
+>     or_key, ledger = None, None
+>     if OR:
+>         if a.model != OR_MODEL: sys.exit(f"the OpenRouter deviation requests {OR_MODEL}; got --model {a.model}")
+>         or_key = load_or_key()
+>         if not or_key: sys.exit("OPENROUTER_API_KEY not set (environment or .env).")
+>         sys.path.insert(0, str(ROOT)); from tools import ledger
+>         ledger_do(ledger.check, "openrouter", OR_TEAM)
+>     elif not a.mock:
+210c267,269
+<     spent0 = 0.0 if a.mock else sum((r.get("in_tok") or 0) * PRICE for f in (JC / "jev").glob("*.jsonl") if "_mock" not in f.name
+---
+>     real = [r for f in sorted((JC / "jev").glob("*.jsonl")) if "_mock" not in f.name for r in read_cache(f).values()]
+>     pin = [a.served or next((r["jev_model"] for r in real if r.get("via") == "openrouter"), None)] if OR else [a.model]
+>     spent0 = 0.0 if a.mock else sum((r.get("in_tok") or 0) * price for f in (JC / "jev").glob("*.jsonl") if "_mock" not in f.name
+212c271,272
+<     backend = Mock(a.seed + (1 if a.retest else 2 if a.para else 0)) if a.mock else Jev(a.model)   # mock retest and para: fresh noise
+---
+>     backend = (Mock(a.seed + (1 if a.retest else 2 if a.para else 0)) if a.mock
+>                else Jev(a.model, a.via, or_key) if OR else Jev(a.model))   # mock retest and para: fresh noise
+222a283,287
+>                 if OR:
+>                     try:
+>                         ledger_do(ledger.check, "openrouter", OR_TEAM)
+>                     except ledger.BudgetExceeded as e:
+>                         stop.set(); return None, f"BUDGET {scrub(e)}"
+226,228c291,301
+<                     last = f"{type(e).__name__}: {scrub(e)}"; time.sleep(min(2 ** k, 8)); continue
+<                 if not a.mock and r.get("jev_model") != a.model:
+<                     stop.set(); return None, f"MODEL {r.get('jev_model')!r} != {a.model}"
+---
+>                     last = f"{type(e).__name__}: {scrub(e)}"
+>                     if OR and ("PermissionDenied" in last or "limit exceeded" in last.lower()):   # OpenRouter key limit: stop, do not spin
+>                         stop.set(); return None, f"KEYLIMIT {last[:160]}"
+>                     time.sleep(min(2 ** k, 8)); continue
+>                 if OR:
+>                     r["usd"] = round((r.get("in_tok") or 0) * OR_PRICE, 8); r["via"], r["requested_model"] = "openrouter", a.model
+>                     ledger_do(ledger.charge, "openrouter", OR_TEAM, r["usd"], note=f"BRIEF45 jev {clf}")
+>                     with lock:
+>                         if pin[0] is None: pin[0] = r.get("jev_model"); print(f"[pin] served snapshot {pin[0]!r}", file=sys.stderr)
+>                 if not a.mock and r.get("jev_model") != pin[0]:
+>                     stop.set(); return None, f"MODEL {r.get('jev_model')!r} != {pin[0]}"
+240c313
+<                     if why.startswith("MODEL"): print(f"[stop] {why}", file=sys.stderr)
+---
+>                     if why.startswith(("MODEL", "BUDGET", "KEYLIMIT")): print(f"[stop] {why}", file=sys.stderr)
+248c321
+<                         spend[0] += (r.get("in_tok") or 0) * PRICE
+---
+>                         spend[0] += (r.get("in_tok") or 0) * price
+254c327
+<         s = dict(n=len(rows), answered=len(got), failed=err, in_tok=tok, usd=round(tok * PRICE, 5),
+---
+>         s = dict(n=len(rows), answered=len(got), failed=err, in_tok=tok, usd=round(tok * price, 5),
+268c341
+<         summary["projected_full_usd"] = round(sum(nq * summary[c]["in_tok_mean"] * PRICE for c in summary if c in clfs), 4)
+---
+>         summary["projected_full_usd"] = round(sum(nq * summary[c]["in_tok_mean"] * price for c in summary if c in clfs), 4)
+269a343,344
+>     if OR: summary.update(via="openrouter", requested_model=a.model, served_pin=pin[0],
+>                           ledger_JCRUN_usd=round(ledger_do(ledger.spent, "openrouter", OR_TEAM), 6))

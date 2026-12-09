@@ -1,0 +1,33 @@
+{
+ "A/FREEZE.json": {
+  "written": "Tue Nov 24 23:15:48 2026",
+  "n": 91,
+  "bad": [],
+  "note": "Written by ADIS Nov 24, 2026 after selftest PASS. Difficulty labels already existed on disk (the driver ran labellers before any A code existed); no difficulty label had been joined to reads, gold or gains when this was written. Rewritten once after a crash fix in validity.py (hand-check excerpt: NaN answer), before any validity output was read.",
+  "raw_files": null
+ },
+ "B/FREEZE.json": {
+  "written": "2026-11-25 15:55:44",
+  "n": 15,
+  "bad": [],
+  "note": "rewritten before confirmation; only common.py::program_spend changed (GXB spend attribution, DEVIATIONS.md). Previous: FREEZE_pilot_dev.json",
+  "raw_files": 24
+ },
+ "B/FREEZE_pilot_dev.json": {
+  "written": "2026-11-25 14:31:34",
+  "n": 15,
+  "bad": [
+   [
+    "overturn/gutaxes/B/code/common.py",
+    "differs",
+    "11-25 15:53:45"
+   ]
+  ],
+  "note": "written before any Stage B paid read; B/raw empty",
+  "raw_files": 0
+ },
+ "B_freeze_diff": [
+  "overturn/gutaxes/B/code/common.py"
+ ],
+ "labels_changed_since_v1": []
+}
