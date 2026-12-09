@@ -14,4 +14,6 @@ Each folder has its own README or report. Raw model outputs (grades, generations
 - [`experiments/trust_read_think/`](experiments/trust_read_think/): reading the judge's hidden state, and a router that decides when to reason.
 - [`experiments/common/`](experiments/common/): shared helpers.
 
+Earlier and side experiments (fast judges as routers, juries, self-agreement, interpretability and more) are grouped in [`exploratory/`](exploratory/). Older plans and write-ups are in [`docs/`](docs/).
+
 Environment: `pyproject.toml` (`uv sync`).
