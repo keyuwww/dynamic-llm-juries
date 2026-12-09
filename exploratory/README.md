@@ -5,6 +5,7 @@ Work that shaped the project but is not part of the main results. Folders marked
 **Fast judges** ([`fast_judges/`](fast_judges/))
 - `jev_bff/` *(appendix)*: TypeSafe Jev as a correctness judge on BFF-Bench.
 - `jev_router/`: Jev and CLM as a router that predicts which models will answer a question correctly.
+- `calibration.py`: is Jev's confidence honest (reliability table).
 - `clm_modal.py`, `jeff_modal.py`, `laya_modal.py`: serving CLM, jeff and Laya on Modal; `safety_judge.py`, `safety_results/`: all four on RewardBench 2 Safety *(appendix: small grading models)*; `compare_backends.py`, `backend_comparison.md`: side by side.
 
 **Juries and routing** ([`juries_and_routing/`](juries_and_routing/))
