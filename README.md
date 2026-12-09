@@ -20,6 +20,7 @@ Each folder has its own README or report. Raw model outputs (grades, generations
 - [`final_experiments/cross_benchmark/`](final_experiments/cross_benchmark/): judges' errors overlap (oracle, majority vote, effective number of judges), and weak judges' confidence flags a strong judge's errors.
 - [`final_experiments/calibrating_judges/`](final_experiments/calibrating_judges/): sending a grade to a stronger judge when it contradicts the judge's own answer.
 - [`final_experiments/trust_read_think/`](final_experiments/trust_read_think/): reading the judge's hidden state, and a router that decides when to reason.
+- [`final_experiments/gut_check/`](final_experiments/gut_check/): trusting a judge's grade when its gut and reasoned verdicts agree, compared with trusting it only on questions it can solve.
 - [`final_experiments/common/`](final_experiments/common/): shared helpers.
 
 Environment: `pyproject.toml` (`uv sync`).
