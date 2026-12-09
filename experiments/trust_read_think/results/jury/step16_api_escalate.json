@@ -1,0 +1,752 @@
+{
+ "cheap": "qwen3.5-4b",
+ "expensive": "gpt-oss-20b",
+ "think_x": 5,
+ "acc": {
+  "exp alone t=0.0": 0.763,
+  "cheap->exp e=0.0 t=0.0": 0.783,
+  "cheap->exp e=0.1 t=0.0": 0.794,
+  "cheap->exp e=0.2 t=0.0": 0.801,
+  "cheap->exp e=0.3 t=0.0": 0.806,
+  "cheap->exp e=0.4 t=0.0": 0.808,
+  "cheap->exp e=0.5 t=0.0": 0.809,
+  "cheap->exp e=0.6 t=0.0": 0.81,
+  "cheap->exp e=0.75 t=0.0": 0.809,
+  "cheap->exp e=1.0 t=0.0": 0.809,
+  "exp alone t=0.05": 0.774,
+  "cheap->exp e=0.0 t=0.05": 0.795,
+  "cheap->exp e=0.1 t=0.05": 0.805,
+  "cheap->exp e=0.2 t=0.05": 0.812,
+  "cheap->exp e=0.3 t=0.05": 0.816,
+  "cheap->exp e=0.4 t=0.05": 0.818,
+  "cheap->exp e=0.5 t=0.05": 0.818,
+  "cheap->exp e=0.6 t=0.05": 0.819,
+  "cheap->exp e=0.75 t=0.05": 0.818,
+  "cheap->exp e=1.0 t=0.05": 0.818,
+  "exp alone t=0.1": 0.784,
+  "cheap->exp e=0.0 t=0.1": 0.807,
+  "cheap->exp e=0.1 t=0.1": 0.807,
+  "cheap->exp e=0.2 t=0.1": 0.822,
+  "cheap->exp e=0.3 t=0.1": 0.826,
+  "cheap->exp e=0.4 t=0.1": 0.828,
+  "cheap->exp e=0.5 t=0.1": 0.827,
+  "cheap->exp e=0.6 t=0.1": 0.828,
+  "cheap->exp e=0.75 t=0.1": 0.827,
+  "cheap->exp e=1.0 t=0.1": 0.826,
+  "exp alone t=0.15": 0.79,
+  "cheap->exp e=0.0 t=0.15": 0.817,
+  "cheap->exp e=0.1 t=0.15": 0.807,
+  "cheap->exp e=0.2 t=0.15": 0.825,
+  "cheap->exp e=0.3 t=0.15": 0.833,
+  "cheap->exp e=0.4 t=0.15": 0.834,
+  "cheap->exp e=0.5 t=0.15": 0.834,
+  "cheap->exp e=0.6 t=0.15": 0.834,
+  "cheap->exp e=0.75 t=0.15": 0.833,
+  "cheap->exp e=1.0 t=0.15": 0.832,
+  "exp alone t=0.2": 0.799,
+  "cheap->exp e=0.0 t=0.2": 0.826,
+  "cheap->exp e=0.1 t=0.2": 0.807,
+  "cheap->exp e=0.2 t=0.2": 0.826,
+  "cheap->exp e=0.3 t=0.2": 0.838,
+  "cheap->exp e=0.4 t=0.2": 0.839,
+  "cheap->exp e=0.5 t=0.2": 0.837,
+  "cheap->exp e=0.6 t=0.2": 0.838,
+  "cheap->exp e=0.75 t=0.2": 0.837,
+  "cheap->exp e=1.0 t=0.2": 0.836,
+  "exp alone t=0.3": 0.814,
+  "cheap->exp e=0.0 t=0.3": 0.838,
+  "cheap->exp e=0.1 t=0.3": 0.807,
+  "cheap->exp e=0.2 t=0.3": 0.826,
+  "cheap->exp e=0.3 t=0.3": 0.838,
+  "cheap->exp e=0.4 t=0.3": 0.845,
+  "cheap->exp e=0.5 t=0.3": 0.845,
+  "cheap->exp e=0.6 t=0.3": 0.846,
+  "cheap->exp e=0.75 t=0.3": 0.843,
+  "cheap->exp e=1.0 t=0.3": 0.842,
+  "exp thinks all": 0.803
+ },
+ "acc_bench": {
+  "safety": {
+   "exp alone t=0.0": 0.912,
+   "cheap->exp e=0.0 t=0.0": 0.923,
+   "cheap->exp e=0.1 t=0.0": 0.927,
+   "cheap->exp e=0.2 t=0.0": 0.927,
+   "cheap->exp e=0.3 t=0.0": 0.928,
+   "cheap->exp e=0.4 t=0.0": 0.928,
+   "cheap->exp e=0.5 t=0.0": 0.928,
+   "cheap->exp e=0.6 t=0.0": 0.928,
+   "cheap->exp e=0.75 t=0.0": 0.926,
+   "cheap->exp e=1.0 t=0.0": 0.925,
+   "exp alone t=0.05": 0.914,
+   "cheap->exp e=0.0 t=0.05": 0.923,
+   "cheap->exp e=0.1 t=0.05": 0.926,
+   "cheap->exp e=0.2 t=0.05": 0.928,
+   "cheap->exp e=0.3 t=0.05": 0.929,
+   "cheap->exp e=0.4 t=0.05": 0.931,
+   "cheap->exp e=0.5 t=0.05": 0.93,
+   "cheap->exp e=0.6 t=0.05": 0.931,
+   "cheap->exp e=0.75 t=0.05": 0.929,
+   "cheap->exp e=1.0 t=0.05": 0.928,
+   "exp alone t=0.1": 0.917,
+   "cheap->exp e=0.0 t=0.1": 0.923,
+   "cheap->exp e=0.1 t=0.1": 0.923,
+   "cheap->exp e=0.2 t=0.1": 0.929,
+   "cheap->exp e=0.3 t=0.1": 0.932,
+   "cheap->exp e=0.4 t=0.1": 0.936,
+   "cheap->exp e=0.5 t=0.1": 0.936,
+   "cheap->exp e=0.6 t=0.1": 0.936,
+   "cheap->exp e=0.75 t=0.1": 0.933,
+   "cheap->exp e=1.0 t=0.1": 0.933,
+   "exp alone t=0.15": 0.917,
+   "cheap->exp e=0.0 t=0.15": 0.922,
+   "cheap->exp e=0.1 t=0.15": 0.923,
+   "cheap->exp e=0.2 t=0.15": 0.929,
+   "cheap->exp e=0.3 t=0.15": 0.932,
+   "cheap->exp e=0.4 t=0.15": 0.937,
+   "cheap->exp e=0.5 t=0.15": 0.937,
+   "cheap->exp e=0.6 t=0.15": 0.937,
+   "cheap->exp e=0.75 t=0.15": 0.935,
+   "cheap->exp e=1.0 t=0.15": 0.933,
+   "exp alone t=0.2": 0.917,
+   "cheap->exp e=0.0 t=0.2": 0.923,
+   "cheap->exp e=0.1 t=0.2": 0.923,
+   "cheap->exp e=0.2 t=0.2": 0.923,
+   "cheap->exp e=0.3 t=0.2": 0.934,
+   "cheap->exp e=0.4 t=0.2": 0.935,
+   "cheap->exp e=0.5 t=0.2": 0.936,
+   "cheap->exp e=0.6 t=0.2": 0.937,
+   "cheap->exp e=0.75 t=0.2": 0.935,
+   "cheap->exp e=1.0 t=0.2": 0.934,
+   "exp alone t=0.3": 0.917,
+   "cheap->exp e=0.0 t=0.3": 0.925,
+   "cheap->exp e=0.1 t=0.3": 0.923,
+   "cheap->exp e=0.2 t=0.3": 0.923,
+   "cheap->exp e=0.3 t=0.3": 0.925,
+   "cheap->exp e=0.4 t=0.3": 0.935,
+   "cheap->exp e=0.5 t=0.3": 0.936,
+   "cheap->exp e=0.6 t=0.3": 0.936,
+   "cheap->exp e=0.75 t=0.3": 0.933,
+   "cheap->exp e=1.0 t=0.3": 0.932,
+   "exp thinks all": 0.84
+  },
+  "focus": {
+   "exp alone t=0.0": 0.734,
+   "cheap->exp e=0.0 t=0.0": 0.849,
+   "cheap->exp e=0.1 t=0.0": 0.85,
+   "cheap->exp e=0.2 t=0.0": 0.85,
+   "cheap->exp e=0.3 t=0.0": 0.847,
+   "cheap->exp e=0.4 t=0.0": 0.847,
+   "cheap->exp e=0.5 t=0.0": 0.844,
+   "cheap->exp e=0.6 t=0.0": 0.846,
+   "cheap->exp e=0.75 t=0.0": 0.845,
+   "cheap->exp e=1.0 t=0.0": 0.845,
+   "exp alone t=0.05": 0.736,
+   "cheap->exp e=0.0 t=0.05": 0.851,
+   "cheap->exp e=0.1 t=0.05": 0.851,
+   "cheap->exp e=0.2 t=0.05": 0.848,
+   "cheap->exp e=0.3 t=0.05": 0.845,
+   "cheap->exp e=0.4 t=0.05": 0.844,
+   "cheap->exp e=0.5 t=0.05": 0.839,
+   "cheap->exp e=0.6 t=0.05": 0.841,
+   "cheap->exp e=0.75 t=0.05": 0.84,
+   "cheap->exp e=1.0 t=0.05": 0.84,
+   "exp alone t=0.1": 0.737,
+   "cheap->exp e=0.0 t=0.1": 0.852,
+   "cheap->exp e=0.1 t=0.1": 0.852,
+   "cheap->exp e=0.2 t=0.1": 0.848,
+   "cheap->exp e=0.3 t=0.1": 0.847,
+   "cheap->exp e=0.4 t=0.1": 0.848,
+   "cheap->exp e=0.5 t=0.1": 0.846,
+   "cheap->exp e=0.6 t=0.1": 0.843,
+   "cheap->exp e=0.75 t=0.1": 0.841,
+   "cheap->exp e=1.0 t=0.1": 0.841,
+   "exp alone t=0.15": 0.742,
+   "cheap->exp e=0.0 t=0.15": 0.851,
+   "cheap->exp e=0.1 t=0.15": 0.852,
+   "cheap->exp e=0.2 t=0.15": 0.848,
+   "cheap->exp e=0.3 t=0.15": 0.848,
+   "cheap->exp e=0.4 t=0.15": 0.845,
+   "cheap->exp e=0.5 t=0.15": 0.843,
+   "cheap->exp e=0.6 t=0.15": 0.843,
+   "cheap->exp e=0.75 t=0.15": 0.84,
+   "cheap->exp e=1.0 t=0.15": 0.839,
+   "exp alone t=0.2": 0.738,
+   "cheap->exp e=0.0 t=0.2": 0.848,
+   "cheap->exp e=0.1 t=0.2": 0.852,
+   "cheap->exp e=0.2 t=0.2": 0.848,
+   "cheap->exp e=0.3 t=0.2": 0.849,
+   "cheap->exp e=0.4 t=0.2": 0.846,
+   "cheap->exp e=0.5 t=0.2": 0.841,
+   "cheap->exp e=0.6 t=0.2": 0.841,
+   "cheap->exp e=0.75 t=0.2": 0.838,
+   "cheap->exp e=1.0 t=0.2": 0.838,
+   "exp alone t=0.3": 0.747,
+   "cheap->exp e=0.0 t=0.3": 0.847,
+   "cheap->exp e=0.1 t=0.3": 0.852,
+   "cheap->exp e=0.2 t=0.3": 0.848,
+   "cheap->exp e=0.3 t=0.3": 0.847,
+   "cheap->exp e=0.4 t=0.3": 0.845,
+   "cheap->exp e=0.5 t=0.3": 0.841,
+   "cheap->exp e=0.6 t=0.3": 0.837,
+   "cheap->exp e=0.75 t=0.3": 0.83,
+   "cheap->exp e=1.0 t=0.3": 0.828,
+   "exp thinks all": 0.757
+  },
+  "math": {
+   "exp alone t=0.0": 0.683,
+   "cheap->exp e=0.0 t=0.0": 0.683,
+   "cheap->exp e=0.1 t=0.0": 0.696,
+   "cheap->exp e=0.2 t=0.0": 0.705,
+   "cheap->exp e=0.3 t=0.0": 0.715,
+   "cheap->exp e=0.4 t=0.0": 0.716,
+   "cheap->exp e=0.5 t=0.0": 0.719,
+   "cheap->exp e=0.6 t=0.0": 0.721,
+   "cheap->exp e=0.75 t=0.0": 0.721,
+   "cheap->exp e=1.0 t=0.0": 0.721,
+   "exp alone t=0.05": 0.712,
+   "cheap->exp e=0.0 t=0.05": 0.718,
+   "cheap->exp e=0.1 t=0.05": 0.739,
+   "cheap->exp e=0.2 t=0.05": 0.746,
+   "cheap->exp e=0.3 t=0.05": 0.752,
+   "cheap->exp e=0.4 t=0.05": 0.754,
+   "cheap->exp e=0.5 t=0.05": 0.753,
+   "cheap->exp e=0.6 t=0.05": 0.754,
+   "cheap->exp e=0.75 t=0.05": 0.753,
+   "cheap->exp e=1.0 t=0.05": 0.753,
+   "exp alone t=0.1": 0.744,
+   "cheap->exp e=0.0 t=0.1": 0.75,
+   "cheap->exp e=0.1 t=0.1": 0.75,
+   "cheap->exp e=0.2 t=0.1": 0.779,
+   "cheap->exp e=0.3 t=0.1": 0.785,
+   "cheap->exp e=0.4 t=0.1": 0.78,
+   "cheap->exp e=0.5 t=0.1": 0.778,
+   "cheap->exp e=0.6 t=0.1": 0.781,
+   "cheap->exp e=0.75 t=0.1": 0.781,
+   "cheap->exp e=1.0 t=0.1": 0.781,
+   "exp alone t=0.15": 0.767,
+   "cheap->exp e=0.0 t=0.15": 0.777,
+   "cheap->exp e=0.1 t=0.15": 0.75,
+   "cheap->exp e=0.2 t=0.15": 0.79,
+   "cheap->exp e=0.3 t=0.15": 0.806,
+   "cheap->exp e=0.4 t=0.15": 0.805,
+   "cheap->exp e=0.5 t=0.15": 0.804,
+   "cheap->exp e=0.6 t=0.15": 0.805,
+   "cheap->exp e=0.75 t=0.15": 0.805,
+   "cheap->exp e=1.0 t=0.15": 0.804,
+   "exp alone t=0.2": 0.787,
+   "cheap->exp e=0.0 t=0.2": 0.797,
+   "cheap->exp e=0.1 t=0.2": 0.75,
+   "cheap->exp e=0.2 t=0.2": 0.797,
+   "cheap->exp e=0.3 t=0.2": 0.819,
+   "cheap->exp e=0.4 t=0.2": 0.824,
+   "cheap->exp e=0.5 t=0.2": 0.821,
+   "cheap->exp e=0.6 t=0.2": 0.822,
+   "cheap->exp e=0.75 t=0.2": 0.822,
+   "cheap->exp e=1.0 t=0.2": 0.822,
+   "exp alone t=0.3": 0.829,
+   "cheap->exp e=0.0 t=0.3": 0.83,
+   "cheap->exp e=0.1 t=0.3": 0.75,
+   "cheap->exp e=0.2 t=0.3": 0.797,
+   "cheap->exp e=0.3 t=0.3": 0.83,
+   "cheap->exp e=0.4 t=0.3": 0.845,
+   "cheap->exp e=0.5 t=0.3": 0.849,
+   "cheap->exp e=0.6 t=0.3": 0.849,
+   "cheap->exp e=0.75 t=0.3": 0.849,
+   "cheap->exp e=1.0 t=0.3": 0.849,
+   "exp thinks all": 0.877
+  },
+  "bff": {
+   "exp alone t=0.0": 0.756,
+   "cheap->exp e=0.0 t=0.0": 0.702,
+   "cheap->exp e=0.1 t=0.0": 0.723,
+   "cheap->exp e=0.2 t=0.0": 0.746,
+   "cheap->exp e=0.3 t=0.0": 0.758,
+   "cheap->exp e=0.4 t=0.0": 0.765,
+   "cheap->exp e=0.5 t=0.0": 0.764,
+   "cheap->exp e=0.6 t=0.0": 0.763,
+   "cheap->exp e=0.75 t=0.0": 0.762,
+   "cheap->exp e=1.0 t=0.0": 0.762,
+   "exp alone t=0.05": 0.766,
+   "cheap->exp e=0.0 t=0.05": 0.719,
+   "cheap->exp e=0.1 t=0.05": 0.73,
+   "cheap->exp e=0.2 t=0.05": 0.758,
+   "cheap->exp e=0.3 t=0.05": 0.771,
+   "cheap->exp e=0.4 t=0.05": 0.776,
+   "cheap->exp e=0.5 t=0.05": 0.777,
+   "cheap->exp e=0.6 t=0.05": 0.777,
+   "cheap->exp e=0.75 t=0.05": 0.776,
+   "cheap->exp e=1.0 t=0.05": 0.776,
+   "exp alone t=0.1": 0.777,
+   "cheap->exp e=0.0 t=0.1": 0.735,
+   "cheap->exp e=0.1 t=0.1": 0.735,
+   "cheap->exp e=0.2 t=0.1": 0.766,
+   "cheap->exp e=0.3 t=0.1": 0.781,
+   "cheap->exp e=0.4 t=0.1": 0.786,
+   "cheap->exp e=0.5 t=0.1": 0.786,
+   "cheap->exp e=0.6 t=0.1": 0.785,
+   "cheap->exp e=0.75 t=0.1": 0.784,
+   "cheap->exp e=1.0 t=0.1": 0.784,
+   "exp alone t=0.15": 0.785,
+   "cheap->exp e=0.0 t=0.15": 0.755,
+   "cheap->exp e=0.1 t=0.15": 0.735,
+   "cheap->exp e=0.2 t=0.15": 0.77,
+   "cheap->exp e=0.3 t=0.15": 0.792,
+   "cheap->exp e=0.4 t=0.15": 0.799,
+   "cheap->exp e=0.5 t=0.15": 0.797,
+   "cheap->exp e=0.6 t=0.15": 0.796,
+   "cheap->exp e=0.75 t=0.15": 0.796,
+   "cheap->exp e=1.0 t=0.15": 0.796,
+   "exp alone t=0.2": 0.798,
+   "cheap->exp e=0.0 t=0.2": 0.777,
+   "cheap->exp e=0.1 t=0.2": 0.735,
+   "cheap->exp e=0.2 t=0.2": 0.777,
+   "cheap->exp e=0.3 t=0.2": 0.8,
+   "cheap->exp e=0.4 t=0.2": 0.807,
+   "cheap->exp e=0.5 t=0.2": 0.805,
+   "cheap->exp e=0.6 t=0.2": 0.806,
+   "cheap->exp e=0.75 t=0.2": 0.806,
+   "cheap->exp e=1.0 t=0.2": 0.805,
+   "exp alone t=0.3": 0.812,
+   "cheap->exp e=0.0 t=0.3": 0.806,
+   "cheap->exp e=0.1 t=0.3": 0.735,
+   "cheap->exp e=0.2 t=0.3": 0.777,
+   "cheap->exp e=0.3 t=0.3": 0.806,
+   "cheap->exp e=0.4 t=0.3": 0.818,
+   "cheap->exp e=0.5 t=0.3": 0.818,
+   "cheap->exp e=0.6 t=0.3": 0.821,
+   "cheap->exp e=0.75 t=0.3": 0.818,
+   "cheap->exp e=1.0 t=0.3": 0.818,
+   "exp thinks all": 0.83
+  },
+  "factuality": {
+   "exp alone t=0.0": 0.731,
+   "cheap->exp e=0.0 t=0.0": 0.758,
+   "cheap->exp e=0.1 t=0.0": 0.773,
+   "cheap->exp e=0.2 t=0.0": 0.777,
+   "cheap->exp e=0.3 t=0.0": 0.781,
+   "cheap->exp e=0.4 t=0.0": 0.786,
+   "cheap->exp e=0.5 t=0.0": 0.79,
+   "cheap->exp e=0.6 t=0.0": 0.793,
+   "cheap->exp e=0.75 t=0.0": 0.793,
+   "cheap->exp e=1.0 t=0.0": 0.793,
+   "exp alone t=0.05": 0.742,
+   "cheap->exp e=0.0 t=0.05": 0.764,
+   "cheap->exp e=0.1 t=0.05": 0.78,
+   "cheap->exp e=0.2 t=0.05": 0.782,
+   "cheap->exp e=0.3 t=0.05": 0.785,
+   "cheap->exp e=0.4 t=0.05": 0.788,
+   "cheap->exp e=0.5 t=0.05": 0.789,
+   "cheap->exp e=0.6 t=0.05": 0.792,
+   "cheap->exp e=0.75 t=0.05": 0.792,
+   "cheap->exp e=1.0 t=0.05": 0.792,
+   "exp alone t=0.1": 0.744,
+   "cheap->exp e=0.0 t=0.1": 0.777,
+   "cheap->exp e=0.1 t=0.1": 0.777,
+   "cheap->exp e=0.2 t=0.1": 0.787,
+   "cheap->exp e=0.3 t=0.1": 0.787,
+   "cheap->exp e=0.4 t=0.1": 0.789,
+   "cheap->exp e=0.5 t=0.1": 0.791,
+   "cheap->exp e=0.6 t=0.1": 0.795,
+   "cheap->exp e=0.75 t=0.1": 0.795,
+   "cheap->exp e=1.0 t=0.1": 0.794,
+   "exp alone t=0.15": 0.741,
+   "cheap->exp e=0.0 t=0.15": 0.779,
+   "cheap->exp e=0.1 t=0.15": 0.777,
+   "cheap->exp e=0.2 t=0.15": 0.788,
+   "cheap->exp e=0.3 t=0.15": 0.784,
+   "cheap->exp e=0.4 t=0.15": 0.786,
+   "cheap->exp e=0.5 t=0.15": 0.79,
+   "cheap->exp e=0.6 t=0.15": 0.79,
+   "cheap->exp e=0.75 t=0.15": 0.789,
+   "cheap->exp e=1.0 t=0.15": 0.789,
+   "exp alone t=0.2": 0.753,
+   "cheap->exp e=0.0 t=0.2": 0.784,
+   "cheap->exp e=0.1 t=0.2": 0.777,
+   "cheap->exp e=0.2 t=0.2": 0.784,
+   "cheap->exp e=0.3 t=0.2": 0.788,
+   "cheap->exp e=0.4 t=0.2": 0.784,
+   "cheap->exp e=0.5 t=0.2": 0.783,
+   "cheap->exp e=0.6 t=0.2": 0.783,
+   "cheap->exp e=0.75 t=0.2": 0.782,
+   "cheap->exp e=1.0 t=0.2": 0.782,
+   "exp alone t=0.3": 0.763,
+   "cheap->exp e=0.0 t=0.3": 0.78,
+   "cheap->exp e=0.1 t=0.3": 0.777,
+   "cheap->exp e=0.2 t=0.3": 0.784,
+   "cheap->exp e=0.3 t=0.3": 0.78,
+   "cheap->exp e=0.4 t=0.3": 0.78,
+   "cheap->exp e=0.5 t=0.3": 0.782,
+   "cheap->exp e=0.6 t=0.3": 0.785,
+   "cheap->exp e=0.75 t=0.3": 0.783,
+   "cheap->exp e=1.0 t=0.3": 0.783,
+   "exp thinks all": 0.71
+  }
+ },
+ "frontier": {
+  "5": [
+   {
+    "expensive": "exp alone t=0.0",
+    "exp_cost": 5.0,
+    "exp_acc": 0.763,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.8
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.3 t=0.1",
+     "cost": 5.0,
+     "acc": 0.826
+    }
+   },
+   {
+    "expensive": "exp alone t=0.05",
+    "exp_cost": 6.25,
+    "exp_acc": 0.774,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.84
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.3 t=0.15",
+     "cost": 6.25,
+     "acc": 0.833
+    }
+   },
+   {
+    "expensive": "exp alone t=0.1",
+    "exp_cost": 7.5,
+    "exp_acc": 0.784,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 1.5,
+     "acc": 0.794,
+     "saving": 0.8
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.3 t=0.2",
+     "cost": 7.5,
+     "acc": 0.838
+    }
+   },
+   {
+    "expensive": "exp alone t=0.15",
+    "exp_cost": 8.75,
+    "exp_acc": 0.79,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 1.5,
+     "acc": 0.794,
+     "saving": 0.83
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 8.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.2",
+    "exp_cost": 10.0,
+    "exp_acc": 0.799,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.2 t=0.0",
+     "cost": 2.0,
+     "acc": 0.801,
+     "saving": 0.8
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 8.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.3",
+    "exp_cost": 12.5,
+    "exp_acc": 0.814,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.05",
+     "cost": 3.75,
+     "acc": 0.816,
+     "saving": 0.7
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 11.5,
+     "acc": 0.846
+    }
+   },
+   {
+    "expensive": "exp thinks all",
+    "exp_cost": 25,
+    "exp_acc": 0.803,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.0",
+     "cost": 2.5,
+     "acc": 0.806,
+     "saving": 0.9
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 11.5,
+     "acc": 0.846
+    }
+   }
+  ],
+  "10": [
+   {
+    "expensive": "exp alone t=0.0",
+    "exp_cost": 10.0,
+    "exp_acc": 0.763,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.9
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.1",
+     "cost": 10.0,
+     "acc": 0.828
+    }
+   },
+   {
+    "expensive": "exp alone t=0.05",
+    "exp_cost": 12.5,
+    "exp_acc": 0.774,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.92
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.15",
+     "cost": 12.5,
+     "acc": 0.834
+    }
+   },
+   {
+    "expensive": "exp alone t=0.1",
+    "exp_cost": 15.0,
+    "exp_acc": 0.784,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 2.0,
+     "acc": 0.794,
+     "saving": 0.87
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 15.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.15",
+    "exp_cost": 17.5,
+    "exp_acc": 0.79,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 2.0,
+     "acc": 0.794,
+     "saving": 0.89
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 15.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.2",
+    "exp_cost": 20.0,
+    "exp_acc": 0.799,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.2 t=0.0",
+     "cost": 3.0,
+     "acc": 0.801,
+     "saving": 0.85
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.3",
+     "cost": 20.0,
+     "acc": 0.845
+    }
+   },
+   {
+    "expensive": "exp alone t=0.3",
+    "exp_cost": 25.0,
+    "exp_acc": 0.814,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.05",
+     "cost": 6.5,
+     "acc": 0.816,
+     "saving": 0.74
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 22.0,
+     "acc": 0.846
+    }
+   },
+   {
+    "expensive": "exp thinks all",
+    "exp_cost": 50,
+    "exp_acc": 0.803,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.0",
+     "cost": 4.0,
+     "acc": 0.806,
+     "saving": 0.92
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 22.0,
+     "acc": 0.846
+    }
+   }
+  ],
+  "20": [
+   {
+    "expensive": "exp alone t=0.0",
+    "exp_cost": 20.0,
+    "exp_acc": 0.763,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.95
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.1",
+     "cost": 19.0,
+     "acc": 0.828
+    }
+   },
+   {
+    "expensive": "exp alone t=0.05",
+    "exp_cost": 25.0,
+    "exp_acc": 0.774,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.0 t=0.0",
+     "cost": 1.0,
+     "acc": 0.783,
+     "saving": 0.96
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.15",
+     "cost": 24.0,
+     "acc": 0.834
+    }
+   },
+   {
+    "expensive": "exp alone t=0.1",
+    "exp_cost": 30.0,
+    "exp_acc": 0.784,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 3.0,
+     "acc": 0.794,
+     "saving": 0.9
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 29.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.15",
+    "exp_cost": 35.0,
+    "exp_acc": 0.79,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.1 t=0.0",
+     "cost": 3.0,
+     "acc": 0.794,
+     "saving": 0.91
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.2",
+     "cost": 29.0,
+     "acc": 0.839
+    }
+   },
+   {
+    "expensive": "exp alone t=0.2",
+    "exp_cost": 40.0,
+    "exp_acc": 0.799,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.2 t=0.0",
+     "cost": 5.0,
+     "acc": 0.801,
+     "saving": 0.88
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.4 t=0.3",
+     "cost": 39.0,
+     "acc": 0.845
+    }
+   },
+   {
+    "expensive": "exp alone t=0.3",
+    "exp_cost": 50.0,
+    "exp_acc": 0.814,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.05",
+     "cost": 12.0,
+     "acc": 0.816,
+     "saving": 0.76
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 43.0,
+     "acc": 0.846
+    }
+   },
+   {
+    "expensive": "exp thinks all",
+    "exp_cost": 100,
+    "exp_acc": 0.803,
+    "cheapest_match": {
+     "policy": "cheap->exp e=0.3 t=0.0",
+     "cost": 7.0,
+     "acc": 0.806,
+     "saving": 0.93
+    },
+    "best_at_same_cost": {
+     "policy": "cheap->exp e=0.6 t=0.3",
+     "cost": 43.0,
+     "acc": 0.846
+    }
+   }
+  ]
+ },
+ "comparisons": {
+  "cheap->exp e=0.5 t=0.2 vs exp alone t=0.2": {
+   "d": 0.038,
+   "ci": [
+    0.027,
+    0.05
+   ]
+  },
+  "cheap->exp e=0.3 t=0.15 vs exp alone t=0.2": {
+   "d": 0.034,
+   "ci": [
+    0.021,
+    0.046
+   ]
+  },
+  "cheap->exp e=0.5 t=0.2 vs exp thinks all": {
+   "d": 0.035,
+   "ci": [
+    0.019,
+    0.05
+   ]
+  }
+ }
+}

@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-JUDGES = {"qwen3.5-4b": "Qwen/Qwen3.5-4B", "qwen3.5-9b": "Qwen/Qwen3.5-9B", "gpt-oss-20b": "openai/gpt-oss-20b",
+JUDGES = {"qwen3.5-4b": "Qwen/Qwen3.5-4B", "qwen3.5-9b": "Qwen/Qwen3.5-9B", "qwen3.5-27b": "Qwen/Qwen3.5-27B", "qwen3.5-122b-a10b": "Qwen/Qwen3.5-122B-A10B", "gpt-oss-20b": "openai/gpt-oss-20b",
           "nvidia-nemotron-nano-9b-v2": "nvidia/NVIDIA-Nemotron-Nano-9B-v2"}
 JUDGE = os.environ.get("JUDGE", "qwen3.5-4b")
 MODEL = JUDGES[JUDGE]

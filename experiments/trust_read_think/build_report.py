@@ -18,6 +18,7 @@ S2J = {j: json.loads((R / j / "step2.json").read_text()) for j in JUDGES3}
 JURY = json.loads((R / "jury" / "step10_jury.json").read_text())
 BUD = {j: json.loads((R / j / "step12_budget.json").read_text())["benches"] for j in JUDGES3}
 FMT = {j: json.loads((R / j / "step11_format.json").read_text()) for j in JUDGES3}
+STK = {j: json.loads((R / j / "step13_stack.json").read_text())["benches"] for j in JUDGES3}
 
 INK, MUTED, FAINT, GRID = "#14243A", "#5B6B82", "#8A97AA", "#E3E9F1"
 NAVY, BLUE, SKY, PALE, GRAY = "#0B2545", "#1F5FAD", "#5B9BE0", "#B9D3F2", "#9AA5B4"
@@ -241,6 +242,14 @@ chart_budget = grouped_bars(JUDGES3, [
     ("Known format 20%", SKY, [BUD[j]["all"]["acc"]["format_known"] for j in JUDGES3]),
     ("Think on all · 100%", NAVY, [CI3[j]["all"]["acc"]["think"] for j in JUDGES3])],
     0.70, 0.86, (0.70, 0.74, 0.78, 0.82, 0.86), lambda v: f"{v:.2f}", "Budget allocation", h=300)
+casc_pool = "".join(
+    f'<figure><h3>{JN[j][0]} <span class="meta">· cascade, all {STK[j]["all"]["acc"]["cascade_uniform"]:.3f} → '
+    f'{STK[j]["all"]["acc"]["cascade_pooled"]:.3f}</span></h3>'
+    + grouped_bars(B5, [("Cascade · 20% per benchmark", GRAY, [STK[j][b]["acc"]["cascade_uniform"] for b in B5]),
+                        ("Cascade · one cutoff (20% overall)", BLUE, [STK[j][b]["acc"]["cascade_pooled"] for b in B5]),
+                        ("Think on all · 100%", NAVY, [CI3[j][b]["acc"]["think"] for b in B5])],
+                   0.55, 0.95, (0.55, 0.65, 0.75, 0.85, 0.95), lambda v: f"{v:.2f}", f"{JN[j][0]} cascade pooled", h=300)
+    + "</figure>" for j in JUDGES3)
 bud_rows = []
 for j in JUDGES3:
     m = BUD[j]["all"]["minus_uniform"]["pooled_conf"]
@@ -538,9 +547,10 @@ runs its own cascade, then a majority vote.</figcaption></figure>
 
 <h2>7 · Spend thinking where it helps</h2>
 <div class="bottom">
-  <p><b>What the pooled version does.</b> Put every item from every task in one pile, rank them by how unsure the
-  probe is, and think only on the 20% it is least sure about. The probe is often unsure on math, so math gets most of
-  the thinking; safety and focus barely get any, and do not need it. No one tells it which tasks are hard.</p>
+  <p><b>What the pooled version does.</b> Use one confidence cutoff for every item: think whenever the probe is less
+  sure than the cutoff. The probe is often unsure on math, so ~40% of math items think; safety and focus barely think,
+  and do not need to. No one tells it which tasks are hard. (In the experiment the cutoff was set so that 20% of all
+  items think, the same total cost as before; in practice it is just one threshold, applied item by item.)</p>
 </div>
 <p>Before this, every benchmark got the same 20% of thinking, even though thinking hurts on recognize tasks and helps on
 solve tasks.</p>
@@ -554,9 +564,15 @@ think on 20% of all items. Known format puts all thinking on Math and BFF (an up
   <li>Pooling needs no task labels: the probe is unsure on math, so math gets ~40% of the thinking and recognize tasks 5–12%.</li>
   <li>Math improves significantly for every judge (+2.4 to +5.3 points) and no benchmark gets significantly worse.
   About half of the math gap closes (gpt-oss 0.75 → 0.80, against 0.88 thinking on everything), at no extra cost.</li>
+  <li>The same cutoff helps the cascade (gut + probe) too, mainly on Math (charts below).</li>
   <li>A task-format probe (step 13) would route budget the same way but misses Math on held-out tests; knowing the true
   format adds only ~1 more point.</li>
 </ul>
+
+<h3>Cascade: 20% per benchmark vs one cutoff, by benchmark</h3>
+<p class="meta">Cascade = calibrated gut or probe, whichever is more confident. Both bars think on 20% of all items in
+total; with one cutoff, math gets more of it and recognize tasks less. Axis starts at 0.55.</p>
+{casc_pool}
 
 <h2>What did not work</h2>
 <ul class="plain">
