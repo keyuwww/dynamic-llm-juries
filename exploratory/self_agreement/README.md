@@ -1,5 +1,7 @@
 # Self-Agreement
 
+*In this repo the raw model outputs in `runs/` are not included, so the notebook cannot be rerun from here.*
+
 Without an answer key, a juror's agreement with itself picks which of its grades to trust better than self-solve, the check of whether it can solve the question. It scores higher than self-solve for all four jurors, by +0.074 to +0.150 in Cohen's κ, with the interval above 0 for three. Inside a jury the two signals tie, and no jury beats the best single judge. The main limit is self-solve's grader, which missed its 0.80 bar. This folder holds the experiment, every model output, the results and the findings page. The notebook scores every juror and jury, its output sits in `results/`, and [results.md](results.md) sums up what the results show.
 
 | Path | What it is |

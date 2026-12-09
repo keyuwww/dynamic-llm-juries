@@ -1,5 +1,7 @@
 # Grading Like the Experts
 
+*In this repo the raw model outputs in `runs/` are not included, so the notebook cannot be rerun from here.*
+
 Five LLM judges graded 799 BFF-Bench finance answers twice: with a standard grading prompt, and with the five rules Kensho's experts used to make the labels. This folder holds the experiment, every verdict, the results and the findings page. The notebook grades and scores, its output sits in `results/`, and [results.md](results.md) sums up what the results show.
 
 | Path | What it is |
