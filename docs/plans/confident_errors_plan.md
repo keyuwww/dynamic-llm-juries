@@ -136,7 +136,7 @@ model, use bootstrap CIs over questions, and below ~40 cases in a cell report di
 - B generations and `index.jsonl` (key, cell, positions, P(verdict)) committed. Activations (`.npy`, GBs)
   git-ignored in `experiments/judge_confidence/results/raw/activations_states/<model>/`, on disk and the Modal
   volume, never only in the scratchpad.
-- Write-up: `docs/results_confident_errors.md`; report section in `reports/difficulty-awareness.html`.
+- Write-up: `docs/findings/results_confident_errors.md`; report section in `reports/difficulty-awareness.html`.
 
 ## Order and time
 1. A0–A5 (≈ 4 h) → A6 coding (≈ 6 h incl. Janys's 30 items).

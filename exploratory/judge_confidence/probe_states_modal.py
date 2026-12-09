@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Study B of docs/confident_errors_plan.md (B0/B1): hidden states of open judges on the pairwise benchmarks, forced
+Study B of docs/plans/confident_errors_plan.md (B0/B1): hidden states of open judges on the pairwise benchmarks, forced
 verdict with no reasoning.
 
 For every pair and both presentation orders the judge sees the confidence-run pairwise prompt with its last line

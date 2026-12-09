@@ -18,7 +18,7 @@ These are the steps to repeat. Each benchmark gets the ones its data supports (s
 | A | **Coverage and taxonomy**: domain, subtopic and task tags per question | `bff_annotation`, `questions_annotated` |
 | B | **Demand scores**: 0–3 ordinal aspects plus a difficulty band, coded from the question alone | `methods/RUBRIC.md` (K, Q, R, I, C) |
 | C | **Question audit**: review flags, stated assumptions, source-integrity checks (like the Q18 mismatch), sensitivity of the difficulty band to a one-point change | `annotation_audit_log`, `composite_score_sensitivity` |
-| D | **Label audit**: vote patterns, unanimous vs 2-of-3 gold rule, κ on split-vote items | `docs/advisor_questions_bff.md` Q4, `compare_label_rules.py` |
+| D | **Label audit**: vote patterns, unanimous vs 2-of-3 gold rule, κ on split-vote items | `docs/plans/advisor_questions_bff.md` Q4, `compare_label_rules.py` |
 | E | **Candidate outcomes by aspect**: answering accuracy per model × domain/aspect, with fixed denominators | `model_capability_summaries` |
 | F | **Answering complementarity**: oracle vs best single, rescue rates, pairwise error phi between candidate models | `answering_rescue_pairs` |
 | G | **Aspect strengths**: model × aspect interaction (relative score, permutation test, BH correction), for candidates and judges | `experiments/aspect_strengths` |

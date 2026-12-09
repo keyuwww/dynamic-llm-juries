@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Hidden-state probes on a Modal GPU (steps 1.5, 1.6, 2.3, 2.4 of docs/judge_confidence_and_error_injection_plan.md).
+Hidden-state probes on a Modal GPU (steps 1.5, 1.6, 2.3, 2.4 of docs/plans/judge_confidence_and_error_injection_plan.md).
 
 Same measurement as probe_local.py, at scale and for more models. For each text the open judge sees the BFF grading
 prompt with the assistant turn pre-filled with "VERDICT:" (no reasoning), and we keep, for every layer, the

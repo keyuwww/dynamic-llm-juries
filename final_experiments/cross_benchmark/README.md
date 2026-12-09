@@ -3,9 +3,9 @@
 **Confidence results (weak judges flag a strong judge's errors).** Collect verdicts and stated confidence: `run_confidence.py`, `compare_confidence_correctness.py`. Transfer across judges: `analyze_confidence_panel.py`, `analyze_confidence_panel_size.py`. Combining signals and the 20% review budget: `analyze_weighted_disagreement.py`, `analyze_confidence_review.py`. Overconfidence: `build_own_confidence_calibration.py`, `calibration_points.py`. Figures: `build_paper_confidence_figures.py`.
 
 Repeats the BFF-Bench qualitative and judge-level analyses on every benchmark in
-`docs/qualitative_analysis_plan_other_benchmarks.md`, tests a threshold jury against top-k, and asks what makes
+`docs/plans/qualitative_analysis_plan_other_benchmarks.md`, tests a threshold jury against top-k, and asks what makes
 items hard to judge. Open **`results/report.html`**: an overview tab, a question-analysis tab and one tab per
-benchmark. The written findings are in `docs/qualitative_question_analysis.md`.
+benchmark. The written findings are in `docs/findings/qualitative_question_analysis.md`.
 
 ## Benchmarks
 
@@ -45,7 +45,7 @@ Raw judgments (`*judgments.jsonl`) are git-ignored, like the other experiment ca
 ## Order-flip and confidence study
 
 Can the best judge's own confidence, or other judges changing their pick when the answer order is swapped, flag
-the best judge's confident errors? Write-up: `docs/results_order_flip_study.md`; HTML report:
+the best judge's confident errors? Write-up: `docs/findings/results_order_flip_study.md`; HTML report:
 `reports/order-flip-study.html`. Tables go to `results/flips/`. Run from this folder, after steps 1 and 3 above
 (the scripts read `data/<bench>_decisions.pkl`).
 

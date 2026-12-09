@@ -1,6 +1,6 @@
 # Judge confidence and numeric error injection
 
-Plan and literature: [docs/judge_confidence_and_error_injection_plan.md](../../docs/judge_confidence_and_error_injection_plan.md).
+Plan and literature: [docs/plans/judge_confidence_and_error_injection_plan.md](../../docs/plans/judge_confidence_and_error_injection_plan.md).
 
 Question: when a judge misses a numeric error in a realistic finance answer, is the error absent from its hidden
 states (perception failure) or present but not used (readout failure), and how does that depend on the error's

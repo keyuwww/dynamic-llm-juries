@@ -5,7 +5,7 @@ Target = each benchmark's best judge. Outcome = its **confident error** (wrong i
 it is consistent: 6.5–20.7% of pairs (17–79 errors per benchmark). AUROC: 0.5 = chance; 95% CIs by bootstrap over
 questions; learned models are cross-validated by question.
 Full tables: `experiments/cross_benchmark/results/flips/stage_a.md` (+ `stage_a.json`, `features_<bench>.csv`).
-Code: `experiments/cross_benchmark/flip_analysis.py`. Plan: `docs/order_flip_difficulty_plan.md`.
+Code: `experiments/cross_benchmark/flip_analysis.py`. Plan: `docs/plans/order_flip_difficulty_plan.md`.
 
 ## Conclusions
 1. **Other judges' flips do flag the best judge's confident errors, and not only because of obvious features.**

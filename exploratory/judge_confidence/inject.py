@@ -5,7 +5,7 @@ Step 2.1/2.2: inject one numeric error (or a control edit) into BFF answers all 
 DeepSeek-V3.1 proposes exact text edits as JSON; this script applies them and checks them. Nothing is dropped
 silently: every proposal is stored with its check results, and later steps use only rows with ok=True.
 
-Variant types (docs/judge_confidence_and_error_injection_plan.md):
+Variant types (docs/plans/judge_confidence_and_error_injection_plan.md):
   V1      final stated result wrong, working left intact (the answer contradicts itself)
   V2-10   one intermediate number off by ~10%, all later numbers recomputed consistently
   V2-1    same, ~1%

@@ -638,7 +638,7 @@ def question_tab(res, take):
     q = take.get("qualitative", {})
     h = ['<div class="panel" id="questions"><section><h2>What makes an item hard to judge, and which judges are good at what</h2>',
          '<p class="sub">Every judged item across nine benchmarks, plus content coding of 50 judge-hard and 50 judge-easy items per benchmark and a close reading of about 50 items. '
-         'Difficulty = share of the 8 judges that disagree with the gold label. Full write-up: <code>docs/qualitative_question_analysis.md</code>.</p>']
+         'Difficulty = share of the 8 judges that disagree with the gold label. Full write-up: <code>docs/findings/qualitative_question_analysis.md</code>.</p>']
     if q.get("headline"):
         h.append(f'<p class="concl">{q["headline"]}</p>')
     if q.get("bullets"):

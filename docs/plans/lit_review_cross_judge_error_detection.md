@@ -2,7 +2,7 @@
 
 Scope: work on detecting when an LLM judge (or any LLM) is wrong, especially **confidently** wrong, using order
 swaps, its own confidence, other models, and item difficulty. Written to position our order-flip study
-(`docs/order_flip_difficulty_plan.md`).
+(`docs/plans/order_flip_difficulty_plan.md`).
 
 **Verification level.** About 25 searches, mostly abstracts, venue pages and summaries. Full texts were not read
 this session, so numbers are abstract-level unless marked. Check the paper before quoting a number.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Probe: is CLM-8B's noref miscalibration (see docs/findings_zeroshot_juries.md #1b) an inverted
+Probe: is CLM-8B's noref miscalibration (see docs/findings/findings_zeroshot_juries.md #1b) an inverted
 true/false criteria mapping, or a genuine "no signal" failure?
 
 For a small sample of items, call CLM's is_correct noul TWICE per item: once with the normal

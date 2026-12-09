@@ -1,5 +1,5 @@
 """
-Shared pieces for the judge-confidence / error-injection experiments (docs/judge_confidence_and_error_injection_plan.md).
+Shared pieces for the judge-confidence / error-injection experiments (docs/plans/judge_confidence_and_error_injection_plan.md).
 
 - paths: every raw output goes under experiments/judge_confidence/results/raw/ (git-ignored, kept on disk for reuse)
 - load_bff_correct(): BFF answers all three experts marked correct, with conversation and expert reference

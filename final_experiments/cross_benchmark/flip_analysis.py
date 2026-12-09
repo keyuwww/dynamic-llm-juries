@@ -1,4 +1,4 @@
-"""Stage A of docs/order_flip_difficulty_plan.md: do other judges' order flips flag the best judge's confident errors,
+"""Stage A of docs/plans/order_flip_difficulty_plan.md: do other judges' order flips flag the best judge's confident errors,
 and why? Stored verdicts only (no new calls).
 
 Unit: one answer pair, judged by 8 judges in both orders. Target: the benchmark's best judge (highest accuracy over

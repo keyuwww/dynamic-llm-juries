@@ -1,6 +1,6 @@
 # Confident, intermediate and unsure errors: Study A results (11/02)
 
-Plan: `docs/confident_errors_plan.md`. Code: `experiments/cross_benchmark/confident_errors.py`; tables:
+Plan: `docs/plans/confident_errors_plan.md`. Code: `experiments/cross_benchmark/confident_errors.py`; tables:
 `experiments/cross_benchmark/results/confident_errors/` (`summary.md`, CSVs). No new calls.
 
 **Setup.** 8 judges × 4 benchmarks × 1,614 pairs, confidence run (verdict and confidence from the same calls).

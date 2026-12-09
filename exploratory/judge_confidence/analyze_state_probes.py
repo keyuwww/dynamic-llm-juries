@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Study B analysis (docs/confident_errors_plan.md, B3-B5) on the activations from probe_states_modal.py.
+Study B analysis (docs/plans/confident_errors_plan.md, B3-B5) on the activations from probe_states_modal.py.
 
 Per model, per pair: the forced verdict in each order (P(A) vs P(B)) gives outcome R / W / F and a confidence
 (mean probability of the picked answer); level = within-model thirds per benchmark (snapped, ties kept together).

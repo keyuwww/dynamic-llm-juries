@@ -9,8 +9,8 @@ judged in both orders. Plus 236 controlled BFF pairs and RewardBench 2 "other" a
 - Confidence signals come from the new runs; the outcome is always the best judge's confident errors in the stored run.
 - AUROC: 0.5 = chance. 95% CIs by bootstrap over questions.
 
-Stage A (stored data only) is in `docs/results_stage_a_order_flips.md`. Plan: `docs/order_flip_difficulty_plan.md`.
-Literature: `docs/lit_review_cross_judge_error_detection.md`.
+Stage A (stored data only) is in `docs/findings/results_stage_a_order_flips.md`. Plan: `docs/plans/order_flip_difficulty_plan.md`.
+Literature: `docs/plans/lit_review_cross_judge_error_detection.md`.
 
 ## Conclusions
 1. **The best alarm is the strong judge's own stated confidence, plus other judges' signals.**

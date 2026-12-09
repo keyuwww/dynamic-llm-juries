@@ -135,5 +135,5 @@ Within this panel, compare output confidence, the 75%-depth difference-of-means 
 None of these unmatched estimates is silently mixed into the main comparison. A single unified leaderboard including them would require matched re-evaluation.</p></details>
 <p class="source"><a href="../experiments/cross_benchmark/results/confidence_overview/matched_methods.csv">All matched AUROCs</a> ·
 <a href="../experiments/cross_benchmark/results/confidence_overview/summary.json">Means, probe values and source hashes</a> ·
-<a href="#weighted-disagreement">Uncertainty and review-budget results</a> · <a href="../docs/results_confident_errors.md">Full probe audit</a></p></section>
+<a href="#weighted-disagreement">Uncertainty and review-budget results</a> · <a href="../docs/findings/results_confident_errors.md">Full probe audit</a></p></section>
 '''

@@ -82,5 +82,5 @@ errors at AUROC 0.48–0.69 (best: Nemotron-Super on JudgeBench, 0.69). Pooling 
 - In-sample, no CIs, 1 sample per verdict (some flips are sampling noise).
 - Pair-level counts are small for strong targets (few confident errors), so single-cell numbers are noisy.
 - The literature already shows cross-model disagreement catches confident errors in generation
-  (see `docs/lit_review_cross_judge_error_detection.md`). What is new here is the judging setting with order
+  (see `docs/plans/lit_review_cross_judge_error_detection.md`). What is new here is the judging setting with order
   swaps, and the split between item-level (flip) and relationship-level (disagreement) signals.

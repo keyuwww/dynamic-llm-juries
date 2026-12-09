@@ -162,7 +162,7 @@ flippy), on BFF pairwise and MT-Bench human, both orders.
 3. Commit raw confidence outputs to git, or keep them on disk only (and back them up elsewhere)?
 
 ## 8b. Improvements after the literature review and judge-pair findings (10/22)
-Findings: `docs/findings_order_flips.md`. Review: `docs/lit_review_cross_judge_error_detection.md`.
+Findings: `docs/findings/findings_order_flips.md`. Review: `docs/plans/lit_review_cross_judge_error_detection.md`.
 
 1. **Required baselines for every alarm.** (a) plain consistent-disagreement count; (b) the Hamidieh et al.
    (ICLR 2026) epistemic score, inter-judge minus intra-judge agreement; (c) a single second-judge verifier

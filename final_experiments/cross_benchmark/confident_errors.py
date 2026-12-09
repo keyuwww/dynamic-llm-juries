@@ -1,4 +1,4 @@
-"""Study A of docs/confident_errors_plan.md: confidence level x outcome, and how errors are shared across judges.
+"""Study A of docs/plans/confident_errors_plan.md: confidence level x outcome, and how errors are shared across judges.
 
 Per judge x pair (confidence run; verdict and confidence from the same calls, both orders):
   outcome  R = right in both orders, W = wrong in both, F = flip (right in one order)

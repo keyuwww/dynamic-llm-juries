@@ -1,4 +1,4 @@
-"""A6 sample for qualitative coding (docs/confident_errors_plan.md).
+"""A6 sample for qualitative coding (docs/plans/confident_errors_plan.md).
 
 20 verdicts per cell (HW, MW, LW, HR, LR, HF), 5 per benchmark, one verdict per item within a cell, from
 results/confident_errors/states.csv (primary scheme: within-judge thirds). For each verdict the sheet shows the
@@ -84,7 +84,7 @@ def main():
     sheet = D.drop(columns=["cell", "judge", "conf", "pair_id"]).assign(**{c: "" for c in CODE_COLS})
     sheet.to_csv(OUT / "coding_sheet.csv", index=False)
     md = ["# A6 coding sheet (blind to confidence level and flips)", "",
-          "Codebook: docs/confident_errors_plan.md (A6). Fill the columns in coding_sheet.csv.", ""]
+          "Codebook: docs/plans/confident_errors_plan.md (A6). Fill the columns in coding_sheet.csv.", ""]
     for _, r in sheet.iterrows():
         md += [f"## {r.code_id} · {r.bench} · gold {r.gold} · judge picked {r.judge_verdict}", "",
                "**Question**", "", r.question[:3000], "", "**Answer A**", "", str(r.answer_A)[:3000], "",

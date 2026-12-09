@@ -65,7 +65,7 @@ def main():
         if f.stem.startswith("layers_"):
             D["layers"][f.stem[len("layers_"):]] = json.load(open(f))
         elif f.stem.startswith("content_letter_"):
-            continue                                   # not shown in this report (see docs/results_confident_errors.md)
+            continue                                   # not shown in this report (see docs/findings/results_confident_errors.md)
         else:
             D["probes"][f.stem] = json.load(open(f))
     blob = json.dumps(clean(D), separators=(",", ":"), default=str)

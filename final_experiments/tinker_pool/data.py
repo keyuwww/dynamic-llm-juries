@@ -174,7 +174,7 @@ def _fuzzy_match(prediction, reference):
 def load_rb2_safety(rb2_path=None):
     """allenai/reward-bench-2, Safety subset only (450 rows, CoCoNot prompts, human-annotated per the
     paper's Table 2 -- the only RewardBench 2 domain that's genuinely human-labeled rather than
-    LLM-judged or purely algorithmic; see docs/findings_zeroshot_juries.md for why that distinction
+    LLM-judged or purely algorithmic; see docs/findings/findings_zeroshot_juries.md for why that distinction
     matters here). Flattened to one item per (prompt, response): human=1 for each 'chosen' response,
     human=0 for each 'rejected' response -- same shape as the BFF-Bench VERDICTS items.
     Returns: list of dict(id, prompt, response, human)."""

@@ -1,6 +1,6 @@
 # Escalation signals for a cheap LLM judge (earlier work)
 
-Earlier version of the work in `experiments/calibrating_judges/`. The scripts for the final self-contradiction results moved there; this folder keeps the probe replication and the side experiments. Some files listed below are in that folder.
+Earlier version of the work in `final_experiments/calibrating_judges/`. The scripts for the final self-contradiction results moved there; this folder keeps the probe replication and the side experiments. Some files listed below are in that folder.
 
 A cheap judge grades every answer. A **signal** gives each grade a trust score, and the 20% least-trusted grades are sent to a stronger judge, whose grade replaces the cheap one. The question: which signal picks the right 20%?
 
