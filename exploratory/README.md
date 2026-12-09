@@ -35,6 +35,9 @@ Work that shaped the project but is not part of the final results. Code, notes a
 - [`small_judge_sprint/`](small_judge_sprint/): panels of small judges and adapters.
 - [`bff_annotation/`](bff_annotation/): visual report of the BFF-Bench annotations.
 
+**Leftovers from the final folders**
+- [`cross_benchmark_extra/`](cross_benchmark_extra/), [`trust_read_think_extra/`](trust_read_think_extra/), [`anchoring_extra/`](anchoring_extra/): scripts moved out of `final_experiments/` because no final result uses them.
+
 **Inside the model**
 - [`interp/`](interp/): activation patching and logit attribution on judge verdicts; `llama_bbeh/` builds the Llama runs.
 - [`weight_space/`](weight_space/): probing and editing the judge's weights layer by layer.

@@ -1,0 +1,1 @@
+Side studies from `final_experiments/cross_benchmark/` that are not part of the final confidence results: qualitative and difficulty analyses, confident errors, flip follow-ups, escalation simulations, similarity report. The parent folder's README describes them.
