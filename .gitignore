@@ -14,3 +14,30 @@ experiments/tinker_pool/data_cache/
 experiments/tinker_pool/mock_*_results/
 # judge-confidence raw outputs and activations (on disk only; see experiments/judge_confidence/README.md)
 experiments/judge_confidence/results/raw/
+
+# Local inference caches, model weights, and downloaded datasets.
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.safetensors
+*.pkl
+*.joblib
+*.npz
+*.parquet
+*.jsonl
+**/requests.json
+**/requests_frozen.json
+experiments/small_judge_sprint/finqa_transfer/data/
+experiments/e29_llama_finance_evolution/sources/
+
+# Local editor settings and generated bundles/build intermediates.
+.claude/
+*.zip
+*.gz
+*.log
+*.aux
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.download

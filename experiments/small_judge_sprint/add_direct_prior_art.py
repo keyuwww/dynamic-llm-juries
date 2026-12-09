@@ -1,0 +1,16 @@
+"""Curate directly relevant judge work verified in official publication records."""
+import json
+from pathlib import Path
+H=Path(__file__).parent
+p=H/'literature/verified_methods.json'
+rows=json.loads(p.read_text())
+new=[
+dict(id='autometrics',title='AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators',venue='ICLR 2026',url='https://proceedings.iclr.cc/paper_files/paper/2026/hash/ff73debb82d7581d10363e6ae64e6cba-Abstract-Conference.html',direction='Induce task-specific evaluators',mechanism='Generate criteria, retrieve existing metrics and fit a composite evaluator to sparse human feedback.',borrow='Use interpretable criteria and a simple learned combination as a direct baseline for domain-specific judging.',limit='Optimizing correlation is distinct from factual correctness or a conditional-error guarantee; count all constituent evaluations.'),
+dict(id='autocalibrate',title='Calibrating LLM-Based Evaluator',venue='LREC-COLING 2024',url='https://aclanthology.org/2024.lrec-main.237/',direction='Refine judging criteria',mechanism='Draft criteria from labeled examples, select promising candidates and revise them through self-refinement.',borrow='A direct established baseline for evolved rubrics, using the same training examples and search budget.',limit='This is gradient-free rubric alignment, not probability temperature scaling or a weight update.'),
+dict(id='bsm',title='Branch-Solve-Merge Improves Large Language Model Evaluation and Generation',venue='NAACL 2024',url='https://aclanthology.org/2024.naacl-long.462/',direction='Decompose judging into criteria',mechanism='Prompt modules branch a task into subproblems, solve them separately and merge their results; response evaluation is a tested application.',borrow='Compare a fixed decomposition against evolved evidence flow before claiming a benefit from workflow search.',limit='Its empirical gains do not establish cost efficiency for our models; count multiple branches and answer-order checks.'),
+dict(id='inversion',title='Beyond One-Size-Fits-All: Inversion Learning for Highly Effective NLG Evaluation Prompts',venue='TACL 2026',url='https://aclanthology.org/2026.tacl-1.31/',direction='Model-specific evaluation prompts',mechanism='Learn reverse mappings from model outputs to instructions to construct effective evaluation prompts from a small evaluation example.',borrow='Test whether model-specific instructions explain improvements attributed to evolution.',limit='Task-specific prompt construction is different from verified finance operators or general domain capability learning.'),
+dict(id='agentjudge',title='Agent-as-a-Judge: Evaluate Agents with Agents',venue='ICML 2025',url='https://proceedings.mlr.press/v267/zhuge25a.html',direction='Evidence-aware agent evaluation',mechanism='Evaluate intermediate agent work against hierarchical requirements, demonstrated on code-generation tasks.',borrow='Require evidence for individual judging claims and diagnose the stage that failed.',limit='DevAI code-agent evaluation is not evidence of finance judge transfer or proof that more evaluation agents are cheaper.')]
+seen={r['id'] for r in rows}
+rows.extend(r for r in new if r['id'] not in seen)
+p.write_text(json.dumps(rows,indent=2)+'\n')
+print(f'{len(rows)} verified method records')

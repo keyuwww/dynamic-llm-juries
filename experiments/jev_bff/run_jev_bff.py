@@ -20,6 +20,7 @@ Usage:
   uv run python run_jev_bff.py              # full run
   uv run python run_jev_bff.py --mock       # offline dry run with a fake Jev (tests the pipeline)
   uv run python run_jev_bff.py --backend clm --limit 40   # same test with CLM-8B (needs a running CLM server)
+  uv run python run_jev_bff.py --dataset mtb              # same test on the (C)MT-Bench half of VERDICTS
 """
 import argparse, json, os, random, statistics, sys, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -35,12 +36,21 @@ INSTR = ("Evaluate the assistant's FINAL response in this finance/accounting con
          "issues do not matter; a wrong number, wrong method or wrong conclusion makes it incorrect.")
 INSTR_REF = INSTR + (" An expert-written reference answer is provided; use it as the ground truth "
                      "for what the correct answer is.")
+# (C)MT-Bench (VERDICTS `mtbmr`): general math/reasoning conversations, so the finance framing is dropped
+INSTR_MTB = ("Evaluate the assistant's FINAL response in this conversation. Answer yes only if it correctly "
+             "answers the user's final question: the key facts, reasoning, numbers and conclusions must be correct. "
+             "Minor wording or formatting issues do not matter; a wrong number, wrong method or wrong conclusion "
+             "makes it incorrect.")
+INSTRUCTIONS = {"bff": (INSTR, INSTR_REF),
+                "mtb": (INSTR_MTB, INSTR_MTB + INSTR_REF[len(INSTR):])}
+# VERDICTS `dataset` value and the Hugging Face dataset holding the reference answers
+DATASETS = {"bff": ("bffbench", "kensho/BFFBench"), "mtb": ("mtbmr", "kensho/CMTBench")}
 CRITERIA = {"true": "The final response is substantively correct.",
             "false": "The final response contains a substantive error or reaches a wrong answer."}
 
 
 # ----------------------------------------------------------------------------- data
-def load_data(verdicts_path=None, bff_path=None):
+def load_data(verdicts_path=None, bff_path=None, dataset="bff"):
     if verdicts_path:
         v = pd.read_parquet(verdicts_path) if verdicts_path.endswith(".parquet") else pd.read_json(verdicts_path, lines=True)
     else:
@@ -50,7 +60,7 @@ def load_data(verdicts_path=None, bff_path=None):
         b = pd.read_parquet(bff_path) if bff_path.endswith(".parquet") else pd.read_json(bff_path, lines=True)
     else:
         from datasets import load_dataset
-        b = load_dataset("kensho/BFFBench", split="train").to_pandas()
+        b = load_dataset(DATASETS[dataset][1], split="train").to_pandas()
     return v, b
 
 
@@ -62,8 +72,8 @@ def _to_list(x):
     return list(x)
 
 
-def build_items(v, b, consensus="unanimous"):
-    v = v[v["dataset"].astype(str).str.lower().str.contains("bff")].copy()
+def build_items(v, b, consensus="unanimous", dataset="bff"):
+    v = v[v["dataset"].astype(str).str.lower() == DATASETS[dataset][0]].copy()
     # reference answers keyed by question uid (fallback: question_id)
     refs = {}
     for _, r in b.iterrows():
@@ -98,7 +108,8 @@ def build_items(v, b, consensus="unanimous"):
 # ----------------------------------------------------------------------------- judge
 class SystemOneJudge:
     """Jev or CLM as a yes/no correctness judge (same question for both, see experiments/common/backends.py)."""
-    def __init__(self, backend="jev", model=None, clm_url=None):
+    def __init__(self, backend="jev", model=None, clm_url=None, dataset="bff"):
+        self.instr, self.instr_ref = INSTRUCTIONS[dataset]
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
         from backends import Backend, get_noul
         self.b, self.get_noul = Backend(backend, model, clm_url), get_noul
@@ -107,7 +118,7 @@ class SystemOneJudge:
         state = {"conversation": item["conv"]}
         if cond == "ref":
             state["reference_answer_for_final_question"] = item["ref"]
-        q = {"is_correct": self.b.Noul(instructions=INSTR_REF if cond == "ref" else INSTR, criteria=CRITERIA)}
+        q = {"is_correct": self.b.Noul(instructions=self.instr_ref if cond == "ref" else self.instr, criteria=CRITERIA)}
         t0 = time.time()
         res, meta = self.b.ask(state, q)
         return dict(p=self.get_noul(res, "is_correct"), latency=time.time() - t0,
@@ -173,12 +184,12 @@ def fmt(x, nd=3):
     return "n/a" if x != x else f"{x:.{nd}f}"
 
 
-def summarize(preds, items, out, dropped):
+def summarize(preds, items, out, dropped, bench="BFF-Bench"):
     df = pd.DataFrame(preds)
     meta = pd.DataFrame(items).drop(columns=["conv", "ref"])
     df = df.merge(meta, on="id")
     df.to_csv(out / "items.csv", index=False)
-    L = ["# System One judge on BFF-Bench: results", "",
+    L = [f"# System One judge on {bench}: results", "",
          f"Items with consensus human labels: {len(items)} (dropped for no consensus: {dropped['no_consensus']}, "
          f"missing reference: {dropped['no_ref']}). Jev model: {', '.join(sorted(df['jev_model'].unique()))}.", "",
          "Verdict = yes if Jev's probability ≥ 0.5. κ = Cohen's kappa vs consensus human label.", "",
@@ -227,7 +238,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backend", choices=["jev", "clm", "laya", "jeff"], default="jev", help="System One model to test")
     ap.add_argument("--clm-url", default=None, help="CLM server URL (default $CLM_URL or http://127.0.0.1:8700)")
-    ap.add_argument("--out", default=None, help="default: experiments/jev_bff/<backend>_bff_results")
+    ap.add_argument("--dataset", choices=list(DATASETS), default="bff", help="bff = BFF-Bench, mtb = (C)MT-Bench")
+    ap.add_argument("--out", default=None, help="default: experiments/jev_bff/<backend>_<dataset>_results")
     ap.add_argument("--limit", type=int, default=None, help="random subset of items (pilot)")
     ap.add_argument("--conditions", default="noref,ref")
     ap.add_argument("--workers", type=int, default=8)
@@ -238,15 +250,15 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     a = ap.parse_args()
 
-    out = Path(a.out or Path(__file__).resolve().parent / f"{a.backend}_bff_results"); out.mkdir(parents=True, exist_ok=True)
-    v, b = load_data(a.verdicts_path, a.bff_path)
-    items, dropped = build_items(v, b, a.consensus)
+    out = Path(a.out or Path(__file__).resolve().parent / f"{a.backend}_{a.dataset}_results"); out.mkdir(parents=True, exist_ok=True)
+    v, b = load_data(a.verdicts_path, a.bff_path, a.dataset)
+    items, dropped = build_items(v, b, a.consensus, a.dataset)
     if a.limit:
         random.Random(a.seed).shuffle(items)
         items = items[: a.limit]
     print(f"{len(items)} items; conditions={a.conditions}", file=sys.stderr)
 
-    judge = MockJudge(a.seed) if a.mock else SystemOneJudge(a.backend, a.model, a.clm_url)
+    judge = MockJudge(a.seed) if a.mock else SystemOneJudge(a.backend, a.model, a.clm_url, a.dataset)
 
     cache_f = out / ("predictions_mock.jsonl" if a.mock else "predictions.jsonl")
     done = {}
@@ -275,7 +287,7 @@ def main():
     preds = [r for (i, _), r in done.items() if i in ids]
     if errors:
         print(f"{errors} calls failed; rerun the same command to retry them.", file=sys.stderr)
-    summarize(preds, items, out, dropped)
+    summarize(preds, items, out, dropped, {"bff": "BFF-Bench", "mtb": "(C)MT-Bench"}[a.dataset])
 
 
 if __name__ == "__main__":

@@ -1,5 +1,7 @@
 # Dynamic LLM Juries
 
+[Browse the experiment report index](reports/index.html)
+
 AC297r capstone (Harvard IACS, Fall 2026). Team 10, partnered with Kensho R&D (Seth Ebner, Chris Tanner).
 
 **Goal:** make LLM juries more reliable by choosing, for each question, which judges get to grade it. The working idea is a "Jev for juries": a fast, cheap model that predicts, before any judge is called, how likely each judge is to answer the question correctly. Only confident judges vote, their votes are weighted by that probability, and the question is escalated when no judge qualifies.
