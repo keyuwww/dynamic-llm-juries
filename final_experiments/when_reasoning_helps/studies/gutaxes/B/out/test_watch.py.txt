@@ -1,0 +1,16 @@
+import sys, os, json, subprocess, tempfile, time
+sys.path.insert(0, "overturn/gutaxes/B/code")
+import common as C, run as RN
+tmp = tempfile.mkdtemp(); C.OUT = tmp
+RN.log = lambda *a: print(*a)
+# case 1: delta under cap -> watcher exits when job ends, no kill
+json.dump(dict(spend=10.0), open(f"{tmp}/meter_start_pilot.json", "w"))
+C.meter = lambda: 13.0
+p = subprocess.Popen(["sleep", "3"]); t = time.time(); RN.cmd_watch([p.pid], "pilot", every=1); p.wait()
+print("case1 STOP file:", os.path.exists(f"{tmp}/STOP_pilot"), "rc", p.returncode, "elapsed", round(time.time() - t, 1))
+# case 2: delta 5.5 > 6 - 0.6 -> kill
+C.meter = lambda: 15.5
+p = subprocess.Popen(["sleep", "60"]); RN.cmd_watch([p.pid], "pilot", every=1); p.wait()
+print("case2 STOP file:", open(f"{tmp}/STOP_pilot").read().strip(), "rc", p.returncode)
+# juror-side guard: no meter_start -> None -> stop
+os.remove(f"{tmp}/meter_start_pilot.json"); print("stage_real without start:", RN.stage_real("pilot"))

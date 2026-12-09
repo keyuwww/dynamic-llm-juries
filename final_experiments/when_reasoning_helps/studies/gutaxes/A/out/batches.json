@@ -1,0 +1,33 @@
+{
+ "units": 8808,
+ "batches": 74,
+ "batch_n": [
+  119,
+  120
+ ],
+ "batch_chars": [
+  159090,
+  189393,
+  213720
+ ],
+ "qa": 881,
+ "qa_batches": 8,
+ "qa_n": [
+  110,
+  111
+ ],
+ "q_trunc": 358,
+ "a_trunc": 797,
+ "pointwise_units": 6372,
+ "identical_to_brief33": true,
+ "name_hits_in_item_text": {
+  "stem": 863,
+  "coding": 45,
+  "writing": 133,
+  "reasoning": 73,
+  "math": 295,
+  "extraction": 3,
+  "humanities": 2,
+  "roleplay": 1
+ }
+}

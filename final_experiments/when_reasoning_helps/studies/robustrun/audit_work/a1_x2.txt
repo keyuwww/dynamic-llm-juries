@@ -1,0 +1,83 @@
+labels 3093 {'REASONING': 1668, 'HOLISTIC': 745, 'MIXED': 680}
+QA n 309 2-way agree/kappa 0.9223 0.7572 3-way 0.8123 0.6784
+SE roles {('cal', 'CHECK'): 30, ('cal', 'HOL'): 30, ('reserve', 'CHECK'): 675, ('reserve', 'HOL'): 43, ('test', 'CHECK'): 800, ('test', 'HOL'): 655, ('unread', 'CHECK'): 513, ('unread', 'HOL'): 17}
+philosophy share of SE HOL test 0.2
+X4 items in X2 test 700 of 700
+parse check vs stored fields: {'gut': 0, 'rsn': 0, 'n': 7689, 'sw_from_alias': 0, 'from_alias': 0}
+rows by judge {'oss120': 2563, 'oss20': 2563, 'q36': 2563}
+oss20 L6 pilot n 18 trunc 0.5556
+pilot parse
+                   rsn_parse  gut_parse    cap  unp_eq_cap
+judge  cell_site                                         
+oss120 se_chk         1.000        1.0  0.000        True
+       se_hol         1.000        1.0  0.000        True
+       smallmath      0.787        1.0  0.213        True
+oss20  se_chk         0.970        1.0  0.030        True
+       se_hol         0.960        1.0  0.040        True
+       smallmath      0.508        1.0  0.492        True
+q36    se_chk         0.960        1.0  0.040        True
+       se_hol         1.000        1.0  0.000        True
+       smallmath      0.557        1.0  0.443        True
+pilot unparsed 82 of which cap hits 82 {'oss120': 13, 'oss20': 38, 'q36': 31}
+fixed thresholds (mine vs frozen): {'oss120|se_CHECK': (16.535, 16.5353), 'oss120|se_HOL': (16.174, 16.1869), 'oss120|smallmath': (1.485, 1.486), 'oss20|se_CHECK': (4.591, 4.5922), 'oss20|se_HOL': (2.735, 2.7348), 'oss20|smallmath': (-0.606, -0.6064), 'q36|se_CHECK': (2.943, 2.9428), 'q36|se_HOL': (26.096, 26.138), 'q36|smallmath': (0.47, 0.4699)}
+test items {'sm': 300, 'se_check': 800, 'se_hol': 655}
+  P1a S                                            mine +4.22 [+1.57, +6.66]         frozen +4.22 [+1.56, +6.66]         OK
+  P1a CHECK gain                                   mine +4.61 [+2.86, +6.18]         frozen +4.61 [+2.86, +6.18]         OK
+  P1a HOL gain                                     mine +0.39 [-1.51, +2.33]         frozen +0.39 [-1.51, +2.33]         OK
+  P1a gpt-oss S                                    mine +3.96 [+0.66, +6.94]         frozen +3.96 [+0.66, +6.94]         OK
+  P1a p one-sided 0.001 rows 3215 1965
+  P1a plan-literal S                               mine +2.91 [-2.44, +8.44]         frozen +2.91 [-2.44, +8.44]         OK
+  P1a plan-literal CHECK gain                      mine +11.82 [+8.75, +14.98]       frozen +11.82 [+8.75, +14.98]       OK
+  P1a plan-literal HOL gain                        mine +8.91 [+4.38, +13.33]        frozen +8.91 [+4.38, +13.33]        OK
+  P1b S                                            mine +1.18 [-1.36, +3.87]         frozen +1.18 [-1.36, +3.87]         OK
+  P1b SE CHECK gain (gate)                         mine +1.57 [-0.27, +3.29]         frozen +1.57 [-0.27, +3.29]         OK
+  P1b SE HOL gain                                  mine +0.39 [-1.51, +2.33]         frozen +0.39 [-1.51, +2.33]         OK
+  P1b plan-literal S                               mine +3.72 [-1.96, +9.55]         frozen +3.72 [-1.96, +9.55]         OK
+  P1b plan-literal SE CHECK gain                   mine +12.62 [+8.88, +16.58]       frozen +12.62 [+8.88, +16.58]       OK
+  per judge S oss20                                mine +2.73 [-1.42, +6.83]         frozen +2.73 [-1.42, +6.83]         OK
+  per judge S oss120                               mine +5.08 [+1.47, +8.54]         frozen +5.08 [+1.47, +8.54]         OK
+  per judge S q36                                  mine +4.73 [+1.48, +7.98]         frozen +4.74 [+1.48, +7.99]         OK
+  per judge within-SE S oss20                      mine +0.59 [-3.64, +4.68]         frozen +0.59 [-3.64, +4.69]         OK
+  per judge within-SE S oss120                     mine +1.50 [-2.23, +5.32]         frozen +1.50 [-2.23, +5.32]         OK
+  per judge within-SE S q36                        mine +1.46 [-1.99, +4.72]         frozen +1.46 [-1.99, +4.72]         OK
+  seed 11/12: P1a +4.22 [+1.78, +6.72] P1b gate +1.57 [-0.13, +3.33] P1b S +1.18 [-1.35, +3.73]
+  accuracy se|CHECK: reasoned 64.0 tuned 62.4 raw 63.1 rows 2400  frozen {'reasoned': 64.0, 'tuned': 62.431, 'raw': 63.083, 'n_rows': 2400}
+  accuracy se|HOL: reasoned 62.8 tuned 62.4 raw 65.0 rows 1965  frozen {'reasoned': 62.799, 'tuned': 62.413, 'raw': 64.987, 'n_rows': 1965}
+  accuracy sm|CHECK: reasoned 76.2 tuned 62.6 raw 65.3 rows 815  frozen {'reasoned': 76.196, 'tuned': 62.643, 'raw': 65.276, 'n_rows': 815}
+  length-only baseline {'se|CHECK': np.float64(58.0), 'se|HOL': np.float64(59.54), 'sm|CHECK': np.float64(57.33)}
+  MIXED alone gain                                 mine +1.21 [-1.67, +4.21]         frozen +1.21 [-1.66, +4.21]         OK
+  SmallMath-only S                                 mine +13.16 [+8.84, +17.18]       frozen +13.17 [+8.84, +17.18]       OK
+  label-free cut0 P1a                              mine +5.64 [+2.65, +8.59]         frozen +5.64 [+2.65, +8.59]         OK
+  label-free cut0 P1b                              mine +3.10 [-0.02, +6.31]         frozen +3.10 [-0.02, +6.31]         OK
+  label-free SWAVG P1a                             mine +4.53 [+1.68, +7.30]         frozen +4.53 [+1.68, +7.30]         OK
+  label-free SWAVG P1b                             mine +2.07 [-0.90, +4.90]         frozen +2.07 [-0.90, +4.90]         OK
+  site class label-free pooled                     mine +3.10 [+0.62, +5.73]         frozen +3.10 [+0.62, +5.73]         OK
+  site class label-free within SE                  mine -0.91 [-3.73, +1.69]         frozen -0.91 [-3.73, +1.70]         OK
+  HOL gain ratio 1.25-2x                           mine -2.46 [-7.57, +2.42]         frozen -2.46 [-7.57, +2.42]         OK
+  HOL gain ratio 2-4x                              mine +0.42 [-2.39, +3.12]         frozen +0.42 [-2.39, +3.12]         OK
+  HOL gain ratio >4x                               mine +1.88 [-0.86, +4.58]         frozen +1.88 [-0.86, +4.58]         OK
+  CHECK gain ratio 1.25-2x                         mine +2.30 [-1.17, +5.87]         frozen +2.30 [-1.17, +5.87]         OK
+  CHECK gain ratio 2-4x                            mine +0.77 [-2.27, +3.55]         frozen +0.77 [-2.27, +3.55]         OK
+  CHECK gain ratio >4x                             mine +1.88 [-1.16, +4.79]         frozen +1.88 [-1.15, +4.79]         OK
+  length-matched within SE                         mine -3.00 [-8.86, +2.49]         frozen -3.00 [-8.87, +2.49]         OK
+  length-matched pooled                            mine +5.33 [+0.09, +10.91]        frozen +5.33 [+0.10, +10.91]        OK
+  LOSO within SE: pts 0.75 to 1.92, max lower -0.68, n sites 19 (frozen 0.747 1.92 -1.935)
+  account both before 2023 S                       mine -0.10 [-3.21, +3.13]         frozen -0.10 [-3.21, +3.13]         OK
+  account any from 2023 S                          mine +3.12 [-0.82, +7.15]         frozen +3.12 [-0.82, +7.15]         OK
+  account any from 2023 CHECK gain                 mine +3.88 [+0.96, +6.71]         frozen +3.88 [+0.96, +6.71]         OK
+  Aug 11 within SE                                 mine +2.91 [-0.05, +5.98]         frozen +2.92 [-0.05, +5.98]         OK
+  Aug 11 pooled                                    mine +6.70 [+3.77, +9.74]         frozen +6.70 [+3.77, +9.75]         OK
+  q36 SmallMath gain before: +13.31 (n 130) frozen 13.319
+  q36 SmallMath gain after: +13.52 (n 112) frozen 13.52
+  q36 SmallMath gain unsure: +14.85 (n 58) frozen 14.852
+  HOL sites weighted equally within SE             mine +1.16 [-3.81, +6.45]         frozen +1.16 [-3.81, +6.45]         OK
+  P1a without capped rows                          mine +4.91 [+2.29, +7.42]         frozen +4.91 [+2.29, +7.42]         OK
+  SmallMath cap share by judge (test): {'oss120': np.float64(0.3133), 'oss20': np.float64(0.4558), 'q36': np.float64(0.5067)} frozen {'oss120|smallmath': 0.3133, 'oss20|smallmath': 0.4558, 'q36|smallmath': 0.5067}
+  routing reweighted 18%                           mine -0.07 [-0.39, +0.24]         frozen -0.07 [-0.39, +0.24]         OK
+  routing fresh mix                                mine -0.15 [-0.83, +0.57]         frozen -0.15 [-0.83, +0.57]         OK
+  fresh HOL share of rows 0.3793
+  noise floor: {'oss120|se_chk': np.float64(0.86), 'oss120|se_hol': np.float64(0.8618), 'oss120|smallmath': np.float64(0.7879), 'oss20|se_chk': np.float64(0.8), 'oss20|se_hol': np.float64(0.8537), 'oss20|smallmath': np.float64(0.7917), 'q36|se_chk': np.float64(0.81), 'q36|se_hol': np.float64(0.8862), 'q36|smallmath': np.float64(0.6667)}
+  pairwise gut SWAVG - mean T30                    mine +3.83 [+2.65, +4.99]         frozen +3.83 [+2.65, +4.99]         OK
+  per judge {'oss120': np.float64(4.6), 'oss20': np.float64(3.36), 'q36': np.float64(3.49)}
+  P1a refit interval                               mine +2.91 [-7.06, +15.63]        frozen +2.91 [-7.05, +15.63]        OK
+  P1b refit interval                               mine +3.72 [-10.59, +16.11]       frozen +3.72 [-10.59, +16.11]       OK

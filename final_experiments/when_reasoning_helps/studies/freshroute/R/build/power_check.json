@@ -1,0 +1,186 @@
+{
+ "pooled": {
+  "n_rows": 1770,
+  "acc_always": [
+   78.64,
+   76.18,
+   81.1
+  ],
+  "acc_tuned": [
+   69.83,
+   67.15,
+   72.54
+  ],
+  "METADATA_minus_ALWAYS": [
+   -0.45,
+   -1.7,
+   0.84
+  ],
+  "tokens_saved_METADATA": [
+   31.06,
+   27.38,
+   35.17
+  ]
+ },
+ "mixed_type": {
+  "n_rows": 830,
+  "acc_always": [
+   85.18,
+   82.11,
+   88.21
+  ],
+  "acc_tuned": [
+   74.7,
+   70.86,
+   78.32
+  ],
+  "METADATA_minus_ALWAYS": [
+   -0.24,
+   -1.58,
+   1.2
+  ],
+  "tokens_saved_METADATA": [
+   13.11,
+   9.44,
+   17.58
+  ]
+ },
+ "bench:felm": {
+  "n_rows": 415,
+  "acc_always": [
+   80.96,
+   76.28,
+   85.58
+  ],
+  "acc_tuned": [
+   75.9,
+   70.69,
+   80.98
+  ],
+  "METADATA_minus_ALWAYS": [
+   1.45,
+   0.0,
+   3.03
+  ],
+  "tokens_saved_METADATA": [
+   16.68,
+   9.71,
+   25.59
+  ]
+ },
+ "bench:mmeval": {
+  "n_rows": 55,
+  "acc_always": [
+   87.27,
+   78.18,
+   94.64
+  ],
+  "acc_tuned": [
+   92.73,
+   85.19,
+   98.21
+  ],
+  "METADATA_minus_ALWAYS": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tokens_saved_METADATA": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "bench:rmbench": {
+  "n_rows": 415,
+  "acc_always": [
+   89.4,
+   85.41,
+   93.03
+  ],
+  "acc_tuned": [
+   73.49,
+   67.82,
+   78.85
+  ],
+  "METADATA_minus_ALWAYS": [
+   -1.93,
+   -4.25,
+   0.0
+  ],
+  "tokens_saved_METADATA": [
+   10.71,
+   7.1,
+   15.01
+  ]
+ },
+ "bench:sciarena": {
+  "n_rows": 415,
+  "acc_always": [
+   59.04,
+   52.76,
+   64.83
+  ],
+  "acc_tuned": [
+   57.59,
+   51.69,
+   63.42
+  ],
+  "METADATA_minus_ALWAYS": [
+   -1.45,
+   -6.21,
+   3.47
+  ],
+  "tokens_saved_METADATA": [
+   100.0,
+   100.0,
+   100.0
+  ]
+ },
+ "bench:summedits": {
+  "n_rows": 55,
+  "acc_always": [
+   87.27,
+   77.55,
+   96.16
+  ],
+  "acc_tuned": [
+   74.55,
+   62.96,
+   86.0
+  ],
+  "METADATA_minus_ALWAYS": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tokens_saved_METADATA": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "bench:verifybench": {
+  "n_rows": 415,
+  "acc_always": [
+   82.89,
+   77.86,
+   87.53
+  ],
+  "acc_tuned": [
+   68.67,
+   62.83,
+   74.16
+  ],
+  "METADATA_minus_ALWAYS": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tokens_saved_METADATA": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

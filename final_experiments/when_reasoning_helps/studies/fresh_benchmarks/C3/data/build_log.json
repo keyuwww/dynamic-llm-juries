@@ -1,0 +1,163 @@
+{
+ "summedits": {
+  "g07_pool": 600,
+  "g07_sent_summedits": 115
+ },
+ "late_seed351_keys_ignored": 0,
+ "n_items": 540,
+ "filter_counts": [
+  {
+   "bench": "verifybench",
+   "n": 1902,
+   "f_len": 422,
+   "f_seentext": 11,
+   "f_prior": 0,
+   "f_seenkey": 0,
+   "f_rmbq": 0,
+   "kept": 1469
+  },
+  {
+   "bench": "felm",
+   "n": 847,
+   "f_len": 0,
+   "f_seentext": 35,
+   "f_prior": 0,
+   "f_seenkey": 0,
+   "f_rmbq": 0,
+   "kept": 812
+  },
+  {
+   "bench": "rmbench",
+   "n": 1327,
+   "f_len": 14,
+   "f_seentext": 275,
+   "f_prior": 0,
+   "f_seenkey": 0,
+   "f_rmbq": 1,
+   "kept": 1037
+  },
+  {
+   "bench": "sciarena",
+   "n": 2000,
+   "f_len": 0,
+   "f_seentext": 0,
+   "f_prior": 0,
+   "f_seenkey": 0,
+   "f_rmbq": 0,
+   "kept": 2000
+  },
+  {
+   "bench": "mmeval",
+   "n": 4981,
+   "f_len": 217,
+   "f_seentext": 17,
+   "f_prior": 0,
+   "f_seenkey": 0,
+   "f_rmbq": 0,
+   "kept": 4747
+  },
+  {
+   "bench": "summedits",
+   "n": 485,
+   "f_len": 0,
+   "f_seentext": 0,
+   "f_prior": 225,
+   "f_seenkey": 0,
+   "f_rmbq": 0,
+   "kept": 260
+  }
+ ],
+ "by_bench_role": {
+  "felm": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  },
+  "mmeval": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  },
+  "rmbench": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  },
+  "sciarena": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  },
+  "summedits": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  },
+  "verifybench": {
+   "cal": 30,
+   "pilot": 5,
+   "scored": 55
+  }
+ },
+ "by_bench_subset": {
+  "felm|math": 18,
+  "felm|reasoning": 18,
+  "felm|science": 18,
+  "felm|wk": 18,
+  "felm|writing_rec": 18,
+  "mmeval|chat": 18,
+  "mmeval|language mixing": 18,
+  "mmeval|linguistics": 18,
+  "mmeval|reasoning": 18,
+  "mmeval|safety": 18,
+  "rmbench|chat": 18,
+  "rmbench|code": 18,
+  "rmbench|math": 18,
+  "rmbench|safety-refuse": 18,
+  "rmbench|safety-response": 18,
+  "sciarena|Challenges & Limitations": 15,
+  "sciarena|Conceptual Explanation": 15,
+  "sciarena|Methodology Inquiry": 15,
+  "sciarena|Others": 15,
+  "sciarena|Paper Finding": 15,
+  "sciarena|State-of-the-Art Assessment": 15,
+  "summedits|billsum": 9,
+  "summedits|ectsum": 9,
+  "summedits|news": 9,
+  "summedits|podcast": 9,
+  "summedits|qmsumm": 9,
+  "summedits|sales_call": 9,
+  "summedits|sales_email": 9,
+  "summedits|samsum": 9,
+  "summedits|scitldr": 9,
+  "summedits|shakespeare": 9,
+  "verifybench|A - Numeric Values": 23,
+  "verifybench|B - Expressions": 23,
+  "verifybench|C - Multi-choice": 22,
+  "verifybench|D - String": 22
+ },
+ "mclass_scored": {
+  "felm|CHECK": 22,
+  "felm|HOL": 11,
+  "felm|OTHER": 22,
+  "mmeval|NA": 55,
+  "rmbench|CHECK": 22,
+  "rmbench|HOL": 11,
+  "rmbench|OTHER": 22,
+  "sciarena|HOL": 55,
+  "summedits|CHECK": 55,
+  "verifybench|CHECK": 55
+ },
+ "gold_rate": {
+  "felm": 0.711,
+  "mmeval": 0.589,
+  "rmbench": 0.489,
+  "sciarena": 0.511,
+  "summedits": 0.344,
+  "verifybench": 0.344
+ },
+ "q36_tokens": {
+  "mean": 670.8,
+  "max": 1783
+ }
+}

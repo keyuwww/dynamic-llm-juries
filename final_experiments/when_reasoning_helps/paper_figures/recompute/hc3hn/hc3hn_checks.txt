@@ -1,0 +1,123 @@
+== Takeaways and card A
+ok  T01: it added 12.7 points there
+ok  card A new checkable: adds 12.7 points (9.9 to 15.7)
+ok  T02: fixed 34% of their gut errors across 14 benchmarks, against 61%
+ok  card B prose: fixed 61% of checkable errors and 34% of holistic ones
+ok  T03: skipped 9% to 28% of it
+   T03 label rules: [13.2, np.float64(27.9), np.float64(9.2), np.float64(19.0)] | score cuts: 33.4 43.3
+ok  card A after-training checkable: the checkable gain is 4.6 points
+ok  frontier: both drawn checkable intervals span 0, pooled split lo > 0 ('point the same way, with checkable gains within noise')
+== KPI tiles
+ok  benchmarks: 20
+14 we built the method on, 6 new
+ok  judges: plus Nemotron-3-Super on 893 calls
+ok  calls: 34,399
+26,197 on the 14, 1,770 on the 6, 6,432 on answers
+ok  labels: 10,085
+   kappas from source: 0.8322 0.8752 0.7572
+ok  kappas: κ 0.83 on the 14, 0.88 on the 6 and 0.76 on answers
+   X2 calls by judge: 5180 | frontier Terra + Sonnet: 1252
+== Card A forest tooltips (every drawn row)
+ok  gain_t built/all/checkable: +10.5 (+9.4 to +11.7)
+ok  gain_t built/all/holistic: +1.8 (+0.5 to +3.2)
+ok  gain_t built/oss20/checkable: +11.2 (+9.9 to +12.6)
+ok  gain_t built/oss20/holistic: +1.0 (−1.1 to +3.2)
+ok  gain_t built/oss120/checkable: +12.7 (+11.3 to +14.1)
+ok  gain_t built/oss120/holistic: +0.7 (−1.4 to +2.8)
+ok  gain_t built/q36/checkable: +8.9 (+7.7 to +10.1)
+ok  gain_t built/q36/holistic: +3.8 (+2.1 to +5.6)
+ok  gain_t new/all/checkable: +12.7 (+9.9 to +15.7)
+ok  gain_t new/all/holistic: −0.2 (−4.1 to +3.8)
+ok  gain_t new/oss20/checkable: +14.2 (+10.0 to +18.4)
+ok  gain_t new/oss20/holistic: −4.1 (−9.5 to +1.4)
+ok  gain_t new/oss120/checkable: +13.0 (+9.3 to +16.6)
+ok  gain_t new/oss120/holistic: +4.1 (−1.4 to +9.5)
+ok  gain_t new/gpt-5.4-mini/checkable: +8.8 (+3.8 to +13.6)
+ok  gain_t new/gpt-5.4-mini/holistic: −1.1 (−8.8 to +6.6)
+ok  gain_t after_training/open/checkable: +4.6 (+2.9 to +6.2)
+ok  gain_t after_training/open/holistic: +0.4 (−1.5 to +2.3)
+ok  gain_t after_training/open_se/checkable: +1.6 (−0.3 to +3.3)
+ok  gain_t after_training/open_se/holistic: +0.4 (−1.5 to +2.3)
+ok  gain_t frontier/both/checkable: +1.4 (−1.2 to +4.0)
+ok  gain_t frontier/both/holistic: −2.5 (−5.0 to 0.0)
+ok  gain_t frontier/both_matched/checkable: −0.6 (−3.4 to +2.0)
+ok  gain_t frontier/both_matched/holistic: −2.5 (−5.0 to −0.2)
+ok  split open: +4.2 (+1.6 to +6.7)
+ok  split open_se: +1.2 (−1.4 to +3.9)
+ok  split both: +3.9 (+0.2 to +7.4)
+ok  split both_matched: +1.9 (−1.8 to +5.5)
+ok  split terra: +3.7 (−0.6 to +7.9)
+ok  split sonnet: +3.7 (−1.4 to +9.2)
+ok  smallmath S: on SmallMath alone the split is +13.2
+ok  gpt-oss S: gpt-oss alone splits +4.0 (+0.7 to +6.9)
+ok  q36 before/after: Its math gain is +13.3 (+5.9 to +20.5) before and +13.5 (+5.6 to +21.2) after
+ok  cap share: on 31% to 51% of math calls
+ok  plan-literal: the split is +2.9 (−2.4 to +8.4)
+ok  X5: reworded 397 old math problems. The gain moved by +0.2 (−2.7 to +3.1), but reasoning was right 98%
+ok  WPB: holistic gain was −1.2 (−6.0 to +3.3)
+ok  130 of 300: 130 of 300 predate Qwen3.6's
+ok  67 of 100: Of the 100 math problems, 67 predate
+== Upstream checks for the robustrun tooltips
+ok  q36 before: results.json 13.319 [5.855, 20.519] n 130 == csv
+ok  q36 after: results.json 13.52 [5.622, 21.161] n 112 == csv
+   smallmath_S: results.json 13.167 [8.844, 17.185] vs csv (13.167, 8.844, 17.185)
+   gpt_oss_S: results.json 3.956 [0.663, 6.939] vs csv (3.956, 0.663, 6.939)
+   own bootstrap q36 before: 13.319 [5.65, 21.00], n 130, clusters 130
+   own bootstrap q36 after: 13.520 [5.68, 21.14], n 112, clusters 112
+   terra counts: {'rows_read': 700, 'rows_scored': 700, 'by_class': {'CHECK': 400, 'HOL': 300}}
+   sonnet counts: {'rows_read': 700, 'gate_fail': 148, 'gate_fail_by_class': {'CHECK': 147, 'HOL': 1}, 'rows_scored': 552, 'by_class': {'HOL': 299, 'CHECK': 253}, 'missing_or_error': 0}
+   sonnet left out: 148 | math: 100 | SE checkable: 47 | SE holistic: 1
+ok  sonnet exclusions: could not answer 148 questions without working (all 100 math, 47 checkable and 1 holistic Stack Exchange)
+ok  552: on the 552 questions Sonnet's gut answered
+   terra gut rows: 700 | RESULTS l.136 says 373 of 700 logprobs saturate at 0.0 (not recomputed from g; see note)
+ok  terra saturation: on 373 of 700 reads
+== Card B (waterfall, the 14)
+ok  B checkable gut: 70.4%
+ok  B checkable broken: −7.7
+ok  B checkable fixed: +18.2
+ok  B checkable reasoned: 80.9%
+ok  B checkable net: Net +10.5 points (+9.4 to +11.7)
+ok  B checkable rate labels: 11% of right
+ok  B checkable fix label: 61% of wrong
+   checkable: n 21484, right 15114, broken 1647, fixed 3905, waterfall net 10.510 vs card A 10.510
+ok  B holistic gut: 73.9%
+ok  B holistic broken: −7.2
+ok  B holistic fixed: +9.0
+ok  B holistic reasoned: 75.7%
+ok  B holistic net: Net +1.8 points (+0.5 to +3.2)
+ok  B holistic rate labels: 10% of right
+ok  B holistic fix label: 34% of wrong
+   holistic: n 4713, right 3482, broken 339, fixed 424, waterfall net 1.804 vs card A 1.804
+ok  B new pair: 44 fixed of 180 wrong, 45 broken of 353 right
+== Card C (difficulty)
+ok  C routing: costs 1.1 points more (0.3 to 1.8)
+ok  C range: adds 10 to 15 points on checkable questions, and under 4 on easy
+ok  C gap holistic/easy: +2.5
+ok  C gap holistic/medium: +3.6
+ok  C gap holistic/hard: +13.3
+ok  C gap checkable/easy: +12.5
+ok  C gap checkable/medium: +15.1
+ok  C gap checkable/hard: +9.8
+== Card D (expert answer)
+ok  D prose: falls from 10.5 to 3.7 points (1.5 to 6.0)
+ok  D financebench gain_no_answer: +6.2
+ok  D financebench gain_with_answer: +0.6
+ok  D ppe gain_no_answer: +21.4
+ok  D ppe gain_with_answer: +11.5
+== Card F (routing table)
+ok  F row 1: +1.7 (+0.5 to +2.8) at its saved cut-off. Refit: −0.8 to +2.3 (exploratory)
+ok  F row 1 tokens: 79% of tokens
+ok  F row 2: −4.2 (−6.3 to −1.8) | about 60% of calls
+ok  F row 3: −0.3 (−0.6 to −0.1) | 13% of tokens
+ok  F jev jev/built: −0.3 (−0.6 to −0.1) | 9% of tokens
+ok  F jev jev_noul30/built: −1.0 (−1.5 to −0.4) | 33% of tokens
+ok  F jev jev/new: +0.3 (−0.6 to +1.3) | 19% of tokens
+ok  F jev jev_noul30/new: −0.3 (−1.9 to +1.1) | 43% of tokens
+ok  F claude: +0.1 (−1.1 to +1.2) | 28% of tokens
+ok  F metadata: −0.5 (−1.7 to +0.8) | 31% of tokens
+ok  F random: −0.8 (−1.9 to +0.1) | 28% of tokens
+ok  F prose: skipped at most 28% of reasoning
+== Byline
+ok  byline: judge calls Nov 7 to 30, 2026
+
+FAILS: none

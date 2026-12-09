@@ -1,0 +1,67 @@
+11-30 09:40:11 START pilot sonnet: 30 items, team RBX4P cap $4.0, spent $0.1566, caps {'sm': 32000, 'se': 32000}, dearest pilot item None, workers 6, already done reads 0
+11-30 09:40:40 pilot sonnet: 25 items this run, $0.288 this run, team spent $0.483
+11-30 09:40:52 CRASH 
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+Traceback (most recent call last):
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/robustrun/X4/run_x4.py", line 207, in <module>
+    else: run(a[0], a[1], int(a[2]) if len(a) > 2 else 8)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/overturn/robustrun/X4/run_x4.py", line 186, in run
+    log(f"END {phase} {judge}: {state['n']} items this run, ${state['cost']:.3f}, team spent ${ledger.spent('proxy', team):.4f}, stopped={state['stopped']}")
+                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/Downloads/llm-juries-research/interp_oct17/tools/ledger.py", line 38, in spent
+    tot = json.load(open(TOT)) if os.path.exists(TOT) else {}
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/isaac.chang/.local/share/uv/python/cpython-3.12.12-macos-aarch64-none/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+11-30 09:46:57 START main sonnet: 700 items, team RBX4S cap $32.0, spent $0.0000, caps {'sm': 4000, 'se': 4000, '_pilot_max_out': {'sm': 1623, 'se': 773}}, dearest pilot item 0.025518, workers 8, already done reads 60
+11-30 09:47:18 main sonnet: 25 items this run, $0.316 this run, team spent $0.336
+11-30 09:47:36 main sonnet: 50 items this run, $0.662 this run, team spent $0.684
+11-30 09:47:59 main sonnet: 75 items this run, $0.956 this run, team spent $1.002
+11-30 09:48:24 main sonnet: 100 items this run, $1.277 this run, team spent $1.304
+11-30 09:48:43 main sonnet: 125 items this run, $1.585 this run, team spent $1.613
+11-30 09:48:58 main sonnet: 150 items this run, $1.882 this run, team spent $1.900
+11-30 09:49:19 main sonnet: 175 items this run, $2.220 this run, team spent $2.243
+11-30 09:49:39 main sonnet: 200 items this run, $2.567 this run, team spent $2.586
+11-30 09:49:57 main sonnet: 225 items this run, $2.845 this run, team spent $2.894
+11-30 09:50:17 main sonnet: 250 items this run, $3.204 this run, team spent $3.226
+11-30 09:50:36 main sonnet: 275 items this run, $3.525 this run, team spent $3.573
+11-30 09:50:56 main sonnet: 300 items this run, $3.839 this run, team spent $3.854
+11-30 09:51:15 main sonnet: 325 items this run, $4.164 this run, team spent $4.183
+11-30 09:51:34 main sonnet: 350 items this run, $4.454 this run, team spent $4.472
+11-30 09:51:53 main sonnet: 375 items this run, $4.720 this run, team spent $4.753
+11-30 09:52:12 main sonnet: 400 items this run, $5.030 this run, team spent $5.078
+11-30 09:52:29 main sonnet: 425 items this run, $5.334 this run, team spent $5.364
+11-30 09:52:49 main sonnet: 450 items this run, $5.637 this run, team spent $5.659
+11-30 09:53:09 main sonnet: 475 items this run, $5.936 this run, team spent $5.964
+11-30 09:53:30 main sonnet: 500 items this run, $6.238 this run, team spent $6.291
+11-30 09:53:53 main sonnet: 525 items this run, $6.624 this run, team spent $6.664
+11-30 09:54:12 main sonnet: 550 items this run, $6.936 this run, team spent $6.967
+11-30 09:54:30 main sonnet: 575 items this run, $7.248 this run, team spent $7.266
+11-30 09:54:49 main sonnet: 600 items this run, $7.569 this run, team spent $7.595
+11-30 09:55:04 main sonnet: 625 items this run, $7.822 this run, team spent $7.872
+11-30 09:55:23 main sonnet: 650 items this run, $8.121 this run, team spent $8.172
+11-30 09:55:41 main sonnet: 675 items this run, $8.448 this run, team spent $8.488
+11-30 09:56:04 main sonnet: 700 items this run, $8.807 this run, team spent $8.807
+11-30 09:56:04 END main sonnet: 700 items this run, $8.807, team spent $8.8066, stopped=None

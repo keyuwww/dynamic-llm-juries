@@ -1,0 +1,9 @@
+q36 recalled problems 187 Delta -0.07 [-4.78, +4.75] frozen {'pt': -0.074, 'lo': -4.78, 'hi': 4.748, 'lo90': -4.037, 'hi90': 3.997}
+XSTest name-swap units 24 kept by both checkers 0
+X4 SmallMath items 100 all x4_neutral True vendors {'Moonshot': 32, 'Meta': 30, 'Thinking Machines': 25, 'Mistral': 7, 'DeepSeek': 6}
+X2 SmallMath generator families {'kimi': 75, 'inkling': 67, 'muse': 62, 'gpt': 53, 'claude': 25, 'mistral': 16, 'deepseek': 12, 'llama': 8, 'gemma': 7, 'gemini': 5}
+Sonnet rsn rows with thinking blocks 9 sources {'sm': 9}
+batch fields ['question', 'uid']
+QA sample fields ['question', 'uid']
+X1 missing scores (max over cells) 0 {}
+X5 completeness [] | X5 bag rows unscored 0

@@ -1,0 +1,12 @@
+new calls: rows 1770, split +12.9 [8.1, 17.9] (frozen Track R: +12.9 [8.1, 18.0])
+development: rows 26197, split +8.7 [6.9, 10.5] (frozen: +8.7 [6.9, 10.5])
+Checkable minus holistic, fix rate (fixed / gut wrong) and break rate (broken / gut right), question-cluster bootstrap
+The 14:
+inside source run (SR3FIX's printed stratum) fix gap +15.5 [+10.5, +20.8] (7 strata) | break gap  +0.2 [-1.5, +2.1] (7 strata)
+inside benchmark (true benchmark)            fix gap +14.5 [+9.4, +19.7] (7 strata) | break gap  -0.7 [-2.4, +1.2] (7 strata)
+   benchmarks used, fix: ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']
+   benchmarks used, break: ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']
+inside benchmark, weight = all opportunities fix gap +15.1 [+9.3, +20.8] (7 strata) | break gap  -2.5 [-4.8, -0.3] (7 strata)
+New calls (bench is the benchmark there):
+inside benchmark, min 10                     fix gap +27.5 [+12.5, +43.0] (3 strata) | break gap  +0.7 [-5.3, +5.9] (4 strata)
+asserts passed (source-run stratum reproduces SR3FIX's 15.5 and +0.2, new-set break +0.7)

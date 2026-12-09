@@ -1,0 +1,7 @@
+label router  (acc diff, tokens saved): [np.float64(-0.32), np.float64(13.23)]
+confidence gate at 13.23% tokens saved: [np.float64(-0.6), np.float64(13.23)]
+confidence gate at 27.9% tokens saved: [np.float64(-1.44), np.float64(27.97)]
+confidence gate at 31.3% tokens saved: [np.float64(-1.61), np.float64(31.3)]
+savings-max subset oracle at <= 0.32 pt cost: [np.float64(-0.31), np.float64(39.92)] cells 22 of 51
+HOLISTIC gain over untuned gut 2.78 over tuned 1.8 rows 4713
+REASONING gain over untuned gut 11.15 over tuned 10.51 rows 21484

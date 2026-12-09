@@ -1,0 +1,3 @@
+C1 both judges: CHECK rows 668, HOL rows 514; medium - tuned gut CHECK +18.1 [+13.7, +22.5], HOL +1.6 [-2.5, +5.8], CHECK - HOL +16.6 [+10.3, +22.5]
+C1 oss120: CHECK rows 334, HOL rows 257; medium - tuned gut CHECK +18.3 [+13.3, +23.3], HOL +3.9 [-0.8, +8.6], CHECK - HOL +14.4 [+7.7, +21.3]
+C1 oss20: CHECK rows 334, HOL rows 257; medium - tuned gut CHECK +18.0 [+12.8, +22.9], HOL -0.8 [-6.2, +5.1], CHECK - HOL +18.7 [+11.1, +26.3]

@@ -1,0 +1,9 @@
+bench,n_hi,n_lo,used,weight,gain_hi,gain_lo,diff
+bbeh,396,15,False,,,,
+bff,572,608,True,572.0,-4.55,-0.33,"[-4.22, -14.65, 7.27]"
+judgebench,267,57,True,57.0,14.23,22.81,"[-8.57, -26.6, 7.94]"
+mtbench,66,921,True,66.0,6.06,9.77,"[-3.71, -19.41, 14.0]"
+mtbench_math_verdicts,16,504,False,,,,
+processbench,159,633,True,159.0,19.5,10.74,"[8.75, -2.05, 20.05]"
+rewardbench2,36,702,False,,,,
+writingprefbench,12,9,False,,,,

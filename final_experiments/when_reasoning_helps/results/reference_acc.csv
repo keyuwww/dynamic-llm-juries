@@ -1,0 +1,13 @@
+slice,bench,read,answer,acc,acc_lo,acc_hi,rows,clusters
+pooled,Pooled,Tuned gut,No answer,0.6968,0.6588,0.7316,2622,338
+pooled,Pooled,Tuned gut,With answer,0.886,0.8567,0.9144,2622,338
+pooled,Pooled,Reasoned read,No answer,0.8017,0.7638,0.8349,2622,338
+pooled,Pooled,Reasoned read,With answer,0.9226,0.8971,0.9462,2622,338
+financebench,FinanceBench,Tuned gut,No answer,0.7138,0.6635,0.7591,1890,94
+financebench,FinanceBench,Tuned gut,With answer,0.8878,0.8484,0.9258,1890,94
+financebench,FinanceBench,Reasoned read,No answer,0.7762,0.7261,0.8226,1890,94
+financebench,FinanceBench,Reasoned read,With answer,0.8942,0.8607,0.9256,1890,94
+ppe,PPE,Tuned gut,No answer,0.653,0.5997,0.7022,732,244
+ppe,PPE,Tuned gut,With answer,0.8811,0.847,0.9112,732,244
+ppe,PPE,Reasoned read,No answer,0.8675,0.8347,0.8989,732,244
+ppe,PPE,Reasoned read,With answer,0.9959,0.9904,1.0,732,244

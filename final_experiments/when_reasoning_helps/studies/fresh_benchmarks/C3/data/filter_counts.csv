@@ -1,0 +1,7 @@
+bench,n,f_len,f_seentext,f_prior,f_seenkey,f_rmbq,kept
+verifybench,1902,422,11,0,0,0,1469
+felm,847,0,35,0,0,0,812
+rmbench,1327,14,275,0,0,1,1037
+sciarena,2000,0,0,0,0,0,2000
+mmeval,4981,217,17,0,0,0,4747
+summedits,485,0,0,225,0,0,260

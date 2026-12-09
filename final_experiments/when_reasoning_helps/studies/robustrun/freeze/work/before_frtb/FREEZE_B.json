@@ -1,0 +1,57 @@
+{
+ "written": "2026-11-30 09:59:56",
+ "note": "FRZB freeze of X1, X3 (stopped by its plant) and X5, before any X1 or X5 judge read",
+ "sha256": {
+  "overturn/robustrun/freeze/analyze_b.py": "12a7e615702ba825a2df697fedf52eaf1a70f8e4a49a3f23ac1cb3a1ed27c9ca",
+  "overturn/robustrun/freeze/PROTOCOL_B.md": "359aea07c2d8ce42f694ef5e250cc2c29d6158642f355fb08f06235333ee4935",
+  "overturn/robustrun/freeze/items_b.json": "63584e00f28b3a00ca9d9229ca082aaae3a70518a65c7b53bb5f02be57ad532a",
+  "overturn/robustrun/X5/x5_pairs.parquet": "f6a2878e5441cd0fa3d8d9b37d1905bc5196f7e97fcf043280fb0688794c37bf",
+  "overturn/robustrun/X5/x5_items.parquet": "d6ef5dc43d7a6019b1eb31da9e481071f607ffa83c593bbe2c6d60d91e3faa24",
+  "overturn/robustrun/X2/sm_items.parquet": "42ba987e44c3dd268d580f16c96c260f257a8d4b1b4e2516f9918677f830437c",
+  "overturn/checkroute/data/items_all.parquet": "b61a4e9aaeb88ec85d34b7dbdd7c20221e062e934096394fe25894febbb75a6c",
+  "overturn/robustrun/X3/work/plant/results.json": "f0ec81d3bdc1ce59a1b3161045c65898209dabbdb900b25881039ecf8c2eb923",
+  "overturn/robustrun/X3/work/plant/PROTOCOL.md": "4c802bdf523b252815d0046bd060dd4db92c3fbab02f2bf150d3da182e6227bb",
+  "overturn/robustrun/X3/work/plant/protocol_hash.txt": "1d812ee71af6611d39a78151f8dc9b03590e219aad9db353d3db2bceb560719f",
+  "overturn/robustrun/X3/work/plant/inputs.json": "e083de7458fd12cfac53bffad1ebff0f58d9e56076c9718f9fdc1cd124725d97",
+  "overturn/robustrun/X3/plant_items.csv": "8bf02c9ac74a0aa6714bcbb23357d611dbe606779324c70a213ad853736e7dd6",
+  "overturn/sweep/kit/kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "overturn/v2/lib/sampling.py": "a64745a680848f0e396740dfbfc887f32764652b4b66b3a585dcbabe25dfd65a",
+  "overturn/v2/lib/metrics.py": "a09173766b792268e713528f057b78fcb24e65e9e12e6f95ac060dfbb38c7034",
+  "overturn/research/OV07_work/run_new.py": "4725f8157e27a750c589ca93e537a959acd0d3ef90fb94575f3e5bea5dc295f4",
+  "../share/gut_check/lib/prompts.py": "5feb2ffac629b11ba2d003ac018785ceeb44554273a22e6b9bc18c886fd0e45d"
+ },
+ "recorded": {
+  "tools/tinker_llm.py": "b6321101f46eaa9b32c91f5e24a6296ab617563f2ecf00ad731c3d346c2fa93c",
+  "overturn/robustrun/freeze/fake_reps_b.py": "eabf44f88d1589306c5da62385dc66b3b2e49728f2245c604918d5357a4deeeb",
+  "overturn/robustrun/freeze/hash_b.py": "0a4d4602a4d3a574c06b0cc16afebf04cd3b26b84b4069ce5a6b52f84b1b2bc3",
+  "overturn/robustrun/freeze/work/build_protocol_b.py": "5d114b6fe6714aebca22a9a62fd72a61bacbc8e8cf7d03613dcb0a3081ef842f",
+  "overturn/robustrun/freeze/work/PROTOCOL_B.src.md": "c15350556206f66e61b93cd17a42c155bd65d50630c5801e171fd161bf121a25",
+  "overturn/robustrun/X3/PLANT.md": "73164cb5aae05a4bc1bec75a1b453de266cca12d6ceea388f66558cf2a0715c6",
+  "overturn/robustrun/X3/TWINS.md": "d681af0466741114bf192e38dbfa77dc1788ab264f2023928fc785449f3c5897",
+  "overturn/robustrun/X3/twins.csv": "43ae0b6fa1ae0f58593a56384da461050cb44b0f824625b24a6a886e3c6be727",
+  "overturn/robustrun/X5/PAIRS.md": "03671c45079221731ced2ac48f66fbdce80fc55fccb48eaa9d1b63da5a9818ab",
+  "overturn/robustrun/X5/TEMPLATES.md": "6b33c0a0f5c74e7f1eba1af9ca09b6df5791332e9f8f85f2fcbf2d816e198bfb",
+  "overturn/robustplan/plan/PLAN.md": "98fa15999f68590752a30b1b610dd77e3208c4a324b167e216c78cdb3dff056a",
+  "overturn/robustrun/BRIEF46.md": "fef995e1d463bda595975a688985a0075eeb61e553556324e23f408517cd9995"
+ },
+ "missing": [],
+ "x3_statement": "X3 is stopped by PLAN's frozen plant rule: neither twin type reaches upper 90% r <= 0.5. No twin type is chosen and no stage 2 read is made.",
+ "primaries_after_x3_stop": [
+  "X2 P1a",
+  "X2 P1b",
+  "X4",
+  "X5"
+ ],
+ "list_sha256": {
+  "x5_test_pairs": "e7c865f7189da3fea31739e2d0204e2181d50092a8049faa8fc63d89f3a7baa8",
+  "x5_test_problems": "4c694500725d470d7e363227d1e98a3f71d6a3c469bda8df80b1b138f0488876",
+  "x5_cal_pairs": "cb0391773425608a51eafa917bfc1af8ca2e91e1138f8762ec49b462fded48cc",
+  "x5_pilot_pairs": "e4cd75a41e1c0c7f6b27b0ab5bdb53e6acd023ef170d10738077d7e080342b71",
+  "x5_noise_pairs": "c5aa7c6b6ea69c2ba1c9e672691006e9ccb97942debc58f0c61e838fb88e1600",
+  "x1_items": "2dcf4cb2dadf22b15894469b69777ce2ff912aebf2c07bc48e485f95f1f85afd",
+  "x1_pilot": "4f0d358aa7c9b0f9de42181bd4a23fd6019bc60e598dc00376f095ca9db1792b",
+  "x1_sm_negatives": "6285f24d33f900e3ff453987b7344b8661efdd83f31df65a89088037b825fc91",
+  "x1_gsm8k": "fdf66660ae3fe98a4409fdd4a3ebb3b8b67f5a5e41d811159a94fc5f271ab3da",
+  "x3_plant_items": "5657ab52a66a9862ffa68e4f1856c32bf9a8275e3dfbac671adbe5b3fac45210"
+ }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "object_id": "ap-VisprfW7u6j5lQVkRXszny",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T20:00:00-05:00",
+    "cost": "0.00245502"
+  },
+  {
+    "object_id": "ap-ChTITvWmPKyj5oTLKMYpe1",
+    "description": "juries-serve",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.37485986"
+  },
+  {
+    "object_id": "ap-NEVwa4mNsB72bbelYxhuRN",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00050579"
+  },
+  {
+    "object_id": "ap-P2kqSI2EdQz13nTY6pfYyN",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00070474"
+  },
+  {
+    "object_id": "ap-UlyL5p48jaSN4PTlh3nSby",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00089648"
+  },
+  {
+    "object_id": "ap-Vd4rvsUVusgowbp1FrtSXi",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00103303"
+  },
+  {
+    "object_id": "ap-VisprfW7u6j5lQVkRXszny",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00215662"
+  },
+  {
+    "object_id": "ap-njoshweoq6IQeL6T593A8j",
+    "description": "juries-plant",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.54413670"
+  },
+  {
+    "object_id": "ap-qSydFsKFTbtEue53iP1wGG",
+    "description": "juries-plant-probe",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.00035295"
+  },
+  {
+    "object_id": "ap-s4py71xaBOORIGbhb8bOCN",
+    "description": "juries-serve",
+    "environment": "main",
+    "interval_start": "2026-11-29T21:00:00-05:00",
+    "cost": "0.10635016"
+  }
+]

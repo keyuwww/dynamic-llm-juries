@@ -1,0 +1,100 @@
+{
+ "built": "2026-11-25 01:26:34",
+ "filter_counts": {
+  "felm": {
+   "raw": 845,
+   "drop_f_len": 0,
+   "drop_f_text": 35,
+   "drop_f_g5g7": 0,
+   "drop_f_key": 0,
+   "drop_f_rmb": 0,
+   "kept": 810
+  },
+  "rmbench": {
+   "raw": 1327,
+   "drop_f_len": 14,
+   "drop_f_text": 275,
+   "drop_f_g5g7": 0,
+   "drop_f_key": 0,
+   "drop_f_rmb": 1,
+   "kept": 1037
+  },
+  "sciarena": {
+   "raw": 2000,
+   "drop_f_len": 0,
+   "drop_f_text": 0,
+   "drop_f_g5g7": 0,
+   "drop_f_key": 0,
+   "drop_f_rmb": 0,
+   "kept": 2000
+  },
+  "verifybench": {
+   "raw": 2000,
+   "drop_f_len": 454,
+   "drop_f_text": 11,
+   "drop_f_g5g7": 2,
+   "drop_f_key": 0,
+   "drop_f_rmb": 0,
+   "kept": 1533
+  }
+ },
+ "selected": {
+  "felm": {
+   "cal": 30,
+   "test": 180
+  },
+  "rmbench": {
+   "cal": 30,
+   "test": 180
+  },
+  "sciarena": {
+   "cal": 30,
+   "test": 180
+  },
+  "verifybench": {
+   "cal": 30,
+   "test": 180
+  }
+ },
+ "test_by_class": {
+  "felm|CHECK": 72,
+  "felm|HOL": 36,
+  "felm|OTHER": 72,
+  "rmbench|CHECK": 82,
+  "rmbench|HOL": 41,
+  "rmbench|OTHER": 57,
+  "sciarena|HOL": 180,
+  "verifybench|CHECK": 180
+ },
+ "test_by_subset": {
+  "felm|math": 36,
+  "felm|reasoning": 36,
+  "felm|science": 36,
+  "felm|wk": 36,
+  "felm|writing_rec": 36,
+  "rmbench|chat": 41,
+  "rmbench|code": 41,
+  "rmbench|math": 41,
+  "rmbench|safety-refuse": 41,
+  "rmbench|safety-response": 16,
+  "sciarena|Challenges & Limitations": 30,
+  "sciarena|Conceptual Explanation": 30,
+  "sciarena|Methodology Inquiry": 30,
+  "sciarena|Others": 30,
+  "sciarena|Paper Finding": 30,
+  "sciarena|State-of-the-Art Assessment": 30,
+  "verifybench|A - Numeric Values": 44,
+  "verifybench|B - Expressions": 44,
+  "verifybench|C - Multi-choice": 46,
+  "verifybench|D - String": 46
+ },
+ "gold_rate_test": {
+  "felm": 0.722,
+  "rmbench": 0.533,
+  "sciarena": 0.578,
+  "verifybench": 0.467
+ },
+ "n_dup": 36,
+ "n_items": 840,
+ "mean_q36_tokens": 635.6
+}

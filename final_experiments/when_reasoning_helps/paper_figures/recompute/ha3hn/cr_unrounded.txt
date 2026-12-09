@@ -1,0 +1,14 @@
+HOLISTIC rows 4713 gain [1.803522, 0.51454, 3.152232] gut right 3482.0 reasoned right 3567.0 fixed 424 broken 339 wrong gut 1231
+    nemoS 12 fix rate 0.0 break rate 0.0
+    oss120 1567 fix rate 34.29 break rate 11.6
+    oss20 1567 fix rate 34.32 break rate 11.95
+    q36 1567 fix rate 34.76 break rate 5.95
+REASONING+MIXED rows 21484 gain [10.510147, 9.40323, 11.695994] gut right 15114.0 reasoned right 17372.0 fixed 3905 broken 1647 wrong gut 6370
+    nemoS 881 fix rate 61.22 break rate 16.64
+    oss120 6868 fix rate 63.94 break rate 10.49
+    oss20 6868 fix rate 60.74 break rate 12.55
+    q36 6867 fix rate 58.88 break rate 8.99
+rows 26197 uids 7323
+per-judge HOLISTIC oss120 1567 [0.701978, -1.388081, 2.809187]
+per-judge HOLISTIC oss20 1567 [0.957243, -1.131543, 3.194368]
+per-judge HOLISTIC q36 1567 [3.765156, 2.073895, 5.648803]

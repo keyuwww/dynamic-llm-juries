@@ -1,0 +1,6 @@
+seeds 0,1: P1a lower +1.57 | P1b gate lower -0.27, S upper +3.87 | X4 lower +0.18 | X5 lower90 -2.25
+seeds 2,3: P1a lower +1.81 | P1b gate lower -0.22, S upper +3.81 | X4 lower +0.24 | X5 lower90 -2.27
+seeds 4,5: P1a lower +1.84 | P1b gate lower -0.24, S upper +3.70 | X4 lower +0.27 | X5 lower90 -2.17
+seeds 6,7: P1a lower +1.80 | P1b gate lower -0.26, S upper +3.77 | X4 lower +0.26 | X5 lower90 -2.15
+seeds 8,9: P1a lower +1.64 | P1b gate lower -0.23, S upper +3.70 | X4 lower +0.43 | X5 lower90 -2.22
+seeds 10,11: P1a lower +1.72 | P1b gate lower -0.22, S upper +3.78 | X4 lower +0.33 | X5 lower90 -2.13

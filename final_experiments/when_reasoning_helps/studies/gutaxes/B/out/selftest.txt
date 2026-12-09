@@ -1,0 +1,21 @@
+PASS  split 150 cal / 426 dev / 874 conf {'conf': 874, 'dev': 426, 'cal': 150}
+PASS  96 duplicate items in 76 clusters 
+PASS  placebo donor has another qcluster 
+PASS  placebo donor is the next item by (length, hash) with another qcluster (1450/1450)
+PASS  pl_same flags exactly the equal strings 
+PASS  every item has a reference 
+PASS  every item has a BRIEF33 label 
+PASS  no-ref prompt == K.prompt, ref prompt = no-ref + one block (223 items x 3 jurors x 2 reads, 1338 ref prompts)
+PASS  no-ref prompt keys match saved SW2 and B2 reads (480/480)
+PASS  seed 341 key differs from seed 201 key 
+PASS  tuned gut on saved rows == checkroute frame() (3899 rows)
+PASS  synthetic reads run every table (conf) 
+PASS  synthetic reads run every table (dev) 
+PASS  copied arms give A = 0 [0.0, 0.0, 0.0]
+PASS  G1 := R1 gives B2 = 0 
+PASS  f_c = 0 gives F = 0 {'f': {'G0': 0.0, 'R0': 0.0, 'G1': 0.0, 'R1': 0.0}, 'N': 2622, 'n_dup_reads': {'0d': 2622, '1d': 2622}, 'F_A': np.float64(0.0), 'F_B2': np.float64(0.0)}
+PASS  bars: A point 5, lo 2, F 1 -> holds 
+PASS  pilot: 150 items per core cell {'G0': 150, 'G1': 150, 'Gpl': 138, 'R0': 150, 'R1': 150, 'Rpl': 138}
+PASS  conf: 874 core, 96 dup {'G0': 874, 'G1': 874, 'Gpl': 837, 'G0d': 96, 'G1d': 96, 'R0': 874, 'R1': 874, 'Rpl': 277, 'R0d': 96, 'R1d': 96}
+PASS  prompt does not depend on the gold label 
+RESULT PASS

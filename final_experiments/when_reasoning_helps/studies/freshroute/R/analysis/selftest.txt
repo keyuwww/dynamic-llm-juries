@@ -1,0 +1,7 @@
+(1) CLAUDE == METADATA when labels copy the metadata class: True (uids with two classes: 0)
+(2) all REASONING -> CLAUDE == ALWAYS-R == RANDOM, 0 saved: True
+(3) all HOLISTIC -> CLAUDE == TUNED-GUT == RANDOM: True
+(4) tuned gut and reasoned verdict equal C1 rows.csv (1,440) and C3 frame.csv (330, gut at cut 0): True
+(5) C1 ALWAYS-MED 78.3 (CONF.md 78.3), C1 tuned gut 68.8 (68.8); C3 reasoned 80.3 (80.3), C3 gut 74.2 (74.2): True
+(6) RANDOM tokens saved == CLAUDE tokens saved per cell: True; random-label smoke run: {"n_test_rows": 1770, "unlabelled_rows": 0, "unlabelled_items": 0, "unlabelled_share": 0.0, "bars": {"A_within_1pt": "fails", "claude_minus_always": [-3.79, -5.36, -2.34], "B_vs_random": "unresolved", "claude_minus_random": [-0.74, -2.02, 0.45], "tokens_saved": [37.36, 32.92, 42.08], "C_saves_30pct": true, "random_tokens_saved_at_claude_acc": [42.95, 29.19, 57.85], "routing_works": false, "secondary_vs_metadata_on_mixed_type": "worse", "claude_minus_metadata_mixed_type": [-3.86, -6.39, -1.47]}}
+SELFTEST PASS

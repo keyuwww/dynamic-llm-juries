@@ -1,0 +1,11 @@
+difficulty missing rows 0 of 2622
+diff EASY   n 717 q 117 gain0 [4.32, 2.35, 6.56] gain1 [1.12, -1.2, 3.41] A [3.21, 0.14, 6.55] G1-R1 [-1.12, -3.41, 1.2]
+diff HARD   n 681 q 144 gain0 [9.99, 3.72, 17.27] gain1 [6.02, 2.94, 9.5] A [3.96, -2.18, 10.57] G1-R1 [-6.02, -9.5, -2.94]
+diff MEDIUM n 1224 q 203 gain0 [14.38, 9.69, 19.05] gain1 [3.84, 0.5, 7.92] A [10.54, 5.47, 15.36] G1-R1 [-3.84, -7.92, -0.5]
+old floor: dup rows 288, A_orig 7.64, A_dup 7.29, |diff| 0.35
+dup acc: G0 66.0 G0d 66.3 R0 81.2 R0d 80.6 G1 87.2 G1d 87.2 R1 94.8 R1d 94.1
+financebench G1 - Gpl 1872 [34.83, 27.06, 43.38] Gpl acc 54.2 G0 acc 71.3
+financebench copy vs check 642 [10.12, -4.44, 23.53] Rpl acc 61.8
+ppe G1 - Gpl 639 [35.21, 30.05, 40.69] Gpl acc 54.0 G0 acc 65.4
+ppe copy vs check 189 [-10.05, -21.18, 0.53] Rpl acc 69.3
+pl_same rows dropped 111 items 37

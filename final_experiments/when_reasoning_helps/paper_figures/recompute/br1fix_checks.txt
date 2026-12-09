@@ -1,0 +1,39 @@
+rows by source/juror: {('C1', 'oss120'): 720, ('C1', 'oss20'): 720, ('C3', 'gpt-5.4-mini'): 330}
+C1 gpt-oss (both): n=1440 gut err rate 0.312; AUROC(low margin -> gut error) 0.631 [0.603, 0.661]
+      n  gut_err   fix   brk   net
+qn                                
+0   288     46.5  28.1  13.5  14.6
+1   288     35.8  20.1   6.9  13.2
+2   288     33.3  16.7   4.5  12.2
+3   288     24.0   7.6   3.1   4.5
+4   288     16.3   3.8   1.0   2.8
+  REASONING: n=998 AUROC 0.645; net gain lowest-margin quintile 20.5, highest 3.9
+  HOLISTIC: n=442 AUROC 0.589; net gain lowest-margin quintile 0.0, highest 0.0
+C3 gpt-5.4-mini: n=330 gut err rate 0.258; AUROC(low margin -> gut error) 0.778 [0.724, 0.831]
+     n  gut_err   fix   brk   net
+qn                               
+0   66     51.5  31.8  15.2  16.7
+1   66     31.8  16.7   9.1   7.6
+2   66     21.2   4.5   1.5   3.0
+3   66     19.7   3.0   1.5   1.5
+4   66      4.5   1.5   0.0   1.5
+  REASONING: n=239 AUROC 0.761; net gain lowest-margin quintile 21.2, highest 0.0
+  HOLISTIC: n=91 AUROC 0.834; net gain lowest-margin quintile 0.0, highest 5.3
+
+== tokens per call by margin quintile, and escalation vs random at matched token share (within cell, expected value) ==
+C1 gpt-oss mean reasoning tokens by margin quintile: {0: 493.0, 1: 493.0, 2: 503.0, 3: 454.0, 4: 351.0}
+  token share 0.20: escalation minus random +1.20 [-0.03, +2.46], calls thought on 19.3%
+  token share 0.27: escalation minus random +1.28 [-0.07, +2.55], calls thought on 25.8%
+  token share 0.50: escalation minus random +1.74 [+0.37, +3.07], calls thought on 45.4%
+  call share 0.20: escalation minus random +1.03 (point)
+  call share 0.50: escalation minus random +1.74 (point)
+C3 gpt-5.4-mini mean reasoning tokens by margin quintile: {0: 494.0, 1: 352.0, 2: 296.0, 3: 192.0, 4: 151.0}
+  token share 0.20: escalation minus random +0.65 [-1.64, +3.02], calls thought on 14.5%
+  token share 0.27: escalation minus random +0.03 [-2.43, +2.43], calls thought on 18.5%
+  token share 0.50: escalation minus random +0.86 [-1.40, +3.06], calls thought on 33.0%
+  call share 0.20: escalation minus random +2.12 (point)
+  call share 0.50: escalation minus random +2.07 (point)
+
+== C1: always-low minus a within-cell escalation at C1's per-judge budgets (post hoc) ==
+  oss120: low token share 0.271; low minus within-cell escalation +5.00 [+2.23, +7.76]
+  oss20: low token share 0.200; low minus within-cell escalation +6.11 [+2.92, +9.29]

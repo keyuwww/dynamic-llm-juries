@@ -1,0 +1,16 @@
+X2 (open judges, fresh items)
+  P1a pooled S +4.22 [+1.56, +6.66]; gpt-oss S +3.96 [+0.66, +6.94]; CHECK gain +4.61 [+2.86, +6.18], HOL gain +0.39 [-1.51, +2.33] -> HOLDS
+    plan-literal fixed cut-offs: S +2.91 [-2.44, +8.44] -> FAILS; refit +2.91 [-7.05, +15.63]
+  P1b within-SE S +1.18 [-1.36, +3.87]; SE CHECK gain +1.57 [-0.27, +3.29] (gate False), SE HOL gain +0.39 [-1.51, +2.33]; items 800/655; -> UNRESOLVED (gate: SE CHECK gain lower 95% <= 0)
+    plan-literal fixed cut-offs: S +3.72 [-1.96, +9.55], SE CHECK gain +12.62 [+8.88, +16.58] -> UNRESOLVED; refit +3.72 [-10.59, +16.11]
+  per judge S: oss20 +2.73 [-1.42, +6.83]; oss120 +5.08 [+1.47, +8.54]; q36 +4.74 [+1.48, +7.99]
+  pilot: parse gate False, oss20 L6 pilot truncation 0.5556 (n 18) -> drop L6 for oss20: True
+  counts: {"sm": 300, "se_check": 800, "se_hol": 655, "sm_hol": 0}; below floor {'CHECK': False, 'HOL': False}
+  pairwise gut SWAVG - mean T30: +3.83 [+2.65, +4.99] (bar met True)
+  routing reweighted to 18%: -0.07 [-0.39, +0.24]
+X4 (frontier judges)
+  S pooled Terra + Sonnet +3.88 [+0.18, +7.42]; Terra +3.67 [-0.58, +7.92]; Sonnet +3.74 [-1.37, +9.15] -> HOLDS
+  bridge S_lp - S_sp +0.25, 90% [-1.92, +2.42] -> equivalent True
+  Opus S_dose +8.61 [+2.22, +15.56]
+  gate and exclusions: {"terra": {"rows_read": 700, "missing_or_error": 0, "gate_fail": 0, "gate_fail_by_class": {}, "unlabelled": 0, "gut_unparsed": 0, "rsn_unparsed": 1, "rsn_trunc": 1, "rows_scored": 700, "by_class": {"CHECK": 400, "HOL": 300}}, "sonnet": {"rows_read": 700, "missing_or_error": 0, "gate_fail": 148, "gate_fail_by_class": {"CHECK": 147, "HOL": 1}, "unlabelled": 0, "gut_unparsed": 0, "rsn_unparsed": 0, "rsn_trunc": 0, "rows_scored": 552, "by_class": {"HOL": 299, "CHECK": 253}}, "opus": {"rows_read": 300, "missing_or_error": 0, "unlabelled": 0, "low_unparsed": 0, "high_unparsed": 0, "high_trunc": 0, "rows_scored": 300, "by_class": {"CHECK": 180, "HOL": 120}}}
+Holm over part A primaries (one-sided bootstrap p for S > 0): {'P1a': 0.002, 'X4': 0.01899}

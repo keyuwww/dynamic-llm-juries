@@ -1,0 +1,19 @@
+new calls: rows 1770, split +12.9 [8.1, 17.9] (frozen Track R: +12.9 [8.1, 18.0])
+development: rows 26197, split +8.7 [6.9, 10.5] (frozen: +8.7 [6.9, 10.5])
+
+Per-opportunity rates (post hoc, SR1RR1): fix rate = fixed / gut errors, break rate = broken / gut right
+  new checkable all   n  1237 gut 71.4%  errors   354 fixed   214 rate 60.5 [54.1, 66.2]  right   883 broken    57 rate 6.5 [4.6, 8.4]
+  new checkable noSci n  1188 gut 72.3%  errors   329 fixed   202 rate 61.4 [55.2, 67.8]  right   859 broken    50 rate 5.8 [4.1, 7.7]
+  new checkable Sci   n    49 gut 49.0%  errors    25 fixed    12 rate 48.0 [23.5, 70.8]  right    24 broken     7 rate 29.2 [11.1, 47.8]
+  new holistic  all   n   533 gut 66.2%  errors   180 fixed    44 rate 24.4 [17.7, 31.3]  right   353 broken    45 rate 12.7 [8.8, 16.9]
+  new holistic  noSci n   167 gut 82.6%  errors    29 fixed     9 rate 31.0 [10.7, 52.9]  right   138 broken    11 rate 8.0 [3.0, 13.2]
+  new holistic  Sci   n   366 gut 58.7%  errors   151 fixed    35 rate 23.2 [16.3, 30.2]  right   215 broken    34 rate 15.8 [10.4, 22.5]
+  dev checkable all   n 21484 gut 70.4%  errors  6370 fixed  3905 rate 61.3 [59.3, 63.3]  right 15114 broken  1647 rate 10.9 [10.1, 11.9]
+  dev holistic  all   n  4713 gut 73.9%  errors  1231 fixed   424 rate 34.4 [31.1, 37.5]  right  3482 broken   339 rate 9.7 [8.5, 11.0]
+
+Per-judge split on new calls (checkable minus holistic), question-cluster bootstrap
+  gpt-5.4-mini: n 330 split +9.9 [0.4, 18.9]
+  oss120: n 720 split +9.0 [2.3, 15.2]
+  oss20: n 720 split +18.3 [11.7, 25.2]
+benches ['felm', 'mmeval', 'rmbench', 'sciarena', 'summedits', 'verifybench']
+wrote /Users/isaac.chang/Downloads/llm-juries-research/paper/v2/recompute/ha3hn/sr1fix_rates.csv

@@ -1,0 +1,48 @@
+{
+ "fb_items": 1000,
+ "fb_ref_join": 1.0,
+ "fb_ref_empty": 0,
+ "ppe_items": 450,
+ "unlabelled": 0,
+ "cal_test_cluster_overlap": 0,
+ "dev_conf_cluster_overlap": 0,
+ "pl_same": {
+  "fb_closed": 3,
+  "fb_evidence": 3,
+  "gpqa": 38,
+  "math": 3,
+  "mmlupro": 16
+ },
+ "bsplit": {
+  "conf": 874,
+  "dev": 426,
+  "cal": 150
+ },
+ "bsplit_by_bench": {
+  "financebench|cal": 60,
+  "financebench|conf": 630,
+  "financebench|dev": 310,
+  "ppe|cal": 90,
+  "ppe|conf": 244,
+  "ppe|dev": 116
+ },
+ "bsplit_clusters": {
+  "cal": 101,
+  "conf": 338,
+  "dev": 157
+ },
+ "dup": 96,
+ "dup5": 47,
+ "dup_clusters": 76,
+ "pl_third_items": 288,
+ "chk": {
+  "financebench|cal|REASONING": 60,
+  "financebench|conf|REASONING": 592,
+  "financebench|conf|MIXED": 38,
+  "financebench|dev|REASONING": 292,
+  "financebench|dev|MIXED": 18,
+  "ppe|cal|REASONING": 90,
+  "ppe|conf|REASONING": 244,
+  "ppe|dev|REASONING": 116
+ }
+}

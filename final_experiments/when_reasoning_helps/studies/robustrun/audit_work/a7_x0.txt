@@ -1,0 +1,6 @@
+rows 25304 missing dates 0
+post_bench CHECK DiD +1.4 [-1.1, +3.7]
+post_bench HOL DiD +2.8 [-2.0, +7.5]
+post_q CHECK DiD -0.1 [-2.4, +2.1]
+post_q HOL DiD +2.8 [-2.0, +7.5]
+gpt-oss WPB HOL gain rows 498 clusters 190: -1.2 [-5.9, +3.3]

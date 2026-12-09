@@ -1,0 +1,41 @@
+{
+ "choice": {
+  "n": 40,
+  "answered": 40,
+  "failed": 0,
+  "in_tok": 29310,
+  "usd": 0.00147,
+  "in_tok_mean": 732.8,
+  "lat_p50": 0.1553,
+  "lat_p95": 0.2487,
+  "models": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "labels": {
+   "REASONING": 29,
+   "MIXED": 7,
+   "HOLISTIC": 4
+  },
+  "probs_sum_ok": true
+ },
+ "noul": {
+  "n": 40,
+  "answered": 40,
+  "failed": 0,
+  "in_tok": 23270,
+  "usd": 0.00116,
+  "in_tok_mean": 581.8,
+  "lat_p50": 0.14,
+  "lat_p95": 0.2283,
+  "models": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "p_check_in_range": true
+ },
+ "projected_full_usd": 0.5198,
+ "spend_logged_usd": 0.00263,
+ "via": "openrouter",
+ "requested_model": "jev-1.13",
+ "served_pin": "typesafe/jev-1.13-20260917",
+ "ledger_JCRUN_usd": 0.00313
+}

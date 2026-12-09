@@ -1,0 +1,4 @@
+q36 before: n_items 130, gain 13.319 [5.855, 20.519]
+q36 after: n_items 112, gain 13.52 [5.622, 21.161]
+q36 unsure: n_items 58, gain 14.852 [3.525, 26.773]
+**Positive control reproduced exactly.** Claude's labels on the same frames give −0.32 [−0.58, −0.09] vs ALWAYS-R and +0.29 [+0.09, +0.49] vs random on checkroute at 13.2% saved, and +0.06 [−1.07, +1.18] and +0.89 [+0.12, +1.67] on fresh. These match PROTOCOL section 3

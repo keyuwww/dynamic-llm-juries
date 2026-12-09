@@ -1,0 +1,13 @@
+set,klass,what,n_calls,count,pct,lo,hi,status,source
+new,checkable,fixed,1237,214,17.3,14.68,19.86,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/freshroute/R
+new,checkable,broken,1237,57,4.61,3.28,6.0,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/freshroute/R
+new,checkable,fixed_minus_broken,1237,157,12.69,9.81,15.68,exploratory,same
+new,holistic,fixed,533,44,8.26,5.79,10.81,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/freshroute/R
+new,holistic,broken,533,45,8.44,5.85,11.24,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/freshroute/R
+new,holistic,fixed_minus_broken,533,-1,-0.19,-4.07,3.69,exploratory,same
+development,checkable,fixed,21484,3905,18.18,17.35,19.07,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/checkroute
+development,checkable,broken,21484,1647,7.67,7.06,8.34,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/checkroute
+development,checkable,fixed_minus_broken,21484,2258,10.51,9.36,11.68,exploratory,same
+development,holistic,fixed,4713,424,9.0,7.99,10.01,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/checkroute
+development,holistic,broken,4713,339,7.19,6.31,8.12,exploratory (post hoc count on frozen outputs),recompute/steer_checks.py on overturn/checkroute
+development,holistic,fixed_minus_broken,4713,85,1.8,0.51,3.13,exploratory,same

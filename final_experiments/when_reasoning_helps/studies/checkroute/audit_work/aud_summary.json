@@ -1,0 +1,76 @@
+{
+ "checks": {
+  "label_rows": 8808,
+  "bad_lines": 0,
+  "dup_uids": 0,
+  "units": 8808,
+  "units_missing_label": 0,
+  "labels_not_in_units": 0,
+  "label_in_wrong_batch_file": 0,
+  "primary_reads": 31176,
+  "cal_cells": 157,
+  "cal_n_min_max": [
+   30,
+   48
+  ],
+  "cal_status": {
+   "ok": 148,
+   "nonpos_slope": 9
+  },
+  "test_rows": 26197,
+  "test_cells_without_cal": 0,
+  "unlabelled_test_rows": 0,
+  "rsn_tokens_nan_test": 0,
+  "g_nan_test": 0,
+  "topic_failed_recomputed": [
+   "financebench",
+   "healthbench",
+   "helpsteer3",
+   "judgebench",
+   "legalbench",
+   "mtbench",
+   "ppe",
+   "xstest"
+  ],
+  "topic_failed_matches_frozen": true
+ },
+ "reliability": {
+  "n_qa_lines": 881,
+  "bad": 0,
+  "dup": 0,
+  "n_joined": 881,
+  "qa_sample_n": 881,
+  "qa_sample_share_of_units": 0.1,
+  "agree2": 0.9523,
+  "kappa2": 0.8322,
+  "kappa2_ci": [
+   0.785,
+   0.881
+  ],
+  "agree3": 0.8956,
+  "kappa3": 0.7959,
+  "routing_flips": 42,
+  "confusion": {
+   "HOLISTIC": {
+    "HOLISTIC": 130,
+    "MIXED": 26,
+    "REASONING": 2
+   },
+   "MIXED": {
+    "HOLISTIC": 12,
+    "MIXED": 109,
+    "REASONING": 21
+   },
+   "REASONING": {
+    "HOLISTIC": 2,
+    "MIXED": 29,
+    "REASONING": 550
+   }
+  }
+ },
+ "tok_by_label": {
+  "HOLISTIC": 655.0,
+  "MIXED": 806.0,
+  "REASONING": 987.0
+ }
+}

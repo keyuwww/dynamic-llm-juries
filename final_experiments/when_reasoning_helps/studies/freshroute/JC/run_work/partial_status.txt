@@ -1,0 +1,8 @@
+qmap cols ['qkey', 'set', 'source', 'bench', 'subset', 'format', 'item_key', 'uid', 'qcluster', 'n_chars', 'q_trunc', 'roles']
+questions 7908 by set {'checkroute': 6684, 'fresh': 1224}
+choice answered 3778 dups 0 noul answered 40
+choice answered by set {'checkroute': 3206, 'fresh': 572}
+served ['typesafe/jev-1.13-20260917'] ['typesafe/jev-1.13-20260917']
+labels {'REASONING': 2846, 'HOLISTIC': 642, 'MIXED': 290} share {'REASONING': 0.753, 'HOLISTIC': 0.17, 'MIXED': 0.077}
+lat p50 p95 [0.137, 0.175] in_tok mean 720.5 total in_tok 2745213
+answered are the first 7524 questions in file order; gaps 3746

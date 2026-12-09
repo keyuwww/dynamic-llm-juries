@@ -1,0 +1,49 @@
+panel,series,x,x_lo,x_hi,y,y_lo,y_hi,status,source
+b2,medium,100,100,100,0.0,0.0,0.0,definition,definition
+b2,gut_alone,0,0,0,-9.44,-12.24,-6.58,frozen output,C1 rows.csv; = Track R source:C1 TUNED-GUT_minus_ALWAYS
+b2,always_low,22.51,21.01,24.18,-0.35,-2.09,1.53,frozen secondary (y); x post hoc pooled,C1 CONF Secondaries l.57
+b2,escalation_at_low_budget,22.53,22.53,22.53,-7.57,-9.78,-5.27,frozen point (P2 70.69 - 78.26); interval post hoc,C1 P2
+b2,random_at_low_budget,22.54,22.54,22.54,-7.17,-9.33,-4.95,frozen point (control 71.09 - 78.26); interval post hoc,C1 Controls
+b2,ladder,17.37,17.37,17.37,-1.18,-3.33,0.97,frozen secondary,C1 CONF Secondaries l.66 to l.68
+b2,escalation_curve,100.0,100.0,100.0,0.0,0.0,0.0,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,94.96,94.96,94.96,-0.35,-0.76,-0.07,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,90.0,90.0,90.0,-0.69,-1.45,-0.07,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,85.09,85.09,85.09,-1.25,-2.15,-0.49,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,80.03,80.03,80.03,-2.08,-3.19,-1.11,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,75.01,75.01,75.01,-2.43,-3.69,-1.25,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,70.06,70.06,70.06,-2.99,-4.38,-1.6,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,64.97,64.97,64.97,-3.82,-5.36,-2.36,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,59.99,59.99,59.99,-4.44,-6.14,-2.79,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,54.94,54.94,54.94,-4.93,-6.67,-3.13,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,50.03,50.03,50.03,-5.42,-7.22,-3.6,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,45.01,45.01,45.01,-6.04,-8.0,-4.17,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,40.01,40.01,40.01,-5.97,-7.98,-4.0,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,35.04,35.04,35.04,-6.18,-8.14,-4.15,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,29.98,29.98,29.98,-6.88,-9.03,-4.72,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,25.05,25.05,25.05,-6.94,-9.17,-4.66,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,20.03,20.03,20.03,-7.71,-9.92,-5.36,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,15.05,15.05,15.05,-7.64,-10.0,-5.2,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,10.08,10.08,10.08,-8.06,-10.53,-5.46,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,5.07,5.07,5.07,-8.54,-11.21,-5.9,points from frozen curve; intervals post hoc,C1 secondary conf_cal_tie curve
+b2,escalation_curve,0.0,0.0,0.0,-9.44,-12.24,-6.58,definition (skip all = gut),definition
+b2,random_curve,95.03,95.03,95.03,-0.46,-0.61,-0.31,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,90.03,90.03,90.03,-0.94,-1.23,-0.66,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,85.03,85.03,85.03,-1.39,-1.82,-0.96,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,80.03,80.03,80.03,-1.88,-2.46,-1.3,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,75.03,75.03,75.03,-2.37,-3.09,-1.64,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,70.03,70.03,70.03,-2.83,-3.68,-1.98,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,65.03,65.03,65.03,-3.34,-4.33,-2.33,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,60.03,60.03,60.03,-3.79,-4.93,-2.62,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,55.04,55.04,55.04,-4.25,-5.53,-2.94,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,50.03,50.03,50.03,-4.72,-6.13,-3.27,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,45.03,45.03,45.03,-5.19,-6.74,-3.6,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,40.03,40.03,40.03,-5.65,-7.33,-3.93,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,35.03,35.03,35.03,-6.13,-7.96,-4.25,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,30.03,30.03,30.03,-6.6,-8.56,-4.58,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,25.03,25.03,25.03,-7.07,-9.17,-4.91,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,20.03,20.03,20.03,-7.51,-9.74,-5.21,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,15.03,15.03,15.03,-8.0,-10.37,-5.56,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,10.03,10.03,10.03,-8.47,-11.01,-5.89,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,random_curve,5.03,5.03,5.03,-8.96,-11.65,-6.24,post hoc (C1 RANDOM@s rule on a grid),C1 rows.csv
+b2,labels,72.38,68.14,76.4,0.0,-1.25,1.32,frozen output,freshroute/R/out/ana_routing.csv source:C1
+b2,metadata,68.7,64.32,72.87,-0.56,-2.07,0.91,frozen output (not drawn),freshroute/R/out/ana_routing.csv source:C1

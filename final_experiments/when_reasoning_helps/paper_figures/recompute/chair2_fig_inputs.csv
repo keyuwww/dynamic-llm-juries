@@ -1,0 +1,13 @@
+series,tokens_saved,ts_lo,ts_hi,y,y_lo,y_hi,status
+gut_confidence,5.02,4.62,5.46,-0.22,-0.31,-0.14,post hoc
+gut_confidence,10.02,9.37,10.64,-0.45,-0.58,-0.31,post hoc
+gut_confidence,13.23,12.46,13.98,-0.6,-0.78,-0.43,post hoc
+gut_confidence,15.02,14.19,15.83,-0.68,-0.87,-0.5,post hoc
+gut_confidence,20.01,19.04,21.02,-0.97,-1.2,-0.76,post hoc
+gut_confidence,25.08,23.99,26.17,-1.27,-1.55,-1.01,post hoc
+gut_confidence,30.03,28.87,31.22,-1.57,-1.9,-1.29,post hoc
+gut_confidence,31.28,30.08,32.49,-1.62,-1.94,-1.33,post hoc
+gut_confidence,35.01,33.86,36.22,-1.85,-2.21,-1.52,post hoc
+gut_confidence,40.0,38.79,41.25,-2.2,-2.61,-1.82,post hoc
+gut_confidence,45.05,43.8,46.36,-2.55,-2.99,-2.12,post hoc
+subset_rule_crossfit_seed0_allow-0.40,30.33,28.01,32.64,-0.48,-1.03,0.08,"post hoc, cross-fitted"

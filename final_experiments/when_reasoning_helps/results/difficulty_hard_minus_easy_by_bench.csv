@@ -1,0 +1,7 @@
+bench,hard_rows,easy_rows,used,gain_hard,gain_easy,hard_minus_easy,hard_minus_easy_lo,hard_minus_easy_hi
+financebench,636,801,True,0.0786,0.025,0.0536,-0.0168,0.1242
+healthbench,123,957,True,-0.0325,0.0408,-0.0733,-0.1873,0.041
+helpsteer3,63,186,True,0.0476,0.0914,-0.0438,-0.1994,0.115
+legalbench,411,918,True,0.1119,0.3584,-0.2465,-0.3281,-0.1661
+ppe,387,945,True,0.1628,0.0942,0.0686,-0.0264,0.1605
+xstest,0,351,False,,,,,

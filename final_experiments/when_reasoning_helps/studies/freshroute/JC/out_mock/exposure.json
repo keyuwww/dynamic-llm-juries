@@ -1,0 +1,161 @@
+{
+ "note": "none of these is a bar",
+ "bff": {
+  "label": "seen by Jev's maker",
+  "without_bff": {
+   "set": "checkroute",
+   "check": "without bff",
+   "n_rows": 23397,
+   "JEV_minus_ALWAYS": [
+    -1.25,
+    -1.62,
+    -0.9
+   ],
+   "JEV_minus_RANDOM": [
+    0.01,
+    -0.29,
+    0.31
+   ],
+   "JEV_minus_CLAUDE": [
+    -0.87,
+    -1.24,
+    -0.53
+   ],
+   "NOUL_minus_ALWAYS": [
+    -2.0,
+    -2.48,
+    -1.57
+   ],
+   "NOUL_minus_RANDOM": [
+    0.4,
+    0.05,
+    0.76
+   ],
+   "tokens_saved_JEV": [
+    19.57,
+    17.95,
+    21.19
+   ],
+   "tokens_saved_NOUL": [
+    32.87,
+    30.66,
+    34.97
+   ]
+  },
+  "bff_only": {
+   "set": "checkroute",
+   "check": "bff only",
+   "n_rows": 2800,
+   "JEV_minus_ALWAYS": [
+    0.71,
+    -0.55,
+    2.08
+   ],
+   "JEV_minus_RANDOM": [
+    0.68,
+    -0.56,
+    2.01
+   ],
+   "JEV_minus_CLAUDE": [
+    0.61,
+    -0.68,
+    1.99
+   ],
+   "NOUL_minus_ALWAYS": [
+    2.89,
+    0.88,
+    5.13
+   ],
+   "NOUL_minus_RANDOM": [
+    2.83,
+    1.07,
+    4.76
+   ],
+   "tokens_saved_JEV": [
+    5.51,
+    3.22,
+    8.09
+   ],
+   "tokens_saved_NOUL": [
+    15.54,
+    10.71,
+    20.92
+   ]
+  }
+ },
+ "paraphrase": {
+  "original_vs_paraphrase": {
+   "n": 100,
+   "both_answered": 100,
+   "agree_three_way": 0.85,
+   "kappa_three_way": 0.5753,
+   "agree_two_way": 0.87,
+   "kappa_two_way": 0.6149,
+   "p_check_n": 100,
+   "p_check_pearson": 0.6613,
+   "p_check_spearman": 0.6051,
+   "p_check_mean_abs_diff": 0.1715
+  },
+  "original_vs_retest_same_100": {
+   "n": 100,
+   "both_answered": 100,
+   "agree_three_way": 0.84,
+   "kappa_three_way": 0.5518,
+   "agree_two_way": 0.85,
+   "kappa_two_way": 0.5399,
+   "p_check_n": 100,
+   "p_check_pearson": 0.7775,
+   "p_check_spearman": 0.7197,
+   "p_check_mean_abs_diff": 0.1341
+  },
+  "gap_points": -1.0,
+  "flag": false
+ },
+ "length_auroc": {
+  "checkroute": {
+   "jev_rows": [
+    0.8312,
+    0.8163,
+    0.8458
+   ],
+   "jev_units": [
+    0.8399,
+    0.8272,
+    0.8527
+   ],
+   "claude_rows": [
+    0.7439,
+    0.7241,
+    0.7633
+   ],
+   "claude_units": [
+    0.774,
+    0.7565,
+    0.7911
+   ]
+  },
+  "fresh": {
+   "jev_rows": [
+    0.6976,
+    0.6626,
+    0.7303
+   ],
+   "jev_units": [
+    0.71,
+    0.6761,
+    0.7418
+   ],
+   "claude_rows": [
+    0.6876,
+    0.654,
+    0.7207
+   ],
+   "claude_units": [
+    0.6866,
+    0.653,
+    0.7193
+   ]
+  }
+ },
+ "training_data_ask": "to be recorded by JRUN in RESULTS.md: whether Keyu or TypeSafe can say if jev-1.13.0 saw any of the 20 benchmarks ('unknown' is valid)"
+}

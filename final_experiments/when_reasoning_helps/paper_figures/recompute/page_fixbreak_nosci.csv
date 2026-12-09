@@ -1,0 +1,7 @@
+slice,what,n_calls,gut_errors,count,pct,lo,hi,status,source
+"holistic, all six",fixed,533,180,44,8.26,5.79,10.81,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R
+"holistic, all six",broken,533,180,45,8.44,5.85,11.24,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R
+"holistic, without SciArena",fixed,167,29,9,5.39,1.27,9.94,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R
+"holistic, without SciArena",broken,167,29,11,6.59,2.5,10.65,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R
+"holistic, SciArena only",fixed,366,151,35,9.56,6.5,12.63,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R
+"holistic, SciArena only",broken,366,151,34,9.29,5.99,12.94,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R

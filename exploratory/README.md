@@ -19,7 +19,6 @@ Work that shaped the project but is not part of the main results. Folders marked
 - `aspect_certificates/`, `aspect_strengths/`, `judge_router/`, `judge_weighting/`: routing and weighting judges by the BFF question aspects; `domain_headroom/`, `certification_prelim/`: oracle headroom by domain and oracle certification; `judge_decisions/`: every judge's verdict in one table; `llm_mediated_router/`: an LLM that picks the judge.
 
 **Judge behaviour**
-- [`self_agreement/`](self_agreement/) *(appendix)*: a juror's agreement with itself vs whether it can solve the question.
 - [`grading_like_experts/`](grading_like_experts/) *(appendix)*: grading with Kensho's expert rules vs a standard prompt.
 - [`solve_then_judge/`](solve_then_judge/): judging with no reference, the judge's own answer, or the human reference.
 - [`judge_confidence/`](judge_confidence/): judge confidence and injected numeric errors.

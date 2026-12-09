@@ -1,0 +1,33 @@
+A. G06 open labeller vs Claude labeller 1 (two-way, HOLISTIC vs rest)
+  labelled units 8808, QA 881, outside QA 7927
+  scored units 812
+  Claude 2     kappa 0.834 [0.779, 0.883]
+  genre floor  kappa 0.669 [0.589, 0.737]
+  q36          kappa 0.754 [0.690, 0.815]
+  oss20        kappa 0.289 [0.222, 0.353]
+  q36 minus floor +0.085 [+0.006, +0.168]
+  within bench x subset strata: 17 strata, 292 units, n-weighted kappa 0.381
+
+B. C1 escalation ranked within judge x benchmark minus random at the same realised token share (expected value)
+  share 0.20: +1.20 [-0.08, +2.39], calls thought on 18.8%
+  share 0.27: +1.49 [+0.13, +2.85], calls thought on 25.3%
+  share 0.50: +2.08 [+0.78, +3.36], calls thought on 44.9%
+
+C. C1 low effort minus within-cell escalation at each judge's low-effort token share
+  oss120: low token share 0.271; low minus escalation +5.00 [+2.48, +7.81]
+  oss20: low token share 0.200; low minus escalation +6.39 [+3.21, +9.57]
+
+D. net gain of thinking by gut-confidence quintile (within judge x benchmark cell)
+  C1 gpt-oss: n 1440; net gain % by quintile (0 = least confident) [14.6, 13.2, 12.2, 4.5, 2.8]; mean tokens [493.0, 493.0, 503.0, 454.0, 351.0]; ratio q0/q4 1.40
+  C3 gpt-5.4-mini: n 330; net gain % by quintile (0 = least confident) [16.7, 7.6, 3.0, 1.5, 1.5]; mean tokens [494.0, 352.0, 296.0, 192.0, 151.0]; ratio q0/q4 3.28
+    matched tokens 0.20: +1.28 [-0.94, +3.52]
+    matched tokens 0.27: +0.78 [-1.66, +3.23]
+    matched tokens 0.50: +0.58 [-1.59, +2.86]
+    matched calls 0.20: +2.12
+    matched calls 0.50: +2.07
+
+E. Stage A difficulty labels
+  primary 8808, QA 881, shared 881; quadratic kappa 0.759 [0.722, 0.793], plain 0.663, exact 80.0%
+  validity rho dev: 0.274  per bench [('mtbench_math_verdicts', np.float64(0.17)), ('bbeh', np.float64(0.18)), ('bff', np.float64(0.25)), ('processbench', np.float64(0.42))]
+  validity rho held: 0.230  per bench [('ppe', np.float64(0.2)), ('financebench', np.float64(0.25))]
+  validity rho both: 0.252  per bench [('mtbench_math_verdicts', np.float64(0.17)), ('bbeh', np.float64(0.18)), ('bff', np.float64(0.25)), ('processbench', np.float64(0.42)), ('ppe', np.float64(0.2)), ('financebench', np.float64(0.25))]

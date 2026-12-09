@@ -1,0 +1,5 @@
+watch done pilot meter delta $3.00
+case1 STOP file: False rc 0 elapsed 3.0
+watch STOP pilot $5.50
+case2 STOP file: meter delta $5.50 > $5.40 rc -15
+stage_real without start: None

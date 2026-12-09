@@ -1,0 +1,14 @@
+1. contest math checkable gain, rows: 13.553 (frozen 13.553 [9.906, 17.217])
+2. gpt-oss contest math gain +13.47 [8.51, 18.25], 515 rows, 300 problems (post hoc, seed 2611, B 2000)
+   oss20: +11.09 on 215 rows
+   oss120: +15.18 on 300 rows
+   q36: +13.69 on 300 rows
+3. fix and break rates, averaged gut (expected values)
+   se CHECK: fixes 35.4% of wrong gut verdicts, breaks 18.8% of right ones, net +1.6
+   se HOL: fixes 33.7% of wrong gut verdicts, breaks 19.7% of right ones, net +0.4
+   sm CHECK: fixes 66.4% of wrong gut verdicts, breaks 18.0% of right ones, net +13.6
+4. P1b {'pt': 1.183, 'lo': -1.361, 'hi': 3.87, 'lo90': -1.046, 'hi90': 3.381, 'p_gt0': 0.21489} UNRESOLVED (gate: SE CHECK gain lower 95% <= 0)
+   untuned gut P1a {'pt': 5.641, 'lo': 2.655, 'hi': 8.59, 'lo90': 3.146, 'hi90': 8.144, 'p_gt0': 0.0005}
+   X4 pooled S {'pt': 3.882, 'lo': 0.181, 'hi': 7.424, 'lo90': 0.703, 'hi90': 6.876, 'p_gt0': 0.01899}
+   X4 within SE pooled {'pt': 1.962, 'lo': -1.466, 'hi': 5.586, 'lo90': -1.042, 'hi90': 5.152, 'p_gt0': 0.14143}
+   X4 Sonnet gate 148 {'CHECK': 147, 'HOL': 1}

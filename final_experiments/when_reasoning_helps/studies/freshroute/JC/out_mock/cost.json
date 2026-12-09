@@ -1,0 +1,112 @@
+{
+ "mock": true,
+ "price_per_1M_input": 0.042,
+ "choice|main|all": {
+  "calls": 7908,
+  "input_tokens": 2507345,
+  "usd": 0.10531,
+  "in_tok_mean": 317.1,
+  "lat_p50": 0.235,
+  "lat_p95": 0.384,
+  "usd_per_1k_questions": 0.0133
+ },
+ "choice|main|checkroute": {
+  "calls": 6684,
+  "input_tokens": 2256501,
+  "usd": 0.09477,
+  "in_tok_mean": 337.6,
+  "lat_p50": 0.235,
+  "lat_p95": 0.383,
+  "usd_per_1k_questions": 0.0142
+ },
+ "choice|main|fresh": {
+  "calls": 1224,
+  "input_tokens": 250844,
+  "usd": 0.01054,
+  "in_tok_mean": 204.9,
+  "lat_p50": 0.234,
+  "lat_p95": 0.386,
+  "usd_per_1k_questions": 0.0086
+ },
+ "choice|retest|all": {
+  "calls": 200,
+  "input_tokens": 66498,
+  "usd": 0.00279,
+  "in_tok_mean": 332.5,
+  "lat_p50": 0.242,
+  "lat_p95": 0.384,
+  "usd_per_1k_questions": 0.014
+ },
+ "choice|retest|checkroute": {
+  "calls": 168,
+  "input_tokens": 59446,
+  "usd": 0.0025,
+  "in_tok_mean": 353.8,
+  "lat_p50": 0.239,
+  "lat_p95": 0.387,
+  "usd_per_1k_questions": 0.0149
+ },
+ "choice|retest|fresh": {
+  "calls": 32,
+  "input_tokens": 7052,
+  "usd": 0.0003,
+  "in_tok_mean": 220.4,
+  "lat_p50": 0.259,
+  "lat_p95": 0.38,
+  "usd_per_1k_questions": 0.0093
+ },
+ "noul|main|all": {
+  "calls": 7908,
+  "input_tokens": 1761990,
+  "usd": 0.074,
+  "in_tok_mean": 222.8,
+  "lat_p50": 0.237,
+  "lat_p95": 0.384,
+  "usd_per_1k_questions": 0.0094
+ },
+ "noul|main|checkroute": {
+  "calls": 6684,
+  "input_tokens": 1626506,
+  "usd": 0.06831,
+  "in_tok_mean": 243.3,
+  "lat_p50": 0.239,
+  "lat_p95": 0.384,
+  "usd_per_1k_questions": 0.0102
+ },
+ "noul|main|fresh": {
+  "calls": 1224,
+  "input_tokens": 135484,
+  "usd": 0.00569,
+  "in_tok_mean": 110.7,
+  "lat_p50": 0.231,
+  "lat_p95": 0.383,
+  "usd_per_1k_questions": 0.0046
+ },
+ "noul|retest|all": {
+  "calls": 200,
+  "input_tokens": 47652,
+  "usd": 0.002,
+  "in_tok_mean": 238.3,
+  "lat_p50": 0.255,
+  "lat_p95": 0.384,
+  "usd_per_1k_questions": 0.01
+ },
+ "noul|retest|checkroute": {
+  "calls": 168,
+  "input_tokens": 43614,
+  "usd": 0.00183,
+  "in_tok_mean": 259.6,
+  "lat_p50": 0.247,
+  "lat_p95": 0.386,
+  "usd_per_1k_questions": 0.0109
+ },
+ "noul|retest|fresh": {
+  "calls": 32,
+  "input_tokens": 4038,
+  "usd": 0.00017,
+  "in_tok_mean": 126.2,
+  "lat_p50": 0.268,
+  "lat_p95": 0.372,
+  "usd_per_1k_questions": 0.0053
+ }
+}

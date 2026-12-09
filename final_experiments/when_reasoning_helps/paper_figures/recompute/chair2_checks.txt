@@ -1,0 +1,56 @@
+1. development, gut-confidence gate vs labels at matched tokens (accuracy minus always reasoning, points)
+  labels, holistic to gut      saves 13.23%  labels -0.32 [-0.58, -0.09]  confidence -0.60 [-0.78, -0.43]  (conf saves 13.23%)  labels minus confidence +0.27 [-0.03, +0.56]
+  labels, mixed also to gut    saves 31.28%  labels -0.63 [-1.10, -0.17]  confidence -1.62 [-1.94, -1.33]  (conf saves 31.28%)  labels minus confidence +0.98 [+0.49, +1.50]
+  confidence alone at 20% saved: -0.97 [-1.20, -0.76]
+  confidence alone at 40% saved: -2.20 [-2.61, -1.82]
+  confidence alone at 50% saved: -2.97 [-3.46, -2.50]
+
+2. development, savings-max subset oracle held to the label router's cost (0.32 points)
+  in sample: 22 of 51 subsets, tokens saved 39.92%, accuracy -0.31 [-0.89, +0.29]
+  cross-fitted, split 0: tokens saved 44.29% [44.29 41.42 47.03], accuracy -1.36 [-2.00, -0.72]
+  cross-fitted at 0.32 in fold, 20 splits: tokens saved mean 43.06 (min 36.43, max 46.49), accuracy mean -1.14 (min -1.92, max -0.39)
+  cross-fitted cost sweep (choose on one question half, score on the other, both ways, 20 random halvings):
+    in-fold allowance +0.10 pt: out-of-fold tokens saved mean 39.3 (range 35.5 to 41.8), accuracy mean -0.93 (range -1.74 to -0.41)
+    in-fold allowance +0.00 pt: out-of-fold tokens saved mean 37.4 (range 32.8 to 40.7), accuracy mean -0.78 (range -1.68 to -0.32)
+    in-fold allowance -0.20 pt: out-of-fold tokens saved mean 32.2 (range 16.3 to 36.4), accuracy mean -0.58 (range -1.31 to -0.13)
+    in-fold allowance -0.40 pt: out-of-fold tokens saved mean 23.7 (range 14.7 to 31.3), accuracy mean -0.38 (range -1.04 to +0.07)
+    in-fold allowance -0.60 pt: out-of-fold tokens saved mean 7.6 (range 0.0 to 19.0), accuracy mean -0.17 (range -0.86 to +0.02)
+
+3. split with the untuned gut (gain of thinking over the raw gut, cut-off 0)
+  development  checkable +11.15 [+10.15, +12.14]  holistic +2.78 [+1.52, +4.03]  difference +8.37 [+6.74, +9.90]
+  new          checkable +13.50 [+10.63, +16.45]  holistic -0.19 [-3.75, +3.40]  difference +13.69 [+9.29, +18.33]
+
+4. new set, holistic side and benchmark dependence (thinking minus tuned gut)
+  all six:          checkable +12.69 [+9.90, +15.69]  holistic -0.19 [-4.12, +3.61]  difference +12.88 [+8.06, +18.01]  holistic rows 533
+  holistic rows by benchmark: {'sciarena': 366, 'rmbench': 92, 'felm': 56, 'mmeval': 19}
+  without felm         checkable +14.92 [+11.15, +18.66]  holistic +0.84 [-3.35, +4.74]  difference +14.08 [+8.42, +19.74]
+  without mmeval       checkable +13.16 [+9.96, +16.35]  holistic +0.19 [-3.84, +4.18]  difference +12.96 [+7.88, +18.05]
+  without rmbench      checkable +10.50 [+7.37, +13.77]  holistic -1.36 [-5.36, +2.70]  difference +11.86 [+6.54, +17.26]
+  without sciarena     checkable +12.79 [+9.77, +15.74]  holistic -1.20 [-7.64, +5.17]  difference +13.99 [+7.12, +20.86]
+  without summedits    checkable +12.69 [+9.68, +15.92]  holistic -0.19 [-4.12, +3.61]  difference +12.88 [+7.89, +17.93]
+  without verifybench  checkable +11.92 [+8.39, +15.65]  holistic -0.19 [-4.12, +3.61]  difference +12.11 [+6.62, +17.37]
+  benchmark-resampled difference: +12.88 [+8.66, +20.64] (1998 usable draws of 2000)
+
+5. new set, gut-confidence gate vs labels at the labels' token saving
+  labels save 27.94%: labels +0.06 [-1.07, +1.18]  confidence -1.13 [-1.96, -0.34]  labels minus confidence +1.19 [-0.00, +2.37]
+
+6. development, checkable gain by era (first public after Jun 2024 = post), 3 open judges, benchmark-resampled
+  all            gpt-oss  old +15.7 (5 benchmarks)  post  +9.1 (9)  post minus old -6.6 [-18.6, +4.4]
+  all            q36      old +13.4 (5 benchmarks)  post  +5.4 (9)  post minus old -7.9 [-19.4, +3.0]
+  no legalbench  gpt-oss  old  +8.6 (4 benchmarks)  post  +9.1 (9)  post minus old +0.5 [-5.1, +5.5]
+  no legalbench  q36      old  +6.5 (4 benchmarks)  post  +5.4 (9)  post minus old -1.0 [-6.6, +4.5]
+
+7. figure inputs: gut-confidence curve and one cross-fitted subset rule (development, intervals over questions)
+                               series  tokens_saved  ts_lo  ts_hi     y  y_lo  y_hi                 status
+                       gut_confidence          5.02   4.62   5.46 -0.22 -0.31 -0.14               post hoc
+                       gut_confidence         10.02   9.37  10.64 -0.45 -0.58 -0.31               post hoc
+                       gut_confidence         13.23  12.46  13.98 -0.60 -0.78 -0.43               post hoc
+                       gut_confidence         15.02  14.19  15.83 -0.68 -0.87 -0.50               post hoc
+                       gut_confidence         20.01  19.04  21.02 -0.97 -1.20 -0.76               post hoc
+                       gut_confidence         25.08  23.99  26.17 -1.27 -1.55 -1.01               post hoc
+                       gut_confidence         30.03  28.87  31.22 -1.57 -1.90 -1.29               post hoc
+                       gut_confidence         31.28  30.08  32.49 -1.62 -1.94 -1.33               post hoc
+                       gut_confidence         35.01  33.86  36.22 -1.85 -2.21 -1.52               post hoc
+                       gut_confidence         40.00  38.79  41.25 -2.20 -2.61 -1.82               post hoc
+                       gut_confidence         45.05  43.80  46.36 -2.55 -2.99 -2.12               post hoc
+subset_rule_crossfit_seed0_allow-0.40         30.33  28.01  32.64 -0.48 -1.03  0.08 post hoc, cross-fitted

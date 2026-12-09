@@ -1,0 +1,59 @@
+{
+ "rho_raw_gut": [
+  0.846,
+  0.713,
+  0.991
+ ],
+ "lobo": {
+  "felm": [
+   0.876,
+   0.724,
+   1.022
+  ],
+  "rmbench": [
+   0.848,
+   0.632,
+   1.059
+  ],
+  "verifybench": [
+   0.817,
+   0.606,
+   0.97
+  ]
+ },
+ "accept_rate": {
+  "gut": 0.451,
+  "low": 0.578,
+  "med": 0.539
+ },
+ "by_gold": {
+  "0": {
+   "gut": 76.2,
+   "low": 79.2,
+   "med": 86.6
+  },
+  "1": {
+   "gut": 62.2,
+   "low": 87.6,
+   "med": 86.5
+  }
+ },
+ "agree_low_med": {
+  "felm": 0.903,
+  "rmbench": 0.919,
+  "sciarena": 0.872,
+  "verifybench": 0.919
+ },
+ "med_length_stops": {
+  "oss120": 0,
+  "oss20": 19
+ },
+ "med_unparsed": {
+  "oss120": 0,
+  "oss20": 22
+ },
+ "pseudo_t_equals_tuned": {
+  "oss120": 0.932,
+  "oss20": 0.914
+ }
+}

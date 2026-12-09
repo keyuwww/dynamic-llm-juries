@@ -1,0 +1,20 @@
+{
+ "frozen_at": "2026-11-23T14:13:55-05:00",
+ "by": "ENG",
+ "labels_dir_at_freeze": [],
+ "sha256": {
+  "PROTOCOL.md": "8a86e7d5587a95ace9fad7919b8006becb0dc837312cdea4a218477e4d629d75",
+  "analysis/frozen.py": "fb09e07ff6e8a488d9d475e11398d516ca3bacd359fafe0ef3d2726428e2f1fc",
+  "build/build_tables.py": "ce02f1128cc5e7f2c2a8b0e4a96179b82db899685d26cce48b8622aafd4967f7",
+  "build/make_batches.py": "91ba8dfb7f8edde9a3d1e92fea00f0a7bbd66841616fef5dd96e0e71445a8cf6",
+  "build/validate.py": "674fdfba5be9fe1c5e09d3cfd0cda6fddbeca3296da84d28019d822768a1fbb7",
+  "data/reads_all.parquet": "4aa103a3d74cb5d2d2c6ecf1592b787ae17a91a3ac6dac3609031c835d206a83",
+  "data/items_all.parquet": "b61a4e9aaeb88ec85d34b7dbdd7c20221e062e934096394fe25894febbb75a6c",
+  "data/units.parquet": "e9de760de677410540d3da4652dcb597b456ca0ac7ed3dd23c794b12ba288850",
+  "data/MANIFEST.json": "1d1e5e8ba89ccc974da4fbda398a409fc68b63e978c23e48661702303dd88c28",
+  "data/qa_sample.jsonl": "2533f204363608204ed4ed12e90062d2ac4cc5a746ae661f0a18c4511d1fdd44"
+ },
+ "batches_concat_sha256": "6440e42126fdb0bfdd02b08130c8757746439239179a99ffcfe826892a98599e",
+ "kit_sha256": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+ "selftest": "SELFTEST PASS"
+}

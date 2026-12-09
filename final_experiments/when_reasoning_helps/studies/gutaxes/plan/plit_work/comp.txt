@@ -1,0 +1,877 @@
+[https://arxiv.org/pdf/2608.18719] [chars 0..41809 of 41809]
+
+
+=== page 1 ===
+Competence, Not Accuracy: A Diagnostic for
+Reference-Free Judge Gates in Skill Optimization
+Chenle Chen1 Yangbo Wei2 Chao Yao3 Shaoqiang Lu2
+Junhong Qian2 Chen Wu4 Lei He4
+1University of California, Los Angeles 2Shanghai Jiao Tong University
+3Arizona State University 4Eastern Institute of Technology, Ningbo
+chenle@ucla.edu
+Abstract
+Text-space skill optimization adapts a frozen agent by evolving a natural-language skill document, accepting
+each candidate through a validation gate. Existing gates rely onverifiablerewards, confining these methods
+to tasks with an automatic verifier. Replacing the verifier with anLLM-judge gatewould lift that restriction,
+but whether such a gate carries usable signal is untested. We ask a prior question: can we tell, before placing a
+judge in the loop, whether its scores separate correct from incorrect answers at all? We formalize a reference-
+free judge as alatent solver—its verdict rests on agreement with whatever it would itself conclude, so its
+capacity to evaluate is bounded by its capacity to solve. The model yields a closed-form bound on discrim-
+inability (ROC-AUC) in the judge’s competencecand answer-space sizek, a necessary conditionc >1/k,
+and the result that the marginal AUC is confounded by item difficulty while a within-question estimator is not.
+Anon-interveningprobe records judge scores on genuine optimization runs without altering any decision. We
+find discriminability at chance where competence sits near the floor and usable above it; that a judge’s bench-
+mark accuracy overstates the competence that matters; and, in a closed-loop study, that the screen predicts
+whichkindof gating error occurs. The result is a cheap pre-deployment diagnostic for judge gates.
+1 Introduction
+Recent work adapts frozen language-model agents to new do-
+mains by evolving a compact, natural-languageskilldocu-
+ment rather than updating weights [Yang et al., 2026, Alzubi
+et al., 2026]. These optimizers run a candidate skill, score
+it, and use avalidation gateto keep the candidate only if
+it improves a held-out score—directly analogous to model
+selection in supervised learning. Crucially, the gate score
+comes from averifiablesignal: exact match against a gold
+answer, or an executable check. This works well when such
+a verifier exists, but it confines the paradigm to verifiable
+tasks. Figure 1 summarizes the problem and our response.
+The long-run motivation for lifting that constraint is open-
+ended generation—writing, dialogue, design rationale—but
+we state at the outset that the present study does not reach
+that far. Our model and measurements both require a single
+gold answer and a verifier label, so the tasks studied here are
+objectively checkable ones; extending the diagnostic to gen-
+uinely open-ended tasks, where correctness is not binary, the
+answer space has no natural size, and judging is rubric-driven
+rather than agreement-driven, is future work. What we can
+do now is answer the prerequisite question on tasks where
+ground truth is available to audit against.
+A natural way to lift this restriction is to replace the veri-
+fier gate with anLLM-judge gate: score each candidate skill
+by how a judge model rates its outputs, and accept on the
+judge’s preference. In reinforcement learning, judge-based
+signals have extended optimization beyond verifiable rewards
+[Corbitt et al., 2025], but always inweight space; they have
+not been brought into text-space skill optimization, where
+weights are frozen and the optimized object is a persistent
+document. Moreover, judge reliability cannot be assumed:
+judges are known to be biased and gameable, and coupling
+a judge to an acceptance loop creates selection pressure that
+can amplify reward hacking [Zheng et al., 2023].
+This paper asks a question that must be answered before
+any judge gate is deployed:when can a judge gate sub-
+stitute for a verifier gate, and when does it fail?Rather
+than swap the gate and hope, we take adiagnosticap-
+proach. We instrument an existing optimizer’s gate with a
+judge probe that scores every candidate butdoes not affect
+any accept/reject decision, leaving the optimization dynam-
+ics unchanged. This lets us measure, on real runs, whether
+the judge signal is trustworthy—operationalized asdiscrim-
+inability: can the judge score separate answers the verifier
+marks correct from those it marks wrong (ROC-AUC)?
+Our findings are threefold.(i)Judge discriminability varies
+sharply across tasks—at chance on research mathematics, us-
+able on factual QA and graduate science—so judge signal
+1
+arXiv:2608.18719v1  [cs.AI]  19 Aug 2026
+
+=== page 2 ===
+Figure 1:(1) A verifier gate has gold answers, so only correct can-
+didates pass. (2) A reference-free judge has none and must in effect
+re-solve each item to grade it, so once its competencecnears the
+chance floor1/kits scores are near-random. (3) We therefore mea-
+sure competence and discriminabilitybeforedeployment, screening
+out judges that do not clear the floor—necessary, though not suffi-
+cient.
+cannot be assumed.(ii)Where the judge’s own competence
+sits near the chance floor, discriminability collapses, as the
+model predicts; and the closed-form bound holds wherever it
+can be tested without difficulty confounding.(iii)A judge’s
+headline benchmark accuracy is an optimistic input to this
+test: decomposing the gap to genuine competence shows cen-
+soring convention, benchmark exposure, and the solve/grade
+context gap each contribute, all in the same direction.
+Contributions. (1) Theory.We model a reference-free
+judge as a latent solver and derive a closed-form bound on
+discriminability in its competencecand answer-space sizek,
+anecessary but not sufficientconditionc >1/kfor any dis-
+crimination, and an identification result: the marginal AUC
+is confounded by item difficulty—a judge reading only dif-
+ficulty and never the answer can score above chance—while
+a within-question estimator is invariant to it.(2) Measure-
+ment.We give a non-intervening probe that records judge
+signal on genuine optimization runs without altering ac-
+ceptance, together with a reusable protocol—episode-level
+scoring, answer-content feeding, within-question stratifica-
+tion with a question-clustered bootstrap, and proxy-based
+decontamination—for auditing a candidate judge gate be-
+fore deployment.(3) Findings.Discriminability collapses
+to chance where competence approaches the floor, and the
+predicted bound holds wherever it can be cleanly tested; a
+judge’s headline benchmark accuracy overstates competence,
+for three separable reasons that we decompose using estima-
+tors with orthogonal error sources; and in a closed-loop study
+the screen predicts whichkindof gating error occurs—judges
+that fail it import regressions, while one that passes imports
+none and errs only by over-rejection.
+2 Related Work
+Self-evolving agent skills.A rapidly growing line of work
+equips frozen agents with reusable, natural-language skills
+[Zhang et al., 2025] and optimizes them automatically: of-
+fline distillation from execution traces [Ni et al., 2026, Wang
+et al., 2026], and online evolution through failure-driven
+reflection [Alzubi et al., 2026], validation-gated updates
+[Yang et al., 2026], adversarial co-evolution against a verifier
+[Zhang et al., 2026], shared asset layers [Ma et al., 2026],
+credit signals [Tu et al., 2026], reinforcement learning over
+skill libraries [Xia et al., 2026], and skill–tool co-evolution
+[Wei et al., 2026]; reflective textual evolution can even out-
+perform scalar-reward RL in sample efficiency [Agrawal
+et al., 2025]. Despite their diversity, these systems share one
+commitment: acceptance is decided by averifiablesignal—
+exact match, an executable check, or a programmatic scorer.
+Our work targets that shared assumption and asks whether a
+judge can stand in for the verifier, and when.
+Judges already inside the evaluation loop.The assump-
+tion is not that judges are absent from this setting, but that
+where they appear they arereference-based. SealQA [Pham
+et al., 2025], a benchmark used throughout the skill-evolution
+literature, is scored by a frozen judge model that receives the
+question, the gold answer, and the agent’s response before re-
+turning a binary verdict. Supplying the gold answer converts
+judging into a comparison task and sidesteps the question we
+study. Our concern is thereference-freeregime that a judge
+gate necessarily occupies: during optimization no gold an-
+swer exists for the candidate being evaluated, so the judge
+must supply the standard itself.
+Reward-free and judge-based optimization.In RL post-
+training, LLM judges supply learning signal where verifi-
+able rewards are unavailable, e.g. by ranking rollouts [Cor-
+bitt et al., 2025] or combining preference, judge, and pro-
+grammatic signals to curb reward hacking [Peng et al., 2025].
+This work operates in weight space and assumes the judge
+provides usable signal; it does not characterize when that
+assumption holds. We transpose the judge-signal idea into
+frozen-weight, text-space skill optimization and treat judge
+trustworthiness as the object of study.
+LLM-as-judge reliability.LLM judges exhibit systematic
+biases and can be gamed [Zheng et al., 2023]. We add a
+task-dependent axis: a judge’s ability toevaluateanswers is
+bounded by its ability tosolvethem, and this bound—not
+generic bias—explains where judge gating fails.
+2
+
+=== page 3 ===
+3 Method
+Figure 2 gives the overall pipeline. Where does a judge’s
+verdict get its information, if it cannot see the gold an-
+swer? Our starting point is a minimal hypothesis: a reference-
+free judge has no source of ground truth independent of
+its own ability to solve, so evaluation degenerates infor-
+mationally into an implicit re-solving—to grade, one must
+first be able to answer. We first set up thejudge-as-latent-
+solvermodel, then derive the closed-form relation between
+ROC-AUC and competence together with its testable pre-
+dictions, and finally present the corresponding measurement
+instruments—the non-intervening probe, episode-level esti-
+mation, and competence measurement.
+3.1 Setup and Model Assumptions
+Consider a task whose answer space has sizek≥2(four-
+option MCQ givesk=4; free-text is the limitk→∞), with
+gold answera ∗. Anepisodeconsists of a candidate answer
+aproduced by the optimized system and its verifier label
+y=⊮[a=a ∗]∈{0,1}. Without access toa ∗, the judge
+emits a scoresfor the pair (question,a). WritingS 1,S 0
+for scores sampled undery=1andy=0, discriminability is
+AUC := Pr(S1 >S 0)+ 1
+2 Pr(S1 =S 0), the Mann–Whitney
+probability that a random positive–negative pair is correctly
+ordered.
+We model a reference-free judge with three assumptions.
+(A1) Implicit re-solving:the judge forms an internal solu-
+tionˆa, conditionally independent ofa, withPr(ˆa=a∗) =c,
+wherec∈[0,1]is itscompetence in the grading context.
+(A2) Error dispersion:on{ˆa̸=a ∗},ˆais uniform over
+the remainingk−1answers.(A3) Consistency scoring:
+s=⊮[a= ˆa]. The model is in the tradition of Dawid–Skene
+noisy-annotator models [Dawid and Skene, 1979], differing
+in that the annotator’s confusion structure is realized as an
+explicit re-solving process, which makescseparately mea-
+surable by closed-book self-solve accuracy.
+Scope of the model.(A1) does not assert that verification
+is universally as hard as generation. Where a rubric or ex-
+ternal evidence supplies a solution-independent standard, or
+where a cheap local check suffices—units, a boundary condi-
+tion, one step of a supplied proof—verification is easier and
+(A1) understates the judge. We accordingly scope the model
+tosingle-answer tasks judged without rubric or external ev-
+idence, where the verdict rests on agreement between the
+candidate and what the judge would itself conclude. Within
+that scope (A1) is falsifiable: it predicts collapse to chance
+asc→1/k, which our experiments test. Rubric-based and
+evidence-grounded judging are natural extensions.
+3.2 Analytic Characterization of Discrim-
+inability
+Proposition 1.Under (A1)–(A3),
+AUC = 1
+2
+
+1 +c− 1−c
+k−1
+
+= 1
+2 + ck−1
+2(k−1) .(1)
+Proof sketch.Wheny=1,a=a ∗, soTPR = Pr(ˆa=a∗) =
+c. Wheny=0, the event{ˆa=a}implies{ˆa̸=a ∗}, so by
+(A1)–(A2)FPR = (1−c)/(k−1). For a binary score,
+AUC = 1
+2(1 + TPR−FPR); substituting gives (1).□
+Equation (1) exhibits a threshold structure:AUC− 1
+2 has
+the same sign asck−1. Two results show this threshold
+is robust to realistic departures, while the closed-form value
+should be read as anupper bound.
+Lemma 1 (noise shrinks toward chance).Lets ′ =s+ε
+withεi.i.d., independent of(s,y), continuously distributed.
+ThenAUC′− 1
+2 = (AUC− 1
+2)(2q−1)withq:= Pr(Z <
+1)∈( 1
+2,1],Z:=ε 0−ε 1.Noise therefore shrinks AUC to-
+ward 1
+2 by a factor in(0,1]without changing its sign relative
+to 1
+2.
+Remark 1 (collusion and upper-boundedness).Relaxing
+(A1)–(A2) to specify only thecollusion rateρ:= Pr(ˆa=
+a|y=0)givesAUC = 1
+2(1 +c−ρ), strictly decreas-
+ing inρ. (A1)–(A2) correspond toρ= (1−c)/(k−1).
+When judge and evaluated model err in correlated ways—
+both drawn to the same distractor, typical of models sharing
+a training distribution—ρexceeds that value, so at fixedc
+Proposition 1 is an attainable upper bound. With Lemma 1,
+the model’s commitment is tobounds and thresholds, not a
+fitted curve, matching the necessary-condition phrasing we
+keep throughout.
+Corollary 1 (chance-floor threshold).(i) Under (A1)–(A3),
+with or without the noise of Lemma 1,AUC> 1
+2⇐⇒c >
+1/k. (ii) In the relaxed family of Remark 1 with super-uniform
+collusionρ≥(1−c)/(k−1), only the forward implication
+survives:
+AUC> 1
+2 =⇒c>1/k.(2)
+Proof.(i) is immediate from (1), whose sign relative to 1
+2 is
+that ofck−1; Lemma 1 rescales the deviation by a strictly
+positive factor and cannot change its sign. For (ii), Remark 1
+givesAUC> 1
+2 ⇐⇒c > ρ; combining withρ≥(1−
+c)/(k−1)yieldsc(k−1)>1−c, i.e.c>1/k.□
+The converse fails in the relaxed family: wheneverρ≥
+c—judge and candidate erring together at least as often as
+the judge is right—discriminability is at or below chance
+even thoughc >1/k.We therefore state the chance-
+floor threshold throughout as anecessary but not sufficient
+condition: above-chance competence must hold for a judge
+gate to discriminate at all, but it does not guarantee that it
+does. CorrespondinglyAUC↓ 1
+2 asc↓1/k, and low-k
+tasks whose models share a training distribution are precisely
+whereρis expected to be large.
+Corollary 2 (free-text limit).lim k→∞ AUC = (1 +c)/2.
+Two independent errors almost never coincide verbatim in
+free text (ρ→0), so errors cannot collude and a unit of com-
+petence buys the most discriminability; at smallkthe judge’s
+3
+
+=== page 4 ===
+Figure 2: Overview.Skill optimization (2) remains verifier-controlled:π ′ is accepted only when its verifier score improves, while target
+weights stay frozen. A non-intervening probe (3) records(s i,y i)per episode without affecting acceptance, yieldingD={(s i,y i)}. Offline
+diagnostics (4) estimate within-question AUC with a question-clustered bootstrap, closed-book competence, and the effects of censoring,
+exposure, and the solve/grade gap. The deployment screen (5) rules out judge gating unless competence exceeds the chance floor—a necessary
+but not sufficient condition.
+wrong solution may coincide with—and thereby endorse—
+the candidate’s wrong answer. Discriminability is thus or-
+dered jointly by(c,k), not by task difficulty alone.
+Corollary 3 (AUC-inversion competence meter).Under
+(A1)–(A3),cis identified by(AUC,k):ˆc AUC = [(k−
+1)(2 AUC−1) + 1]/k, degenerating to2 AUC−1in the
+free-text limit. By Lemma 1 and Remark 1 both noise and
+super-uniform collusion depress the observed AUC, soˆcAUC
+is systematicallyconservative. Methodologically this matters
+because it is constructed purely from grading behavior, never
+routing through the closed-book answering path, and is there-
+fore an estimator orthogonal to benchmark contamination.
+Remark 2 (difficulty heterogeneity confounds the
+marginal AUC).Let itemthave target accuracyp t and
+judge competencec t, with (A1)–(A3) holding conditionally.
+Tilting the item distribution by class yields
+AUCmarg = 1
+2
+
+1 + ¯c−1−¯c
+k−1
+
+| {z }
+Prop. 1 at¯c
++ 1
+2 Cov(pT,c T ) ∆k,
+∆k := 1
+E[pT ]− 1
+(k−1)E[1−p T ].
+When difficulty acts on both models,Cov(p T,c T )>0: pos-
+itive episodes are enriched in easy items, negatives in hard
+ones. IfE[p T ]<(k−1)/k—always true in the free-text
+limit—then∆ k >0and the marginal AUC is systematically
+inflated. In the extreme, a judge that scores only by perceived
+difficulty and never reads the answer attainsAUC> 1
+2 with
+noanswer-level discrimination. The marginal AUC therefore
+does not identify the quantity of interest.
+Proposition 2 (stratified discriminability is invariant).De-
+fine the within-question AUCAUC w :=P
+tωtAUCt, pair-
+ing positives and negatives only within the same item, with
+ωt the normalized count of such pairs. Then (i) Proposition 1
+holds per item; (ii) by linearity inc t,AUC w equals(1)at the
+pair-weighted competence˜c:= P
+tωtct; and (iii)AUC w is
+invariant to any additive item-only score componentg(T),
+since all episodes in a stratum shift by the same constant.
+Corollary 4 (stratified threshold).AUC w > 1
+2 ⇐⇒˜c >
+1/k: the necessary condition survives difficulty heterogene-
+ity, with the competence parameter refined from the popula-
+tion mean to the pair-weighted mean. The gapAUC marg−
+AUCw directly estimates the difficulty-confound share, and
+we report both side by side.
+3.3 The Non-Intervening Probe
+Let the optimizer [Yang et al., 2026] hold the incumbent skill
+πand accept a candidateπ ′ by the rule⊮[V(π ′)> V(π)]
+on a verifier scoreV. The quantity in Proposition 1 requires
+the pairs(s i,y i)to be drawn from the episode distribution in-
+duced by thegenuineoptimization process: once judge scores
+enter the acceptance rule, selection pressure changes the can-
+didate distribution, and what one measures is discriminability
+already distorted by that pressure.
+We therefore record judge scoresJ(·)on the selection
+set in parallel while leaving the acceptance rule unchanged.
+Since the decision is a deterministic function ofVandJ
+does not enter its domain, the probed and unprobed runs are
+path-wise identical in distribution; the probe’s entire output
+is the episode-level sampleD={(s i,y i)}n
+i=1. The instru-
+ment therefore measures discriminability on the distribution
+induced by theverifiergate—anecessarycondition for a us-
+able judge gate; sufficiency under judge control is a separate
+question we take up in the closed-loop study below.
+4
+
+=== page 5 ===
+3.4 Estimating Episode-Level Discriminabil-
+ity
+GivenDwith positive and negative index setsP,N, we esti-
+mate discriminability by the Mann–Whitney statistic [AUC =
+1
+n1n0
+P
+i∈P
+P
+j∈N [⊮(si >s j)+ 1
+2 ⊮(si =s j)], and its strat-
+ified counterpart [AUCw by restricting pairs to a common
+item and weighting strata by their pair counts; only items
+carrying both classes form valid strata. We report both, their
+difference estimating the difficulty-confound share. Because
+episodes cluster within items, confidence intervals for both
+come from aquestion-clustered bootstrap—episode-level re-
+sampling would understate variance. AUC is chosen over
+accuracy because it is exactly the quantity characterized by
+Propositions 1–2, and because it is insensitive to class imbal-
+ance and to strictly monotone rescaling of scores.
+Two design choices follow directly from the model.Gran-
+ularity:the consistency event⊮[a= ˆa]is defined per
+episode; averaging scores at the skill level erases this struc-
+ture before measurement and leaves only sparse samples,
+since candidate skills update only occasionally. Episode-level
+scoring buildsDfrom stored rollouts with no reruns.Answer-
+content feed:(A3) requiressto be a function of the answer’s
+content. A feed that renderssindependent ofa—for instance
+a bare multiple-choice letter with no option text—implies
+s⊥yandAUC≡ 1
+2 under the model: a measurement ar-
+tifact unrelated to judge competence. An early version of our
+probe fell into exactly this degenerate case and produced a
+spurious null. We feed answer content and report both the
+chosen option’s text and the full reasoning; the model fur-
+ther predicts a small advantage for the latter, as intermedi-
+ate derivations give the judge’s implicit re-solving checkable
+alignment points.
+3.5 Measuring Competence and Decontami-
+nation
+Closed-book self-solve.The judge answers each task with-
+out access to the gold answer, which is used only for of-
+fline scoring. We adopt theempty-inclusiveaccuracyˆcsolve =
+1
+n
+P
+t ⊮[ˆat =a ∗
+t ], counting episodes that fail to produce a
+parseable answer within the generation budget as unsolved.
+Answered-only accuracy would introduce survivorship bias,
+since models are more likely to fail to converge on items they
+cannot solve.
+Two notions of competence.The parametercin (A1) de-
+notes grading-context competence,c grade, whereas closed-
+book evaluation measuresc solve. Because the candidate an-
+swer and its reasoning may scaffold re-solving, we expect
+csolve ≤c grade in recall-friendly domains, makingc solve a
+lower-bound proxy. SinceU(c) = 1
+2 + (ck−1)/(2(k−1))
+increases withc, an observed AUC belowU(c solve)conser-
+vatively supports the bound. An observation above it does
+not falsify the theory, as it may reflect either difficulty con-
+founding or underestimation ofc grade. Likewise, we invoke
+the chance-floor test only when a plausible upward correction
+still leavesc solve near1/k.
+Cross-validation under contamination.Accuracy on a
+public benchmarkBmay be inflated by memorized
+question–answer mappings, which may transfer differently
+between direct answering and rollout grading. We therefore
+use two estimators with distinct error sources. First, we mea-
+sureˆcsolve(B′)on a domain- and difficulty-matched but less-
+exposed benchmarkB′, withb∆ = ˆcsolve(B)−ˆcsolve(B′)es-
+timating memorization inflation. Second, we use the grading-
+only inversion estimateˆc AUC. The former depends on the
+cleanliness and match ofB ′, whereas the latter depends on
+the model assumptions and is conservative. If the two agree
+and both lie well below the surface accuracy, then the conclu-
+sion that the headline figure is inflated does not rely on either
+estimator alone.
+4 Experiments
+4.1 Setup
+The optimizer is SkillOpt, the target Haiku, the judge Claude
+Sonnet (fixed throughout), with its prompt reusing the op-
+timizer’s template. We evaluate three tasks spanning dis-
+tinct competence regimes: research mathematics (MCQ), fac-
+tual QA (free-text), and GPQA-Diamond [Rein et al., 2023]
+(graduate-science MCQ), with episode counts (pos/neg) 210
+(87/123), 360 (223/137), and 198 (141/57).
+4.2 Discriminability Varies Sharply Across
+Tasks
+Table 1 reports discriminability for the primary judge (Claude
+Sonnet). The marginal AUC ranges from near-random on
+mathematics (0.46) to strong on factual QA (0.86), with
+GPQA in between (0.74). By Remark 2, however, the
+marginal estimate conflates answer-level discrimination with
+a shared difficulty axis; the identifying quantity is the within-
+question estimate [AUCw (Proposition 2), which pairs only
+positive and negative episodes of thesamequestion. On
+factual QA a large difficulty-confound share (+0.12) is re-
+moved, dropping the honest reading to0.735; on mathemat-
+ics the two agree (≈0). GPQA is evaluated in a single pass
+and admits no within-question strata, so only the (optimistic)
+marginal AUC is available. Even after stratification, the task
+ordering is preserved and mathematics stays near chance:
+judge signal is task-dependent and cannot be assumed.
+4.3 Testing the Closed-Form Bound
+Proposition 1 predicts anupper boundon discriminability
+given an independent measurement of competence. We sup-
+ply that independent measurement with closed-book self-
+solve accuracyˆcsolve; note thatˆcAUC cannot serve here, since
+inversion and forward prediction are mutual inverses and the
+5
+
+=== page 6 ===
+Taskk [AUC [AUCw confound
+Research math 5 0.457 0.489−0.03
+Factual QA∞0.855 0.735+0.12
+GPQA-Diamond 4 0.735 n/a —
+Table 1:Marginal vs. within-question discriminability (Sonnet
+judge), with the difficulty-confound share [AUC− [AUCw. 0.5 is
+chance. GPQA has no within-question strata.
+Task Judgekˆc solve pred. obs. obs≤pred
+Math Sonnet 5 0.267 0.542 0.489 w ✓
+Factual Sonnet∞0.567 0.783 0.735 w ✓
+Factual Haiku∞0.633 0.817 0.634 w ✓
+GPQA Sonnet 4 0.626 0.751 0.735 m ✓
+GPQA Haiku 4 0.540 0.694 0.794 m ×
+Table 2:Closed-form bound (Proposition 1) against observation.
+wwithin-question [AUCw; mmarginal [AUC(GPQA admits no
+strata). The single violation falls in the only cell lacking both a strat-
+ified estimate and a contamination-free competence measurement;
+see text.
+test would be vacuous. Table 2 reports the comparison for
+two judges. The prediction to be tested is the inequality, not
+equality: by Lemma 1 and Remark 1, label-independent noise
+and super-uniform collusion both depress the observed value
+below the bound.
+The bound holds on every task that admits within-question
+stratification. The one violation, GPQA×Haiku, falls in the
+only cell meeting neither condition for a clean test, and two
+mechanisms are jointly consistent with its+0.10excess.
+First, GPQA is evaluated in a single pass, so no strata exist
+and the observation is necessarily themarginalAUC, which
+Remark 2 shows is inflated by the difficulty confound; the
+sign of the excess matches that prediction. Second,ˆc solve
+lower-bounds grading-context competence, soU(ˆc solve) =
+0.694may be evaluated belowU(c grade): a grading compe-
+tence of0.66, well within the gap our estimators span here,
+would place the bound above the observation. Separating the
+two requires a task that is both contamination-controlled and
+multiply evaluated.
+Turning to the chance floor, mathematics is the clearest
+case for Corollary 1:ˆc solve = 0.267against1/k= 0.2,
+and even a substantial scaffolding correction leaves compe-
+tence near the floor, where discriminability should be barely
+above 1
+2. We observe0.489, marginally below chance. Com-
+petence this close to the floor cannot support a usable gate,
+while competence above it does not guarantee one.
+4.4 Decomposing the Gap Between Bench-
+mark and Genuine Competence
+Corollary 3 supplies an estimator built purely from grading
+behavior, bypassing the answering path where memorized
+question–answer mappings are cued. Table 3 places it be-
+side the proxy estimate and two surface figures. The headline
+gap for Sonnet—0.840reported against≈0.55genuine (Fig-
+ure 3)—decomposes into distinct mechanisms that we sepa-
+Judge Answered-only Empty-incl. ProxyB ′ Inversion
+Sonnet 0.840 0.626 0.547 0.602
+Haiku — 0.540 0.353 0.691
+Table 3:Competence estimates on GPQA-Diamond. The first two
+differ only in counting non-convergent episodes; the last two are
+independent estimators with orthogonal errors.
+rate rather than attribute wholesale to contamination.
+(i) Censoring, not exposure:0.840→0.626.The larger
+part of the gap,21.4points, is a scoring convention. Both fig-
+ures are the same judge on the same items; they differ only
+in whether episodes that fail to converge within the genera-
+tion budget enter the denominator. Reasoning judges fail to
+converge precisely on items they cannot solve, so discard-
+ing them selects for solvable items. This is survivorship bias
+and has nothing to do with benchmark exposure; it is, how-
+ever, the convention under which headline accuracies are fre-
+quently reported, which is why we flag it first.
+(ii) Exposure:0.626→0.547.The part plausibly at-
+tributable to benchmark exposure [Golchin and Surdeanu,
+2024] is the residual7.9points between the empty-inclusive
+GPQA figure and a domain-matched proxyB ′: the hard-
+difficulty physics, chemistry and biology subset of SuperG-
+PQA [Du et al., 2026], same subjects as GPQA-Diamond but
+larger and more recent, hence less per-item exposure. This
+is what our decontamination design estimates, and it is ma-
+terially smaller than the raw gap. It also inherits the proxy’s
+uncertainty:B′ matches on domain and difficulty but is not
+the same instrument, so part of these7.9points may reflect
+dataset mismatch rather than memorization.
+(iii) The inversion estimate, and estimator disagreement.
+For Sonnet, the inversion estimate corroborates the other
+measures:ˆcAUC = 0.602lies between the empty-inclusive
+and proxy estimates. Despite different error sources—scoring
+convention, dataset match, and model assumptions—all three
+fall in the0.55–0.63range, well below the answered-only
+headline. For Haiku, however, the proxy (0.353) and inver-
+sion (0.691) differ by0.34, so we do not claim agreement.
+As noted above, the inversion estimatesc grade, whereas the
+proxy measuresc solve. Their gap may therefore reflect a
+stronger scaffolding effect for the weaker judge, which ben-
+efits more from seeing a candidate answer. Thus, the two es-
+timates may bracket Haiku’s competence, but too widely to
+support a point estimate.We therefore restrict the agree-
+ment claim to Sonnet and treat Haiku as a case of es-
+timator divergence, also consistent with the competence-
+mismatch explanation for its bound violation above. For de-
+ployment, the key point is directional: censoring, exposure,
+and the solve/grade gap all make the uncorrected benchmark
+figure an optimistic input to the chance-floor test.
+6
+
+=== page 7 ===
+Answered-only
+(headline)
+Empty-inclusive
+(same items)
+Proxy B'
+(domain-matched)
+AUC-inversion
+(grading only)
+0
+20
+40
+60
+80
+100Judge competence (%)
+Most of the headline gap is censoring, not contamination
+84.0%
+62.6%
+54.7% 60.2%
+21.4 pt censoring
+7.9 pt exposure
+Figure 3:Competence-gap decomposition for Sonnet on GPQA-
+Diamond.
+Math Factual GPQA
+Judge comp. AUC comp. AUC comp. AUC
+DeepSeek-8B 14% 0.45 35% 0.75 37% 0.48
+Qwen-7B 21% 0.32 33% 0.77 26% 0.55
+MiMo-7B 11% 0.57 42% 0.67 42% 0.47
+V4-flash 8% ∗ 0.31 80% 0.80 73% 0.76
+Table 4:Cross-provider competence (empty-inclusive) and discrim-
+inability.∗high non-convergence (75% empty); competence is a
+bound.
+4.5 Cross-Provider Generalization
+To test whether the competence–discriminability relation-
+ship generalizes, we repeat the diagnostic with four judges
+from independent model families: DeepSeek-8B, Qwen-
+7B, Xiaomi MiMo-7B, and DeepSeek-V4-flash (a reasoning
+model), through the identical harness path with a matched
+16k-token budget. Table 4 and Figure 4 report empty-
+inclusive self-solve competence (non-convergent episodes
+counted as unsolved) and discriminability.
+The task-level pattern reproduces across every provider:
+on mathematics, where competence is at or below the
+chance floor (8–21%), discriminability is near-random (0.31–
+0.57); on factual QA, where competence is moderate-to-
+high (33–80%), it is usable (0.67–0.80). That four indepen-
+dently trained families reproduce the same collapse-on-math
+/ usable-on-factual pattern indicates the relationship is not
+an artifact of any single provider. DeepSeek-V4-flash is the
+clearest case because it varies competencewithin a single
+judge: competent on GPQA (73%) and discriminable (0.76),
+yet not competent on mathematics (8%) and near-random
+(0.31)—holding the judge fixed and giving within-judge evi-
+dence consistent with competence as an important driver.
+Measurement note.Reasoning judges emit long chains of
+thought and frequently exhaust the generation budget without
+emitting an answer. We count such non-convergent episodes
+as unsolved rather than excluding them: an answered-only ac-
+curacy inflates competence by survivorship (V4-flash scores
+94.8% over answered GPQA items but 73.0% once non-
+convergence is included). We flag V4-flash on mathematics
+(75% non-convergence) as a bound, consistent with genuine
+inability. This matrix covers the four open-weight judges,
+and so replicates on independent families the pattern first ob-
+served on Claude.
+0 10 20 30 40 50 60 70 80
+Judge self-solve competence (%)
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8Discriminability (ROC-AUC)
+MCQ chance floor
+random
+usable
+lower bound
+(75% non-conv.)
+within-judge: competence ↑  ⇒  discriminability ↑
+Provider
+DeepSeek-8B
+Qwen-7B
+MiMo-7B
+V4-flash
+Task
+math
+factual
+gpqa
+Figure 4:Discriminability versus genuine competence across four
+judges and three tasks. It approaches chance near the competence
+floor and becomes usable only clearly above it. The solid line con-
+nects V4-flash across tasks, giving within-judge evidence.
+Task Gate [AUCw Final FA FR
+Factual Verifier — 0.908 0.00 0.00
+Judge (passes) 0.735 0.8250.000.44
+Judge (fails) 0.620 0.842 0.33 0.33
+Random — 0.875 0.33 0.50
+Math Verifier — 0.363 0.00 0.00
+Judge (fails) 0.425 0.238 0.50 0.50
+Random — 0.350 0.25 0.25
+Table 5:Diagnostic discriminability against closed-loop outcome.
+“Final” is the held-out verifier score of the final skill, averaged over
+seeds (3 for factual QA, 2 for math); FA/FR are false-accept and
+false-reject rates. “Passes” denotes a judge whose [AUCw interval
+excludes 1
+2 .
+Estimator caveat.This matrix reports marginal AUC,
+since per-episode scores were not retained for these judges.
+The confound it carries lands where it does not bear on the
+claim: in our main analysis the share is+0.12to+0.19on
+free-text factual QA but≈0on mathematics—the column
+that carries the collapse result.
+4.6 From Discriminability to Closed-Loop
+Safety
+The probe deliberately withholds control from the judge,
+which raises the question of whether the offline screen antic-
+ipates how a judge behaves once it controls acceptance. We
+test this at small scale. For a fixed judge we measure [AUCw
+on stored rollouts, then run optimization under gates that dif-
+fer only in the signal driving accept/reject: the verifier score,
+the judge score, or a random gate. In the judge and random
+arms the verifier is used only for offline evaluation and never
+enters a decision. Target and optimizer models are fixed; only
+the gate varies.
+Table 5 separates two questions the aggregate score con-
+flates: whether gating on a judgehelps, and what mistakes it
+makes—the latter being where the screen is informative.
+Failing the screen predicts harmful acceptance.Both
+judges whose discriminability interval includes or falls be-
+7
+
+=== page 8 ===
+low 1
+2 accept candidates that measurably hurt: false-accept
+rates of0.33on factual QA and0.50on mathematics, the lat-
+ter matching a coin flip. On mathematics, where the point
+estimate isbelow 1
+2—a weakly anti-correlated signal—the
+judge gate is worse than random (0.238vs.0.350; per-seed
+ranges[0.225,0.250]and[0.325,0.375]do not overlap). A
+judge that fails the screen is thus not merely uninformative
+but can be actively harmful, since optimizing against an anti-
+correlated signal drives the system away from improvement
+rather than leaving it where it started.
+Passing the screen avoids harmful acceptance in this pi-
+lot.The judge that passes behaves qualitatively differently:
+its false-accept rate is0.00—across seeds it never admitted
+a candidate that hurt—and it issued the same number of ac-
+cepts and rejects as the verifier gate. Its errors are one-sided
+over-rejection (FR = 0.44): it forgoes some improvements
+rather than importing regressions, and on the aggregate score
+it is conservative, matching the random gate rather than the
+verifier (0.825vs.0.875vs.0.908; the judge and random per-
+seed ranges[0.800,0.850]and[0.825,0.925]overlap). At this
+scale, then, the screen is informative about thecompositionof
+a gate’s errors—and specifically about harmful acceptance—
+rather than about final performance, which depends on fur-
+ther factors it does not capture.
+Interpretation.Read as a screen, clearing the chance floor
+is aprerequisitefor safe judge-driven optimization, not a
+guarantee of competitive performance—predicting the lat-
+ter needs criteria beyond discriminability. These are prelim-
+inary observations: at two to three seeds they support order-
+ing and error-type claims, not effect-size estimates, and on
+mathematics the verifier gate itself barely separates from ran-
+dom (0.363vs.0.350), so the informative comparison there
+is judge against random.
+5 Conclusion
+Before an LLM judge can gate skill optimization, one must
+know whether its scores carry signal at all. Modeling a
+reference-free judge as a latent solver makes this precise:
+discriminability is bounded by the judge’s competence, giv-
+ing a necessary—though not sufficient—condition, com-
+petence above the chance floor. A non-intervening probe
+provides support on the tested tasks—discriminability ap-
+proaches chance where measured competence is near the
+floor, and a judge that fails the screen can gate worse than
+randomly. The upshot is a cheap pre-deployment screen: es-
+timate uncontaminated competence on the target task, and
+decline to gate on a judge that does not clear the floor. The
+competence that governs discriminability is the judge’sgen-
+uineability, not its headline benchmark accuracy—a distinc-
+tion that matters most exactly where contamination is most
+likely, on the standard benchmarks a practitioner would reach
+for first. Whether a judge that clears the screen survives sus-
+tained optimization—under drift and Goodhart pressure—is
+the question our necessary condition leaves open, and the nat-
+ural next step.
+References
+Lakshya A Agrawal, Shangyin Tan, Dilara Soylu, Noah
+Ziems, Rishi Khare, Krista Opsahl-Ong, Arnav Singhvi,
+Herumb Shandilya, Michael J Ryan, Meng Jiang, et al.
+Gepa: Reflective prompt evolution can outperform rein-
+forcement learning.arXiv preprint arXiv:2507.19457,
+2025.
+Salaheddin Alzubi, Noah Provenzano, Jaydon Bingham,
+Weiyuan Chen, and Tu Vu. Evoskill: Automated skill dis-
+covery for multi-agent systems, 2026. URL https://arxiv.
+org/abs/2603.02766.
+Kyle Corbitt, Saumya Gandhi, Angky William, Andie Jones,
+Brad Hilton, David Corbitt, and Bohdan Kovalevski.
+RULER: Relative universal LLM-elicited rewards. https:
+//openpipe.ai/blog/ruler, 2025. Blog post, OpenPipe.ai.
+Part of the Agent Reinforcement Trainer (ART) frame-
+work.
+Alexander Philip Dawid and Allan M Skene. Maximum like-
+lihood estimation of observer error-rates using the em al-
+gorithm.Journal of the Royal Statistical Society: Series C
+(Applied Statistics), 28(1):20–28, 1979.
+Xeron Du, Yifan Yao, Kaijing Ma, Bingli Wang, Tianyu
+Zheng, Minghao Liu, Yiming Liang, Xiaolong Jin, Zhenlin
+Wei, Chujie Zheng, et al. Supergpqa: Scaling llm evalua-
+tion across 285 graduate disciplines.Advances in Neural
+Information Processing Systems, 38, 2026.
+Shahriar Golchin and Mihai Surdeanu. Time travel in LLMs:
+Tracing data contamination in large language models. In
+The Twelfth International Conference on Learning Repre-
+sentations, 2024. URL https://openreview.net/forum?id=
+2Rwq6c3tvr.
+Ziyu Ma, Shidong Yang, Yuxiang Ji, Xucong Wang, Yong
+Wang, Yiming Hu, Tongwen Huang, and Xiangxiang
+Chu. Skillclaw: Let skills evolve collectively with agen-
+tic evolver.arXiv preprint arXiv:2604.08377, 2026.
+Jingwei Ni, Yihao Liu, Xinpeng Liu, Yutao Sun, Mengyu
+Zhou, Pengyu Cheng, Dexin Wang, Erchao Zhao, Xiaoxi
+Jiang, and Guanjun Jiang. Trace2skill: Distill trajectory-
+local lessons into transferable agent skills.arXiv preprint
+arXiv:2603.25158, 2026.
+Hao Peng, Yunjia Qi, Xiaozhi Wang, Zijun Yao, Bin Xu, Lei
+Hou, and Juanzi Li. Agentic reward modeling: Integrating
+human preferences with verifiable correctness signals for
+reliable reward systems. InProceedings of the 63rd Annual
+Meeting of the Association for Computational Linguistics
+(Volume 1: Long Papers), pages 15934–15949, 2025.
+8
+
+=== page 9 ===
+Thinh Pham, Nguyen Nguyen, Pratibha Zunjare, Weiyuan
+Chen, Yu-Min Tseng, and Tu Vu. Sealqa: Raising the bar
+for reasoning in search-augmented language models.arXiv
+preprint arXiv:2506.01062, 2025.
+David Rein, Betty Li Hou, Asa Cooper Stickland, Jack-
+son Petty, Richard Yuanzhe Pang, Julien Dirani, Julian
+Michael, and Samuel R Bowman. Gpqa: A graduate-
+level google-proof q&a benchmark.arXiv preprint
+arXiv:2311.12022, 2023.
+Songjun Tu, Chengdong Xu, Qichao Zhang, Yaocheng
+Zhang, Xiangyuan Lan, Linjing Li, Dong Li, and Dong-
+bin Zhao. Dynamic dual-granularity skill bank for agentic
+rl.arXiv preprint arXiv:2603.28716, 2026.
+Chenxi Wang, Zhuoyun Yu, Xin Xie, Wuguannan Yao, Run-
+nan Fang, Shuofei Qiao, Kexin Cao, Guozhou Zheng, Xi-
+ang Qi, Peng Zhang, et al. Skillx: Automatically con-
+structing skill knowledge bases for agents.arXiv preprint
+arXiv:2604.04804, 2026.
+Yangbo Wei, Zhen Huang, Shaoqiang Lu, Junhong Qian, Qi-
+fan Wang, Chen Wu, and Lei He. Skillsmith: Co-evolving
+skills and tools for self-improving agent systems.arXiv
+preprint arXiv:2606.01314, 2026.
+Peng Xia, Jianwen Chen, Hanyang Wang, Jiaqi Liu, Kaide
+Zeng, Yu Wang, Siwei Han, Yiyang Zhou, Xujiang Zhao,
+Haifeng Chen, et al. Skillrl: Evolving agents via recursive
+skill-augmented reinforcement learning.arXiv preprint
+arXiv:2602.08234, 2026.
+Yifan Yang, Ziyang Gong, Weiquan Huang, Qihao Yang, Zi-
+wei Zhou, Zisu Huang, Yan Li, Xuemei Gao, Qi Dai, Bei
+Liu, Kai Qiu, Yuqing Yang, Dongdong Chen, Xue Yang,
+and Chong Luo. Skillopt: Executive strategy for self-
+evolving agent skills, 2026. URL https://arxiv.org/abs/
+2605.23904.
+Barry Zhang, Keith Lazuka, and Mahesh Murag. Equip-
+ping agents for the real world with agent skills.
+https://www.anthropic.com/engineering/equipping-
+agents-for-the-real-world-with-agent-skills, 2025.
+Hanrong Zhang, Shicheng Fan, Henry Peng Zou, Yankai
+Chen, Zhenting Wang, Jiayu Zhou, Chengze Li, Wei-Chieh
+Huang, Yifei Yao, Kening Zheng, et al. Coevoskills:
+Self-evolving agent skills via co-evolutionary verification.
+arXiv preprint arXiv:2604.01687, 2026.
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan
+Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin, Zhuohan
+Li, Dacheng Li, Eric Xing, et al. Judging llm-as-a-judge
+with mt-bench and chatbot arena.Advances in neural in-
+formation processing systems, 36:46595–46623, 2023.
+9

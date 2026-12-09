@@ -1,0 +1,10 @@
+{
+ "terra_all": "+3.67 [-0.58, +7.92]",
+ "terra_on_sonnet_items": "+0.09 [-4.59, +4.59]",
+ "n_terra_on_sonnet_items": 552,
+ "pooled_on_common_items": "+1.92 [-1.76, +5.55]",
+ "sonnet_failed_as_gut_wrong": "+33.50 [+26.83, +39.92]",
+ "n_sonnet_all": 700,
+ "pooled_with_sonnet_failed_as_wrong": "+18.58 [+14.46, +22.54]",
+ "failed_reads_gut_parsed": 0
+}

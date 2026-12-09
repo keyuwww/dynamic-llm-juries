@@ -1,0 +1,25 @@
+{
+ "written": "2026-11-25 15:55:44",
+ "by": "BCON",
+ "note": "rewritten before confirmation; only common.py::program_spend changed (GXB spend attribution, DEVIATIONS.md). Previous: FREEZE_pilot_dev.json",
+ "prev_by": "BPIL",
+ "prev_written": "2026-11-25 14:31:34",
+ "raw_files": 24,
+ "sha256": {
+  "overturn/gutaxes/PROTOCOL.md": "e539e5c2155fc1b234335fe515156cb4a9df9ff6a576ea1e24b9404944293f96",
+  "overturn/gutaxes/B/code/build_items.py": "364e4f631485999e56b271ce205a9850aa8178120a565646dbdf2458cf29b1b5",
+  "overturn/gutaxes/B/code/common.py": "59aceebf4ea917363d1297665f351a66e624e1f65905c8fe22d31b1449680abf",
+  "overturn/gutaxes/B/code/freeze.py": "0f4ca0b6dc875be4b9ea59acfb01b9455b9bbf9277c4bda8cb911929e2f60711",
+  "overturn/gutaxes/B/code/frozen_b.py": "c95fb65e3ba0998a6d24303bea6b4c37e2b2b97ad178a5a8ab95cc31cc437dc4",
+  "overturn/gutaxes/B/code/pairs.py": "7e4454c4303e597b3395942d960f6750bfc3afe972d203eed9f8dc5c74f103a4",
+  "overturn/gutaxes/B/code/run.py": "09460ba750b5057a07150e551deb6da9dc6e48f7fd490aa8abd98d270011a259",
+  "overturn/gutaxes/B/code/test_runner.py": "127a7babc5e2dd366c98e1f99969392c84e80109bda8a798aef23e5f62cc2d22",
+  "overturn/gutaxes/B/data/items.jsonl": "2dbf6e91f8155cf52ffd938ad7d79d1d53ae4bdaec308e1441d411616351907b",
+  "overturn/gutaxes/B/data/build_log.json": "781ea9192fd723c62a36ff61d8640b232b21ea640fd3c1277ab6f31c239871b8",
+  "overturn/sweep/kit/kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "../share/gut_check/lib/prompts.py": "5feb2ffac629b11ba2d003ac018785ceeb44554273a22e6b9bc18c886fd0e45d",
+  "overturn/research/OV07_work/run_new.py": "4725f8157e27a750c589ca93e537a959acd0d3ef90fb94575f3e5bea5dc295f4",
+  "overturn/checkroute/analysis/frozen.py": "fb09e07ff6e8a488d9d475e11398d516ca3bacd359fafe0ef3d2726428e2f1fc",
+  "overturn/checkroute/data/reads_all.parquet": "4aa103a3d74cb5d2d2c6ecf1592b787ae17a91a3ac6dac3609031c835d206a83"
+ }
+}

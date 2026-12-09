@@ -1,0 +1,34 @@
+unlabelled X4 items 0
+Sonnet gate failures 148 by class {'CHECK': 147, 'HOL': 1} by source {'sm': 100, 'se': 48} SE by site class {'CHK': 42, 'HOL': 6} status {'max_tokens': 148} n_out {'min': 40.0, 'max': 40.0}
+Sonnet gate pass on SE by site class {'CHK': '42 fail of 229', 'HOL': '6 fail of 371'}
+Terra gate failures 0 | Terra rsn unparsed 1 truncated 1
+Opus low/high unparsed 0 0 by class {'CHECK': 180, 'HOL': 120} by source {'se': 240, 'sm': 60}
+  X4 pooled S                                  mine +3.88 [+0.18, +7.42]       frozen +3.88 [+0.18, +7.42]       OK
+    p one-sided 0.01899 CHECK gain +1.38 [-1.21, +3.95] HOL gain -2.50 [-5.02, +0.00]
+  Terra S                                      mine +3.67 [-0.58, +7.92]       frozen +3.67 [-0.58, +7.92]       OK
+  Sonnet S                                     mine +3.74 [-1.37, +9.15]       frozen +3.74 [-1.37, +9.15]       OK
+  seed 11/12 pooled +3.88 [+0.28, +7.48]
+  bridge S_lp - S_sp +0.25 90% [-1.92, +2.42] frozen {'pt': 0.25, 'lo': -2.335, 'hi': 2.75, 'lo90': -1.921, 'hi90': 2.417, 'p_gt0': 0.45077}
+  Opus S_dose                                  mine +8.61 [+2.22, +15.56]      frozen +8.61 [+2.22, +15.56]      OK
+    Opus high-low CHECK +4.44 [+0.00, +9.44] HOL -4.17 [-9.17, +0.83]
+  Opus low no-thinking share {'CHECK': np.float64(0.7889), 'HOL': np.float64(0.9667)} frozen {'CHECK': 0.7889, 'HOL': 0.9667}
+  within-SE S terra                            mine +0.33 [-3.67, +4.67]       frozen +0.33 [-3.67, +4.67]       OK
+  within-SE S sonnet                           mine +3.74 [-1.37, +9.15]       frozen +3.74 [-1.37, +9.15]       OK
+  within-SE S opus                             mine +9.17 [+2.50, +16.67]      frozen +9.17 [+2.50, +16.67]      OK
+  within-SE pooled Terra+Sonnet                mine +1.96 [-1.47, +5.59]       frozen +1.96 [-1.47, +5.59]       OK
+  routing 18% terra                            mine +0.30 [-0.24, +0.84]       frozen +0.30 [-0.24, +0.84]       OK
+  routing 18% sonnet                           mine +0.60 [-0.12, +1.32]       frozen +0.60 [-0.12, +1.32]       OK
+  Terra SWAVG - one order                      mine +0.00 [-1.29, +1.29]       frozen +0.00 [-1.29, +1.29]       OK
+  Terra S with SWAVG gut                       mine +2.50 [-1.58, +6.67]       frozen +2.50 [-1.58, +6.67]       OK
+  Terra gut_lp logprob exactly 0.0 on 373 of 700
+  Terra reasoning tokens by class {'CHECK': np.float64(275.2), 'HOL': np.float64(91.5)} skipped thinking {'CHECK': np.float64(0.0025), 'HOL': np.float64(0.0067)}
+  Sonnet rsn output tokens by class {'CHECK': np.float64(475.3), 'HOL': np.float64(429.4)} thinking blocks on scored 0 on all 700 9 on excluded 9
+  Opus high output tokens by class {'CHECK': np.float64(1117.1), 'HOL': np.float64(683.5)}
+  X4 without truncated reasoned                mine +3.88 [+0.43, +7.46]       frozen +3.88 [+0.43, +7.46]       OK
+  noise floor {'terra|gut_lp|1': 1.0, 'terra|gut_sp|1': 1.0, 'terra|rsn|1': 1.0, 'terra|gut_lp|2': 1.0, 'terra|gut_sp|2': 1.0, 'terra|rsn|2': 0.95, 'sonnet|gut_sp|1': 0.85, 'sonnet|rsn|1': 0.95, 'sonnet|gut_sp|2': 0.9, 'sonnet|rsn|2': 1.0, 'opus|low|1': 1.0, 'opus|high|1': 1.0, 'opus|low|2': 1.0, 'opus|high|2': 1.0}
+  returned models {'terra': ['gpt-6.1-terra'], 'sonnet': ['claude-sonnet-5-5'], 'opus': ['claude-opus-5-5']}
+  list cost (all rows incl. pilot)  {'terra': 4.58, 'sonnet': 9.19, 'opus': 11.83}
+  POSTHOC Terra on Sonnet's kept 552 +0.09 [-4.59, +4.59] | pooled common +1.92 [-1.76, +5.55]
+  POSTHOC Sonnet failures as gut wrong +33.50 [+26.83, +39.92]
+  Terra gain SmallMath +12.00 [+5.00, +19.00] SE CHECK -1.33 [-4.33, +1.67]
+  Terra on Sonnet-excluded SE items: n 48 gut 60.4 rsn 60.4; on kept SE CHECK: gut 67.6 rsn 66.0

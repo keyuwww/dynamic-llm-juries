@@ -1,0 +1,17 @@
+11-30 09:43:51 START pilot opus: 30 items, team RBX4P cap $4.0, spent $0.6291, caps {'sm': 32000, 'se': 32000}, dearest pilot item None, workers 6, already done reads 0
+11-30 09:44:38 pilot opus: 25 items this run, $0.751 this run, team spent $1.410
+11-30 09:44:55 END pilot opus: 30 items this run, $0.995, team spent $1.6240, stopped=None
+11-30 09:46:59 START main opus: 300 items, team RBX4O cap $36.0, spent $0.0000, caps {'sm': 5000, 'se': 4000, '_pilot_max_out': {'sm': 2386, 'se': 1471}}, dearest pilot item 0.06242, workers 8, already done reads 60
+11-30 09:47:39 main opus: 25 items this run, $0.732 this run, team spent $0.792
+11-30 09:48:21 main opus: 50 items this run, $1.613 this run, team spent $1.674
+11-30 09:49:03 main opus: 75 items this run, $2.504 this run, team spent $2.590
+11-30 09:49:41 main opus: 100 items this run, $3.429 this run, team spent $3.538
+11-30 09:50:23 main opus: 125 items this run, $4.438 this run, team spent $4.500
+11-30 09:51:02 main opus: 150 items this run, $5.301 this run, team spent $5.414
+11-30 09:51:47 main opus: 175 items this run, $6.240 this run, team spent $6.378
+11-30 09:52:23 main opus: 200 items this run, $7.163 this run, team spent $7.249
+11-30 09:53:13 main opus: 225 items this run, $8.159 this run, team spent $8.263
+11-30 09:53:44 main opus: 250 items this run, $8.974 this run, team spent $9.088
+11-30 09:54:19 main opus: 275 items this run, $9.788 this run, team spent $9.881
+11-30 09:55:05 main opus: 300 items this run, $10.832 this run, team spent $10.832
+11-30 09:55:05 END main opus: 300 items this run, $10.832, team spent $10.8323, stopped=None

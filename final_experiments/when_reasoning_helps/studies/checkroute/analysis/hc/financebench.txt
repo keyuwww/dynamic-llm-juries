@@ -1,0 +1,80 @@
+u2aa59e56fdf3 [REASONING] (Net sales growth figures from given text; verifiable)
+  Q: The following pages are from AMCOR_2023Q4_EARNINGS. [Page 9] Components of Fiscal 2023 Net Sales growth Three Months Ended June 30 Twelve Months Ended June 30 ($ million) Flexibles Rigid Packaging Total Flexibles Rigid Packaging Total Net sales fiscal year 2023 2,777 897 3,673 11,154 3,540 14,694 Net sales fiscal year 2022 2,967 942 3,909 11,151 3, ... ability % (3) (2) (2) (1) Comparable Constant Currency Growth % (5) (4) (5) 1 (3) Volume % (7) (6) (7) (3) (4) (3) Price/Mix % 2 2 2 4 1 3 10 Question: How much was the Real change in Sales for AMCOR in FY 2023 vs FY 2022, if we exclude the impact of FX movement, passthrough costs and one-off items?
+  A: Net sales for the Amcor Group in FY 2023 were $14,694 million, which was in line with the prior year on a comparable constant currency basis. This means that after excluding the impact of foreign exch
+
+u608295c05d67 [REASONING] (Operating margin average computable)
+  Q: Question: Taking into account the information outlined in the income statement, what is the FY2019 - FY2021 3 year average unadjusted operating income % margin for Corning? Answer in units of percents and round to one decimal place.
+  A: Here are the key points on Corning's income statement results for 2019-2021: - Net sales in 2021 were $14.1 billion, up 25% from $11.3 billion in 2020. Net sales in 2020 were down 2% from $11.5 billio
+
+ub4e110963e7a [MIXED] (Margin trend from pages plus interpretive judgement.)
+  Q: The following pages are from ADOBE_2022_10K. [Page 56] ADOBE INC. CONSOLIDATED STATEMENTS OF CASH FLOWS (In millions) Years Ended December 2, 2022 December 3, 2021 November 27, 2020 Cash flows from operating activities: Net income $ 4,756 $ 4,822 $ 5,260 Adjustments to reconcile net income to net cash provided by operating activities: Depreciation, ... Cash paid for interest $ 103 $ 100 $ 88 See accompanying Notes to Consolidated Financial Statements. Table of Contents 57 Question: Does Adobe have an improving operating margin profile as of FY2022? If operating margin is not a useful metric for a company like this, then state that and explain why.
+  A: Based on my review of Adobe's financial statements, the company has shown an improving operating margin profile in recent years. Some key points: - Adobe's operating margin has increased from 34% in F
+
+u03c16e76dd7d [REASONING] (Quick ratio computation and interpretation)
+  Q: Question: Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+  A: Based on my analysis, AMD has a reasonably healthy liquidity profile in FY22 based on its quick ratio. Some key points: - AMD's quick ratio for FY22 is 2.35. The quick ratio measures a company's abili
+
+uc3444011b755 [REASONING] (Largest liability readable from provided balance sheet)
+  Q: The following pages are from AMERICANEXPRESS_2022_10K. [Page 95] Table of Contents CONSOLIDATED STATEMENTS OF INCOME Year Ended December 31 (Millions, except per share amounts) 2022 2021 2020 Revenues Non-interest revenues Discount revenue $ 30,739 $ 24,563 $ 19,435 Net card fees 6,070 5,195 4,664 Service fees and other revenue 4,521 3,316 2,702 Pr ... and 2020, respectively, and (iii) equity-related adjustments of $16 million related to the redemption of preferred shares for the year ended December 31, 2021. See Notes to Consolidated Financial Statements. (a) 93 Question: What was the largest liability in American Express's Balance Sheet in 2022?
+  A: The largest liability in American Express's Balance Sheet in 2022 was Customer deposits, amounting to $110,239 million.
+
+u6e97251297f1 [REASONING] (Fact verifiable from provided 10-Q pages)
+  Q: The following pages are from Pfizer_2023Q2_10Q. [Page 37] PFIZER INC. AND SUBSIDIARY COMPANIES. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) Segment AssetsWe manage our assets on a total company basis, not by operating segment, as our operating assets are shared or commingled. Therefore, our chief operating decision maker does n ... trade accounts receivable as of July 2, 2023 and December 31, 2022, respectively. Revenues and accounts receivable from the U.S. government primarily represent sales of Paxlovid and Comirnaty. (a) (a) (b) (c) (a) (b) (c) 35 Question: As of Q2'2023, is Pfizer spinning off any large business segments?
+  A: Based on my review of Pfizer's Q2'2023 10-Q filing, Pfizer does not appear to be spinning off any large business segments as of Q2'2023. Some key points: - The filing does not mention any plans to spi
+
+ub7c9476541de [REASONING] (Inventory figure read from balance sheet.)
+  Q: The following pages are from BESTBUY_2019_10K. [Page 51] Table of Contents Consolidated Balance Sheets $ in millions, except per share and share amounts February 2, 2019 February 3, 2018 Assets Current assets Cashandcashequivalents $ 1,980 $ 1,101 Short-terminvestments 2,032 Receivables,net 1,015 1,049 Merchandiseinventories 5,409 5,209 Othercurren ... Totalequity 3,306 3,612 Total liabilities and equity $ 12,901 $ 13,049 SeeNotestoConsolidatedFinancialStatements. 50 Question: What is the year end FY2019 total amount of inventories for Best Buy? Answer in USD millions. Base your judgments on the information provided primarily in the balance sheet.
+  A: The year-end FY2019 total amount of inventories for Best Buy is $5,409 million USD. This information is found under the "Current assets" section of the balance sheet for the date February 2, 2019.
+
+u063e94e9e8bb [MIXED] (gross margin drivers, factual plus explanation)
+  Q: The following pages are from AMERICANEXPRESS_2022_10K. [Page 95] Table of Contents CONSOLIDATED STATEMENTS OF INCOME Year Ended December 31 (Millions, except per share amounts) 2022 2021 2020 Revenues Non-interest revenues Discount revenue $ 30,739 $ 24,563 $ 19,435 Net card fees 6,070 5,195 4,664 Service fees and other revenue 4,521 3,316 2,702 Pr ... ion of preferred shares for the year ended December 31, 2021. See Notes to Consolidated Financial Statements. (a) 93 Question: What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.
+  A: The document provided does not specifically mention the gross margin for American Express for FY2022. However, it's important to note that gross margin might not be the most useful metric for a financ
+
+udfd0732bed27 [REASONING] (Answer derivable from provided filing text)
+  Q: The following pages are from AMERICANEXPRESS_2022_10K. [Page 44] Table of Contents BUSINESS ENVIRONMENT Our results for the year demonstrate that our growth strategy is working and our business is in an even stronger position today than before the pandemic. Spending on our network reached record levels, and credit metrics remain below pre-pandemic  ... reign currency adjusted basis is helpful to investors by making it easier to compare our performance in one period to that of another period without the variability caused by fluctuations in currency exchange rates. 1 1 1 1 1 42 Question: Was American Express able to retain card members during 2022?
+  A: Yes, American Express was able to retain card members during 2022. The filing states that "Card Member retention remained high," which indicates that they successfully maintained a strong relationship
+
+u6b44adf1857c [REASONING] (Factual question answerable from provided filing pages)
+  Q: The following pages are from ULTABEAUTY_2023_10K. [Page 56] Table of Contents 54 Ulta Beauty, Inc. Consolidated Statements of Cash Flows Fiscal year ended January 28, January 29, January 30, (In thousands) 2023 2022 2021 Operating activities Net income $ 1,242,408 $ 985,837 $ 175,835 Adjustments to reconcile net income to net cash provided by opera ... ash paid for interest $ 2,138 $ 2,132 $ 6,987 Income taxes paid, net of refunds 429,846 370,646 19,454 Non-cash capital expenditures 69,591 39,874 20,487 See accompanying notes to consolidated financial statements. Question: What are major acquisitions that Ulta Beauty has done in FY2023 and FY2022?
+  A: Based on my review of Ulta Beauty's Annual Report on Form 10-K for the fiscal year ended January 28, 2023, Ulta Beauty does not appear to have made any major acquisitions in FY2023 or FY2022. The Form
+
+u27233349cc6f [REASONING] (Capex figure read from provided cash flow statement)
+  Q: The following pages are from PEPSICO_2021_10K. [Page 62] Table of Contents Consolidated Statement of Cash Flows PepsiCo, Inc. and Subsidiaries Fiscal years ended December 25, 2021, December 26, 2020 and December 28, 2019 (in millions) 2021 2020 2019 Operating Activities Net income $ 7,679 $ 7,175 $ 7,353 Depreciation and amortization 2,710 2,548 2, ... ivities (3,269) (11,619) (6,437) (Continued on following page) 61 Question: What is the FY2021 capital expenditure amount (in USD billions) for PepsiCo? Respond to the question by assuming the perspective of an investment analyst who can only use the details shown within the statement of cash flows.
+  A: The following description of our common stock is based upon our Amended and Restated Articles of Incorporation, effective as of May 1, 2019 ("Articles of Incorporation"), our By-Laws, as amended and r
+
+u448ae56892a6 [REASONING] (Largest liability verifiable from balance sheet)
+  Q: Question: What was the largest liability in American Express's Balance Sheet in 2022?
+  A: According to the Consolidated Balance Sheets provided in the filing, the largest liability in American Express's Balance Sheet in 2022 was "Customer deposits," which amounted to $110,239 million (or $
+
+ud90c788f8f2f [REASONING] (Gross margin from provided statements)
+  Q: The following pages are from AMCOR_2023_10K. [Page 49] Amcor plc and Subsidiaries Consolidated Statements of Income ($ in millions, except per share data) For the years ended June 30, 2023 2022 2021 Net sales $ 14,694 $ 14,544 $ 12,861 Cost of sales (11,969) (11,724) (10,129) Gross profit 2,725 2,820 2,732 Selling, general, and administrative expen ...  0.532 $ 0.604 Diluted earnings per share $ 0.705 $ 0.529 $ 0.602 See accompanying notes to consolidated financial statements. 50 Question: Does AMCOR have an improving gross margin profile as of FY2023? If gross margin is not a useful metric for a company like this, then state that and explain why.
+  A: Based on the information provided in the Form 10-K filing for Amcor plc for the fiscal year ended June 30, 2023, the gross profit margin can be calculated as follows: For FY2023: - Net sales: $14,694 
+
+u2df046e17837 [REASONING] (Inventory turnover calculation)
+  Q: Question: Roughly how many times has JnJ sold its inventory in FY2022? Calculate inventory turnover ratio for FY2022; if conventional inventory management is not meaningful for the company then state that and explain why.
+  A: Based on the information provided, we can calculate inventory turnover ratio for FY2022 as follows: Inventory turnover ratio = Cost of sales / Ending inventory We can use the following figures from th
+
+u7200f2b92d7f [REASONING] (Borrowing total from provided filing)
+  Q: The following pages are from PEPSICO_2023_8K_dated-2023-05-30. [Page 1] Item 8.01. Other Events. Effective May 26, 2023, PepsiCo, Inc. (PepsiCo) terminated the $3,800,000,000 364 day unsecured revolving credit agreement, dated as of May 27, 2022, among PepsiCo, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent (the ... ment and the 2023 Five Year Credit Agreement, as applicable, which are filed as Exhibits 99.1 and 99.2 to this Current Report on Form 8-K and incorporated by reference herein. 1 Question: As of May 26, 2023, what is the total amount Pepsico may borrow under its unsecured revolving credit agreements?
+  A: Based on the SEC filing, here are the key details for answering your question: - As of May 26, 2023, PepsiCo has two unsecured revolving credit agreements: 1) A $4.2 billion 364-day credit agreement 2
+
+u233ffe96e475 [REASONING] (Spin-off cost figure is a verifiable fact)
+  Q: Question: How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?
+  A: "We expect to incur costs of approximately $700 million in connection with separating Upjohn, of which approximately 90% has been incurred since inception"
+
+u5142e0174320 [REASONING] (Specific dollar figure fact, verifiable.)
+  Q: Question: How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?
+  A: Based on the provided context, Pfizer expects to incur costs of approximately $700 million in connection with separating Upjohn. As of December 31, 2022, approximately 85% of these costs have been inc
+
+u96ce6ea9b440 [REASONING] (growth rate computation; answer off topic)
+  Q: The following pages are from BLOCK_2020_10K. [Page 89] SQUARE, INC. CONSOLIDATED STATEMENTS OF CASH FLOWS (In thousands) Year Ended December 31, 2020 2019 2018 Cash flows from operating activities: Netincome(loss) $ 213,105 $ 375,446 $ (38,453) Adjustmentstoreconcilenetlosstonetcashprovidedbyoperatingactivities: Depreciationandamortization 84,212 7 ... 89 Question: What is the FY2019 - FY2020 total revenue growth rate for Block (formerly known as Square)? Answer in units of percents and round to one decimal place. Approach the question asked by assuming the standpoint of an investment banking analyst who only has access to the statement of income.
+  A: Here are the key procedures we performed to address this critical audit matter: - We obtained an understanding, evaluated the design, and tested the operating effectiveness of internal controls over t
+
+uabf11cca098f [REASONING] (Financial ratio comparison, factual answer)
+  Q: Question: Did JnJ's net earnings as a percent of sales increase in Q2 of FY2023 compared to Q2 of FY2022?
+  A: Yes, JnJ's net earnings as a percent of sales increased in Q2 of FY2023 compared to Q2 of FY2022. The net earnings as a percent of sales in Q2 of FY2023 was 20.1%, while in Q2 of FY2022 it was 20.0%.
+
+u9b34a3e67c49 [REASONING] (Separation cost computation from given filing)
+  Q: The following pages are from Pfizer_2023Q2_10Q. [Page 40] ITEM 2. MANAGEMENTS DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS GENERAL The following MD&A is intended to assist the reader in understanding our financial condition and results of operations, including an evaluation of the amounts and certainty of cash flows from ...  acquire each selected development program. Flagship and its bioplatform companies will be eligible to receive up to $700 million in milestones and royalties for each successfully commercialized program. 38 Question: How much does Pfizer expect to pay to spin off Upjohn in the future in USD million?
+  A: Based on the provided context, Pfizer expects to incur costs of approximately $700 million in connection with separating Upjohn, of which approximately 90% has been incurred since inception. To determ
+

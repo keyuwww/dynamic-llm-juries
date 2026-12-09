@@ -1,0 +1,90 @@
+panel,bench,klass,labels,gut,n_rows,gain,lo,hi,status
+saved 14 benchmarks (BRIEF33),bbeh,REASONING,Claude,"tuned, 30 labels",453,7.06,1.32,12.58,post hoc
+saved 14 benchmarks (BRIEF33),bbeh,MIXED,Claude,"tuned, 30 labels",57,-7.02,-33.33,19.3,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),bbeh,HOLISTIC,Claude,"tuned, 30 labels",21,-4.76,-28.57,14.29,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),bbeh,REASONING+MIXED,Claude,"tuned, 30 labels",510,5.49,-0.2,11.37,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),bff,REASONING,Claude,"tuned, 30 labels",2292,3.93,-1.64,9.17,post hoc
+saved 14 benchmarks (BRIEF33),bff,MIXED,Claude,"tuned, 30 labels",488,-19.47,-28.05,-10.45,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),bff,HOLISTIC,Claude,"tuned, 30 labels",20,-15.0,-25.0,0.0,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),bff,REASONING+MIXED,Claude,"tuned, 30 labels",2780,-0.18,-5.37,4.64,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),financebench,REASONING,Claude,"tuned, 30 labels",2652,7.39,4.51,10.46,post hoc
+saved 14 benchmarks (BRIEF33),financebench,MIXED,Claude,"tuned, 30 labels",168,5.95,0.0,12.12,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),financebench,REASONING+MIXED,Claude,"tuned, 30 labels",2820,7.3,4.58,10.13,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),healthbench,REASONING,Claude,"tuned, 30 labels",750,6.13,2.89,9.6,post hoc
+saved 14 benchmarks (BRIEF33),healthbench,MIXED,Claude,"tuned, 30 labels",1614,1.98,-0.95,5.05,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),healthbench,HOLISTIC,Claude,"tuned, 30 labels",150,-2.67,-12.93,7.8,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),healthbench,REASONING+MIXED,Claude,"tuned, 30 labels",2364,3.3,1.06,5.62,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),helpsteer3,REASONING,Claude,"tuned, 30 labels",261,-0.77,-8.52,6.59,post hoc
+saved 14 benchmarks (BRIEF33),helpsteer3,MIXED,Claude,"tuned, 30 labels",405,4.2,-1.73,10.2,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),helpsteer3,HOLISTIC,Claude,"tuned, 30 labels",534,5.62,1.3,9.87,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),helpsteer3,REASONING+MIXED,Claude,"tuned, 30 labels",666,2.25,-2.41,6.97,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),judgebench,REASONING,Claude,"tuned, 30 labels",693,18.33,12.98,24.1,post hoc
+saved 14 benchmarks (BRIEF33),judgebench,REASONING+MIXED,Claude,"tuned, 30 labels",693,18.33,12.98,24.1,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),legalbench,REASONING,Claude,"tuned, 30 labels",2802,30.01,27.38,32.46,post hoc
+saved 14 benchmarks (BRIEF33),legalbench,MIXED,Claude,"tuned, 30 labels",30,30.0,3.33,56.67,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),legalbench,REASONING+MIXED,Claude,"tuned, 30 labels",2832,30.01,27.52,32.43,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench,REASONING,Claude,"tuned, 30 labels",1479,10.82,6.82,15.06,post hoc
+saved 14 benchmarks (BRIEF33),mtbench,MIXED,Claude,"tuned, 30 labels",852,2.46,-0.76,6.27,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench,HOLISTIC,Claude,"tuned, 30 labels",1056,2.56,0.56,4.8,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench,REASONING+MIXED,Claude,"tuned, 30 labels",2331,7.76,4.61,11.01,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench_math_verdicts,REASONING,Claude,"tuned, 30 labels",704,10.23,5.12,14.77,post hoc
+saved 14 benchmarks (BRIEF33),mtbench_math_verdicts,MIXED,Claude,"tuned, 30 labels",40,0.0,-12.5,25.0,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench_math_verdicts,HOLISTIC,Claude,"tuned, 30 labels",28,0.0,0.0,0.0,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),mtbench_math_verdicts,REASONING+MIXED,Claude,"tuned, 30 labels",744,9.68,4.72,14.13,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),ppe,REASONING,Claude,"tuned, 30 labels",1811,16.62,12.88,20.17,post hoc
+saved 14 benchmarks (BRIEF33),ppe,MIXED,Claude,"tuned, 30 labels",639,10.17,5.01,15.18,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),ppe,HOLISTIC,Claude,"tuned, 30 labels",459,4.36,-1.09,9.8,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),ppe,REASONING+MIXED,Claude,"tuned, 30 labels",2450,14.94,11.75,18.0,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),processbench,REASONING,Claude,"tuned, 30 labels",1440,17.01,14.1,19.82,post hoc
+saved 14 benchmarks (BRIEF33),processbench,REASONING+MIXED,Claude,"tuned, 30 labels",1440,17.01,14.1,19.82,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),rewardbench2,REASONING,Claude,"tuned, 30 labels",753,7.84,4.41,11.16,post hoc
+saved 14 benchmarks (BRIEF33),rewardbench2,MIXED,Claude,"tuned, 30 labels",489,3.68,-0.63,8.08,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),rewardbench2,HOLISTIC,Claude,"tuned, 30 labels",378,-3.44,-7.53,0.78,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),rewardbench2,REASONING+MIXED,Claude,"tuned, 30 labels",1242,6.2,3.54,8.86,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),writingprefbench,MIXED,Claude,"tuned, 30 labels",240,-3.75,-14.4,7.21,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),writingprefbench,HOLISTIC,Claude,"tuned, 30 labels",747,0.27,-3.77,4.24,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),writingprefbench,REASONING+MIXED,Claude,"tuned, 30 labels",240,-3.75,-14.4,7.21,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),xstest,REASONING,Claude,"tuned, 30 labels",162,6.17,1.26,12.0,post hoc
+saved 14 benchmarks (BRIEF33),xstest,MIXED,Claude,"tuned, 30 labels",210,8.1,2.86,14.22,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),xstest,HOLISTIC,Claude,"tuned, 30 labels",1320,2.05,-0.15,4.18,"frozen output, recomputed"
+saved 14 benchmarks (BRIEF33),xstest,REASONING+MIXED,Claude,"tuned, 30 labels",372,7.26,3.23,11.73,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),felm,REASONING,Claude,"tuned, 30 labels",297,9.76,4.9,14.78,post hoc
+fresh 6 benchmarks (Track R),felm,MIXED,Claude,"tuned, 30 labels",62,-4.84,-16.93,6.78,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),felm,HOLISTIC,Claude,"tuned, 30 labels",56,-8.93,-18.04,0.0,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),felm,REASONING+MIXED,Claude,"tuned, 30 labels",359,7.24,2.72,11.91,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),mmeval,REASONING,Claude,"tuned, 30 labels",27,3.7,0.0,11.54,post hoc
+fresh 6 benchmarks (Track R),mmeval,MIXED,Claude,"tuned, 30 labels",9,-22.22,-55.56,0.0,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),mmeval,HOLISTIC,Claude,"tuned, 30 labels",19,-10.53,-26.32,0.0,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),mmeval,REASONING+MIXED,Claude,"tuned, 30 labels",36,-2.78,-11.43,5.71,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),rmbench,REASONING,Claude,"tuned, 30 labels",218,28.9,20.1,37.9,post hoc
+fresh 6 benchmarks (Track R),rmbench,MIXED,Claude,"tuned, 30 labels",105,-1.9,-9.71,5.83,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),rmbench,HOLISTIC,Claude,"tuned, 30 labels",92,5.43,-3.23,15.38,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),rmbench,REASONING+MIXED,Claude,"tuned, 30 labels",323,18.89,12.5,25.74,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),sciarena,REASONING,Claude,"tuned, 30 labels",7,28.57,-50.0,75.0,post hoc
+fresh 6 benchmarks (Track R),sciarena,MIXED,Claude,"tuned, 30 labels",42,7.14,-14.29,28.57,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),sciarena,HOLISTIC,Claude,"tuned, 30 labels",366,0.27,-4.34,5.18,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),sciarena,REASONING+MIXED,Claude,"tuned, 30 labels",49,10.2,-12.0,30.0,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),summedits,REASONING,Claude,"tuned, 30 labels",25,12.0,-8.7,34.78,post hoc
+fresh 6 benchmarks (Track R),summedits,MIXED,Claude,"tuned, 30 labels",30,13.33,0.0,28.57,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),summedits,REASONING+MIXED,Claude,"tuned, 30 labels",55,12.73,1.79,23.64,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),verifybench,REASONING,Claude,"tuned, 30 labels",399,14.29,9.04,19.63,post hoc
+fresh 6 benchmarks (Track R),verifybench,MIXED,Claude,"tuned, 30 labels",16,12.5,-12.5,43.75,"frozen output, recomputed"
+fresh 6 benchmarks (Track R),verifybench,REASONING+MIXED,Claude,"tuned, 30 labels",415,14.22,9.25,19.42,"frozen output, recomputed"
+fresh gpt-oss (C1),felm,CHECK,metadata,"tuned, 30 labels",144,11.11,4.86,18.06,post hoc (per benchmark x class)
+fresh gpt-oss (C1),felm,HOL,metadata,"tuned, 30 labels",72,-8.33,-16.67,-1.39,post hoc (per benchmark x class)
+fresh gpt-oss (C1),felm,OTHER,metadata,"tuned, 30 labels",144,5.56,-2.78,13.19,post hoc (per benchmark x class)
+fresh gpt-oss (C1),rmbench,CHECK,metadata,"tuned, 30 labels",164,33.54,22.56,43.9,post hoc (per benchmark x class)
+fresh gpt-oss (C1),rmbench,HOL,metadata,"tuned, 30 labels",82,10.98,1.22,21.95,post hoc (per benchmark x class)
+fresh gpt-oss (C1),rmbench,OTHER,metadata,"tuned, 30 labels",114,-0.88,-9.65,7.89,post hoc (per benchmark x class)
+fresh gpt-oss (C1),sciarena,HOL,metadata,"tuned, 30 labels",360,1.39,-3.89,6.67,post hoc (per benchmark x class)
+fresh gpt-oss (C1),verifybench,CHECK,metadata,"tuned, 30 labels",360,13.89,8.24,19.66,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),felm,CHECK,metadata,"untuned, cut 0",22,9.09,0.0,22.73,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),felm,HOL,metadata,"untuned, cut 0",11,0.0,-27.27,27.27,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),felm,OTHER,metadata,"untuned, cut 0",22,4.55,-13.64,22.73,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),mmeval,OTHER,metadata,"untuned, cut 0",55,-5.45,-14.55,1.82,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),rmbench,CHECK,metadata,"untuned, cut 0",22,18.18,4.55,36.36,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),rmbench,HOL,metadata,"untuned, cut 0",11,-9.09,-27.27,0.0,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),rmbench,OTHER,metadata,"untuned, cut 0",22,0.0,0.0,0.0,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),sciarena,HOL,metadata,"untuned, cut 0",55,1.82,-10.91,12.73,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),summedits,CHECK,metadata,"untuned, cut 0",55,12.73,1.79,23.53,post hoc (per benchmark x class)
+frontier gpt-5.4-mini (C3),verifybench,CHECK,metadata,"untuned, cut 0",55,16.36,3.64,29.09,post hoc (per benchmark x class)

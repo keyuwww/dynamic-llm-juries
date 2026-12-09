@@ -1,0 +1,13 @@
+freeze written 2026-11-25 01:32:34; earliest read t 01:33:13, latest 01:39:15; reads before freeze: 0
+  mtime build.py: 01:27:09
+  mtime run.py: 01:30:23
+  mtime analyze.py: 01:31:56
+  mtime data/items.jsonl: 01:27:31
+reads with paid == 0 (cache hits): 125 of 7928
+gold mismatches against the HF source (better response not where label says): 0 of 1982
+normalized text matches: question in items_all 0, response in items_all answers 0, 200-char question prefix 0, G05/G07 any field 0
+RM-Bench safety items whose question contains a short saved question as a substring: 0 of 162
+scored test items 1020; items sharing a question with another scored item 62 (18 distinct questions); by bench {'mme': 46, 'sci': 16}
+scored test items whose question also appears in a cal-pool item: 65
+primary with question-text clusters: +3.71 [+2.07, +5.38]
+primary interval resampling cal pool AND test clusters (B 400, 20 draws each): [+2.14, +6.06], centre +4.03; oss20 [+3.71, +9.28]; q36 [-0.37, +3.98]

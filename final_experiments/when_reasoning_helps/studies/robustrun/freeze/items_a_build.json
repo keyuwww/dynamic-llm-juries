@@ -1,0 +1,100 @@
+{
+ "counts": {
+  "read_x2": {
+   "total": 2563,
+   "smallmath": 330,
+   "se_chk": 1000,
+   "se_hol": 1233
+  },
+  "not_read_se_chk": 530,
+  "x2_pilot": {
+   "se_chk": 100,
+   "se_hol": 124,
+   "smallmath": 61
+  },
+  "x2_pilot_sm_by_level_split": {
+   "cal_L3": 5,
+   "cal_L4": 8,
+   "cal_L5": 8,
+   "cal_L6": 9,
+   "test_L3": 5,
+   "test_L4": 8,
+   "test_L5": 9,
+   "test_L6": 9
+  },
+  "x2_noise": {
+   "se_chk": 100,
+   "se_hol": 123,
+   "smallmath": 33
+  },
+  "x4": {
+   "se_check": 300,
+   "se_hol": 300,
+   "sm": 100
+  },
+  "x4_opus": {
+   "se_check": 120,
+   "se_hol": 120,
+   "sm": 60
+  },
+  "x4_noise": {
+   "se_check": 8,
+   "se_hol": 8,
+   "sm": 4
+  },
+  "x4_pilot": {
+   "se_chk": 8,
+   "se_hol": 12,
+   "smallmath": 10
+  },
+  "x4_philosophy": {
+   "se_hol": 62,
+   "opus": 24
+  },
+  "x4_sites": {
+   "se_check": 51,
+   "se_hol": 48
+  },
+  "x4_se_by_site_class_and_label": {
+   "CHK|CHECK": 204,
+   "CHK|HOL": 25,
+   "HOL|CHECK": 96,
+   "HOL|HOL": 275
+  }
+ },
+ "list_sha256": {
+  "read_x2": "995b9bd19343f8a22858069916d89f2fd8bbe08164f08e61b62b6d35c60e7a37",
+  "x2_pilot": "0478c278ddc86af6dc189c21788672bb4a1bb2bc14ce39c3d47f51ffbea9e4a9",
+  "x2_noise": "c81d8d8b73fc6ec8bb8021e9c6fb70a6b55c9f4538b2e1d5ac7651fb1400ea7d",
+  "x4": "0aa872b5b093e1cb336dc85ef9ae54ba671797a0e432a991604ed2a94d9708c9",
+  "x4_opus": "6f77d439eee54f1a1572fc071b5e6836c8ce80d662395ccdbc3e27c991fbd554",
+  "x4_noise": "cdaf790330fd64ffcf01c03a0210210c839dbdc32c7a002adc98917df04b95d7",
+  "x4_pilot": "ec5bb1e07be048e881635d1b1a94dd2368050af53d9298ce895254b402f798ca"
+ },
+ "inputs": {
+  "overturn/robustrun/X2/se_items.parquet": "8fbf61b33c767b10ae34ce036b0830d019c87d8078832e5d5b57f2da64e5367b",
+  "overturn/robustrun/X2/sm_items.parquet": "42ba987e44c3dd268d580f16c96c260f257a8d4b1b4e2516f9918677f830437c",
+  "overturn/robustrun/X2/labels/B001.jsonl": "9713fd019d14ccc46a8a14cf935bdc012aa82e42233d2bb187ad44ee7329a55c",
+  "overturn/robustrun/X2/labels/B002.jsonl": "fd18214ba06a60aca0498f1ca36cb9c6d417652ac2d940503fbac54eed20a61b",
+  "overturn/robustrun/X2/labels/B003.jsonl": "19aa9994330de1c8744c55f3ca53b2825bccd2c4af497ebc5edd2d27c413eaa1",
+  "overturn/robustrun/X2/labels/B004.jsonl": "00232aa4b8697f58dfb7c47805400b3cb81b266ed1a51cbcd916965fb00b6356",
+  "overturn/robustrun/X2/labels/B005.jsonl": "ac27a45d95a0ac5827fd80364c5de68741c8ad9a8392d363748f84e87efc196f",
+  "overturn/robustrun/X2/labels/B006.jsonl": "2f8cc195f6b5dc7c06532af15192e25ddd9404914f08e018d6e28bfc1268de4e",
+  "overturn/robustrun/X2/labels/B007.jsonl": "e7ff4a7492f996695a279483231e60edd2946fbaafe35efa5e37fe2124cce8c5",
+  "overturn/robustrun/X2/labels/B008.jsonl": "655256148ebf4fe44a2ad0a320a8f96032ae3ce299912e440a86e8ace71e6c80",
+  "overturn/robustrun/X2/labels/B009.jsonl": "845fc244c7abe49821fd446728efd53da2e4d65ba90fbe4df24bdedc689596b0",
+  "overturn/robustrun/X2/labels/B010.jsonl": "9b1cf27a69bc00c94d068a3023eb2d876fb81f02d65280f0bc003af2e6755b82",
+  "overturn/robustrun/X2/labels/B011.jsonl": "b2d6d3d9597da0ad4f2accc27e3cbf3c9c8f323c5ae635fc8dfa6f6ba8f2fb96",
+  "overturn/robustrun/X2/labels/B012.jsonl": "e8fd03c0bf43e5e15d8ba4d80d21945d042f037347eb29fec5e04c4eb49d48d9",
+  "overturn/robustrun/X2/labels/B013.jsonl": "003037482f4fe73dd6676fb87690336568a1662cbe270a534e2de2fa860d2b4e",
+  "overturn/robustrun/X2/labels/B014.jsonl": "29ef47d48b689287abc0671f379c2dc87d00acff5fb3938d18d1aebb677326f8",
+  "overturn/robustrun/X2/labels/B015.jsonl": "c77e2dae3a3476778108cf2547b010237d54ff57ab68e0a7b0e94f7499075716",
+  "overturn/robustrun/X2/labels/B016.jsonl": "43c08dea8d40781bca6cba3289678ec1ec16e67d8ee166173febade8b826bffc",
+  "overturn/robustrun/X2/labels/B017.jsonl": "705758c860b1c24a387b5435e33be5ba21dbd6997e344116330f8a8e223f456d",
+  "overturn/robustrun/X2/labels/B018.jsonl": "1821805352ccb8116ec00aab35a8a173ab1a89708365b478cf6871b800fe135d",
+  "overturn/robustrun/X2/labels/B019.jsonl": "1a8488a6969e266dd942f1eb2cd3c1e422a5fedc35fc672ce735d66be87209e3",
+  "overturn/robustrun/X2/labels/B020.jsonl": "d14732286b133c53f217b79a4d52124aebf8bc2d110d3047437a039a5eeb1612",
+  "overturn/robustrun/X2/labels/B021.jsonl": "3f9041c8d2fa3ec0609e08fb001c1b27226c496ddfb76e67964929693354b32a"
+ },
+ "items_a_csv": "14c43d4762484f41640fde64aaaad5dc78f7e8d5a7a4c651009b99d81f8b7eaf"
+}

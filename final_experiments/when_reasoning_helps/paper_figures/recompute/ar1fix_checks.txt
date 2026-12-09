@@ -1,0 +1,44 @@
+rows: development 26197, new 1770
+
+A. RB2 Precise IF (development), thinking minus tuned gut
+  rows 270, questions 45, tuned gut 56.3, thinking 71.5, gain +15.19 [+8.89, +21.85], labels {'MIXED': 204, 'REASONING': 60, 'HOLISTIC': 6}
+
+B. random routing matched per benchmark x judge (expected value), accuracy minus thinking on every item
+  labels, holistic to gut    judge x benchmark (Track R RANDOM)   labels save 13.23%  random saves 13.23%  labels -0.32 [-0.58, -0.09]  random -0.62 [-0.81, -0.43]  labels minus random +0.29 [+0.09, +0.49]
+  labels, holistic to gut    judge x subset (stricter)            labels save 13.23%  random saves 13.23%  labels -0.32 [-0.58, -0.09]  random -0.44 [-0.64, -0.25]  labels minus random +0.11 [-0.05, +0.28]
+  labels, mixed also to gut  judge x benchmark (Track R RANDOM)   labels save 31.28%  random saves 31.28%  labels -0.63 [-1.10, -0.17]  random -1.57 [-1.91, -1.21]  labels minus random +0.94 [+0.62, +1.25]
+  labels, mixed also to gut  judge x subset (stricter)            labels save 31.28%  random saves 31.28%  labels -0.63 [-1.10, -0.17]  random -1.10 [-1.52, -0.72]  labels minus random +0.47 [+0.24, +0.70]
+
+C. Stage A held-out half: checkable minus holistic by Claude-rated difficulty
+  EASY   checkable rows  4158 holistic rows 1626 (items 542)  checkable +12.48 [+10.56, +14.35]  holistic +2.46 [+0.32, +4.54]  difference +10.02 [+7.16, +12.90]
+  MEDIUM checkable rows  5726 holistic rows  807 (items 269)  checkable +15.11 [+13.27, +17.06]  holistic +3.59 [-0.12, +7.26]  difference +11.51 [+7.36, +15.78]
+  HARD   checkable rows  1620 holistic rows   30 (items 10)  checkable +9.75 [+5.65, +13.76]  holistic +13.33 [-10.00, +36.67]  difference -3.58 [-27.29, +21.37]
+
+D. development, benchmark-resampled difference (checkable minus holistic, row-weighted)
+  +8.71 [+3.50, +15.47] (2000 usable draws of 2000), benchmarks with holistic rows: 10 of 14
+
+E. new set, four benchmarks first public after Jun 2024 (gpt-oss pretraining cutoff): verifybench, sciarena, rmbench, mmeval
+  gpt-oss (oss20 + oss120)               rows  1080 (holistic  394)  checkable +16.62 [+11.91, +21.14]  holistic +1.02 [-3.57, +5.58]  difference +15.60 [+8.92, +22.30]
+  gpt-oss, without sciarena              rows   720 (holistic   80)  checkable +16.88 [+12.50, +21.54]  holistic +6.25 [-3.75, +17.50]  difference +10.63 [-1.25, +21.83]
+  all three judges                       rows  1300 (holistic  477)  checkable +15.07 [+11.19, +19.08]  holistic +0.84 [-3.35, +4.74]  difference +14.23 [+8.66, +20.06]
+  gpt-oss, felm + summedits only (2023)  rows   360 (holistic   48)  checkable +7.05 [+2.24, +12.50]  holistic -8.33 [-16.72, +0.00]  difference +15.38 [+5.44, +26.12]
+
+F. FELM and RM-Bench, gain as a share of the tuned gut's errors (checkable = reasoning + mixed)
+  felm     gut errors checkable 23.1% holistic 30.4%  share of errors fixed: checkable +31.33 [+12.68, +47.87]  holistic -29.41 [-76.92, +0.00]  difference +60.74 [+28.34, +108.97]
+  rmbench  gut errors checkable 30.3% holistic 13.0%  share of errors fixed: checkable +62.24 [+46.24, +75.47]  holistic +41.67 [-50.00, +84.62]  difference +20.58 [-24.82, +112.97]
+
+G. SciArena-Eval split and gold ceiling, MT-Bench Human holistic tuned gut
+  sciarena rows 415 (holistic 366)  checkable +10.20 [-12.00, +30.00]  holistic +0.27 [-4.56, +4.93]  difference +9.93 [-12.50, +29.89]
+    HOLISTIC  rows  366 tuned gut 58.7  thinking 59.0
+    REASONING rows   49 tuned gut 49.0  thinking 59.2
+  mtbench (human votes) holistic rows 1056: tuned gut +80.30 [+76.46, +83.94], thinking +82.86 [+79.43, +86.36]
+  mtbench split: checkable +7.76 [+4.61, +11.01]  holistic +2.56 [+0.50, +4.78]  difference +5.21 [+1.30, +9.22]
+
+H. development, per judge (difference = checkable minus holistic)
+  oss20   checkable +11.24 [+9.88, +12.62]  holistic +0.96 [-1.14, +3.09]  difference +10.28 [+7.67, +12.83]
+  oss120  checkable +12.68 [+11.27, +14.14]  holistic +0.70 [-1.41, +2.84]  difference +11.98 [+9.49, +14.55]
+  q36     checkable +8.87 [+7.66, +10.11]  holistic +3.77 [+1.99, +5.54]  difference +5.10 [+3.08, +7.34]
+
+I. new set, Claude label (checkable = reasoning + mixed) vs metadata class, per row
+  metadata classes: {'CHECK': 822, 'HOL': 591, 'OTHER': 357}
+  rows with a CHECK or HOL metadata class: 1413, agreement 89.7%

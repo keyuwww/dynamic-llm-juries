@@ -1,0 +1,21 @@
+1. development, row-weighted
+  CHECK (R+M) rows  21484 tuned 70.4 reasoned 80.9 gain +10.5 headroom 29.6
+  HOLISTIC rows   4713 tuned 73.9 reasoned 75.7 gain +1.8 headroom 26.1
+2. new set, by benchmark x class
+  felm         HOLISTIC  rows   56 tuned  69.64 reasoned  60.71 gain [-8.93, -18.04, 0.0]
+  felm         REASONING rows  359 tuned  76.88 reasoned  84.12 gain [7.24, 2.72, 11.91]
+  felm         MIXED     rows   62 tuned  82.26 reasoned  77.42 gain [-4.84, -16.93, 6.78]
+  mmeval       HOLISTIC  rows   19 tuned 100.00 reasoned  89.47 gain [-10.53, -26.32, 0.0]
+  mmeval       REASONING rows   36 tuned  88.89 reasoned  86.11 gain [-2.78, -11.43, 5.71]
+  mmeval       MIXED     rows    9 tuned 100.00 reasoned  77.78 gain [-22.22, -55.56, 0.0]
+  rmbench      HOLISTIC  rows   92 tuned  86.96 reasoned  92.39 gain [5.43, -3.23, 15.38]
+  rmbench      REASONING rows  323 tuned  69.66 reasoned  88.54 gain [18.89, 12.5, 25.74]
+  rmbench      MIXED     rows  105 tuned  91.43 reasoned  89.52 gain [-1.9, -9.71, 5.83]
+  sciarena     HOLISTIC  rows  366 tuned  58.74 reasoned  59.02 gain [0.27, -4.34, 5.18]
+  sciarena     REASONING rows   49 tuned  48.98 reasoned  59.18 gain [10.2, -12.0, 30.0]
+  sciarena     MIXED     rows   42 tuned  52.38 reasoned  59.52 gain [7.14, -14.29, 28.57]
+  summedits    REASONING rows   55 tuned  74.55 reasoned  87.27 gain [12.73, 1.79, 23.64]
+  summedits    MIXED     rows   30 tuned  70.00 reasoned  83.33 gain [13.33, 0.0, 28.57]
+  verifybench  REASONING rows  415 tuned  68.67 reasoned  82.89 gain [14.22, 9.25, 19.42]
+  verifybench  MIXED     rows   16 tuned  62.50 reasoned  75.00 gain [12.5, -12.5, 43.75]
+3. RB2 Precise IF rows 270: tuned gut 56.3, thinking 71.5, gain +15.2, share mixed 0.76

@@ -1,0 +1,52 @@
+A. headroom by class and benchmark (tuned gut, reasoned, gain), n rows
+  felm       HOLISTIC  n=  56 gut= 69.6 r= 60.7 gain=[-8.93, -18.04, 0.0]
+  felm       REASONING n= 359 gut= 76.9 r= 84.1 gain=[7.24, 2.72, 11.91]
+  mmeval     HOLISTIC  n=  19 gut=100.0 r= 89.5 gain=[-10.53, -26.32, 0.0]
+  mmeval     REASONING n=  36 gut= 88.9 r= 86.1 gain=[-2.78, -11.43, 5.71]
+  rmbench    HOLISTIC  n=  92 gut= 87.0 r= 92.4 gain=[5.43, -3.23, 15.38]
+  rmbench    REASONING n= 323 gut= 69.7 r= 88.5 gain=[18.89, 12.5, 25.74]
+  sciarena   HOLISTIC  n= 366 gut= 58.7 r= 59.0 gain=[0.27, -4.34, 5.18]
+  sciarena   REASONING n=  49 gut= 49.0 r= 59.2 gain=[10.2, -12.0, 30.0]
+  summedits  REASONING n=  55 gut= 74.5 r= 87.3 gain=[12.73, 1.79, 23.64]
+  verifybench REASONING n= 415 gut= 68.7 r= 82.9 gain=[14.22, 9.25, 19.42]
+  ALL HOLISTIC  n=533 gut=[66.23, 61.06, 71.24] gain=[-0.19, -4.05, 3.75]
+  ALL REASONING n=1237 gut=[71.38, 68.24, 74.53] gain=[12.69, 9.9, 15.69]
+  no SciArena HOLISTIC  n=167 gut=[82.63, 74.85, 89.51] gain=[-1.2, -7.27, 4.76]
+  no SciArena REASONING n=1188 gut=[72.31, 69.05, 75.36] gain=[12.79, 9.77, 15.74]
+B. surface rules (checkable if rule fires)
+  Claude labels: checkable share 0.699, split [12.88, 8.06, 18.01]
+  eq_or_digit        checkable share 0.418, agree 0.696, kappa 0.43, split [14.6, 10.1, 19.78]
+     within felm       n=415 share=0.41 split [10.29, 1.81, 18.87]
+     within mmeval     n=55 share=0.51 split [11.11, -3.7, 25.93]
+     within rmbench    n=415 share=0.45 split [25.92, 14.12, 37.28]
+     within sciarena   n=415 share=0.05 split [-1.52, -18.75, 13.44]
+     within summedits  n=55 share=0.58 split [6.93, -13.64, 27.35]
+     within verifybench n=415 share=0.73 split [5.88, -3.65, 15.01]
+     no SciArena: split [14.31, 9.1, 19.72]  (Claude: [13.99, 7.12, 20.86])
+  eq_only (Sprague)  checkable share 0.138, agree 0.439, kappa 0.13, split [14.02, 6.7, 21.49]
+     within felm       n=415 share=0.03 split [-5.2, -9.41, -0.98]
+     within rmbench    n=415 share=0.23 split [14.23, 0.81, 27.77]
+     within verifybench n=415 share=0.33 split [6.2, -4.86, 17.6]
+     no SciArena: split [11.99, 4.45, 19.93]  (Claude: [13.99, 7.12, 20.86])
+  digit_or_code      checkable share 0.420, agree 0.699, kappa 0.43, split [14.71, 9.72, 19.94]
+     within felm       n=415 share=0.41 split [10.29, 1.81, 18.87]
+     within mmeval     n=55 share=0.51 split [11.11, -3.7, 25.93]
+     within rmbench    n=415 share=0.45 split [26.53, 15.77, 38.0]
+     within sciarena   n=415 share=0.05 split [-1.52, -18.75, 13.44]
+     within summedits  n=55 share=0.64 split [4.29, -15.28, 22.86]
+     within verifybench n=415 share=0.73 split [5.88, -3.65, 15.01]
+     no SciArena: split [14.46, 9.36, 19.76]  (Claude: [13.99, 7.12, 20.86])
+C. routing: rule-holistic to the tuned gut, rest to reasoning (pooled)
+  Claude labels      acc - always-R [0.06, -1.07, 1.18], tokens saved [27.94, 24.18, 31.98], calls saved 30.1%
+  metadata           acc - always-R [-0.45, -1.7, 0.84], tokens saved [31.06, 27.38, 35.17], calls saved 33.4%
+  eq_or_digit        acc - always-R [-1.58, -3.27, 0.06], tokens saved [50.26, 45.82, 55.08], calls saved 58.2%
+  eq_only (Sprague)  acc - always-R [-5.93, -8.1, -3.85], tokens saved [77.29, 73.06, 81.4], calls saved 86.2%
+  digit_or_code      acc - always-R [-1.53, -3.21, 0.11], tokens saved [50.08, 45.68, 54.98], calls saved 58.0%
+D. eq_or_digit router vs random at matched savings (random skips with p = rule's token share per source x judge x bench cell)
+  pooled   n=1770 rule-always [-1.58, -3.27, 0.06] saved [50.26, 45.82, 55.08] rule-random [1.45, 0.46, 2.45]
+  C1 only  n=1440 rule-always [-1.67, -3.54, 0.14] saved [49.54, 44.55, 54.84] rule-random [1.45, 0.32, 2.55]
+  C3 only  n=330 rule-always [-1.21, -4.28, 2.1] saved [55.1, 46.19, 63.93] rule-random [1.43, -0.47, 3.36]
+sources: ['C1', 'C3']
+E. Track R frozen RANDOM (matched within source x judge x benchmark cell) on C1 calls, from ana_routing.csv
+  pooled     RANDOM-ALWAYS [-0.84, -1.85, 0.11] CLAUDE-ALWAYS [0.06, -1.07, 1.18] CLAUDE-RANDOM [0.89, 0.12, 1.67] saved CLAUDE [27.94, 24.18, 31.98] RANDOM [27.94, 24.96, 31.27]
+  source:C1  RANDOM-ALWAYS [-0.96, -2.12, 0.19] CLAUDE-ALWAYS [0.0, -1.25, 1.32] CLAUDE-RANDOM [0.96, 0.05, 1.91] saved CLAUDE [27.62, 23.6, 31.86] RANDOM [27.62, 24.38, 30.89]

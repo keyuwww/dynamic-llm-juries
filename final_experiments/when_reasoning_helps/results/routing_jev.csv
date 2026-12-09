@@ -1,0 +1,5 @@
+rule,tested_on,gain,lo,hi,skipped,unit,status,source
+jev,built,-0.309196,-0.551488,-0.090873,0.09196351,tokens,pre-registered,"overturn/freshroute/JC/out/routing.csv checkroute pooled JEV-ROUTE_minus_ALWAYS-R, tokens_saved_JEV-ROUTE"
+jev_noul30,built,-0.958125,-1.490651,-0.442127,0.33392701,tokens,pre-registered,"overturn/freshroute/JC/out/routing.csv checkroute pooled NOUL-30_minus_ALWAYS-R, tokens_saved_NOUL-30"
+jev,new,0.338983,-0.623672,1.278366,0.18977136,tokens,pre-registered,"overturn/freshroute/JC/out/routing.csv fresh pooled JEV-ROUTE_minus_ALWAYS-R, tokens_saved_JEV-ROUTE"
+jev_noul30,new,-0.338983,-1.903775,1.127412,0.43326596,tokens,pre-registered,"overturn/freshroute/JC/out/routing.csv fresh pooled NOUL-30_minus_ALWAYS-R, tokens_saved_NOUL-30"

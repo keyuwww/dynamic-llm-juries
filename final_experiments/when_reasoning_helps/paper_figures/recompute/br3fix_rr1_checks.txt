@@ -1,0 +1,26 @@
+A. development M2, within benchmark, equal weights, paired bootstrap
+  Claude's 7 benchmarks: ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench', 'xstest']
+    claude  +4.17 [+1.52, +6.98]
+    mock    +1.74 [-0.30, +4.05]
+    det     +5.87 [+1.68, +11.05]
+    claude minus mock (paired) +2.43 [-0.55, +5.67]
+    claude minus det (paired) -1.70 [-7.17, +3.11]
+    Claude M2 SE about 1.39; power for lower bound > 0 at half of Claude's point (2.09): 0.32
+    paired SE of a labeller-minus-regex contrast about 2.62
+  benchmarks qualifying for both Claude and det: ['healthbench', 'helpsteer3', 'mtbench', 'ppe', 'rewardbench2', 'writingprefbench']
+    claude  +4.00 [+0.92, +7.10]
+    mock    +2.63 [+0.18, +5.16]
+    det     +3.87 [+1.44, +6.31]
+    claude minus mock (paired) +1.37 [-2.06, +5.06]
+    claude minus det (paired) +0.13 [-3.16, +3.71]
+    Claude M2 SE about 1.58; power for lower bound > 0 at half of Claude's point (2.00): 0.24
+    paired SE of a labeller-minus-regex contrast about 1.75
+
+B. development, within subset (>= 20 rows per class under Claude's labels, row weights), paired
+  claude  +3.08 [+0.12, +5.89]  over 22 subsets
+  mock    -1.74 [-5.16, +1.64]  over 22 subsets
+  det     +2.07 [-3.37, +7.88]  over 22 subsets
+  claude minus mock (paired) +4.82 [+0.66, +8.89]
+  claude minus det (paired) +1.01 [-5.22, +7.04]
+
+  label shares (two-way HOLISTIC): {'claude': 0.18, 'mock': 0.229, 'det': 0.288}

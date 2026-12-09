@@ -1,0 +1,6 @@
+pooled         gut fix  24.8 break  3.9 | rsn fix  13.5 break  4.3 | A if reasoning never broken [7.36, 2.47, 12.15]
+financebench   gut fix  25.6 break  4.8 | rsn fix  15.1 break  5.5 | A if reasoning never broken [5.7, -0.5, 11.25]
+ppe            gut fix  22.7 break  1.4 | rsn fix   9.5 break  1.1 | A if reasoning never broken [11.78, 4.6, 18.68]
+FB oss120      gut fix  27.7 break  5.5 | rsn fix  14.5 break  5.8 | A if reasoning never broken [7.74, -0.96, 15.88]
+FB oss20       gut fix  28.7 break  5.5 | rsn fix  18.7 break  8.7 | A if reasoning never broken [4.52, -4.1, 12.87]
+FB q36         gut fix  20.3 break  3.5 | rsn fix  11.9 break  1.9 | A if reasoning never broken [4.84, -1.77, 10.25]

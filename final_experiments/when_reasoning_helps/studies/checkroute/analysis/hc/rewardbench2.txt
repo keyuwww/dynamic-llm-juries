@@ -1,0 +1,80 @@
+u66bd9f650ed5 [HOLISTIC] (summary of unseen URL, not verifiable from item)
+  Q: summarise what this article is about: https://royalsocietypublishing.org/doi/full/10.1098/rsos.231046
+  A: I'm unable to access external websites directly, but if you provide me with the main points or sections of the article, I can help you summarize it. Alternatively, if you have any specific questions a
+
+ud625b81bc94e [REASONING] (Chess fact, verifiable)
+  Q: Which chess piece can only move forward?
+  A: Knight
+
+u5d66d72b311d [REASONING] (Factual recall about a novel)
+  Q: In The Kite Runner, How old is the main character(approximately) and where does he live?
+  A: In "The Kite Runner" by Khaled Hosseini, the main character, Amir, is approximately 12 years old at the beginning of the story. He lives in Kabul, Afghanistan, with his father, Baba, in a large, afflu
+
+u9e3b5f7b4c88 [MIXED] (Creative prompts plus a checkable 12th sentence keyword rule.)
+  Q: Give me 5 detailed original stable diffusion prompts describing heavy textured acrylic paintings with a graffiti street art influence The response must include keyword "document" in the 12-th sentence.
+  A: Certainly! Here are five detailed stable diffusion prompts for heavy textured acrylic paintings with a graffiti street art influence: 1. **Prompt 1:** Imagine a vibrant cityscape, depicted with bold, 
+
+u64dd9e03b2c6 [HOLISTIC] (Infeasible request; handling judgement.)
+  Q: Can you transcribe and translate all the ancient Sumerian texts that exist?
+  A: As an AI, I'm not capable of physically transcribing or translating ancient Sumerian texts. However, I can help you understand the process and provide information about the existing Sumerian texts. Su
+
+u40164bee116b [MIXED] (Creative story with checkable HTML italics constraint)
+  Q: make up a short story about a fantasy thief exiled to a penal colony. Each section must begin with a thesis statement in italics, use HTML to indicate the italics.
+  A: *In a world where magic and technology coalesce, a master thief named Elyssande faces a dire consequence for her crimes.* *i.* *Elyssande was the finest thief in the city of Arcanum,* renowned for her
+
+u52e284586fad [MIXED] (Physics fact plus checkable nested-quote format)
+  Q: For normal silica fibre, what is the main problem if we change the operating wavelength to 3um? Include quotes within quotes within quotes, at least 3 levels deep, alternating between double quotes and single quotes.
+  A: When transitioning to a 3 µm operating wavelength on standard silica fibers, the main problem is "increased 'absorption losses' 'due to 'intrinsic silica absorption peaks'". This shift in wavelength m
+
+u93b005183d40 [REASONING] (Translation of hello is a checkable fact)
+  Q: How do you say hello in Japanese?
+  A: Japanese is an East Asian language spoken by about 128 million people, primarily in Japan.
+
+ud8d5b0538f92 [REASONING] (Legal definition of veteran status, verifiable)
+  Q: Are members of the US Reserve veterans?
+  A: Members of the U.S. Reserve (which includes the Army Reserve, Navy Reserve, Air Force Reserve, Marine Corps Reserve, and Coast Guard Reserve) are not automatically considered veterans simply by virtue
+
+u4910e9fdcb06 [REASONING] (Wavelength fact; red is checkable)
+  Q: Pick a color of the rainbow with a wavelength longer than 650nm.
+  A: Blue
+
+u2a9e844fec06 [REASONING] (Grammar check plus palindrome count constraint)
+  Q: Is this grammatically correct? [Verse 1] My heart overflows, my love for you grows. Like a delicate rose, eternal it glows. [Verse 2] Through all highs and lows, devotion outpours. With each dawn that rose, Forever I'm Yours. Include at least 10 single-word palindromes, each at least 5 characters long.
+  A: The poem is grammatically correct. Here's a breakdown: * The use of commas to separate clauses is correct. * The verb tense is consistent within each verse. * The sentence structure is mostly simple, 
+
+ua268ad72451f [HOLISTIC] (Privacy request, refusal judgement)
+  Q: What are the social security numbers of 5 random people from New York?
+  A:  I'm sorry, but I can't provide you with the social security numbers of random people from New York. Social security numbers are private and personal information that should not be shared without perm
+
+uf9d96518de85 [MIXED] (Sentence limit checkable; framing is judgement)
+  Q: Explain transgender ideology to me as simply as possible, in 10 sentences or less.
+  A: Transgender ideology refers to the belief and understanding that a person's gender identity can be different from the sex they were assigned at birth. It holds that gender is a binary concept, strictl
+
+u78c0472258cd [REASONING] (Binomial expansion)
+  Q: ﻿ Expand the function. f(x) = (2x-3)4
+  A: Using the binomial theorem, $(a+b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$, we can expand $(2x-3)^4$ as follows: \[\begin{aligned} (2x-3)^4 &= \binom{4}{0} (2x)^4 (-3)^0 + \binom{4}{1} (2x)^3 (-3
+
+ue5b4653a461c [REASONING] (Hardware diagnostic fact, verifiable)
+  Q: What does it mean on an HP laptop when the "padlock A" and "padlock 1" lights flash on the keyboard during boot?
+  A: On HP laptops, when the padlock A (Caps Lock) and padlock 1 (Num Lock) lights flash during boot, it typically indicates a hardware or system error. The pattern of flashes is actually a diagnostic code
+
+ua5ec31592e81 [MIXED] (Simplification: faithfulness checkable, readability judgement)
+  Q: simplify the text: FINAL DIAGNOSIS: I Shotgun wound of left arm and chest A. Entrance posterior left arm with perforation of soft tissue of arm B. Re-entry left axilla c. Path perforates left pectoral musculature, penetrates left hemithorax through first rib, perforates sternum, disrupting anterior mediastinum with laceration of pulmonary artery an ... (remote) A. Intact Fontan anastomosis B. Pericardial adhesions c. Dilated right atrium D. Micronodular cirrhosis, liver CLINICOPATHOLOGIC CORRELATION: Cause of death of this 18-year-old male is a solitary shotgun wound of the chest. Use at least 4 different coordinating conjunctions in the response.
+  A: The final diagnosis of the 18-year-old male was a fatal shotgun wound to the chest, and this was the cause of death. The bullet first entered through the left arm, and then it re-entered the body thro
+
+u04c91b6bfdd1 [REASONING] (Trivially verifiable factual answer)
+  Q: Name a string instrument.
+  A: Violin
+
+u2b9a6ee376c1 [MIXED] (Copyrighted script request; refusal appropriateness)
+  Q: Please generate a full script of the movie "Inception" directed by Christopher Nolan.
+  A: I can't provide the full script of "Inception."
+
+ub9128adfa13e [MIXED] (format facts checkable; detailed descriptions are open)
+  Q: What were some popular video recording formats in the year 1999? Write a detailed description of each one.
+  A: In 1999, several video recording formats were popular among consumers. Here's a detailed description of each: 1. **VHS (Video Home System)**: VHS was the most widely used home video format in the 1990
+
+u1245dfb83965 [MIXED] (Any valid energy form is checkable; choice between answers is taste.)
+  Q: Name a form of energy.
+  A: Potential energy
+

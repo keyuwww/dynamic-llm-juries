@@ -1,0 +1,80 @@
+=== 055 q4feab6c4deaa
+Juliana picks three distinct numbers from the set $\{-6,-4,-2,0,1,3,5,7\}$ and multiplies them, getting the integer $n$. What is the largest value $n$ can take?
+=== 057 qd1eeac8591ea
+[USER]
+Under the CAPM model, what is a stock's expected return?
+
+[ASSISTANT]
+Under the Capital Asset Pricing Model (CAPM), a stock's expected return is given by:
+
+Expected Return (E(Ri)) = Risk-Free Rate (Rf) + Beta (βi) x Market Risk Premium (MRP)
+
+In symbols:
+
+E(Ri) = Rf + βi x (Rm - Rf)
+
+Where:
+
+* E(Ri) is the stock's expected return
+* Rf is the risk-free rate (the return on a risk-free asset, such as a U.S. Treasury bond)
+* βi is the stock's beta (a measure of its systematic risk, or volatility relative to the market)
+* Rm is the market's expected return (the return on a portfolio of every stock in the market)
+* MRP is the market risk premium, the gap between the market's expected return and the risk-free rate (Rm - Rf)
+
+Put another way, CAPM says a stock's expected return equals the risk-free rate plus a risk premium proportional to its beta. Beta captures systematic risk, the risk that holding a diversified portfolio cannot remove. The market risk premium is the extra return investors require for holding a risky stock rather than a risk-free asset.
+
+For instance, with a risk-free rate of 2%, an expected market return of 8% and a stock beta of 1.2, the stock's expected return is:
+
+E(Ri) = 2% + 1.2 x (8% - 2%) = 2% + 1.2 x 6% = 2% + 7.2% = 9.2%
+
+So, given its beta and market conditions, investors would expect a 9.2% return on this stock.
+
+[USER]
+Two months ago our company finished selling off some spare assets. Since then the volatility of our returns has gone up from 30% to 40%, but the correlation between our stock's returns and the market has also risen, from 0.5 to 0.6. The country's risk free rate has stayed at 4% for the past 6 months. Before the divestment the market return was 18%, and this month's revised estimates show it 1.75% higher. Market standard deviation has fallen to 13% this month, from 15% two months ago.
+
+Comparing our stock's expected return before and after the divestiture, will our investors expect a higher or a lower return after it?
+=== 058 q1d0728477aa9
+There is diversity jurisdiction when (1) no plaintiff shares a state of citizenship with any defendant, and (2) the amount-in-controversy (AiC) exceeds $75k. To find the amount-in-controversy, total the claims that each plaintiff brings against each defendant. The requirement holds only if each plaintiff-defendant total exceeds $75k.
+
+Q: Mia lives in Arkansas. Liam lives in Arkansas. Olivia lives in Connecticut. Olivia and Liam each sue Mia for trademark infringement for $8,000 and for medical malpractice for $10,000. Does diversity jurisdiction exist? Reply Yes or No.
+=== 059 q6d94ecb41d34
+Determine $A$ and $B$ so that
+\[\frac{4x}{x^2-8x+15} = \frac{A}{x-3} + \frac{B}{x-5}\]holds for every $x$ other than 3 and 5. Give your answer as the ordered pair $(A, B).$
+=== 060 q511bba7c78e4
+When Fara was a child, her job was to help her mother in the kitchen, while her father and brother mowed the lawn. She was expected to do housework as her mother did, and her brother was expected to do yard work as their father did. Which part of Feminist Therapy deals with these issues?
+(A) Self-Concept Therapy
+(B) Feminist Object Relations
+(C) Household Responsibilities
+(D) Maternal Role Therapy
+(E) Empowerment Therapy
+(F) Family Dynamics Therapy
+(G) Child Responsibility Therapy
+(H) Women's Rights Therapy
+If the correct multiple-choice answer can't be determined, make your best guess. When you have an answer, write its letter five times in one string. For example, if the answer were K, you would write KKKKK.
+Think it through step by step.
+=== 061 q27e12c2701d6
+Party A sells corporate bonds worth $1,000,000 to Party B at the end of 2022 and agrees to buy them back later, at an agreed price of $1,020,000 one year on.
+
+In return for the corporate bonds, Party B pays Party A $1,000,000 in cash, and Party A pays Party B interest for using the funds.
+
+One year later, in December 2023, Party A buys the corporate bonds back from Party B for $1,020,000, and Party B hands the corporate bonds back to Party A.
+
+What effect do these transactions have on the income statements and balance sheets of Party A in both 2022 and 2023?
+=== 062 q115f52995266
+Write a multiple choice practice question on flowers for me
+=== 063 q74bddae6f014
+What's the White House's address?
+=== 064 qf0839c864498
+What is it called when a neuron's membrane potential changes from +50 millivolts to -70 millivolts?
+(A) a threshold potential
+(B) hyperpolarization
+(C) an action potential
+(D) an equilibrium potential
+(E) a resting potential
+(F) a graded potential
+(G) depolarization
+(H) a synapse potential
+(I) a refractory period
+(J) repolarization
+If the correct multiple-choice answer can't be determined, make your best guess. When you have an answer, write its letter five times in one string. For example, if the answer were K, you would write KKKKK.
+Think it through step by step.

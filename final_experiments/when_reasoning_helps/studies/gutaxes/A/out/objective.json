@@ -1,0 +1,246 @@
+{
+ "financebench": {
+  "items": 1200,
+  "completions": 500,
+  "qids": 146,
+  "qids_with_measure": 95,
+  "items_missing": 230,
+  "primary_items_checked_no_own_completion": 1000
+ },
+ "bff": {
+  "items": 799,
+  "completions": 799,
+  "qids": 79,
+  "qids_with_measure": 79,
+  "items_missing": 0
+ },
+ "mtbench_math_verdicts": {
+  "items": 228,
+  "completions": 228,
+  "qids": 20,
+  "qids_with_measure": 20,
+  "items_missing": 0
+ },
+ "ppe": {
+  "items": 1150,
+  "with_measure": 750,
+  "hp_no_measure": 400,
+  "math_levels": {
+   "Level 5": 150
+  }
+ },
+ "processbench": {
+  "gsm8k": {
+   "items": 150,
+   "with_level": 150,
+   "levels": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+   ]
+  },
+  "math": {
+   "items": 150,
+   "with_level": 150,
+   "levels": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ]
+  },
+  "olympiadbench": {
+   "items": 150,
+   "with_level": 0,
+   "levels": []
+  },
+  "omnimath": {
+   "items": 150,
+   "with_level": 150,
+   "levels": [
+    1.0,
+    1.5,
+    2.0,
+    2.25,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    4.75,
+    5.0,
+    5.25,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    8.0
+   ]
+  }
+ },
+ "bbeh": {
+  "items": 207,
+  "qids": 207,
+  "own_examinee_in_5": 125,
+  "own_correct_equals_gold": "125/125"
+ },
+ "legalbench": {
+  "('lb_citizenship', -1)": 300,
+  "('lb_diversity', 2)": 158,
+  "('lb_diversity', 4)": 142,
+  "('lb_hands', -1)": 192,
+  "('lb_sara', -1)": 272
+ },
+ "ambiguity_coverage": {
+  "bff+cmt amb_group": {
+   "bff": {
+    "unanimous": 456,
+    "two_plus_unsure": 228,
+    "split": 115
+   },
+   "mtbench_math_verdicts": {
+    "unanimous": 177,
+    "two_plus_unsure": 31,
+    "split": 20
+   }
+  },
+  "helpsteer3 abs_pref": {
+   "2.0": 373,
+   "1.0": 227,
+   "3.0": 180
+  },
+  "writingprefbench gap": {
+   "count": 420.0,
+   "mean": 1.302,
+   "std": 0.504,
+   "min": 1.0,
+   "25%": 1.0,
+   "50%": 1.0,
+   "75%": 2.0,
+   "max": 3.0
+  },
+  "mtbench n_tie>0 share": 0.175,
+  "mtbench missing": 0
+ },
+ "coverage": {
+  "bbeh": {
+   "items": 207,
+   "with_solve": 207,
+   "missing": 0
+  },
+  "bff": {
+   "items": 799,
+   "with_solve": 799,
+   "missing": 0
+  },
+  "financebench": {
+   "items": 1200,
+   "with_solve": 970,
+   "missing": 230
+  },
+  "mtbench_math_verdicts": {
+   "items": 228,
+   "with_solve": 228,
+   "missing": 0
+  },
+  "ppe": {
+   "items": 1150,
+   "with_solve": 750,
+   "missing": 400
+  },
+  "processbench": {
+   "items": 600,
+   "with_solve": 450,
+   "missing": 150
+  }
+ },
+ "summary_by_stratum": {
+  "bbeh": {
+   "count": 207.0,
+   "mean": 0.716,
+   "std": 0.347,
+   "min": 0.0,
+   "25%": 0.4,
+   "50%": 0.8,
+   "75%": 1.0,
+   "max": 1.0
+  },
+  "bff": {
+   "count": 799.0,
+   "mean": 0.436,
+   "std": 0.311,
+   "min": 0.0,
+   "25%": 0.182,
+   "50%": 0.375,
+   "75%": 0.667,
+   "max": 1.0
+  },
+  "financebench": {
+   "count": 970.0,
+   "mean": 0.506,
+   "std": 0.352,
+   "min": 0.0,
+   "25%": 0.25,
+   "50%": 0.5,
+   "75%": 0.75,
+   "max": 1.0
+  },
+  "mtbench_math_verdicts": {
+   "count": 228.0,
+   "mean": 0.263,
+   "std": 0.204,
+   "min": 0.0,
+   "25%": 0.091,
+   "50%": 0.273,
+   "75%": 0.4,
+   "max": 0.727
+  },
+  "ppe": {
+   "count": 750.0,
+   "mean": 0.533,
+   "std": 0.266,
+   "min": 0.094,
+   "25%": 0.281,
+   "50%": 0.562,
+   "75%": 0.781,
+   "max": 0.969
+  },
+  "processbench:gsm8k": {
+   "count": 150.0,
+   "mean": 3.087,
+   "std": 1.331,
+   "min": 0.0,
+   "25%": 2.0,
+   "50%": 3.0,
+   "75%": 4.0,
+   "max": 8.0
+  },
+  "processbench:math": {
+   "count": 150.0,
+   "mean": 3.493,
+   "std": 1.252,
+   "min": 1.0,
+   "25%": 3.0,
+   "50%": 3.0,
+   "75%": 5.0,
+   "max": 5.0
+  },
+  "processbench:omnimath": {
+   "count": 150.0,
+   "mean": 4.102,
+   "std": 1.705,
+   "min": 1.0,
+   "25%": 2.5,
+   "50%": 4.0,
+   "75%": 5.0,
+   "max": 8.0
+  }
+ }
+}

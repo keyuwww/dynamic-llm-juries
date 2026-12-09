@@ -1,0 +1,12 @@
+columns: ['judge', 'uid', 'source', 'qcluster', 'vs_qwen36', 'klass', 'gain']
+judges: {'oss120': 1755, 'q36': 1755, 'oss20': 1670}
+open pooled: checkable 4.607 [2.93, 6.36], holistic 0.386, split 4.221 [1.71, 6.96]
+gpt-oss split mine 3.956 [0.95, 6.93] | frozen 3.956 [0.663, 6.939] | csv 3.956
+gpt-oss rows by class: {'CHECK': 2115, 'HOL': 1310}
+q36 SmallMath gain by side: {'after': 13.52, 'before': 13.319, 'unsure': 14.852} {'after': 112, 'before': 130, 'unsure': 58}
+  q36 before: 13.32 [5.68, 21.16]
+  q36 after: 13.52 [5.75, 21.32]
+  q36 after minus before (post hoc, item bootstrap): +0.20 [-10.16, +11.47]
+test vs_qwen36: {'before': 130, 'after': 112, 'unsure': 58} | X4 math vs_frontier: {'before': 67, 'after': 20, 'unsure': 13}
+earliest test date_lo: 2025-12-01 00:00:00 (gpt-oss weights Aug 5, 2025)
+SmallMath share of open checkable rows: 0.253 | SmallMath share of summed checkable gain: 0.746

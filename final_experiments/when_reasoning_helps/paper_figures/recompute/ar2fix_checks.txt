@@ -1,0 +1,99 @@
+A. C1 fresh cost plane (1,440 rows: oss20 + oss120 on VerifyBench, FELM, RM-Bench, SciArena-Eval)
+  rows 1440  judges ['oss120', 'oss20']  benches ['felm', 'rmbench', 'sciarena', 'verifybench']
+ unit tests against C1/out/results.json (frozen):
+  [ok] s oss20: 0.8005 (frozen 0.8005)
+  [ok] s oss120: 0.7295 (frozen 0.7295)
+  [ok] ALWAYS-MED acc: 78.26 (frozen 78.26)
+  [ok] ALWAYS-LOW acc: 77.92 (frozen 77.92)
+  [ok] tuned gut acc: 68.82 (frozen 68.82)
+  [ok] CONF-CAL@s acc: 70.69 (frozen 70.69)
+  [ok] P2 ALWAYS-LOW - CONF-CAL: 7.22 (frozen 7.22)
+  [ok] P2 lower: 4.64 (frozen 4.64)
+  [ok] RANDOM@s acc: 71.09 (frozen 71.09)
+  [ok] ALWAYS-LOW - RANDOM: 6.82 (frozen 6.82)
+  [ok] ALWAYS-LOW - ALWAYS-MED: -0.35 (frozen -0.35)
+  [ok] ALWAYS-LOW - ALWAYS-MED lower: -2.09 (frozen -2.09)
+  [ok] LADDER - ALWAYS-MED: -1.18 (frozen -1.18)
+  [ok] LADDER - ALWAYS-LOW: -0.83 (frozen -0.83)
+  [ok] CONF-CAL@0.05 - ALWAYS-LOW: 0.0 (frozen 0.0)
+  [ok] CONF-CAL@0.3 - ALWAYS-LOW: -2.64 (frozen -2.64)
+  [ok] CONF-CAL@0.6 - ALWAYS-LOW: -5.63 (frozen -5.63)
+  [ok] CONF-CAL@0.95 - ALWAYS-LOW: -8.19 (frozen -8.19)
+ plane: x = reasoning tokens as % of medium on every item (pooled sums), y = accuracy minus medium on every item
+  medium                       tokens 100.00% [100.00, 100.00]  acc - medium [+0.00, +0.00, +0.00]  (definition)
+  gut_alone                    tokens   0.00% [0.00, 0.00]  acc - medium [-9.44, -12.24, -6.58]  (frozen output)
+  always_low                   tokens  22.51% [21.01, 24.18]  acc - medium [-0.35, -2.09, +1.53]  (frozen secondary (y); x post hoc pooled)
+    low/medium tokens oss20: 20.0%
+    low/medium tokens oss120: 27.1%
+  escalation_at_low_budget     tokens  22.53% [22.53, 22.53]  acc - medium [-7.57, -9.78, -5.27]  (frozen point (P2 70.69 - 78.26); interval post hoc)
+  random_at_low_budget         tokens  22.54% [22.54, 22.54]  acc - medium [-7.17, -9.33, -4.95]  (frozen point (control 71.09 - 78.26); interval post hoc)
+  ladder                       tokens  17.37% [17.37, 17.37]  acc - medium [-1.18, -3.33, +0.97]  (frozen secondary)
+  escalation_curve             tokens 100.00% [100.00, 100.00]  acc - medium [+0.00, +0.00, +0.00]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  94.96% [94.96, 94.96]  acc - medium [-0.35, -0.76, -0.07]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  90.00% [90.00, 90.00]  acc - medium [-0.69, -1.45, -0.07]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  85.09% [85.09, 85.09]  acc - medium [-1.25, -2.15, -0.49]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  80.03% [80.03, 80.03]  acc - medium [-2.08, -3.19, -1.11]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  75.01% [75.01, 75.01]  acc - medium [-2.43, -3.69, -1.25]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  70.06% [70.06, 70.06]  acc - medium [-2.99, -4.38, -1.60]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  64.97% [64.97, 64.97]  acc - medium [-3.82, -5.36, -2.36]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  59.99% [59.99, 59.99]  acc - medium [-4.44, -6.14, -2.79]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  54.94% [54.94, 54.94]  acc - medium [-4.93, -6.67, -3.13]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  50.03% [50.03, 50.03]  acc - medium [-5.42, -7.22, -3.60]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  45.01% [45.01, 45.01]  acc - medium [-6.04, -8.00, -4.17]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  40.01% [40.01, 40.01]  acc - medium [-5.97, -7.98, -4.00]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  35.04% [35.04, 35.04]  acc - medium [-6.18, -8.14, -4.15]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  29.98% [29.98, 29.98]  acc - medium [-6.88, -9.03, -4.72]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  25.05% [25.05, 25.05]  acc - medium [-6.94, -9.17, -4.66]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  20.03% [20.03, 20.03]  acc - medium [-7.71, -9.92, -5.36]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  15.05% [15.05, 15.05]  acc - medium [-7.64, -10.00, -5.20]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens  10.08% [10.08, 10.08]  acc - medium [-8.06, -10.53, -5.46]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens   5.07% [5.07, 5.07]  acc - medium [-8.54, -11.21, -5.90]  (points from frozen curve; intervals post hoc)
+  escalation_curve             tokens   0.00% [0.00, 0.00]  acc - medium [-9.44, -12.24, -6.58]  (definition (skip all = gut))
+  random_curve                 tokens  95.03% [95.03, 95.03]  acc - medium [-0.46, -0.61, -0.31]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  90.03% [90.03, 90.03]  acc - medium [-0.94, -1.23, -0.66]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  85.03% [85.03, 85.03]  acc - medium [-1.39, -1.82, -0.96]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  80.03% [80.03, 80.03]  acc - medium [-1.88, -2.46, -1.30]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  75.03% [75.03, 75.03]  acc - medium [-2.37, -3.09, -1.64]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  70.03% [70.03, 70.03]  acc - medium [-2.83, -3.68, -1.98]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  65.03% [65.03, 65.03]  acc - medium [-3.34, -4.33, -2.33]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  60.03% [60.03, 60.03]  acc - medium [-3.79, -4.93, -2.62]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  55.04% [55.04, 55.04]  acc - medium [-4.25, -5.53, -2.94]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  50.03% [50.03, 50.03]  acc - medium [-4.72, -6.13, -3.27]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  45.03% [45.03, 45.03]  acc - medium [-5.19, -6.74, -3.60]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  40.03% [40.03, 40.03]  acc - medium [-5.65, -7.33, -3.93]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  35.03% [35.03, 35.03]  acc - medium [-6.13, -7.96, -4.25]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  30.03% [30.03, 30.03]  acc - medium [-6.60, -8.56, -4.58]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  25.03% [25.03, 25.03]  acc - medium [-7.07, -9.17, -4.91]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  20.03% [20.03, 20.03]  acc - medium [-7.51, -9.74, -5.21]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  15.03% [15.03, 15.03]  acc - medium [-8.00, -10.37, -5.56]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens  10.03% [10.03, 10.03]  acc - medium [-8.47, -11.01, -5.89]  (post hoc (C1 RANDOM@s rule on a grid))
+  random_curve                 tokens   5.03% [5.03, 5.03]  acc - medium [-8.96, -11.65, -6.24]  (post hoc (C1 RANDOM@s rule on a grid))
+
+B. Track R labels routing on the same 1,440 rows (frozen output, R/out/ana_routing.csv group source:C1)
+  [ok] Track R ALWAYS-R = C1 ALWAYS-MED: 78.26 (frozen 78.26)
+  [ok] Track R TUNED-GUT = C1 tuned gut: 68.82 (frozen 68.82)
+  labels                       tokens  72.38% [68.14, 76.40]  acc - medium [+0.00, -1.25, +1.32]  (frozen output)
+  metadata                     tokens  68.70% [64.32, 72.87]  acc - medium [-0.56, -2.07, +0.91]  (frozen output (not drawn))
+  labels vs always-low at each one's tokens: labels +0.00 at 72.4%, low -0.35 at 22.5%
+
+C. development holistic share of calls by benchmark (checkroute/data/ana_by_bench.csv, frozen output; REASONING includes MIXED)
+  bbeh                     4.0%
+  bff                      0.7%
+  financebench             0.0%
+  healthbench              6.0%
+  helpsteer3              44.5%
+  judgebench               0.0%
+  legalbench               0.0%
+  mtbench                 31.2%
+  mtbench_math_verdicts    3.6%
+  ppe                     15.8%
+  processbench             0.0%
+  rewardbench2            23.3%
+  writingprefbench        75.7%
+  xstest                  78.0%
+  pooled holistic 4713 of 26197 = 18.0%
+  benchmarks under 1% holistic: ['bff', 'financebench', 'judgebench', 'legalbench', 'processbench'], 10585 calls = 40.4%
+  purely checkable (REASONING alone): development 16,252 of 26,197 = 62.0%, new 973 of 1,770 = 55.0% (EVIDENCE E1f)
+
+wrote /Users/isaac.chang/Downloads/llm-juries-research/paper/v2/recompute/ar2fix_cost_plane.csv (48 rows)
+ALL UNIT TESTS PASS

@@ -1,0 +1,21 @@
+panel,row,group,label,series,x,x_lo,x_hi,count,n,net,status,source
+a,1,built,14 we built on,checkable,10.51,9.4,11.7,,21484.0,,pre-registered,recompute/fig_replications.csv [saved 14 benchmarks | all | REASONING+MIXED]
+a,1,built,14 we built on,holistic,1.8,0.51,3.15,,4713.0,,pre-registered,recompute/fig_replications.csv [saved 14 benchmarks | all | HOLISTIC]
+a,2,built,gpt-oss-20b,checkable,11.24,9.88,12.62,,6868.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | oss20 | REASONING+MIXED]
+a,2,built,gpt-oss-20b,holistic,0.96,-1.13,3.19,,1567.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | oss20 | HOLISTIC]
+a,3,built,gpt-oss-120b,checkable,12.68,11.27,14.14,,6868.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | oss120 | REASONING+MIXED]
+a,3,built,gpt-oss-120b,holistic,0.7,-1.39,2.81,,1567.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | oss120 | HOLISTIC]
+a,4,built,Qwen3.6,checkable,8.87,7.66,10.11,,6867.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | q36 | REASONING+MIXED]
+a,4,built,Qwen3.6,holistic,3.77,2.07,5.65,,1567.0,,exploratory,recompute/fig_replications.csv [saved 14 benchmarks | q36 | HOLISTIC]
+a,5,new,6 new,checkable,12.69,9.9,15.69,,1237.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | all | REASONING+MIXED]"
+a,5,new,6 new,holistic,-0.19,-4.05,3.75,,533.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | all | HOLISTIC]"
+a,6,new,gpt-oss-20b (4),checkable,14.23,10.04,18.4,,499.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | oss20 | REASONING+MIXED]"
+a,6,new,gpt-oss-20b (4),holistic,-4.07,-9.55,1.36,,221.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | oss20 | HOLISTIC]"
+a,7,new,gpt-oss-120b (4),checkable,13.03,9.26,16.63,,499.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | oss120 | REASONING+MIXED]"
+a,7,new,gpt-oss-120b (4),holistic,4.07,-1.36,9.46,,221.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | oss120 | HOLISTIC]"
+a,8,new,gpt-5.4-mini (6),checkable,8.79,3.75,13.64,,239.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | gpt-5.4-mini | REASONING+MIXED]"
+a,8,new,gpt-5.4-mini (6),holistic,-1.1,-8.79,6.62,,91.0,,pre-registered,"recompute/fig_replications.csv [fresh 6 benchmarks, Claude labels (Track R) | gpt-5.4-mini | HOLISTIC]"
+b,,checkable,fixed,fixed,18.18,17.35,19.07,"3,905",21484,+10.5,exploratory,recompute/steer_fixbreak.csv [development | checkable | fixed]
+b,,checkable,broken,broken,7.67,7.06,8.34,"1,647",21484,+10.5,exploratory,recompute/steer_fixbreak.csv [development | checkable | broken]
+b,,holistic,fixed,fixed,9.0,7.99,10.01,424,4713,+1.8,exploratory,recompute/steer_fixbreak.csv [development | holistic | fixed]
+b,,holistic,broken,broken,7.19,6.31,8.12,339,4713,+1.8,exploratory,recompute/steer_fixbreak.csv [development | holistic | broken]

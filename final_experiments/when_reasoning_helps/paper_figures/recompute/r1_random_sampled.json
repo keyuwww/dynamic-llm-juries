@@ -1,0 +1,17 @@
+{
+ "draws": 1000,
+ "seed": 20261130,
+ "claude_minus_sampled_random_mean": 0.29,
+ "claude_minus_sampled_random_2_5_97_5": [
+  0.14,
+  0.44
+ ],
+ "share_draws_claude_better": 1.0,
+ "tokens_saved_mean": 13.22,
+ "tokens_saved_2_5_97_5": [
+  12.77,
+  13.66
+ ],
+ "p_global": 13.23,
+ "note": "randomization spread only, no resampling of questions"
+}

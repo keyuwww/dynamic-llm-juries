@@ -1,0 +1,34 @@
+parse check {'n': 4920, 'rsn_mismatch': 0, 'gut_mismatch': 0, 'alias': 0}
+rows 4920 {('oss120', 'orig', 'cal'): 26, ('oss120', 'orig', 'test'): 794, ('oss120', 'twin', 'cal'): 26, ('oss120', 'twin', 'test'): 794, ('oss20', 'orig', 'cal'): 26, ('oss20', 'orig', 'test'): 794, ('oss20', 'twin', 'cal'): 26, ('oss20', 'twin', 'test'): 794, ('q36', 'orig', 'cal'): 26, ('q36', 'orig', 'test'): 794, ('q36', 'twin', 'cal'): 26, ('q36', 'twin', 'test'): 794}
+pilot parse min 0.9878 unparsed all cap hits True
+fixed 52-cal thresholds {'oss120': 11.464, 'oss20': -0.142, 'q36': 1.245} frozen {'oss120': 11.464, 'oss20': -0.1415, 'q36': 1.2447}
+test rows 4764 problems 397
+  X5 Delta                                 mine +0.19 [-2.70, +3.06] 90% [-2.25, +2.62]   frozen +0.20 [-2.70, +3.06] 90% [-2.25, +2.62]  OK
+    p(H0 Delta <= -4) 0.004 | seed 5: +0.19 [-2.57, +2.88]
+  gain orig                                mine +21.14 [+19.09, +23.19] 90% [+19.42, +22.85]   frozen +21.14 [+19.08, +23.19] 90% [+19.41, +22.85]  OK
+  gain twin                                mine +21.34 [+19.26, +23.46] 90% [+19.65, +23.14]   frozen +21.34 [+19.26, +23.46] 90% [+19.64, +23.14]  OK
+  plan-literal 52-cal Delta                mine -1.09 [-4.33, +2.18] 90% [-3.82, +1.64]   frozen -1.09 [-4.33, +2.18] 90% [-3.82, +1.64]  OK
+  per judge oss20                          mine +1.02 [-2.54, +4.40] 90% [-1.87, +3.82]   frozen +1.02 [-2.53, +4.41] 90% [-1.86, +3.83]  OK
+  per judge oss120                         mine +0.42 [-3.24, +4.02] 90% [-2.51, +3.38]   frozen +0.43 [-3.23, +4.02] 90% [-2.50, +3.38]  OK
+  per judge q36                            mine -0.86 [-4.27, +2.50] 90% [-3.70, +1.97]   frozen -0.86 [-4.27, +2.49] 90% [-3.70, +1.97]  OK
+  gut drop tuned                           mine -0.49 [-3.32, +2.33] 90% [-2.90, +1.87]   frozen -0.49 [-3.32, +2.33] 90% [-2.90, +1.87]  OK
+  reasoned drop                            mine -0.29 [-1.09, +0.38] 90% [-0.97, +0.29]   frozen -0.29 [-1.09, +0.38] 90% [-0.97, +0.29]  OK
+  tier 1                                   mine -2.71 [-9.10, +3.85] 90% [-8.01, +2.85]   frozen -2.71 [-9.10, +3.85] 90% [-8.01, +2.86]  DIFF
+  tier 2                                   mine +2.39 [-4.76, +9.17] 90% [-3.53, +8.37]   frozen +2.39 [-4.76, +9.18] 90% [-3.53, +8.38]  DIFF
+  tier 3                                   mine +0.42 [-3.12, +3.79] 90% [-2.51, +3.21]   frozen +0.42 [-3.11, +3.79] 90% [-2.51, +3.21]  OK
+  tiers 1+2                                mine -0.19 [-4.92, +4.73] 90% [-4.25, +3.93]   frozen -0.19 [-4.92, +4.73] 90% [-4.25, +3.93]  OK
+  level 3                                  mine -4.01 [-9.19, +0.99] 90% [-8.45, +0.22]   frozen -4.01 [-9.19, +0.99] 90% [-8.44, +0.23]  DIFF
+  level 4                                  mine +2.68 [-2.57, +7.95] 90% [-1.61, +7.03]   frozen +2.68 [-2.56, +7.95] 90% [-1.61, +7.03]  OK
+  level 5                                  mine +0.41 [-3.93, +4.54] 90% [-3.16, +3.94]   frozen +0.41 [-3.93, +4.54] 90% [-3.16, +3.94]  OK
+  no shared response problems              mine +1.17 [-2.71, +5.07] 90% [-2.11, +4.55]   frozen +1.17 [-2.71, +5.07] 90% [-2.12, +4.55]  OK
+    problems 196
+  without truncated rows                   mine +0.17 [-2.69, +2.98] 90% [-2.25, +2.61]   frozen +0.17 [-2.69, +2.99] 90% [-2.25, +2.61]  OK
+  generator pass rate by arm {'orig': 61.05, 'twin': 57.89} frozen {'orig': 61.05, 'twin': 57.89}
+  difficulty-adjusted                      mine +0.18 [-2.70, +3.05] 90% [-2.24, +2.61]   frozen +0.19 [-2.70, +3.05] 90% [-2.23, +2.62]  OK
+  length-balanced                          mine +0.09 [-2.77, +2.96] 90% [-2.35, +2.52]   frozen +0.10 [-2.77, +2.96] 90% [-2.35, +2.52]  OK
+  q36 minus gpt-oss                        mine -1.58 [-4.59, +1.25] 90% [-4.09, +0.88]   frozen -1.58 [-4.60, +1.25] 90% [-4.09, +0.88]  OK
+  reasoned accuracy by judge x arm {'oss120|orig': np.float64(99.4), 'oss120|twin': np.float64(99.4), 'oss20|orig': np.float64(98.6), 'oss20|twin': np.float64(98.2), 'q36|orig': np.float64(99.9), 'q36|twin': np.float64(99.4)}
+  tuned gut accuracy by judge x arm {'oss120|orig': np.float64(74.8), 'oss120|twin': np.float64(74.3), 'oss20|orig': np.float64(76.8), 'oss20|twin': np.float64(75.4), 'q36|orig': np.float64(82.9), 'q36|twin': np.float64(83.2)}
+  noise floor {'oss120|orig': np.float64(0.988), 'oss120|twin': np.float64(1.0), 'oss20|orig': np.float64(0.975), 'oss20|twin': np.float64(0.975), 'q36|orig': np.float64(1.0), 'q36|twin': np.float64(1.0)}
+  share of problem arms reusing one response (n_c or n_w == 1) 0.324
+  Holm over four {'P1a': 0.001, 'X4': 0.01899, 'X5': np.float64(0.004), 'P1b': 1.0} -> {'P1a': 0.004, 'X5': np.float64(0.012), 'X4': 0.038, 'P1b': 1}

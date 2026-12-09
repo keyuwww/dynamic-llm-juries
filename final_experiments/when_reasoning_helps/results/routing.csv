@@ -1,0 +1,4 @@
+rule,tested_on,gain,lo,hi,skipped,unit,status,source
+claude,new,0.056497,-1.069971,1.17657,0.27940541,tokens,pre-registered,"overturn/freshroute/R/out/ana_routing.csv pooled CLAUDE-ROUTE_minus_ALWAYS, tokens_saved_CLAUDE"
+metadata,new,-0.451977,-1.704618,0.844714,0.31063449,tokens,pre-registered,"overturn/freshroute/R/out/ana_routing.csv pooled METADATA_minus_ALWAYS, tokens_saved_METADATA"
+random,new,-0.837012,-1.852578,0.108532,0.27940541,tokens,pre-registered,"overturn/freshroute/R/out/ana_routing.csv pooled RANDOM_minus_ALWAYS, tokens_saved_RANDOM"

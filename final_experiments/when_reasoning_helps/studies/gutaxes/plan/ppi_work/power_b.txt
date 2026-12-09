@@ -1,0 +1,6 @@
+dev all reads 1278 q 157 gain0 [12.7  8.9 16.9] hw 4.0 tuned 67.8 rsn 80.4 discord 0.236 holistic 0 mixed 54
+dev financebench reads 930 q 41 gain0 [ 9.2  5.1 13.3] hw 4.1 tuned 68.2 rsn 77.4 discord 0.213 holistic 0 mixed 54
+dev ppe reads 348 q 116 gain0 [21.8 15.2 28.7] hw 6.76 tuned 66.7 rsn 88.5 discord 0.299 holistic 0 mixed 0
+conf all reads 2621 q 338 gain0 [10.1  7.1 13.3] hw 3.12 tuned 70.0 rsn 80.1 discord 0.238 holistic 0 mixed 114
+conf financebench reads 1890 q 94 gain0 [ 6.3  2.8 10. ] hw 3.63 tuned 71.5 rsn 77.8 discord 0.207 holistic 0 mixed 114
+conf ppe reads 731 q 244 gain0 [19.8 14.6 25.3] hw 5.35 tuned 66.1 rsn 85.9 discord 0.319 holistic 0 mixed 0

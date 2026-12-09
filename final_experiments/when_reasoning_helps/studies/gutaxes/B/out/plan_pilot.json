@@ -1,0 +1,116 @@
+{
+ "stage": "pilot",
+ "cells": {
+  "oss20__G0": 240,
+  "oss20__G1": 240,
+  "oss20__Gpl": 216,
+  "oss20__R0": 150,
+  "oss20__R1": 150,
+  "oss20__Rpl": 138,
+  "oss120__G0": 240,
+  "oss120__G1": 240,
+  "oss120__Gpl": 216,
+  "oss120__R0": 150,
+  "oss120__R1": 150,
+  "oss120__Rpl": 138,
+  "q36__G0": 240,
+  "q36__G1": 240,
+  "q36__Gpl": 216,
+  "q36__R0": 150,
+  "q36__R1": 150,
+  "q36__Rpl": 138
+ },
+ "blocks": {
+  "oss20__G0": 0,
+  "oss20__G1": 240,
+  "oss20__Gpl": 216,
+  "oss20__R0": 0,
+  "oss20__R1": 150,
+  "oss20__Rpl": 138,
+  "oss120__G0": 0,
+  "oss120__G1": 240,
+  "oss120__Gpl": 216,
+  "oss120__R0": 0,
+  "oss120__R1": 150,
+  "oss120__Rpl": 138,
+  "q36__G0": 0,
+  "q36__G1": 240,
+  "q36__Gpl": 216,
+  "q36__R0": 0,
+  "q36__R1": 150,
+  "q36__Rpl": 138
+ },
+ "hits": {
+  "oss20__G0": 0,
+  "oss20__G1": 0,
+  "oss20__Gpl": 0,
+  "oss20__R0": 0,
+  "oss20__R1": 0,
+  "oss20__Rpl": 0,
+  "oss120__G0": 0,
+  "oss120__G1": 0,
+  "oss120__Gpl": 0,
+  "oss120__R0": 0,
+  "oss120__R1": 0,
+  "oss120__Rpl": 0,
+  "q36__G0": 0,
+  "q36__G1": 0,
+  "q36__Gpl": 0,
+  "q36__R0": 0,
+  "q36__R1": 0,
+  "q36__Rpl": 0
+ },
+ "foreign": {
+  "oss20__G0": 0,
+  "oss20__G1": 0,
+  "oss20__Gpl": 0,
+  "oss20__R0": 0,
+  "oss20__R1": 0,
+  "oss20__Rpl": 0,
+  "oss120__G0": 0,
+  "oss120__G1": 0,
+  "oss120__Gpl": 0,
+  "oss120__R0": 0,
+  "oss120__R1": 0,
+  "oss120__Rpl": 0,
+  "q36__G0": 0,
+  "q36__G1": 0,
+  "q36__Gpl": 0,
+  "q36__R0": 0,
+  "q36__R1": 0,
+  "q36__Rpl": 0
+ },
+ "estimate": {
+  "per_juror": {
+   "oss20": {
+    "reads": 1134,
+    "ledger": 0.4549,
+    "out_tokens": 478360
+   },
+   "oss120": {
+    "reads": 1134,
+    "ledger": 0.7045,
+    "out_tokens": 315618
+   },
+   "q36": {
+    "reads": 1134,
+    "ledger": 2.104,
+    "out_tokens": 1016798
+   }
+  },
+  "ledger": 3.263,
+  "real_central": 4.08,
+  "real_high": 5.07,
+  "real_compute": 1.98,
+  "cold_starts": 2.1,
+  "missing_saved_rows": 0
+ },
+ "g0": [
+  true,
+  "GXB ledger cap $35.00 >= $26.00"
+ ],
+ "freeze": [
+  false,
+  "FREEZE mismatch: ['overturn/gutaxes/B/code/common.py', 'overturn/gutaxes/B/code/run.py', 'overturn/gutaxes/B/code/test_runner.py']"
+ ]
+}

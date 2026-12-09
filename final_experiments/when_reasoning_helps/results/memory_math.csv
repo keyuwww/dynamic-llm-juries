@@ -1,0 +1,2 @@
+key,gain,lo,hi,lo90,verdict,reasoned_min,reasoned_max,n_problems,source
+delta,0.195,-2.698,3.06,-2.247,PASS,98.24,99.87,397,"robustrun/freeze/out_b/results.json x5 (PROTOCOL_B B7, PASS, audit score 2)"

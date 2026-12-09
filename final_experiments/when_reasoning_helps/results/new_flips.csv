@@ -1,0 +1,29 @@
+set,klass,what,n_calls,count,pct,lo,hi,status,source,slice,base
+new,checkable,fixed,1237,214,17.299919,14.676828,19.855513,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/freshroute/R,all,
+new,checkable,broken,1237,57,4.607922,3.277344,5.998638,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/freshroute/R,all,
+new,holistic,fixed,533,44,8.255159,5.791308,10.805985,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/freshroute/R,all,
+new,holistic,broken,533,45,8.442777,5.848781,11.236421,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/freshroute/R,all,
+development,checkable,fixed,21484,3905,18.176317,17.348362,19.068576,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/checkroute,all,
+development,checkable,broken,21484,1647,7.66617,7.05746,8.343232,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/checkroute,all,
+development,holistic,fixed,4713,424,8.996393,7.993475,10.013239,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/checkroute,all,
+development,holistic,broken,4713,339,7.192871,6.306856,8.117229,post hoc count on pre-registered calls,recompute/steer_checks.py on overturn/checkroute,all,
+new,checkable,tuned,1237,,71.38,68.24,74.53,pre-registered,overturn/freshroute/R/out/ana_pooled.csv,all,
+new,checkable,reasoned,1237,,84.07,81.5,86.62,pre-registered,overturn/freshroute/R/out/ana_pooled.csv,all,
+new,checkable,net,1237,,12.69,9.9,15.69,pre-registered,overturn/freshroute/R/out/ana_pooled.csv gain,all,
+new,holistic,tuned,533,,66.23,61.06,71.24,pre-registered,overturn/freshroute/R/out/ana_pooled.csv,all,
+new,holistic,reasoned,533,,66.04,60.75,70.98,pre-registered,overturn/freshroute/R/out/ana_pooled.csv,all,
+new,holistic,net,533,,-0.19,-4.05,3.75,pre-registered,overturn/freshroute/R/out/ana_pooled.csv gain,all,
+new,holistic,fixed,167,9,5.39,1.27,9.94,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R,without SciArena,
+new,holistic,broken,167,11,6.59,2.5,10.65,post hoc count on pre-registered calls,recompute/page_fixbreak_nosci.py on overturn/freshroute/R,without SciArena,
+new,checkable,fix_rate,1237,214,60.451977,54.120798,66.209067,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,354.0
+new,checkable,break_rate,1237,57,6.455266,4.627458,8.369615,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,883.0
+new,checkable,fix_rate,1188,202,61.4,55.25,67.8,post hoc,paper/v2/recompute/sr1fix_rates.csv,without SciArena,329.0
+new,checkable,break_rate,1188,50,5.82,4.09,7.74,post hoc,paper/v2/recompute/sr1fix_rates.csv,without SciArena,859.0
+new,holistic,fix_rate,533,44,24.444444,17.68203,31.290449,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,180.0
+new,holistic,break_rate,533,45,12.747875,8.83056,16.913947,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,353.0
+new,holistic,fix_rate,167,9,31.03,10.71,52.95,post hoc,paper/v2/recompute/sr1fix_rates.csv,without SciArena,29.0
+new,holistic,break_rate,167,11,7.97,3.03,13.18,post hoc,paper/v2/recompute/sr1fix_rates.csv,without SciArena,138.0
+development,checkable,fix_rate,21484,3905,61.302983,59.294241,63.26103,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,6370.0
+development,checkable,break_rate,21484,1647,10.897181,10.054813,11.878058,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,15114.0
+development,holistic,fix_rate,4713,424,34.443542,31.128068,37.522189,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,1231.0
+development,holistic,break_rate,4713,339,9.735784,8.477732,11.047338,post hoc,paper/v2/recompute/sr1fix_rates.csv,all,3482.0

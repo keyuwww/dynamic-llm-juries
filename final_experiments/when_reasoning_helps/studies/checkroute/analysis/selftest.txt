@@ -1,0 +1,12 @@
+(1) CLAUDE == TOPIC when labels copy the topic type: True (uids in both routed and unrouted subsets: 0)
+(2) all REASONING -> ALWAYS-R: True
+(3) all HOLISTIC -> TUNED-GUT: True
+(4) SW1 TOPIC - ALWAYS ours [-2.43, -3.92, -0.97] route.json [-2.43, -3.92, -0.97] equal True
+(4) SW2 TOPIC - ALWAYS ours [-4.61, -6.47, -2.88] route.json [-4.61, -6.47, -2.88] equal True
+(4) SW3 TOPIC - ALWAYS ours [-8.19, -10.13, -6.28] route.json [-8.19, -10.13, -6.28] equal True
+(4) SW4 TOPIC - ALWAYS ours [-3.08, -5.58, -0.66] route.json [-3.08, -5.58, -0.66] equal True
+(4) SW5 TOPIC - ALWAYS ours [0.71, -3.39, 4.82] route.json [0.71, -3.39, 4.82] equal True
+(4) SW6 TOPIC - ALWAYS ours [-3.19, -5.13, -1.25] route.json [-3.19, -5.13, -1.25] equal True
+(5) tuned gut equals K.route TUNED-GUT on B1: True
+(6) random-label smoke run: {'n_test_rows': 26197, 'unlabelled_rows': 0, 'unlabelled_items': 0, 'bars': {'holds': False, 'claude_minus_always': [-3.36, -3.92, -2.86], 'tokens_saved': [34.64, 33.03, 36.28], 'beats_topic': False, 'claude_minus_topic_on_failed': [-0.24, -0.91, 0.43]}}
+SELFTEST PASS

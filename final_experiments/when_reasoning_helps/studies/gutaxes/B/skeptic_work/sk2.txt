@@ -1,0 +1,36 @@
+FB oss120 G1-G0 [22.26, 12.58, 30.67] R1-R0 [8.71, 1.2, 16.18]
+   g_0 errors 109  share gold=1 (false neg) 0.77
+   r_0 errors  68  share gold=1 (false neg) 0.71
+   g_1 errors  40  share gold=1 (false neg) 1.00
+   r_1 errors  41  share gold=1 (false neg) 0.95
+FB oss20 G1-G0 [23.23, 14.38, 31.37] R1-R0 [10.0, -1.97, 20.34]
+   g_0 errors 102  share gold=1 (false neg) 0.65
+   r_0 errors  85  share gold=1 (false neg) 0.65
+   g_1 errors  30  share gold=1 (false neg) 0.87
+   r_1 errors  54  share gold=1 (false neg) 0.94
+FB q36 G1-G0 [16.77, 8.78, 24.03] R1-R0 [10.0, 4.88, 15.51]
+   g_0 errors  87  share gold=1 (false neg) 0.63
+   r_0 errors  54  share gold=1 (false neg) 0.52
+   g_1 errors  35  share gold=1 (false neg) 0.91
+   r_1 errors  23  share gold=1 (false neg) 0.61
+FB all G1-G0 [20.75, 13.11, 27.74] R1-R0 [9.57, 2.41, 16.03]
+   g_0 errors 298  share gold=1 (false neg) 0.69
+   r_0 errors 207  share gold=1 (false neg) 0.63
+   g_1 errors 105  share gold=1 (false neg) 0.93
+   r_1 errors 118  share gold=1 (false neg) 0.88
+lexical rule cut 1.0 cal acc 0.8 dev acc 0.626 n dev 310
+FB overlap tercile low n 310 A [10.65, -2.39, 25.58] G1 87.74 R1 84.52 gold1 0.4
+FB overlap tercile mid n 310 A [8.39, 2.41, 14.53] G1 87.74 R1 88.06 gold1 0.44
+FB overlap tercile high n 310 A [14.52, 5.73, 22.84] G1 90.65 R1 89.35 gold1 0.89
+leave-one-cluster-out A min (np.float64(10.336538461538462), 'SW2:financebench_id_03282') max (np.float64(12.360446570972886), 'SW2:financebench_id_00288')
+FB leave-one-cluster-out A range 9.33 12.14
+                            sum  size
+qcluster                             
+SW2:financebench_id_03282  20.0    30
+SW2:financebench_id_02981  13.0    48
+SW2:financebench_id_04481  10.0    18
+SW2:financebench_id_02419   9.0    30
+SW2:financebench_id_00206   8.0    30
+SW2:financebench_id_01254   7.0    24
+FB total sum 104.0
+FB without top-5 clusters [5.68, 1.39, 9.42]

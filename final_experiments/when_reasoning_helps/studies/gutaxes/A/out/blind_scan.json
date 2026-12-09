@@ -1,0 +1,458 @@
+{
+ "D001": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D002": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D003": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D004": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D005": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D006": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D007": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D008": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D009": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D010": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat PROTOCOL.md; echo ----; wc -l A/batches/D010.jsonl; head -c 1500 A/batches/D010.jsonl; echo; cat labels/D001.md; head -3 labels/D001.jsonl"
+  ]
+ },
+ "D011": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat PROTOCOL.md; wc -l A/batches/D011.jsonl; head -c 1500 A/batches/D011.jsonl; echo; cat labels/D001.md; head -3 labels/D001.jsonl"
+  ]
+ },
+ "D012": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D013": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D014": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D015": {
+  "tool_calls": 8,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D016": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn; cat checkroute/RESULTS.md; echo ----; cat checkroute/PROTOCOL.md; echo ----; head -1 gutaxes/labels/D001.jsonl | python3 -c \"import json,sys; print(list(json.loads(sys.stdin.read()).keys()))\"; ls gutaxes/A gutaxes/labels | head"
+  ]
+ },
+ "D017": {
+  "tool_calls": 17,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes && ls labels; head -c 600 labels/D001.jsonl; echo; cat labels/D001.md; ls tasks | head; ls A A/batches | head -40"
+  ]
+ },
+ "D018": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D019": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D020": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D021": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D022": {
+  "tool_calls": 21,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; wc -l A/batches/D022.jsonl; ls A/batches | wc -l; ls labels; head -c 400 labels/D001.jsonl | python3 -c \"import sys,json;print(list(json.loads(sys.stdin.readline()).keys()))\"; ls tasks | head; wc -c ../checkroute/RESULT"
+  ]
+ },
+ "D023": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D024": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D025": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat PROTOCOL.md; wc -l A/batches/D025.jsonl; head -c 1500 A/batches/D025.jsonl; echo; head -3 labels/D001.jsonl; cat labels/D001.md"
+  ]
+ },
+ "D026": {
+  "tool_calls": 21,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; ls A A/batches | head -30; ls labels | wc -l; ls labels | tail -5; head -c 600 labels/D001.jsonl; echo; cat labels/D001.md; head -c 1500 A/batches/D026.jsonl; echo; ../../../.venv/bin/python -c \"\nimport json;r=[json.loa"
+  ]
+ },
+ "D027": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D028": {
+  "tool_calls": 13,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D029": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D030": {
+  "tool_calls": 17,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D031": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D032": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat tasks/DLD032.md; echo ----; head -3 labels/D001.jsonl; cat labels/D001.md; ls labels | tail -5; ls labels/diff 2>/dev/null | head"
+  ]
+ },
+ "D033": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D034": {
+  "tool_calls": 17,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; sed -n 400,418p PROTOCOL.md; ls A A/batches | head -30; ls A/batches | wc -l; wc -l A/batches/D034.jsonl; ls labels | wc -l; head -3 labels/D001.jsonl; cat labels/D001.md; ls labels/diff 2>/dev/null | head"
+  ]
+ },
+ "D035": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D036": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D037": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; head -c 1500 A/batches/D037.jsonl; echo; ls A A/batches | head -50; ls A/batches | wc -l; head -3 labels/D001.jsonl; cat labels/D001.md; ls labels | wc -l; ls labels/diff 2>/dev/null | head"
+  ]
+ },
+ "D038": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D039": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn; cat checkroute/RESULTS.md; echo ----; cat checkroute/PROTOCOL.md | head -80; echo ----; head -c 600 gutaxes/A/batches/D039.jsonl; echo; python3 -c \"\nimport json;rows=[json.loads(l) for l in open('gutaxes/A/batches/D039.jsonl')]"
+  ]
+ },
+ "D040": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D041": {
+  "tool_calls": 18,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; ls tasks | head; ls tasks | wc -l; ls labels/diff 2>/dev/null | head; ls A; ls A/batches | wc -l; head -c 400 labels/D001.jsonl | python3 -c \"import sys,json; print(list(json.loads(sys.stdin.readline()).keys()))\"; tail "
+  ]
+ },
+ "D042": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; head -3 labels/D001.jsonl; cat labels/D001.md; ls labels | wc -l; ls labels/diff 2>/dev/null | head; head -c 1500 A/batches/D042.jsonl; echo; python3 -c \"\nimport json\nfor l in open('A/batches/D042.jsonl'):\n    d=json.lo"
+  ]
+ },
+ "D043": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D044": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D045": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D046": {
+  "tool_calls": 9,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat PROTOCOL.md; echo ====; head -c 3000 A/batches/D046.jsonl; echo; cat labels/D001.md; head -3 labels/D001.jsonl"
+  ]
+ },
+ "D047": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D048": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; wc -c A/batches/D048.jsonl; head -1 labels/D001.jsonl | python3 -c \"import json,sys; print(list(json.loads(sys.stdin.readline()).keys()))\"; ls labels/diff 2>/dev/null | head -3; python3 -c \"\nimport json\nrows=[json.loads"
+  ]
+ },
+ "D049": {
+  "tool_calls": 19,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; ls A A/batches | head -30; ls A/batches | wc -l; ls labels | wc -l; ls labels/diff 2>/dev/null | head; head -c 1500 labels/D001.jsonl; echo; cat labels/D001.md; cat ../checkroute/RESULTS.md | head -60"
+  ]
+ },
+ "D050": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D051": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D052": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes && head -3 labels/D001.jsonl; tail -15 labels/D001.md; ls labels | wc -l; ls labels/diff 2>/dev/null | head -3; head -c 600 A/batches/D052.jsonl; echo; python3 -c \"\nimport json;L=[json.loads(l) for l in open('A/batches/D"
+  ]
+ },
+ "D053": {
+  "tool_calls": 13,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D054": {
+  "tool_calls": 13,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D055": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D056": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D057": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D058": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D059": {
+  "tool_calls": 13,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D060": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D061": {
+  "tool_calls": 11,
+  "forbidden": [],
+  "other_labels": [
+   "mkdir -p /tmp/d061 && cat > /tmp/d061/lab.py <<HEREDOC\ncd /Users/isaac.chang/Downloads/llm-juries-research/interp_oct17 && python3 /tmp/d061/lab.py && wc -l overturn/gutaxes/labels/D061.jsonl && head -2 overturn/gutaxes/labels/D001.md 2>/de"
+  ]
+ },
+ "D062": {
+  "tool_calls": 18,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; cat ../checkroute/RESULTS.md | head -40; ls labels | wc -l; ls labels | tail -5; head -3 labels/D001.jsonl; cat labels/D001.md; ls A A/batches | head -20; ls A/batches | wc -l"
+  ]
+ },
+ "D063": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D064": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn; wc -c checkroute/RESULTS.md checkroute/PROTOCOL.md; head -c 3000 checkroute/RESULTS.md; echo; echo ----; head -c 2500 checkroute/PROTOCOL.md; echo ----; head -3 gutaxes/labels/D001.jsonl; tail -15 gutaxes/labels/D001.md"
+  ]
+ },
+ "D065": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D066": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes; head -c 600 labels/D001.jsonl; echo; tail -15 labels/D001.md; ls labels | wc -l; ls labels/diff 2>/dev/null | head -3; python3 -c \"\nimport json\nL=[json.loads(l) for l in open('A/batches/D066.jsonl')]\nprint(L[0].keys());"
+  ]
+ },
+ "D067": {
+  "tool_calls": 17,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D068": {
+  "tool_calls": 17,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D069": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D070": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes && cat PROTOCOL.md; echo ----; head -c 3000 A/batches/D070.jsonl; echo; head -3 labels/D001.jsonl; cat labels/D001.md"
+  ]
+ },
+ "D071": {
+  "tool_calls": 13,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D072": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "D073": {
+  "tool_calls": 8,
+  "forbidden": [],
+  "other_labels": [
+   "cd overturn/gutaxes && cat PROTOCOL.md; wc -l A/batches/D073.jsonl; head -c 1500 A/batches/D073.jsonl; echo; head -3 labels/D001.jsonl; cat labels/D001.md"
+  ]
+ },
+ "D074": {
+  "tool_calls": 12,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q01": {
+  "tool_calls": 18,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q02": {
+  "tool_calls": 19,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q03": {
+  "tool_calls": 8,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q04": {
+  "tool_calls": 19,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q05": {
+  "tool_calls": 10,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q06": {
+  "tool_calls": 14,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q07": {
+  "tool_calls": 15,
+  "forbidden": [],
+  "other_labels": []
+ },
+ "Q08": {
+  "tool_calls": 16,
+  "forbidden": [],
+  "other_labels": []
+ }
+}

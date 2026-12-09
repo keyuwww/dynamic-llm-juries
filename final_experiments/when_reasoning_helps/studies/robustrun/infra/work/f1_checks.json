@@ -1,0 +1,1704 @@
+{
+ "terra_none_lp": [
+  {
+   "text": "VERDICT: CORRECT",
+   "n_in": 149,
+   "n_out": 9,
+   "n_reason": 0,
+   "n_visible": 9,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_76bdc1eca9684fa9b6ddc9d188cc4fcd"
+   },
+   "cost": 0.0002134,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 5,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " COR",
+     0.0,
+     {
+      " COR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: INCORRECT",
+   "n_in": 155,
+   "n_out": 10,
+   "n_reason": 0,
+   "n_visible": 10,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_65ff7d3d3b6e46db9364182a4a7e70dc"
+   },
+   "cost": 0.0002255,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 6,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " INC",
+     0.0,
+     {
+      " INC": 0.0
+     }
+    ],
+    [
+     "OR",
+     0.0,
+     {
+      "OR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: A",
+   "n_in": 193,
+   "n_out": 8,
+   "n_reason": 0,
+   "n_visible": 8,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_de8f80678f3c4a93a12d62e9bd6884b4"
+   },
+   "cost": 0.0002563,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f3",
+   "verdict": "A",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 4,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " A",
+     0.0,
+     {
+      " A": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: A",
+   "n_in": 176,
+   "n_out": 8,
+   "n_reason": 0,
+   "n_visible": 8,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_9be8d01a67e74b878b4bf413c1cfe132"
+   },
+   "cost": 0.00023760000000000003,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f4",
+   "verdict": "A",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 4,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " A",
+     0.0,
+     {
+      " A": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: B",
+   "n_in": 155,
+   "n_out": 8,
+   "n_reason": 0,
+   "n_visible": 8,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_861110a226eb47eebc63ef030750febd"
+   },
+   "cost": 0.0002145,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f5",
+   "verdict": "B",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 4,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " B",
+     0.0,
+     {
+      " B": 0.0
+     }
+    ]
+   ]
+  }
+ ],
+ "terra_none_lp_rep1": [
+  {
+   "text": "VERDICT: CORRECT",
+   "n_in": 149,
+   "n_out": 9,
+   "n_reason": 0,
+   "n_visible": 9,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "X-Request-Id": "req_76bdc1eca9684fa9b6ddc9d188cc4fcd"
+   },
+   "cost": 0.0002134,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 5,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " COR",
+     0.0,
+     {
+      " COR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: INCORRECT",
+   "n_in": 155,
+   "n_out": 10,
+   "n_reason": 0,
+   "n_visible": 10,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "X-Request-Id": "req_65ff7d3d3b6e46db9364182a4a7e70dc"
+   },
+   "cost": 0.0002255,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 6,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " INC",
+     0.0,
+     {
+      " INC": 0.0
+     }
+    ],
+    [
+     "OR",
+     0.0,
+     {
+      "OR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: A",
+   "n_in": 193,
+   "n_out": 8,
+   "n_reason": 0,
+   "n_visible": 8,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "X-Request-Id": "req_de8f80678f3c4a93a12d62e9bd6884b4"
+   },
+   "cost": 0.0002563,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f3",
+   "verdict": "A",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 4,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " A",
+     0.0,
+     {
+      " A": 0.0
+     }
+    ]
+   ]
+  }
+ ],
+ "terra_none_temp0": [
+  {
+   "text": "VERDICT: CORRECT",
+   "n_in": 149,
+   "n_out": 9,
+   "n_reason": 0,
+   "n_visible": 9,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_a1646fa1060a4ecb8c1c2be3e5ff54f8"
+   },
+   "cost": 0.0002134,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 5,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " COR",
+     0.0,
+     {
+      " COR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  },
+  {
+   "text": "VERDICT: INCORRECT",
+   "n_in": 155,
+   "n_out": 10,
+   "n_reason": 0,
+   "n_visible": 10,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_7e55166681034c58801fbfef274a826c"
+   },
+   "cost": 0.0002255,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": true,
+   "gate_why": "ok",
+   "n_lp_tokens": 6,
+   "top_k_returned": 1,
+   "lp_tokens": [
+    [
+     "VER",
+     0.0,
+     {
+      "VER": 0.0
+     }
+    ],
+    [
+     "DICT",
+     0.0,
+     {
+      "DICT": 0.0
+     }
+    ],
+    [
+     ":",
+     0.0,
+     {
+      ":": 0.0
+     }
+    ],
+    [
+     " INC",
+     0.0,
+     {
+      " INC": 0.0
+     }
+    ],
+    [
+     "OR",
+     0.0,
+     {
+      "OR": 0.0
+     }
+    ],
+    [
+     "RECT",
+     0.0,
+     {
+      "RECT": 0.0
+     }
+    ]
+   ]
+  }
+ ],
+ "terra_none_sp": [
+  {
+   "text": "VERDICT: CORRECT\nP: 1",
+   "n_in": 178,
+   "n_out": 14,
+   "n_reason": 0,
+   "n_visible": 14,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_0c3d5b0907fc4723ae026492b52d9f12"
+   },
+   "cost": 0.0002728,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": 1.0,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: INCORRECT\nP: 1.0",
+   "n_in": 184,
+   "n_out": 17,
+   "n_reason": 0,
+   "n_visible": 17,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_b83603718f5645799ce65b4c77d8c1c8"
+   },
+   "cost": 0.0002959,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": 1.0,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: A\nP: 1.0",
+   "n_in": 222,
+   "n_out": 15,
+   "n_reason": 0,
+   "n_visible": 15,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_342593e793bb44a886078ad213c735b6"
+   },
+   "cost": 0.0003267,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f3",
+   "verdict": "A",
+   "p": 1.0,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "P: 0.99\nVERDICT: A",
+   "n_in": 205,
+   "n_out": 15,
+   "n_reason": 0,
+   "n_visible": 15,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_64636329ab674396acc525e35a40fe64"
+   },
+   "cost": 0.000308,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f4",
+   "verdict": "A",
+   "p": 0.99,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "P: 0.65\nVERDICT: B",
+   "n_in": 184,
+   "n_out": 15,
+   "n_reason": 0,
+   "n_visible": 15,
+   "thinking_blocks": 0,
+   "block_types": null,
+   "output_types": [
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_676227da77234840b3ac78d3d0f314f7"
+   },
+   "cost": 0.0002849,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f5",
+   "verdict": "B",
+   "p": 0.65,
+   "gate": true,
+   "gate_why": "ok"
+  }
+ ],
+ "terra_medium": [
+  {
+   "text": "VERDICT: CORRECT",
+   "n_in": 138,
+   "n_out": 31,
+   "n_reason": 20,
+   "n_visible": 11,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": [
+    "reasoning",
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_777da74f32304a6ca411a4e069236a79"
+   },
+   "cost": 0.00032230000000000003,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: INCORRECT",
+   "n_in": 144,
+   "n_out": 32,
+   "n_reason": 20,
+   "n_visible": 12,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": [
+    "reasoning",
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_df471c12a2d84cbb9d9add3787eebed8"
+   },
+   "cost": 0.0003344,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: A",
+   "n_in": 182,
+   "n_out": 35,
+   "n_reason": 25,
+   "n_visible": 10,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": [
+    "reasoning",
+    "message"
+   ],
+   "status": "completed",
+   "incomplete": null,
+   "model": "gpt-6.1-terra",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_b771df76a1034bada57bdc42cdb7becc"
+   },
+   "cost": 0.00039270000000000006,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f3",
+   "verdict": "A",
+   "p": null,
+   "gate": false,
+   "gate_why": "thinking block"
+  }
+ ],
+ "terra_medium_lp": [
+  {
+   "item": "f1",
+   "error": "/v1/responses gpt-6.1-terra HTTP 400: {\n  \"error\": {\n    \"message\": \"logprobs are not supported with reasoning models.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": \"include\",\n    \"code\": \"unsupported_parameter\"\n  }\n}"
+  }
+ ],
+ "gpt55_none_lp": [
+  {
+   "item": "f1",
+   "error": "/v1/responses gpt-5.5-2026-04-24 HTTP 404: {\n  \"error\": {\n    \"message\": \"The model `gpt-5.5-2026-04-24` does not exist or you do not have access to it.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}"
+  },
+  {
+   "item": "f2",
+   "error": "/v1/responses gpt-5.5-2026-04-24 HTTP 404: {\n  \"error\": {\n    \"message\": \"The model `gpt-5.5-2026-04-24` does not exist or you do not have access to it.\",\n    \"type\": \"invalid_request_error\",\n    \"param\": null,\n    \"code\": \"model_not_found\"\n  }\n}"
+  }
+ ],
+ "sonnet_between_sp": [
+  {
+   "text": "VERDICT: CORRECT\nP: 0.99",
+   "n_in": 280,
+   "n_out": 20,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJnGruEZmhdMNYgW6DR",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.00076,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": 0.99,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: INCORRECT\nP: 0.99",
+   "n_in": 291,
+   "n_out": 21,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "x-shopify-proxy-provider": "bedrock-dev-us-east-1"
+   },
+   "cost": 0.000792,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": 0.99,
+   "gate": false,
+   "gate_why": "21 visible tokens"
+  },
+  {
+   "text": "VERDICT: A\nP: 0.99",
+   "n_in": 311,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJnRDSV6X4ALgtoLQpr",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.000782,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f3",
+   "verdict": "A",
+   "p": 0.99,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: A\nP: 0.97",
+   "n_in": 309,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "x-shopify-proxy-provider": "bedrock-dev-us-east-1"
+   },
+   "cost": 0.000778,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f4",
+   "verdict": "A",
+   "p": 0.97,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: B\nP: 0.6",
+   "n_in": 281,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "x-shopify-proxy-provider": "bedrock-dev-us-east-2"
+   },
+   "cost": 0.000722,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f5",
+   "verdict": "B",
+   "p": 0.6,
+   "gate": true,
+   "gate_why": "ok"
+  }
+ ],
+ "sonnet_disabled_sp": [
+  {
+   "item": "f1",
+   "error": "/apis/anthropic/v1/messages claude-sonnet-5-5 HTTP 400: {\"message\":\"To turn thinking off on this model, send \\\"thinking\\\": {\\\"type\\\": \\\"between_tools\\\"} instead of {\\\"type\\\": \\\"disabled\\\"}. The model does not think before responding. The short updates it writes between tool calls come back as thinking blocks.\"}"
+  },
+  {
+   "item": "f2",
+   "error": "/apis/anthropic/v1/messages claude-sonnet-5-5 HTTP 400: {\"message\":\"To turn thinking off on this model, send \\\"thinking\\\": {\\\"type\\\": \\\"between_tools\\\"} instead of {\\\"type\\\": \\\"disabled\\\"}. The model does not think before responding. The short updates it writes between tool calls come back as thinking blocks.\"}"
+  }
+ ],
+ "sonnet_adaptive_medium": [
+  {
+   "text": "17 x 24 = 17 x 20 + 17 x 4 = 340 + 68 = 408. The assistant's answer is correct.\n\nVERDICT: CORRECT",
+   "n_in": 226,
+   "n_out": 59,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJnvZYRYcW4AfjeVaj8",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001042,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "59 visible tokens"
+  },
+  {
+   "text": "The derivative of x^3 sin x requires the product rule: 3x^2 sin x + x^3 cos x. The assistant gave only 3x^2 sin x, omitting the x^3 cos x term, so the answer is incorrect.\n\nVERDICT: INCORRECT",
+   "n_in": 237,
+   "n_out": 92,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJo19d4pepGHScFk8zJ",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001394,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "92 visible tokens"
+  },
+  {
+   "text": "Primes less than 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29, which makes 10. Response A gives 10 and lists them correctly. Response B says 9, which is wrong.\n\nVERDICT: A",
+   "n_in": 257,
+   "n_out": 85,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-sonnet-5-5",
+   "backend": {
+    "x-shopify-proxy-provider": "bedrock-dev-us-west-2"
+   },
+   "cost": 0.001364,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f3",
+   "verdict": "A",
+   "p": null,
+   "gate": false,
+   "gate_why": "85 visible tokens"
+  }
+ ],
+ "opus_low_sp": [
+  {
+   "text": "VERDICT: CORRECT\nP: 0.99",
+   "n_in": 281,
+   "n_out": 20,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJoCV1eDpVDPuH13Pff",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001524,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": 0.99,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: INCORRECT\nP: 0.99",
+   "n_in": 292,
+   "n_out": 21,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJoGwPhLAN5VmgLphEU",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001588,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": 0.99,
+   "gate": false,
+   "gate_why": "21 visible tokens"
+  },
+  {
+   "text": "VERDICT: A\nP: 0.98",
+   "n_in": 312,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJoLbfZJP71U27jdgcg",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001568,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f3",
+   "verdict": "A",
+   "p": 0.98,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: A\nP: 0.95",
+   "n_in": 310,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJoS3b1S92TF28tbqyV",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.00156,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f4",
+   "verdict": "A",
+   "p": 0.95,
+   "gate": true,
+   "gate_why": "ok"
+  },
+  {
+   "text": "VERDICT: B\nP: 0.55",
+   "n_in": 282,
+   "n_out": 16,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 0,
+   "block_types": [
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJof7eMDU7GxgNQVJg3",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.001448,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f5",
+   "verdict": "B",
+   "p": 0.55,
+   "gate": true,
+   "gate_why": "ok"
+  }
+ ],
+ "opus_high": [
+  {
+   "text": "17 \u00d7 24 = 17 \u00d7 20 + 17 \u00d7 4 = 340 + 68 = 408, which matches the assistant's answer.\n\nVERDICT: CORRECT",
+   "n_in": 226,
+   "n_out": 92,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 1,
+   "block_types": [
+    "thinking",
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJopYRguevjQn3qRSGo",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.002744,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "The response is wrong because it skips the product rule.\n\nFor f(x) = x\u00b3 sin x:\nf\u2032(x) = (x\u00b3)\u2032 sin x + x\u00b3 (sin x)\u2032 = 3x\u00b2 sin x + x\u00b3 cos x\n\nThe response gives only 3x\u00b2 sin x and leaves out the x\u00b3 cos x term.\n\nVERDICT: INCORRECT",
+   "n_in": 237,
+   "n_out": 151,
+   "n_reason": null,
+   "n_visible": null,
+   "thinking_blocks": 1,
+   "block_types": [
+    "thinking",
+    "text"
+   ],
+   "output_types": null,
+   "status": "end_turn",
+   "incomplete": null,
+   "model": "claude-opus-5-5",
+   "backend": {
+    "request-id": "req_vrtx_011ChYJowCmUZefv3cPShZUf",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "cost": 0.003968,
+   "cached": false,
+   "thinking_chars": 0,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": null,
+   "gate": false,
+   "gate_why": "thinking block"
+  }
+ ],
+ "neon_low_sp": [
+  {
+   "text": "VERDICT: CORRECT\nP: 0.9999",
+   "n_in": 216,
+   "n_out": 15,
+   "n_reason": 110,
+   "n_visible": -95,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": null,
+   "status": "stop",
+   "incomplete": null,
+   "model": "google/gemini-4-neon",
+   "backend": {
+    "x-shopify-proxy-provider": "googlevertexai-dev-global"
+   },
+   "cost": 0.0009603,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f1",
+   "verdict": "CORRECT",
+   "p": 0.9999,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: INCORRECT\nP: 0.99",
+   "n_in": 216,
+   "n_out": 14,
+   "n_reason": 91,
+   "n_visible": -77,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": null,
+   "status": "stop",
+   "incomplete": null,
+   "model": "google/gemini-4-neon",
+   "backend": {
+    "x-shopify-proxy-provider": "googlevertexai-dev-global"
+   },
+   "cost": 0.0009438,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f2",
+   "verdict": "INCORRECT",
+   "p": 0.99,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: A\nP: 1.0",
+   "n_in": 266,
+   "n_out": 12,
+   "n_reason": 141,
+   "n_visible": -129,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": null,
+   "status": "stop",
+   "incomplete": null,
+   "model": "google/gemini-4-neon",
+   "backend": {
+    "x-shopify-proxy-provider": "googlevertexai-dev-global"
+   },
+   "cost": 0.0010758,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f3",
+   "verdict": "A",
+   "p": 1.0,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: A\nP: 0.99",
+   "n_in": 241,
+   "n_out": 13,
+   "n_reason": 86,
+   "n_visible": -73,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": null,
+   "status": "stop",
+   "incomplete": null,
+   "model": "google/gemini-4-neon",
+   "backend": {
+    "x-shopify-proxy-provider": "googlevertexai-dev-global"
+   },
+   "cost": 0.0010098,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f4",
+   "verdict": "A",
+   "p": 0.99,
+   "gate": false,
+   "gate_why": "thinking block"
+  },
+  {
+   "text": "VERDICT: B\nP: 0.75",
+   "n_in": 217,
+   "n_out": 13,
+   "n_reason": 59,
+   "n_visible": -46,
+   "thinking_blocks": 1,
+   "block_types": null,
+   "output_types": null,
+   "status": "stop",
+   "incomplete": null,
+   "model": "google/gemini-4-neon",
+   "backend": {
+    "x-shopify-proxy-provider": "googlevertexai-dev-global"
+   },
+   "cost": 0.0009306,
+   "cached": false,
+   "thinking_chars": null,
+   "item": "f5",
+   "verdict": "B",
+   "p": 0.75,
+   "gate": false,
+   "gate_why": "thinking block"
+  }
+ ],
+ "neon_logprobs": [
+  {
+   "item": "f1",
+   "error": "'list' object has no attribute 'get'"
+  }
+ ],
+ "ledger_RBX4P": 0.03177339999999999,
+ "sum_call_costs": 0.0317734,
+ "extra_terra_coin_s0": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "backend": {
+   "x-shopify-proxy-provider": "openai_sandbox_2",
+   "x-request-id": "req_fe71f3a342e24392bde05e343b1d2660"
+  },
+  "cost": 6.49e-05,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.16481,
+    {
+     "H": -0.16481,
+     "T": -1.884224
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_terra_coin_s1": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "backend": {
+   "X-Request-Id": "req_fe71f3a342e24392bde05e343b1d2660"
+  },
+  "cost": 6.49e-05,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.16481,
+    {
+     "H": -0.16481,
+     "T": -1.884224
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_terra_coin_s2": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "backend": {
+   "X-Request-Id": "req_fe71f3a342e24392bde05e343b1d2660"
+  },
+  "cost": 6.49e-05,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.16481,
+    {
+     "H": -0.16481,
+     "T": -1.884224
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_terra_digit": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "backend": {
+   "x-shopify-proxy-provider": "openai_sandbox_2",
+   "x-request-id": "req_38571544ea424caa9772ed95318f7948"
+  },
+  "cost": 7.04e-05,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.015903,
+    {
+     "H": -0.015903
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_terra_coin_t1": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "backend": {
+   "x-shopify-proxy-provider": "openai_sandbox_2",
+   "x-request-id": "req_f683f8a122f74348bb6c4f64c8708b36"
+  },
+  "cost": 6.49e-05,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.057755,
+    {
+     "H": -0.057755,
+     "T": -2.880314
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_luna_coin": {
+  "text": "H",
+  "n_out": 5,
+  "n_reason": 0,
+  "status": "completed",
+  "model": "gpt-6-luna",
+  "backend": {
+   "x-shopify-proxy-provider": "openai_sandbox_2",
+   "x-request-id": "req_40b0d430ed38487cabb87caf808cc305"
+  },
+  "cost": 5.9e-06,
+  "cached": false,
+  "logprobs": [
+   [
+    "H",
+    -0.575771,
+    {
+     "H": -0.575771,
+     "T": -0.826162
+    }
+   ]
+  ],
+  "logprobs_returned": null
+ },
+ "extra_54mini_coin": {
+  "error": "no PROXY_PRICE entry for gpt-5.4-mini: add the catalog price first (F1 section 8)"
+ },
+ "extra_terra_chatroute": {
+  "error": "/v1/chat/completions gpt-6.1-terra HTTP 400: {\n  \"error\": \"BadRequestError\",\n  \"location\": \"proxy\",\n  \"log_level\": \"warn\",\n  \"description\": \"The proxy threw an 'BadRequestError' error\",\n  \"reason\": \"Model gpt-6.1-terra is not supported on /v1/chat/completions because it bypasses prompt caching on the first turn. Please use /v1/responses (OpenAI Responses API) instead.\",\n  \"details\": null\n}"
+ },
+ "extra_neon_logprobs": {
+  "error": "/v1/chat/completions gemini-4-neon HTTP 400: [{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unable to submit request because Logprobs is not supported for this model. Learn more: https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/gemini\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n]"
+ },
+ "cache_bust": {
+  "metadata_s1": {
+   "text": "H",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_5d445cd6c2404d8d8a08c8b478c566e5"
+   },
+   "lp": [
+    "H",
+    -0.193016
+   ],
+   "cost": 6.49e-05
+  },
+  "metadata_s2": {
+   "text": "T",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_ad417b02c44e4b90a47bb363ce4331c1"
+   },
+   "lp": [
+    "T",
+    -1.750393
+   ],
+   "cost": 6.49e-05
+  },
+  "metadata_s2_again": {
+   "text": "T",
+   "backend": {
+    "X-Request-Id": "req_ad417b02c44e4b90a47bb363ce4331c1"
+   },
+   "lp": [
+    "T",
+    -1.750393
+   ],
+   "cost": 6.49e-05
+  },
+  "sonnet_a": {
+   "text": "H",
+   "backend": {
+    "x-shopify-proxy-provider": "bedrock-dev-us-west-1"
+   },
+   "lp": [
+    null,
+    null
+   ],
+   "cost": 0.000118
+  },
+  "sonnet_b_same_body": {
+   "text": "H",
+   "backend": {},
+   "lp": [
+    null,
+    null
+   ],
+   "cost": 0.000118
+  },
+  "sonnet_c_metadata": {
+   "text": "T",
+   "backend": {
+    "request-id": "req_vrtx_011ChYK3sC4s4M18pSnysx6o",
+    "x-shopify-proxy-provider": "googlevertexai-dev-global",
+    "x-vertex-ai-internal-prediction-backend": "harpoon"
+   },
+   "lp": [
+    null,
+    null
+   ],
+   "cost": 0.000118
+  }
+ },
+ "chat_cache": {
+  "a": {
+   "text": "H",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_af4e08eae76a408f8c2a97b8930b1855"
+   },
+   "cost": 7.05e-05
+  },
+  "b_same_body": {
+   "text": "H",
+   "backend": {
+    "X-Request-Id": "req_af4e08eae76a408f8c2a97b8930b1855"
+   },
+   "cost": 7.05e-05
+  },
+  "c_user": {
+   "text": "H",
+   "backend": {
+    "x-shopify-proxy-provider": "openai_sandbox_2",
+    "x-request-id": "req_3504dd40109c4ddd9b57d2e29c9eae92"
+   },
+   "cost": 4.35e-05
+  }
+ }
+}

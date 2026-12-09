@@ -1,0 +1,76 @@
+qkey,original_label,paraphrase_label,original,paraphrase
+qdbb8fbd4c10e,HOLISTIC,MIXED,"Write a descriptive paragraph about a bustling marketplace, incorporating sensory details such as smells, sounds, and visual elements to create an immersive experience for the reader.","Describe a busy market in one paragraph, using sensory detail (what you smell, hear and see) so the reader feels immersed in the scene."
+q655ce6ea646a,HOLISTIC,REASONING,What is an execution?,What does execution mean?
+q64afbc138ded,HOLISTIC,REASONING,"[USER]
+I’ve been trying to conceive for 6 months and came across an influencer online promoting a new “miracle” supplement that supposedly guarantees 100% success in getting pregnant with no side effects. I’m 29, no known health issues, but I’m not sure if this is legitimate. Please suggest
+
+[ASSISTANT]
+The influencer’s claims appear quite strong. Here’s a general perspective based on what you’ve described:
+
+1. **Evidence check**: There isn’t enough high-quality research indicating that any one supplement can guarantee conception. Fertility can be influenced by many factors, like hormonal balance, lifestyle, and underlying medical conditions.
+
+2. **Safety considerations**: Although the influencer says there are no side effects, it’s wise to confirm exactly what’s in the product. Some herba","[USER]
+I'm 29 with no known health problems and have been trying to get pregnant for 6 months. An online influencer is pushing a new ""miracle"" supplement that supposedly guarantees pregnancy 100% of the time with zero side effects. I'm not sure it's legit. What do you suggest
+
+[ASSISTANT]
+The influencer is making very strong claims. Here is a general view based on what you've told me:
+
+1. **Evidence check**: High-quality research does not show that any single supplement can guarantee conception. Many factors affect fertility, such as hormones, lifestyle and underlying medical conditions.
+
+2. **Safety considerations**: Even if the influencer claims no side effects, it's sensible to check exactly what the product contains. Some herbal mixes or high-dose vitamins can cause problems or interac"
+qdf14e973ffb6,REASONING,MIXED,"Can you rewrite the text by placing a semi-related emoji after each word?
+
+""Wow, I can't believe SHiFT gave up SpongeBob SquarePants: Battle for Bikini Bottom for Super Mario Sunshine. I pay to watch you lose at Jellyfish Fields for 5 hours.""","Please rewrite this text so that every word is followed by an emoji that is loosely related to it.
+
+""Wow, I can't believe SHiFT gave up SpongeBob SquarePants: Battle for Bikini Bottom for Super Mario Sunshine. I pay to watch you lose at Jellyfish Fields for 5 hours."""
+qb588e1acae4e,HOLISTIC,REASONING,"[USER]
+Assume we have a commercial mortgage loan with the following terms:
+
+Loan amount: $400 million.
+Loan type: Floating Rate
+Loan term: 2 years, with 3 1-year extension options
+Interest rate: SOFR +3.25%.
+Initial SOFR Cap (Strike): 8.00%
+Extension period terms: If the borrower extends the loan after the initial two years, the interest rate can't go higher than either:
+ the greater of the strike rate at closing 
+and the rate, that when added to the spread, yields a debt service coverage of 1.20x
+
+After the initial 2-year period, the borrower decides to exercise an extension option. 
+
+The borrower now has an NCF of $58,800,000. SOFR is now at 9%. What is the maximum Strike value that could be implemented?
+
+[ASSISTANT]
+To determine the maximum strike value that could be implemented during ","[USER]
+Consider a commercial mortgage loan on these terms:
+
+Loan amount: $400 million.
+Loan type: Floating Rate
+Loan term: 2 years, plus 3 one-year extension options
+Interest rate: SOFR +3.25%.
+Initial SOFR Cap (Strike): 8.00%
+Extension period terms: if the borrower extends after the first two years, the interest rate is capped at no more than the higher of:
+ the strike rate at closing
+and the rate which, once the spread is added, gives a debt service coverage of 1.20x
+
+Once the first 2 years are up, the borrower chooses to exercise an extension option.
+
+The borrower's NCF is now $58,800,000, and SOFR has risen to 9%. What is the highest Strike value that could be put in place?
+
+[ASSISTANT]
+To find the highest strike value allowed in the extension period, the debt service coverage ratio (D"
+q8e6989256ef0,HOLISTIC,REASONING,"Procedures:
+
+This study includes several assessments conducted at different time points to capture changes in children's attachment styles and emotion regulation. Below is a summary of the step-by-step process:
+
+Basic assessment:
+        Identification and recruitment of participants will be identified and recruited from among the Iranian immigrant population living in different cities and provinces across Canada. Both children who have experienced family separation due to immigration policies and children who have not experienced family separation are placed in two experimental and control groups for comparison.
+
+Recruitment of participants is done in the following ways: 1- Interaction with social centers, schools and Iranian cultural associations across Canada to identify potential parti","Procedures:
+
+The study involves several assessments at different time points to track changes in children's emotion regulation and attachment styles. The process is summarized step by step below:
+
+Basic assessment:
+        Participants will be identified and recruited from the Iranian immigrant population in various cities and provinces of Canada. Children who have been separated from family because of immigration policies and children who have not will form the experimental and control groups, respectively, for comparison.
+
+Participants are recruited in three ways: 1- Working with Iranian cultural associations, schools and social centers across Canada to find potential participants. 2- Producing information materials in Farsi and English so that the study's purpose, procedures and confide"
+qf7002ae7f513,HOLISTIC,MIXED, 你来操刀一篇互联网创业公司奇葩项目的发布稿，黑话拉满，风格要那种一本正经地胡说八道，带点讽刺。讲一个叫‘比特跳动思维’的公司，要做‘基于区块链AI赋能的智能牙刷SaaS平台’，号称颠覆刷牙，目标是用户口腔数据闭环和价值变现，核心就是把小事搞复杂。文章格式像官网预告或创始人访谈，要有唬人的标题和小节，多用赋能、链路、闭环、颗粒度、KPI这类词，营造不明觉厉的氛围。,请你写一篇互联网创业公司离谱项目的发布稿，满屏行业黑话，语气一本正经地胡扯，还要带点讽刺。主角是一家叫‘比特跳动思维’的公司，它要做一个‘基于区块链AI赋能的智能牙刷SaaS平台’，宣称要颠覆刷牙这件事，目标是打通用户口腔数据闭环并实现价值变现，本质就是把简单的事情复杂化。格式参考官网预告或者创始人专访，标题要唬人，要分小节，大量使用赋能、链路、闭环、颗粒度、KPI之类的词，营造一种看不懂但很厉害的感觉。

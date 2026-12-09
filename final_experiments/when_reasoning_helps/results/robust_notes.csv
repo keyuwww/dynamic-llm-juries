@@ -1,0 +1,10 @@
+key,gain,lo,hi,source,n,of
+smallmath_S,13.167,8.844,17.185,robustrun/freeze/out_a/results.json x2.secondary.smallmath_only_S (RESULTS §3.1),,
+plan_literal_P1a,2.914,-2.436,8.437,"results.json x2.primary.P1a.plan_fixed_cutoffs (RESULTS §3.1, reads FAILS)",,
+smallmath_cap_share,,0.3133,0.5067,"results.json x2.secondary.without_truncated.cap_share_by_judge_cell, SmallMath cells",,
+wpb_holistic,-1.2,-6.0,3.3,"robustrun/X0/RESULTS.md l.10 (descriptive, 1 decimal)",,
+gpt_oss_S,3.956,0.663,6.939,results.json x2.primary.P1a.gpt_oss.S (pre-registered hold rule),,
+q36_sm_before,13.319,5.855,20.519,results.json x2.secondary.smallmath_by_contest_date_vs_qwen36_weights.q36.before (exploratory),130.0,
+q36_sm_after,13.52,5.622,21.161,results.json x2.secondary.smallmath_by_contest_date_vs_qwen36_weights.q36.after (exploratory),112.0,
+sm_test_before_q36,,,,"X2/sm_items.parquet test split, vs_qwen36 (SMALLMATH.md l.100)",130.0,300.0
+x4_sm_before_frontier,,,,"X2/sm_items.parquet test split, x4, vs_frontier (SMALLMATH.md l.106)",67.0,100.0

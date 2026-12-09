@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-29 17:15:41",
+ "agent": "RENG",
+ "note": "frozen before any Claude label existed (R/labels/ empty)",
+ "labels_present": [],
+ "sha256": {
+  "overturn/freshroute/R/PROTOCOL.md": "8547394a2deb3b63ce7efd1b186b30a6cc5fd8a13c3da9090e7a6a020cbc8d85",
+  "overturn/freshroute/R/analysis/frozen.py": "7d0f16b2c53d492333ff195d4076151dee6c553cece9b8a4936a3c8e5bb6f106",
+  "overturn/freshroute/R/reads.parquet": "531c2e30a749f24cf189995446da696644e7fb782d7302794f60f2c015abfd14",
+  "overturn/freshroute/R/items.parquet": "866a7a193111d8d643726b2cc6c3dcc0fed3d7f32d33109f6659e9c51310e33e",
+  "overturn/freshroute/R/build/units.parquet": "62c1ba5d15b35562ddff3e2597e2ab954b21430c21422ea64a536f3be24284c4",
+  "overturn/freshroute/R/build/build_tables.py": "93bda607c00dd51dd9394a80dec4404344b46db043089f6d082665cfa5496be2",
+  "overturn/freshroute/R/build/make_batches.py": "c56568b5aadc898d232e32abfdb1c0115b6e606a57089025084005a7c37d2fe2",
+  "overturn/freshroute/R/build/power_check.py": "ca218d96eae91a8a82652bf79b12e9d2f4f5dfadd4897491936b607f44a7c86d",
+  "overturn/freshroute/R/qa_sample.jsonl": "72c310896525545a27382790f19418ab89e9acf22e7e03726a3b1756aa28a3cd",
+  "overturn/freshroute/R/MANIFEST.json": "7ebf9a614a9c04d9e42235ffa4398492ea59982d78988b7b6a5bc24b59c67486",
+  "overturn/sweep/kit/kit.py": "e7876b71e7752ce9d73ebfe34eb5ff1a6e12850556c721e92399a671b27339fd",
+  "overturn/freshroute/R/batches/B001.jsonl": "f4a223916d9e84a515e589a545d0ecc97faa5b647de0a9ec971f49c0c7cfe0af",
+  "overturn/freshroute/R/batches/B002.jsonl": "f6e09c8e502290a17063218ad87801bc89a212dbe532fb2d79596bba322cd644",
+  "overturn/freshroute/R/batches/B003.jsonl": "e295ca70e7eecdd8ad2d52ef40f6711454892df76cdce9f749c095704969824d",
+  "overturn/freshroute/R/batches/B004.jsonl": "f8b5e4db10554edf6f9b40a1f27dceccf2c33a126405dff493060d48a5feb382",
+  "overturn/freshroute/R/batches/B005.jsonl": "0abc3a1f588c48490344335fa89b0de3b66cdb3ab50ea94cb7b0e8ab95bff60d",
+  "overturn/freshroute/R/batches/B006.jsonl": "763a4f2bec6ee24d7b8ba0c8b9aebf03bb6fa0e17a70e75bc5072368c8064ae0",
+  "overturn/freshroute/R/batches/B007.jsonl": "93e05d010af689a33070f5d68ada843acf227f372840a81ebec2aaf9e0dfe085",
+  "overturn/freshroute/R/batches/B008.jsonl": "d7f032b3805321f11963b9f35d5418e3a8734b2b90fcd367ef74836a469fc83f",
+  "overturn/freshroute/R/batches/B009.jsonl": "7174eac884ede806a7a32677532ddbabe692af38900aae0857af897b69fbbed6"
+ }
+}

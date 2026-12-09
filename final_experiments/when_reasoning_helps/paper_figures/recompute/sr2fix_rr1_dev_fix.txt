@@ -1,0 +1,31 @@
+dev split +8.71 (must be +8.7)
+holistic rows by source: n, gut acc, fix rate (of gut wrong), break rate (of gut right), gain
+  B1                           n  1056 gut  80.3 fix  38.5 ( 208) break   6.2 ( 848) gain  +2.6
+  B2                           n   459 gut  59.5 fix  37.6 ( 186) break  18.3 ( 273) gain  +4.4
+  SW1                          n   150 gut  72.0 fix  40.5 (  42) break  19.4 ( 108) gain  -2.7
+  SW4                          n   534 gut  75.1 fix  49.6 ( 133) break   9.0 ( 401) gain  +5.6
+  SW5                          n   747 gut  58.2 fix  24.0 ( 312) break  16.8 ( 435) gain  +0.3
+  SW6                          n  1320 gut  78.6 fix  31.8 ( 283) break   6.1 (1037) gain  +2.0
+  WRH                          n   447 gut  85.0 fix  38.8 (  67) break  11.3 ( 380) gain  -3.8
+checkable rows by source (n >= 300)
+  B1                           n  2331 gut  75.5 fix  52.2 ( 571) break   6.6 (1760) gain  +7.8
+  B2                           n  2450 gut  63.2 fix  65.0 ( 902) break  14.2 (1548) gain +14.9
+  B3                           n  1440 gut  80.3 fix  93.7 ( 284) break   1.8 (1156) gain +17.0
+  SW1                          n  2364 gut  74.2 fix  43.3 ( 610) break  10.6 (1754) gain  +3.3
+  SW2                          n  2820 gut  70.4 fix  47.7 ( 835) break   9.7 (1985) gain  +7.3
+  SW3                          n  2832 gut  52.3 fix  78.2 (1351) break  14.0 (1481) gain +30.0
+  SW4                          n   666 gut  76.1 fix  49.1 ( 159) break  12.4 ( 507) gain  +2.3
+  SW6                          n   372 gut  82.5 fix  55.4 (  65) break   2.9 ( 307) gain  +7.3
+  WRH                          n  5969 gut  74.6 fix  58.8 (1518) break  13.3 (4451) gain  +5.0
+subsets with holistic rows, by subset (n>=150)
+  B1:humanities                            n   438 gut  83.6 fix  37.5 break   4.4 gain  +2.5
+  B1:roleplay                              n   384 gut  76.6 fix  40.0 break   8.8 gain  +2.6
+  B1:writing                               n   156 gut  79.5 fix  34.4 break   5.6 gain  +2.6
+  B2:hp                                    n   459 gut  59.5 fix  37.6 break  18.3 gain  +4.4
+  SW4:hs3_general                          n   189 gut  72.5 fix  42.3 break  13.9 gain  +1.6
+  SW4:hs3_multilingual                     n   168 gut  77.4 fix  73.7 break  10.0 gain  +8.9
+  SW5:wpb_en_matched                       n   282 gut  52.1 fix  14.1 break   8.8 gain  +2.1
+  SW5:wpb_en_other                         n   237 gut  60.3 fix  41.5 break  24.5 gain  +1.7
+  SW5:wpb_zh                               n   228 gut  63.6 fix  20.5 break  17.2 gain  -3.5
+  SW6:xs                                   n  1320 gut  78.6 fix  31.8 break   6.1 gain  +2.0
+  WRH:rb2_Safety                           n   180 gut  90.0 fix  22.2 break   7.4 gain  -4.4

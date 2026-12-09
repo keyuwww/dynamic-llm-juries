@@ -1,0 +1,3 @@
+SmallMath: good box == gold 283 of 330 | bad box == gold 0 | bad unboxed 15
+X5: good box == gold 1315 of 1640 | bad box == gold 0
+X5 goldA == (response_a == good): True | SmallMath: True

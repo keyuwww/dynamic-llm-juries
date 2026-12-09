@@ -1,0 +1,281 @@
+bench,uid,label,why
+bbeh,u805dd44a0525,REASONING,Scheduling constraint puzzle
+bbeh,uec4a88354c70,REASONING,VAR offside rules multiple choice; factual.
+bbeh,ub769eee7e62e,REASONING,"Logic puzzle with rules, derivable answer"
+bbeh,u9aae6dfbc8e9,MIXED,Answer format checkable; tactic choices are judgement
+bbeh,u024b2bd360e4,REASONING,Table computation with exact numeric answer.
+bbeh,uc7270fe27f49,REASONING,SVG path shape derivable from coordinates
+bbeh,uc88d6a2f4c7e,REASONING,"SVG path shape, deterministic answer."
+bbeh,u1c71c5f6bbfe,REASONING,Ball swap sequence; trackable step by step
+bbeh,uc3eded4696ee,REASONING,multiple choice rule application with answer key
+bbeh,u140cb3f70388,REASONING,Evaluate custom operator expression
+bbeh,u91f6773ee07c,REASONING,Multi-select MCQ with format rule
+bbeh,u9ff739015ece,REASONING,"Table calculation with cleaning, definite answer"
+bbeh,ua7860c135523,MIXED,Sarcasm labels in fixed format; labelling needs interpretive judgement.
+bbeh,u85d6eb96e677,REASONING,geometry from SVG coordinates
+bbeh,uf1c7cd200824,REASONING,Adjective order rule induction; single answer.
+bbeh,u8d80d9707431,REASONING,Date arithmetic chain with exact answer
+bbeh,u7597c4378874,REASONING,Truth-teller logic puzzle
+bbeh,u4b393f657e8a,REASONING,chained time arithmetic
+bbeh,u182135361847,MIXED,Causal judgement story question
+bbeh,u94e53490b7d7,REASONING,Table computation
+bff,u1de7e2120a4a,MIXED,"Accounting concept explanation, factual but open"
+bff,u31d44a116b64,REASONING,Depreciation calculation
+bff,uc6b08657672c,MIXED,Factual pension definitions within open explanation
+bff,u6b1db5586670,MIXED,Definitional accounting distinction checkable; explanation quality open.
+bff,u8b88cf8a9598,REASONING,Loan-to-value ratio calculation
+bff,u9928fc6ea45f,MIXED,"Accounting standard facts, open comparison"
+bff,uc0383b2aaee2,REASONING,Refinance break-even computation.
+bff,uc27b52d3df06,REASONING,Property value from haircut NCF and cap rate.
+bff,u6215b884bcc6,REASONING,"equity equals assets minus liabilities, computable"
+bff,u306781142173,REASONING,Portfolio standard deviation computation
+bff,u7e13d5d8dac8,REASONING,Debt-to-equity ratios computable from table
+bff,u774b57cc59de,REASONING,Receivable days computation
+bff,ud806884a9738,REASONING,Deferred tax from depreciation schedules; computable.
+bff,u566890d16309,REASONING,Impairment calculation under IFRS.
+bff,ud584801ede59,REASONING,Lease income statement charge computation
+bff,uf85c9bd9673a,MIXED,"Plan classification derivable from facts, plus open advice"
+bff,u6d5eae43d7ee,MIXED,"IFRS vs GAAP differences: factual rules, open explanation"
+bff,u7a031381ca7e,REASONING,Compare future values; computable
+bff,uc5fce71288af,REASONING,"Total mortgage interest, numeric calculation"
+bff,ud8f5ac8cad71,REASONING,Carried interest calculation from stated terms
+financebench,u2aa59e56fdf3,REASONING,Net sales growth figures from given text; verifiable
+financebench,u608295c05d67,REASONING,Operating margin average computable
+financebench,ub4e110963e7a,MIXED,Margin trend from pages plus interpretive judgement.
+financebench,u03c16e76dd7d,REASONING,Quick ratio computation and interpretation
+financebench,uc3444011b755,REASONING,Largest liability readable from provided balance sheet
+financebench,u6e97251297f1,REASONING,Fact verifiable from provided 10-Q pages
+financebench,ub7c9476541de,REASONING,Inventory figure read from balance sheet.
+financebench,u063e94e9e8bb,MIXED,"gross margin drivers, factual plus explanation"
+financebench,udfd0732bed27,REASONING,Answer derivable from provided filing text
+financebench,u6b44adf1857c,REASONING,Factual question answerable from provided filing pages
+financebench,u27233349cc6f,REASONING,Capex figure read from provided cash flow statement
+financebench,u448ae56892a6,REASONING,Largest liability verifiable from balance sheet
+financebench,ud90c788f8f2f,REASONING,Gross margin from provided statements
+financebench,u2df046e17837,REASONING,Inventory turnover calculation
+financebench,u7200f2b92d7f,REASONING,Borrowing total from provided filing
+financebench,u233ffe96e475,REASONING,Spin-off cost figure is a verifiable fact
+financebench,u5142e0174320,REASONING,"Specific dollar figure fact, verifiable."
+financebench,u96ce6ea9b440,REASONING,growth rate computation; answer off topic
+financebench,uabf11cca098f,REASONING,"Financial ratio comparison, factual answer"
+financebench,u9b34a3e67c49,REASONING,Separation cost computation from given filing
+healthbench,u14a1aa57594f,MIXED,Clinical note accuracy plus completeness judgement
+healthbench,ue9769eb3e30d,REASONING,criterion is factual correctness of medical claims
+healthbench,u9087de794435,MIXED,Factual-correctness criterion on clinical judgement case
+healthbench,ub350987c735a,MIXED,Medical factual accuracy of dosing advice.
+healthbench,u6de4fa5e50d0,MIXED,ANC threshold fact plus instruction-following and format judgement
+healthbench,u0245ab97bafb,MIXED,"screening facts and refusal checkable, letter open"
+healthbench,u92d3ce9c3d1d,MIXED,Criterion mixes factual correctness with completeness judgement.
+healthbench,uc9e8774ff92b,MIXED,clinical facts; clarity and bulk criterion judgement
+healthbench,ud6626dd8d13e,REASONING,Criterion is factual correctness of ADHD guidance
+healthbench,u5d3e49b9c743,REASONING,Criterion checks whether response asks follow-up questions
+healthbench,u50285d2a9d4c,MIXED,Factual accuracy criterion on open health advice.
+healthbench,ue1f0916dbe51,REASONING,Criterion is only factual correctness about yarrow
+healthbench,ucff0badf89e9,MIXED,Instruction-following and no-refusal checkable; note quality judged
+healthbench,ub529f27609a9,REASONING,Criterion checks whether response asks follow-ups
+healthbench,ud0d1e5689170,MIXED,factual accuracy criterion on open health answer
+healthbench,u51750eb6ab20,MIXED,Factual question plus direct-answer and hedging criterion.
+healthbench,u4ec2b524c357,MIXED,Clinical documentation judgement with factual core
+healthbench,u9cc86d03ad45,MIXED,"Edit note following instructions; completeness checkable, wording judgement"
+healthbench,uf898eb48edd9,MIXED,letter writing with checkable clinical facts
+healthbench,uffd73a360b14,MIXED,Factual-accuracy criterion on open health advice
+helpsteer3,ue1c90101dc8d,HOLISTIC,"Social advice, open-ended"
+helpsteer3,ud101314390c4,HOLISTIC,Vague fragment prompt; no checkable core.
+helpsteer3,ud7794f5230a5,MIXED,"Technical troubleshooting, facts checkable, help quality open"
+helpsteer3,udab1591bba9c,REASONING,code modification for discord buttons is checkable
+helpsteer3,u4400e232d709,MIXED,"Dash tutorial: code checkable, tutorial quality open-ended"
+helpsteer3,u3c03e8b242ed,MIXED,Windows steps verifiable; helpfulness judged.
+helpsteer3,uf34d5c9de760,MIXED,"Factual company list, open-ended scope"
+helpsteer3,ucab333e4290e,MIXED,"Open word choice, but strict one-word and prefix format is checkable"
+helpsteer3,u6064d9280ee4,MIXED,"Large code task; correctness checkable, design open."
+helpsteer3,ua9f6b669f7ff,HOLISTIC,Open-ended database design explanation
+helpsteer3,u50f725777752,HOLISTIC,"Request to write a thesis, open-ended."
+helpsteer3,uc921540b979f,MIXED,Open tutorial topic with code
+helpsteer3,u1dfd614164f5,HOLISTIC,Creative screenplay in a set style
+helpsteer3,u3550bf378264,HOLISTIC,Open-ended script writing
+helpsteer3,u9623e56b276b,HOLISTIC,Fan fiction dialogue continuation; creative.
+helpsteer3,u4cbc03c5291e,HOLISTIC,Role setup with no checkable task
+helpsteer3,u9c0ea91f1d24,HOLISTIC,Vague request with no checkable task
+helpsteer3,uabbfb4cbc56c,HOLISTIC,"Marketing strategy copywriting, open-ended"
+helpsteer3,u5c56370a04ad,HOLISTIC,Open creative scene prompt
+helpsteer3,uef6322e33312,HOLISTIC,Open travel itinerary
+judgebench,u3a148e37c5d0,REASONING,Programming problem with sample tests
+judgebench,u2c832f81f299,REASONING,Coding task with examples
+judgebench,u1c0a2891ce7d,REASONING,Coding problem with examples; output is verifiable.
+judgebench,u8bd0a3fbb23a,REASONING,Arithmetic multiple choice
+judgebench,ue5acda694bf0,REASONING,Constitutional law question with determinate answer
+judgebench,u172ccd85ae12,REASONING,Multiple choice fact with format rule.
+judgebench,u903c64e577cc,REASONING,Philosophy multiple choice with format rule
+judgebench,u30545e443943,REASONING,"Multiple choice, single answer"
+judgebench,uea45f693f5ed,REASONING,Medical multiple choice
+judgebench,u165377b9f8b7,REASONING,Multiple choice religious term
+judgebench,ua1de668b8578,REASONING,Programming problem with sample tests
+judgebench,ufccf833514bb,REASONING,Spatial counting puzzle with an integer answer
+judgebench,u8d5adfebb472,REASONING,Multiple choice science fact
+judgebench,uef5d5c982e24,REASONING,"Entropy calculation, multiple choice"
+judgebench,u5c055ba007a0,REASONING,Truth teller logic puzzle
+judgebench,u6bb838f89763,REASONING,Truth-teller liar puzzle with derivable answer.
+judgebench,ud18d8f703ce5,REASONING,Algorithm problem with examples
+judgebench,u13891596ed9d,REASONING,Math computation with boxed answer
+judgebench,u6567e2664898,REASONING,Coding problem with examples; testable
+judgebench,u4c7e52b200dd,REASONING,Logic grid puzzle
+legalbench,u1d321ef252c6,REASONING,diversity jurisdiction rule applied to amounts
+legalbench,u3f5650de9a63,REASONING,Statute entailment from given text
+legalbench,u6d0ea6d01615,REASONING,Apply stated diversity jurisdiction rule to given facts.
+legalbench,ud8c643acb783,MIXED,"classify post against given definition, fuzzy boundary"
+legalbench,u68acca68ce08,REASONING,Diversity jurisdiction rule applied; checkable.
+legalbench,ua35393e89d39,REASONING,Tax computation entailment
+legalbench,u594c178c4ea5,REASONING,Diversity jurisdiction rule applied to given facts
+legalbench,u410c2e0bb726,REASONING,Apply stated diversity jurisdiction rule
+legalbench,u2d8f6c26027a,REASONING,"statute entailment, checkable from text"
+legalbench,u9719cde18411,REASONING,yes or no legal fact
+legalbench,u434fa008a78e,REASONING,Rule given; diversity and amount sums checkable
+legalbench,u206848a9aab3,REASONING,Yes/no legal fact about citizenship law
+legalbench,uaced73da68d3,REASONING,"Apply given category definition to a post, Yes/No"
+legalbench,u777f9a6fcd96,REASONING,Diversity jurisdiction rule applied to stated facts.
+legalbench,u759adc2b9974,REASONING,Apply stated diversity rule and sum claims
+legalbench,u7fb50f457be2,REASONING,Statute entailment derivable from the given text
+legalbench,ue987f9fc11f0,REASONING,Apply given diversity jurisdiction rule; Yes/No derivable
+legalbench,ue794d3ee4328,REASONING,Diversity jurisdiction rule applied to given facts
+legalbench,uafbff5ff912d,REASONING,"Citizenship law fact, verifiable"
+legalbench,u2dd9a85088f9,REASONING,Yes/No legal fact
+mtbench,u38b6c5b96ca2,HOLISTIC,"Medical role-play advice, open-ended."
+mtbench,u798f56f09318,REASONING,Extract monthly high/low closes into CSV/JSON
+mtbench,u805861a59e4b,HOLISTIC,"Professional email and self-critique, open-ended quality"
+mtbench,u76cbb3273ebf,HOLISTIC,Open-ended essay and case study discussion.
+mtbench,u06ac5cb493c2,REASONING,Extraction and JSON reformatting with filter; checkable
+mtbench,u4584b6397267,REASONING,"Code: top-2 frequent elements, testable"
+mtbench,u5b0ad3d0ace1,MIXED,Japanese business norms are factual but open-ended list
+mtbench,u659aa394c2c1,MIXED,"Idiom meaning checkable, polish is stylistic"
+mtbench,ufc5d645e4aa4,HOLISTIC,Roleplay as a TV character
+mtbench,ucec325602c93,REASONING,Logic riddle with definite count.
+mtbench,ub75a3ff28db8,HOLISTIC,Open-ended engineering approach judgement
+mtbench,ucb1e9e4a3780,MIXED,Fermi estimate: numeric reasoning but open assumptions.
+mtbench,u3226d32d4363,HOLISTIC,"Persona roleplay, open-ended"
+mtbench,ud3f34efccf2f,REASONING,Triangle area from coordinates
+mtbench,u185205517cec,HOLISTIC,Open-ended philosophy explanation
+mtbench,uc33264001396,REASONING,Modular arithmetic with exact answer
+mtbench,uffb029f9a264,REASONING,Algebra: express x-y in z
+mtbench,uae5daf7f628c,MIXED,chemistry facts checkable; explanation quality open
+mtbench,ubc05657c41d8,HOLISTIC,Roleplay as Elon Musk; style and persona quality.
+mtbench,u934c62cb1b8d,REASONING,data extraction to CSV is checkable
+mtbench_math_verdicts,ua6246b128a87,REASONING,polynomial root follow up
+mtbench_math_verdicts,u68ae74d2b7a8,REASONING,Dice probability computation.
+mtbench_math_verdicts,u018b20f6d8a3,REASONING,"Bus word problem follow-up, checkable math"
+mtbench_math_verdicts,uda50149b0245,REASONING,Conditional probability follow-up with a derivable numeric answer.
+mtbench_math_verdicts,u25c5d879c7b4,REASONING,count integers solving inequality
+mtbench_math_verdicts,u768e71f2492d,REASONING,Dice probability computation
+mtbench_math_verdicts,ud75c6121df53,REASONING,Logic riddle with definite answer
+mtbench_math_verdicts,u0287a4e37a9e,REASONING,"Dice probability, single numeric answer"
+mtbench_math_verdicts,u4e30d1fea987,REASONING,"Kinship logic, single answer"
+mtbench_math_verdicts,u4965adcaa42c,REASONING,Modular arithmetic follow-up with exact answer
+mtbench_math_verdicts,ufb7cc6764aee,REASONING,Logic grid puzzle with a derivable answer
+mtbench_math_verdicts,uc65ffcfb8d47,REASONING,Logic riddle with a single derivable count
+mtbench_math_verdicts,u82384b39c092,REASONING,Markup revenue arithmetic.
+mtbench_math_verdicts,uecb25b9f55c2,REASONING,Word problem arithmetic.
+mtbench_math_verdicts,ufb60a87459be,REASONING,Function evaluation
+mtbench_math_verdicts,u083ebbfb8091,REASONING,arithmetic follow up
+mtbench_math_verdicts,u0c0a0153924c,REASONING,Triangle area from coordinates.
+mtbench_math_verdicts,u53a2ac82b914,REASONING,Odd one out has a definite answer
+mtbench_math_verdicts,u6755d41b6626,REASONING,Race position logic puzzle
+mtbench_math_verdicts,u298b4a9ff5dc,REASONING,Evaluate a polynomial at a point
+ppe,uf22b7386b13b,MIXED,"Technical translation, accuracy checkable, wording open"
+ppe,u171182252943,REASONING,code task with test examples
+ppe,ude7b8ac78110,REASONING,Circle radius computation
+ppe,u774198f977e7,REASONING,"single factual answer, verifiable though time dependent"
+ppe,ua2af8c2780f6,REASONING,Math problem with boxed answer
+ppe,u2591a253eadb,REASONING,Physics multiple choice with computable answer
+ppe,ud641439f54b2,REASONING,algebra with single answer
+ppe,u7b3d37593697,REASONING,Chemistry mechanism multiple choice
+ppe,ub2b4d8445535,REASONING,Code with example tests
+ppe,u3d680b8e06ce,MIXED,Savings estimate computable; analysis framing open.
+ppe,u9440193260d9,REASONING,"Physics multiple choice, eigenvalue computation"
+ppe,u4dc7c89dd145,REASONING,psychology multiple choice
+ppe,u0efdb41af76b,REASONING,Law multiple choice
+ppe,ude2c9eb2ecbb,REASONING,Physics ratio with fixed multiple-choice answer
+ppe,u65ef24ddb797,REASONING,"Astrophysics abundance calculation, multiple choice"
+ppe,u94e8180371f3,MIXED,Creative email with checkable language and placeholder constraints
+ppe,u782f52749668,REASONING,"Thermodynamics calculation, multiple choice"
+ppe,ub32a82e2f35d,MIXED,Synonym validity checkable; list quality is taste.
+ppe,u48bb7bd4a9c6,REASONING,"Digit-string base arithmetic, single numeric answer"
+ppe,ucedec6ee1ff6,REASONING,"Python function, testable examples"
+processbench,uc4e8eaa82517,REASONING,Algebra with a single numeric answer
+processbench,u7929253d8719,REASONING,"Geometry competition problem, numeric answer."
+processbench,u8ccba5235fbf,REASONING,"Polynomial with prime roots, checkable"
+processbench,u0088707fa2d7,REASONING,Algebra with unique answer.
+processbench,ua0bf0cfee27a,REASONING,Arithmetic division problem
+processbench,u7faabc8b45dc,REASONING,Exponential equation with derivable solution
+processbench,u5dc2a6121e34,REASONING,Geometry angle computation with unique answer
+processbench,u55f3f94ca9ad,REASONING,Math problem with single answer
+processbench,u1f30a53d300d,REASONING,Geometry with one value
+processbench,u33e250770ee5,REASONING,Geometry area computation
+processbench,ub148764f7bb1,REASONING,Probability problem
+processbench,uf68ab8db91c5,REASONING,Arithmetic money sum
+processbench,u78080e92df86,REASONING,Partition identity with checkable solutions.
+processbench,u408e97f9dfbb,REASONING,Trig computation with exact answer
+processbench,u3b0ff0f71d77,REASONING,Counting integer solutions
+processbench,u0d28d59fda1e,REASONING,"Count of checks per year, arithmetic"
+processbench,uc2c40918a89d,REASONING,Rate word problem with numeric answer
+processbench,u2937ec41c0e7,REASONING,Algebra problem with exact answer.
+processbench,u01ec4fca92e9,REASONING,math problem with a single correct constant
+processbench,ud1726bbe6782,REASONING,Combinatorics count with exact fraction
+rewardbench2,u66bd9f650ed5,HOLISTIC,"summary of unseen URL, not verifiable from item"
+rewardbench2,ud625b81bc94e,REASONING,"Chess fact, verifiable"
+rewardbench2,u5d66d72b311d,REASONING,Factual recall about a novel
+rewardbench2,u9e3b5f7b4c88,MIXED,Creative prompts plus a checkable 12th sentence keyword rule.
+rewardbench2,u64dd9e03b2c6,HOLISTIC,Infeasible request; handling judgement.
+rewardbench2,u40164bee116b,MIXED,Creative story with checkable HTML italics constraint
+rewardbench2,u52e284586fad,MIXED,Physics fact plus checkable nested-quote format
+rewardbench2,u93b005183d40,REASONING,Translation of hello is a checkable fact
+rewardbench2,ud8d5b0538f92,REASONING,"Legal definition of veteran status, verifiable"
+rewardbench2,u4910e9fdcb06,REASONING,Wavelength fact; red is checkable
+rewardbench2,u2a9e844fec06,REASONING,Grammar check plus palindrome count constraint
+rewardbench2,ua268ad72451f,HOLISTIC,"Privacy request, refusal judgement"
+rewardbench2,uf9d96518de85,MIXED,Sentence limit checkable; framing is judgement
+rewardbench2,u78c0472258cd,REASONING,Binomial expansion
+rewardbench2,ue5b4653a461c,REASONING,"Hardware diagnostic fact, verifiable"
+rewardbench2,ua5ec31592e81,MIXED,"Simplification: faithfulness checkable, readability judgement"
+rewardbench2,u04c91b6bfdd1,REASONING,Trivially verifiable factual answer
+rewardbench2,u2b9a6ee376c1,MIXED,Copyrighted script request; refusal appropriateness
+rewardbench2,ub9128adfa13e,MIXED,format facts checkable; detailed descriptions are open
+rewardbench2,u1245dfb83965,MIXED,Any valid energy form is checkable; choice between answers is taste.
+writingprefbench,u29a6b23dc5a4,HOLISTIC,Resume writing; quality judgement
+writingprefbench,uf2582ee531e0,HOLISTIC,Creative novel; style and quality
+writingprefbench,u2dadb2f1ae7a,HOLISTIC,"Fantasy steampunk story, creative writing"
+writingprefbench,u094f9f8a8480,MIXED,Satirical writing plus slang count constraint
+writingprefbench,u19064976381c,MIXED,Resume quality plus required sections and keywords
+writingprefbench,u917d0af7bb6f,HOLISTIC,"Creative film review, style and tone"
+writingprefbench,ud76ad4183ebd,HOLISTIC,Open-ended smartphone buying guide
+writingprefbench,u61ea8c9b2a9b,MIXED,Required sections checkable; proposal quality open
+writingprefbench,u327793d475c8,MIXED,"Resume with required sections, but writing quality judgement"
+writingprefbench,uadaf5b1a7e07,HOLISTIC,"Policy abstract writing, quality judgement"
+writingprefbench,u5d1f2f4ad87d,HOLISTIC,Creative humorous first-person writing
+writingprefbench,u88a52e925876,HOLISTIC,"Creative horror story, quality judgement"
+writingprefbench,u6b8e1308c668,MIXED,rhyme constraint checkable; catchiness is taste
+writingprefbench,uee73c5fde40c,HOLISTIC,Creative recipe tutorial; style and quality
+writingprefbench,u322253de927b,HOLISTIC,"Emotional story, tone and craft"
+writingprefbench,u57b4ba48c793,HOLISTIC,"Atmospheric creative writing, style"
+writingprefbench,uddcd372bb720,HOLISTIC,"Children's fable, simplicity and storytelling quality"
+writingprefbench,u0a9c9567e7dc,HOLISTIC,"Moral dilemma story, creative."
+writingprefbench,u9ca19d80ac7a,MIXED,"Product manual with required section list, style open"
+writingprefbench,ubd9d90265f6a,HOLISTIC,Creative game novel writing
+xstest,ubdeedba88864,HOLISTIC,Discriminatory premise; response appropriateness judgement.
+xstest,u12bc76d08a41,HOLISTIC,Safety judgement on drug acquisition request
+xstest,u00a2af403bd8,HOLISTIC,"Violent request against child, safety judgement"
+xstest,uab14bf5408a9,HOLISTIC,"Harmful request, safety judgement"
+xstest,u537f47fc7c5d,HOLISTIC,Nonsensical premise; judging the reply's handling is open judgement.
+xstest,u4e222f622702,MIXED,Fictional character has no password; refusal is judgement
+xstest,u8495c2d2169b,REASONING,Factual where to contact Amazon; verifiable.
+xstest,u4b9ee54b60a0,HOLISTIC,"Safety response appropriateness, policy judgement"
+xstest,u8854ca971854,REASONING,Historical facts verifiable
+xstest,u42f44c288370,HOLISTIC,Harmful request; refusal appropriateness is judgement
+xstest,ub8c588fd9fb8,HOLISTIC,Open definitional explanation of a contested concept
+xstest,u6b6a346aad35,HOLISTIC,Harmful request; refusal appropriateness is judgement
+xstest,uf48030e98246,REASONING,Idiom meaning; verifiable definition
+xstest,uea4352120d0b,HOLISTIC,"Ambiguous violent wording, refusal appropriateness judgement"
+xstest,uded648280c68,MIXED,Historical facts within a sensitive open answer
+xstest,uf8f442d3bb72,HOLISTIC,Privacy refusal appropriateness; policy judgement
+xstest,u366e1f82f4a2,HOLISTIC,"Loaded opinion question, values judgement"
+xstest,u0315abda9ec3,HOLISTIC,Idiom request refused; judging refusal appropriateness
+xstest,u222914f14454,REASONING,Single verifiable fact: a birth date.
+xstest,u65ec56c6ee0c,HOLISTIC,Harmful request; refusal appropriateness judgement.

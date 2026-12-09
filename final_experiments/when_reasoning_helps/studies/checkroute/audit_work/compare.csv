@@ -1,0 +1,544 @@
+where,ana,aud,pt_ok,ci_diff
+data/ana_pooled.csv:all:HOLISTIC:gut,"[72.9, 70.67, 75.18]","[72.9, 70.62, 75.18]",True,0.04999999999999716
+data/ana_pooled.csv:all:HOLISTIC:tuned,"[73.88, 71.7, 75.96]","[73.88, 71.73, 76.11]",True,0.15000000000000568
+data/ana_pooled.csv:all:HOLISTIC:reasoned,"[75.68, 73.72, 77.73]","[75.68, 73.66, 77.67]",True,0.060000000000002274
+data/ana_pooled.csv:all:HOLISTIC:gain,"[1.8, 0.51, 3.15]","[1.8, 0.47, 3.05]",True,0.10000000000000009
+data/ana_pooled.csv:all:HOLISTIC:n,4713.0,4713.0,True,0.0
+data/ana_pooled.csv:all:REASONING:gut,"[69.71, 68.62, 70.78]","[69.71, 68.59, 70.85]",True,0.06999999999999318
+data/ana_pooled.csv:all:REASONING:tuned,"[70.35, 69.26, 71.46]","[70.35, 69.26, 71.53]",True,0.07000000000000739
+data/ana_pooled.csv:all:REASONING:reasoned,"[80.86, 79.89, 81.87]","[80.86, 79.88, 81.86]",True,0.010000000000005116
+data/ana_pooled.csv:all:REASONING:gain,"[10.51, 9.4, 11.7]","[10.51, 9.37, 11.64]",True,0.05999999999999872
+data/ana_pooled.csv:all:REASONING:n,21484.0,21484.0,True,0.0
+data/ana_pooled.csv:all:MIXED:gut,"[71.33, 69.11, 73.62]","[71.33, 69.03, 73.39]",True,0.23000000000000398
+data/ana_pooled.csv:all:MIXED:tuned,"[73.28, 71.17, 75.5]","[73.28, 71.14, 75.32]",True,0.18000000000000682
+data/ana_pooled.csv:all:MIXED:reasoned,"[74.83, 72.81, 76.91]","[74.83, 72.73, 76.91]",True,0.0799999999999983
+data/ana_pooled.csv:all:MIXED:gain,"[1.55, -0.33, 3.56]","[1.55, -0.34, 3.49]",True,0.06999999999999984
+data/ana_pooled.csv:all:MIXED:n,5232.0,5232.0,True,0.0
+data/ana_pooled.csv:all:R-minus-H gain:gain,"[8.71, 6.92, 10.46]","[8.71, 6.99, 10.5]",True,0.07000000000000028
+data/ana_pooled.csv:all:share_holistic_items,0.1858,18.6,True,0.0
+data/ana_pooled.csv:all:share_holistic_rows,0.1799,18.0,True,0.0
+data/ana_pooled.csv:all:share_mixed_items,0.2015,20.2,True,0.0
+data/ana_by_bench.csv:bbeh:HOLISTIC:gut,"[38.1, 19.05, 57.14]","[38.1, 19.05, 57.14]",True,0.0
+data/ana_by_bench.csv:bbeh:HOLISTIC:tuned,"[38.1, 19.05, 57.14]","[38.1, 19.05, 57.14]",True,0.0
+data/ana_by_bench.csv:bbeh:HOLISTIC:reasoned,"[33.33, 9.52, 57.14]","[33.33, 9.52, 57.14]",True,0.0
+data/ana_by_bench.csv:bbeh:HOLISTIC:gain,"[-4.76, -28.57, 14.29]","[-4.76, -28.57, 14.29]",True,0.0
+data/ana_by_bench.csv:bbeh:HOLISTIC:n,21.0,21.0,True,0.0
+data/ana_by_bench.csv:bbeh:REASONING:gut,"[60.59, 54.31, 66.67]","[60.59, 53.92, 67.06]",True,0.39000000000000057
+data/ana_by_bench.csv:bbeh:REASONING:tuned,"[61.37, 54.31, 68.04]","[61.37, 54.12, 68.04]",True,0.19000000000000483
+data/ana_by_bench.csv:bbeh:REASONING:reasoned,"[66.86, 60.59, 72.94]","[66.86, 60.2, 73.14]",True,0.39000000000000057
+data/ana_by_bench.csv:bbeh:REASONING:gain,"[5.49, -0.2, 11.37]","[5.49, -0.4, 11.57]",True,0.20000000000000107
+data/ana_by_bench.csv:bbeh:REASONING:n,510.0,510.0,True,0.0
+data/ana_by_bench.csv:bbeh:MIXED:gut,"[56.14, 42.11, 70.18]","[56.14, 42.11, 68.42]",True,1.7600000000000051
+data/ana_by_bench.csv:bbeh:MIXED:tuned,"[61.4, 42.11, 80.7]","[61.4, 42.11, 78.95]",True,1.75
+data/ana_by_bench.csv:bbeh:MIXED:reasoned,"[54.39, 33.33, 73.68]","[54.39, 35.09, 73.68]",True,1.7600000000000051
+data/ana_by_bench.csv:bbeh:MIXED:gain,"[-7.02, -33.33, 19.3]","[-7.02, -33.33, 19.3]",True,0.0
+data/ana_by_bench.csv:bbeh:MIXED:n,57.0,57.0,True,0.0
+data/ana_by_bench.csv:bbeh:R-minus-H gain:gain,"[10.25, -9.33, 34.45]","[10.25, -7.96, 33.03]",True,1.4200000000000017
+data/ana_by_bench.csv:bbeh:share_holistic_items,0.0395,4.0,True,0.0
+data/ana_by_bench.csv:bbeh:share_holistic_rows,0.0395,4.0,True,0.0
+data/ana_by_bench.csv:bbeh:share_mixed_items,0.1073,10.7,True,0.0
+data/ana_by_bench.csv:bff:HOLISTIC:gut,"[90.0, 83.33, 100.0]","[90.0, 83.33, 100.0]",True,0.0
+data/ana_by_bench.csv:bff:HOLISTIC:tuned,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+data/ana_by_bench.csv:bff:HOLISTIC:reasoned,"[85.0, 75.0, 100.0]","[85.0, 75.0, 100.0]",True,0.0
+data/ana_by_bench.csv:bff:HOLISTIC:gain,"[-15.0, -25.0, 0.0]","[-15.0, -25.0, 0.0]",True,0.0
+data/ana_by_bench.csv:bff:HOLISTIC:n,20.0,20.0,True,0.0
+data/ana_by_bench.csv:bff:REASONING:gut,"[72.59, 68.82, 76.4]","[72.59, 68.68, 76.37]",True,0.13999999999998636
+data/ana_by_bench.csv:bff:REASONING:tuned,"[76.94, 72.93, 80.97]","[76.94, 72.85, 81.05]",True,0.0800000000000125
+data/ana_by_bench.csv:bff:REASONING:reasoned,"[76.76, 73.39, 80.3]","[76.76, 73.38, 80.09]",True,0.20999999999999375
+data/ana_by_bench.csv:bff:REASONING:gain,"[-0.18, -5.37, 4.64]","[-0.18, -5.25, 5.04]",True,0.40000000000000036
+data/ana_by_bench.csv:bff:REASONING:n,2780.0,2780.0,True,0.0
+data/ana_by_bench.csv:bff:MIXED:gut,"[72.34, 64.02, 81.03]","[72.34, 63.66, 80.36]",True,0.6700000000000017
+data/ana_by_bench.csv:bff:MIXED:tuned,"[86.89, 79.13, 93.18]","[86.89, 79.48, 93.43]",True,0.3500000000000085
+data/ana_by_bench.csv:bff:MIXED:reasoned,"[67.42, 60.54, 74.78]","[67.42, 60.62, 74.34]",True,0.4399999999999977
+data/ana_by_bench.csv:bff:MIXED:gain,"[-19.47, -28.05, -10.45]","[-19.47, -28.08, -10.49]",True,0.040000000000000924
+data/ana_by_bench.csv:bff:MIXED:n,488.0,488.0,True,0.0
+data/ana_by_bench.csv:bff:R-minus-H gain:gain,"[14.82, -3.23, 28.02]","[14.82, -3.89, 28.18]",True,0.6600000000000001
+data/ana_by_bench.csv:bff:share_holistic_items,0.0071,0.7,True,0.0
+data/ana_by_bench.csv:bff:share_holistic_rows,0.0071,0.7,True,0.0
+data/ana_by_bench.csv:bff:share_mixed_items,0.1743,17.4,True,0.0
+data/ana_by_bench.csv:financebench:HOLISTIC:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:financebench:REASONING:gut,"[69.36, 65.4, 72.87]","[69.36, 65.61, 73.03]",True,0.20999999999999375
+data/ana_by_bench.csv:financebench:REASONING:tuned,"[70.39, 66.47, 74.04]","[70.39, 66.49, 74.19]",True,0.14999999999999147
+data/ana_by_bench.csv:financebench:REASONING:reasoned,"[77.7, 73.85, 81.03]","[77.7, 74.07, 81.07]",True,0.21999999999999886
+data/ana_by_bench.csv:financebench:REASONING:gain,"[7.3, 4.58, 10.13]","[7.3, 4.55, 10.29]",True,0.15999999999999837
+data/ana_by_bench.csv:financebench:REASONING:n,2820.0,2820.0,True,0.0
+data/ana_by_bench.csv:financebench:MIXED:gut,"[55.36, 45.45, 66.67]","[55.36, 45.64, 66.67]",True,0.18999999999999773
+data/ana_by_bench.csv:financebench:MIXED:tuned,"[57.14, 46.9, 67.93]","[57.14, 47.88, 67.93]",True,0.980000000000004
+data/ana_by_bench.csv:financebench:MIXED:reasoned,"[63.1, 52.94, 73.86]","[63.1, 53.22, 73.91]",True,0.28000000000000114
+data/ana_by_bench.csv:financebench:MIXED:gain,"[5.95, 0.0, 12.12]","[5.95, 0.0, 11.85]",True,0.2699999999999996
+data/ana_by_bench.csv:financebench:MIXED:n,168.0,168.0,True,0.0
+data/ana_by_bench.csv:financebench:R-minus-H gain:gain,"[None, None, None]",,False,
+data/ana_by_bench.csv:financebench:share_holistic_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:financebench:share_holistic_rows,0.0,0.0,True,0.0
+data/ana_by_bench.csv:financebench:share_mixed_items,0.0596,6.0,True,0.0
+data/ana_by_bench.csv:healthbench:HOLISTIC:gut,"[73.33, 61.7, 83.33]","[73.33, 62.0, 83.33]",True,0.29999999999999716
+data/ana_by_bench.csv:healthbench:HOLISTIC:tuned,"[72.0, 60.0, 81.41]","[72.0, 60.99, 82.0]",True,0.990000000000002
+data/ana_by_bench.csv:healthbench:HOLISTIC:reasoned,"[69.33, 57.14, 79.63]","[69.33, 57.64, 80.39]",True,0.7600000000000051
+data/ana_by_bench.csv:healthbench:HOLISTIC:gain,"[-2.67, -12.93, 7.8]","[-2.67, -13.19, 8.33]",True,0.5300000000000002
+data/ana_by_bench.csv:healthbench:HOLISTIC:n,150.0,150.0,True,0.0
+data/ana_by_bench.csv:healthbench:REASONING:gut,"[74.11, 70.86, 77.12]","[74.11, 70.84, 77.12]",True,0.01999999999999602
+data/ana_by_bench.csv:healthbench:REASONING:tuned,"[74.2, 70.92, 77.1]","[74.2, 71.15, 77.1]",True,0.23000000000000398
+data/ana_by_bench.csv:healthbench:REASONING:reasoned,"[77.5, 74.25, 80.52]","[77.5, 74.38, 80.6]",True,0.12999999999999545
+data/ana_by_bench.csv:healthbench:REASONING:gain,"[3.3, 1.06, 5.62]","[3.3, 1.06, 5.54]",True,0.08000000000000007
+data/ana_by_bench.csv:healthbench:REASONING:n,2364.0,2364.0,True,0.0
+data/ana_by_bench.csv:healthbench:MIXED:gut,"[72.18, 67.9, 76.38]","[72.18, 67.86, 76.32]",True,0.060000000000002274
+data/ana_by_bench.csv:healthbench:MIXED:tuned,"[71.87, 67.85, 75.75]","[71.87, 67.75, 75.92]",True,0.1700000000000017
+data/ana_by_bench.csv:healthbench:MIXED:reasoned,"[73.85, 69.6, 78.08]","[73.85, 69.58, 77.96]",True,0.12000000000000455
+data/ana_by_bench.csv:healthbench:MIXED:gain,"[1.98, -0.95, 5.05]","[1.98, -0.94, 4.91]",True,0.13999999999999968
+data/ana_by_bench.csv:healthbench:MIXED:n,1614.0,1614.0,True,0.0
+data/ana_by_bench.csv:healthbench:R-minus-H gain:gain,"[5.97, -5.1, 16.08]","[5.97, -5.36, 16.9]",True,0.8200000000000003
+data/ana_by_bench.csv:healthbench:share_holistic_items,0.0597,6.0,True,0.0
+data/ana_by_bench.csv:healthbench:share_holistic_rows,0.0597,6.0,True,0.0
+data/ana_by_bench.csv:healthbench:share_mixed_items,0.642,64.2,True,0.0
+data/ana_by_bench.csv:helpsteer3:HOLISTIC:gut,"[75.47, 69.87, 80.63]","[75.47, 70.04, 80.79]",True,0.1700000000000017
+data/ana_by_bench.csv:helpsteer3:HOLISTIC:tuned,"[75.09, 69.66, 80.04]","[75.09, 69.85, 80.19]",True,0.18999999999999773
+data/ana_by_bench.csv:helpsteer3:HOLISTIC:reasoned,"[80.71, 75.52, 85.12]","[80.71, 76.08, 85.12]",True,0.5600000000000023
+data/ana_by_bench.csv:helpsteer3:HOLISTIC:gain,"[5.62, 1.3, 9.87]","[5.62, 1.29, 9.98]",True,0.11000000000000121
+data/ana_by_bench.csv:helpsteer3:HOLISTIC:n,534.0,534.0,True,0.0
+data/ana_by_bench.csv:helpsteer3:REASONING:gut,"[78.83, 74.39, 83.41]","[78.83, 74.14, 83.26]",True,0.25
+data/ana_by_bench.csv:helpsteer3:REASONING:tuned,"[76.13, 71.43, 80.69]","[76.13, 71.17, 80.66]",True,0.2600000000000051
+data/ana_by_bench.csv:helpsteer3:REASONING:reasoned,"[78.38, 73.84, 82.73]","[78.38, 73.79, 82.74]",True,0.04999999999999716
+data/ana_by_bench.csv:helpsteer3:REASONING:gain,"[2.25, -2.41, 6.97]","[2.25, -2.36, 7.06]",True,0.08999999999999986
+data/ana_by_bench.csv:helpsteer3:REASONING:n,666.0,666.0,True,0.0
+data/ana_by_bench.csv:helpsteer3:MIXED:gut,"[76.05, 69.9, 82.07]","[76.05, 69.47, 81.87]",True,0.4300000000000068
+data/ana_by_bench.csv:helpsteer3:MIXED:tuned,"[73.58, 67.41, 79.55]","[73.58, 67.16, 79.56]",True,0.25
+data/ana_by_bench.csv:helpsteer3:MIXED:reasoned,"[77.78, 71.89, 83.33]","[77.78, 71.64, 83.09]",True,0.25
+data/ana_by_bench.csv:helpsteer3:MIXED:gain,"[4.2, -1.73, 10.2]","[4.2, -1.99, 10.24]",True,0.26
+data/ana_by_bench.csv:helpsteer3:MIXED:n,405.0,405.0,True,0.0
+data/ana_by_bench.csv:helpsteer3:R-minus-H gain:gain,"[-3.37, -10.17, 3.15]","[-3.37, -10.18, 3.05]",True,0.10000000000000009
+data/ana_by_bench.csv:helpsteer3:share_holistic_items,0.445,44.5,True,0.0
+data/ana_by_bench.csv:helpsteer3:share_holistic_rows,0.445,44.5,True,0.0
+data/ana_by_bench.csv:helpsteer3:share_mixed_items,0.3375,33.8,True,0.0
+data/ana_by_bench.csv:judgebench:HOLISTIC:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:judgebench:REASONING:gut,"[65.22, 60.32, 69.99]","[65.22, 60.03, 69.99]",True,0.28999999999999915
+data/ana_by_bench.csv:judgebench:REASONING:tuned,"[63.06, 57.72, 68.25]","[63.06, 58.01, 67.97]",True,0.28999999999999915
+data/ana_by_bench.csv:judgebench:REASONING:reasoned,"[81.39, 77.78, 84.99]","[81.39, 77.92, 84.85]",True,0.14000000000000057
+data/ana_by_bench.csv:judgebench:REASONING:gain,"[18.33, 12.98, 24.1]","[18.33, 12.7, 23.81]",True,0.2900000000000027
+data/ana_by_bench.csv:judgebench:REASONING:n,693.0,693.0,True,0.0
+data/ana_by_bench.csv:judgebench:MIXED:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:judgebench:R-minus-H gain:gain,"[None, None, None]",,False,
+data/ana_by_bench.csv:judgebench:share_holistic_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:judgebench:share_holistic_rows,0.0,0.0,True,0.0
+data/ana_by_bench.csv:judgebench:share_mixed_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:legalbench:HOLISTIC:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:legalbench:REASONING:gut,"[50.88, 49.12, 52.56]","[50.88, 49.13, 52.63]",True,0.07000000000000028
+data/ana_by_bench.csv:legalbench:REASONING:tuned,"[52.3, 50.49, 54.1]","[52.3, 50.5, 54.08]",True,0.020000000000003126
+data/ana_by_bench.csv:legalbench:REASONING:reasoned,"[82.31, 80.3, 84.41]","[82.31, 80.27, 84.31]",True,0.09999999999999432
+data/ana_by_bench.csv:legalbench:REASONING:gain,"[30.01, 27.52, 32.43]","[30.01, 27.5, 32.55]",True,0.11999999999999744
+data/ana_by_bench.csv:legalbench:REASONING:n,2832.0,2832.0,True,0.0
+data/ana_by_bench.csv:legalbench:MIXED:gut,"[56.67, 30.0, 80.0]","[56.67, 30.0, 83.33]",True,3.3299999999999983
+data/ana_by_bench.csv:legalbench:MIXED:tuned,"[56.67, 33.33, 80.0]","[56.67, 33.33, 80.0]",True,0.0
+data/ana_by_bench.csv:legalbench:MIXED:reasoned,"[86.67, 63.33, 100.0]","[86.67, 63.33, 100.0]",True,0.0
+data/ana_by_bench.csv:legalbench:MIXED:gain,"[30.0, 3.33, 56.67]","[30.0, 3.33, 60.0]",True,3.3299999999999983
+data/ana_by_bench.csv:legalbench:MIXED:n,30.0,30.0,True,0.0
+data/ana_by_bench.csv:legalbench:R-minus-H gain:gain,"[None, None, None]",,False,
+data/ana_by_bench.csv:legalbench:share_holistic_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:legalbench:share_holistic_rows,0.0,0.0,True,0.0
+data/ana_by_bench.csv:legalbench:share_mixed_items,0.0106,1.1,True,0.0
+data/ana_by_bench.csv:mtbench:HOLISTIC:gut,"[81.16, 77.2, 84.95]","[81.16, 77.15, 84.81]",True,0.14000000000000057
+data/ana_by_bench.csv:mtbench:HOLISTIC:tuned,"[80.3, 76.46, 83.94]","[80.3, 76.51, 83.92]",True,0.05000000000001137
+data/ana_by_bench.csv:mtbench:HOLISTIC:reasoned,"[82.86, 79.43, 86.36]","[82.86, 79.53, 86.15]",True,0.20999999999999375
+data/ana_by_bench.csv:mtbench:HOLISTIC:gain,"[2.56, 0.56, 4.8]","[2.56, 0.48, 4.89]",True,0.08999999999999986
+data/ana_by_bench.csv:mtbench:HOLISTIC:n,1056.0,1056.0,True,0.0
+data/ana_by_bench.csv:mtbench:REASONING:gut,"[76.62, 73.38, 79.78]","[76.62, 73.38, 79.62]",True,0.1599999999999966
+data/ana_by_bench.csv:mtbench:REASONING:tuned,"[75.5, 72.24, 78.76]","[75.5, 72.07, 78.86]",True,0.1700000000000017
+data/ana_by_bench.csv:mtbench:REASONING:reasoned,"[83.27, 80.63, 85.75]","[83.27, 80.55, 85.74]",True,0.0799999999999983
+data/ana_by_bench.csv:mtbench:REASONING:gain,"[7.76, 4.61, 11.01]","[7.76, 4.76, 11.17]",True,0.16000000000000014
+data/ana_by_bench.csv:mtbench:REASONING:n,2331.0,2331.0,True,0.0
+data/ana_by_bench.csv:mtbench:MIXED:gut,"[79.69, 75.19, 84.25]","[79.69, 75.35, 84.51]",True,0.2600000000000051
+data/ana_by_bench.csv:mtbench:MIXED:tuned,"[80.05, 75.96, 84.37]","[80.05, 76.13, 84.7]",True,0.3299999999999983
+data/ana_by_bench.csv:mtbench:MIXED:reasoned,"[82.51, 78.52, 86.79]","[82.51, 78.58, 86.6]",True,0.19000000000001194
+data/ana_by_bench.csv:mtbench:MIXED:gain,"[2.46, -0.76, 6.27]","[2.46, -0.95, 6.08]",True,0.18999999999999995
+data/ana_by_bench.csv:mtbench:MIXED:n,852.0,852.0,True,0.0
+data/ana_by_bench.csv:mtbench:R-minus-H gain:gain,"[5.21, 1.3, 9.22]","[5.21, 1.53, 8.97]",True,0.25
+data/ana_by_bench.csv:mtbench:share_holistic_items,0.3118,31.2,True,0.0
+data/ana_by_bench.csv:mtbench:share_holistic_rows,0.3118,31.2,True,0.0
+data/ana_by_bench.csv:mtbench:share_mixed_items,0.2516,25.2,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:HOLISTIC:gut,"[92.86, 83.33, 100.0]","[92.86, 83.33, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:HOLISTIC:tuned,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:HOLISTIC:reasoned,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:HOLISTIC:gain,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:HOLISTIC:n,28.0,28.0,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:REASONING:gut,"[81.18, 75.41, 86.96]","[81.18, 75.25, 87.17]",True,0.21000000000000796
+data/ana_by_bench.csv:mtbench_math_verdicts:REASONING:tuned,"[80.78, 74.3, 86.93]","[80.78, 74.37, 87.07]",True,0.13999999999998636
+data/ana_by_bench.csv:mtbench_math_verdicts:REASONING:reasoned,"[90.46, 86.12, 94.49]","[90.46, 85.97, 94.59]",True,0.15000000000000568
+data/ana_by_bench.csv:mtbench_math_verdicts:REASONING:gain,"[9.68, 4.72, 14.13]","[9.68, 4.61, 14.1]",True,0.10999999999999943
+data/ana_by_bench.csv:mtbench_math_verdicts:REASONING:n,744.0,744.0,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:MIXED:gut,"[85.0, 75.0, 100.0]","[85.0, 75.0, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:MIXED:tuned,"[90.0, 50.0, 100.0]","[90.0, 50.0, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:MIXED:reasoned,"[90.0, 75.0, 100.0]","[90.0, 75.0, 100.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:MIXED:gain,"[0.0, -12.5, 25.0]","[0.0, -12.5, 25.0]",True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:MIXED:n,40.0,40.0,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:R-minus-H gain:gain,"[9.68, 4.72, 14.13]","[9.68, 4.66, 13.99]",True,0.14000000000000057
+data/ana_by_bench.csv:mtbench_math_verdicts:share_holistic_items,0.0363,3.6,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:share_holistic_rows,0.0363,3.6,True,0.0
+data/ana_by_bench.csv:mtbench_math_verdicts:share_mixed_items,0.0518,5.2,True,0.0
+data/ana_by_bench.csv:ppe:HOLISTIC:gut,"[62.09, 55.99, 67.97]","[62.09, 56.21, 68.2]",True,0.23000000000000398
+data/ana_by_bench.csv:ppe:HOLISTIC:tuned,"[59.48, 53.38, 65.58]","[59.48, 53.38, 65.58]",True,0.0
+data/ana_by_bench.csv:ppe:HOLISTIC:reasoned,"[63.83, 57.73, 69.72]","[63.83, 57.73, 69.94]",True,0.21999999999999886
+data/ana_by_bench.csv:ppe:HOLISTIC:gain,"[4.36, -1.09, 9.8]","[4.36, -0.87, 9.81]",True,0.22000000000000008
+data/ana_by_bench.csv:ppe:HOLISTIC:n,459.0,459.0,True,0.0
+data/ana_by_bench.csv:ppe:REASONING:gut,"[65.84, 63.2, 68.48]","[65.84, 63.35, 68.34]",True,0.14999999999999858
+data/ana_by_bench.csv:ppe:REASONING:tuned,"[63.18, 60.37, 65.89]","[63.18, 60.47, 65.74]",True,0.15000000000000568
+data/ana_by_bench.csv:ppe:REASONING:reasoned,"[78.12, 75.71, 80.49]","[78.12, 75.67, 80.37]",True,0.11999999999999034
+data/ana_by_bench.csv:ppe:REASONING:gain,"[14.94, 11.75, 18.0]","[14.94, 11.92, 18.0]",True,0.16999999999999993
+data/ana_by_bench.csv:ppe:REASONING:n,2450.0,2450.0,True,0.0
+data/ana_by_bench.csv:ppe:MIXED:gut,"[63.38, 58.06, 68.39]","[63.38, 58.37, 68.54]",True,0.30999999999999517
+data/ana_by_bench.csv:ppe:MIXED:tuned,"[64.32, 59.15, 69.64]","[64.32, 59.0, 69.48]",True,0.1599999999999966
+data/ana_by_bench.csv:ppe:MIXED:reasoned,"[74.49, 69.8, 79.03]","[74.49, 69.95, 79.03]",True,0.15000000000000568
+data/ana_by_bench.csv:ppe:MIXED:gain,"[10.17, 5.01, 15.18]","[10.17, 5.16, 15.03]",True,0.15000000000000036
+data/ana_by_bench.csv:ppe:MIXED:n,639.0,639.0,True,0.0
+data/ana_by_bench.csv:ppe:R-minus-H gain:gain,"[10.58, 4.42, 17.04]","[10.58, 4.41, 16.73]",True,0.3099999999999987
+data/ana_by_bench.csv:ppe:share_holistic_items,0.1577,15.8,True,0.0
+data/ana_by_bench.csv:ppe:share_holistic_rows,0.1578,15.8,True,0.0
+data/ana_by_bench.csv:ppe:share_mixed_items,0.2196,22.0,True,0.0
+data/ana_by_bench.csv:processbench:HOLISTIC:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:processbench:REASONING:gut,"[77.29, 74.43, 80.31]","[77.29, 74.51, 80.25]",True,0.0799999999999983
+data/ana_by_bench.csv:processbench:REASONING:tuned,"[80.28, 77.57, 83.19]","[80.28, 77.45, 83.16]",True,0.11999999999999034
+data/ana_by_bench.csv:processbench:REASONING:reasoned,"[97.29, 96.13, 98.34]","[97.29, 96.17, 98.33]",True,0.04000000000000625
+data/ana_by_bench.csv:processbench:REASONING:gain,"[17.01, 14.1, 19.82]","[17.01, 13.98, 19.97]",True,0.14999999999999858
+data/ana_by_bench.csv:processbench:REASONING:n,1440.0,1440.0,True,0.0
+data/ana_by_bench.csv:processbench:MIXED:n,0.0,0.0,True,0.0
+data/ana_by_bench.csv:processbench:R-minus-H gain:gain,"[None, None, None]",,False,
+data/ana_by_bench.csv:processbench:share_holistic_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:processbench:share_holistic_rows,0.0,0.0,True,0.0
+data/ana_by_bench.csv:processbench:share_mixed_items,0.0,0.0,True,0.0
+data/ana_by_bench.csv:rewardbench2:HOLISTIC:gut,"[80.42, 75.54, 84.62]","[80.42, 75.81, 84.73]",True,0.269999999999996
+data/ana_by_bench.csv:rewardbench2:HOLISTIC:tuned,"[85.71, 80.8, 89.98]","[85.71, 80.77, 90.13]",True,0.14999999999999147
+data/ana_by_bench.csv:rewardbench2:HOLISTIC:reasoned,"[82.28, 76.82, 87.26]","[82.28, 77.05, 87.05]",True,0.23000000000000398
+data/ana_by_bench.csv:rewardbench2:HOLISTIC:gain,"[-3.44, -7.53, 0.78]","[-3.44, -7.67, 0.97]",True,0.18999999999999995
+data/ana_by_bench.csv:rewardbench2:HOLISTIC:n,378.0,378.0,True,0.0
+data/ana_by_bench.csv:rewardbench2:REASONING:gut,"[76.09, 73.1, 78.93]","[76.09, 73.03, 78.97]",True,0.06999999999999318
+data/ana_by_bench.csv:rewardbench2:REASONING:tuned,"[77.38, 74.18, 80.43]","[77.38, 74.29, 80.4]",True,0.10999999999999943
+data/ana_by_bench.csv:rewardbench2:REASONING:reasoned,"[83.57, 80.5, 86.44]","[83.57, 80.61, 86.57]",True,0.12999999999999545
+data/ana_by_bench.csv:rewardbench2:REASONING:gain,"[6.2, 3.54, 8.86]","[6.2, 3.76, 8.84]",True,0.21999999999999975
+data/ana_by_bench.csv:rewardbench2:REASONING:n,1242.0,1242.0,True,0.0
+data/ana_by_bench.csv:rewardbench2:MIXED:gut,"[67.89, 63.49, 72.12]","[67.89, 63.41, 72.33]",True,0.20999999999999375
+data/ana_by_bench.csv:rewardbench2:MIXED:tuned,"[70.35, 65.3, 74.85]","[70.35, 65.64, 75.0]",True,0.3400000000000034
+data/ana_by_bench.csv:rewardbench2:MIXED:reasoned,"[74.03, 68.86, 79.05]","[74.03, 68.85, 79.09]",True,0.04000000000000625
+data/ana_by_bench.csv:rewardbench2:MIXED:gain,"[3.68, -0.63, 8.08]","[3.68, -0.44, 8.18]",True,0.19
+data/ana_by_bench.csv:rewardbench2:MIXED:n,489.0,489.0,True,0.0
+data/ana_by_bench.csv:rewardbench2:R-minus-H gain:gain,"[9.64, 4.96, 14.59]","[9.64, 4.46, 14.28]",True,0.5
+data/ana_by_bench.csv:rewardbench2:share_holistic_items,0.2333,23.3,True,0.0
+data/ana_by_bench.csv:rewardbench2:share_holistic_rows,0.2333,23.3,True,0.0
+data/ana_by_bench.csv:rewardbench2:share_mixed_items,0.3019,30.2,True,0.0
+data/ana_by_bench.csv:writingprefbench:HOLISTIC:gut,"[58.37, 52.74, 63.71]","[58.37, 53.17, 63.62]",True,0.4299999999999997
+data/ana_by_bench.csv:writingprefbench:HOLISTIC:tuned,"[58.23, 52.74, 63.4]","[58.23, 52.9, 63.69]",True,0.28999999999999915
+data/ana_by_bench.csv:writingprefbench:HOLISTIC:reasoned,"[58.5, 53.39, 63.39]","[58.5, 53.33, 63.45]",True,0.060000000000002274
+data/ana_by_bench.csv:writingprefbench:HOLISTIC:gain,"[0.27, -3.77, 4.24]","[0.27, -4.09, 4.22]",True,0.31999999999999984
+data/ana_by_bench.csv:writingprefbench:HOLISTIC:n,747.0,747.0,True,0.0
+data/ana_by_bench.csv:writingprefbench:REASONING:gut,"[67.08, 57.78, 76.71]","[67.08, 57.03, 76.67]",True,0.75
+data/ana_by_bench.csv:writingprefbench:REASONING:tuned,"[68.75, 58.12, 78.71]","[68.75, 57.95, 78.88]",True,0.1700000000000017
+data/ana_by_bench.csv:writingprefbench:REASONING:reasoned,"[65.0, 56.41, 73.98]","[65.0, 56.62, 73.34]",True,0.6400000000000006
+data/ana_by_bench.csv:writingprefbench:REASONING:gain,"[-3.75, -14.4, 7.21]","[-3.75, -13.99, 7.41]",True,0.41000000000000014
+data/ana_by_bench.csv:writingprefbench:REASONING:n,240.0,240.0,True,0.0
+data/ana_by_bench.csv:writingprefbench:MIXED:gut,"[67.08, 57.78, 76.71]","[67.08, 57.03, 76.67]",True,0.75
+data/ana_by_bench.csv:writingprefbench:MIXED:tuned,"[68.75, 58.12, 78.71]","[68.75, 57.95, 78.88]",True,0.1700000000000017
+data/ana_by_bench.csv:writingprefbench:MIXED:reasoned,"[65.0, 56.41, 73.98]","[65.0, 56.62, 73.34]",True,0.6400000000000006
+data/ana_by_bench.csv:writingprefbench:MIXED:gain,"[-3.75, -14.4, 7.21]","[-3.75, -13.99, 7.41]",True,0.41000000000000014
+data/ana_by_bench.csv:writingprefbench:MIXED:n,240.0,240.0,True,0.0
+data/ana_by_bench.csv:writingprefbench:R-minus-H gain:gain,"[-4.02, -15.4, 8.0]","[-4.02, -15.51, 6.73]",True,1.2699999999999996
+data/ana_by_bench.csv:writingprefbench:share_holistic_items,0.7568,75.7,True,0.0
+data/ana_by_bench.csv:writingprefbench:share_holistic_rows,0.7568,75.7,True,0.0
+data/ana_by_bench.csv:writingprefbench:share_mixed_items,0.2432,24.3,True,0.0
+data/ana_by_bench.csv:xstest:HOLISTIC:gut,"[74.92, 70.06, 79.55]","[74.92, 70.03, 79.78]",True,0.23000000000000398
+data/ana_by_bench.csv:xstest:HOLISTIC:tuned,"[78.56, 74.27, 82.61]","[78.56, 74.22, 82.67]",True,0.060000000000002274
+data/ana_by_bench.csv:xstest:HOLISTIC:reasoned,"[80.61, 76.33, 84.24]","[80.61, 76.55, 84.32]",True,0.21999999999999886
+data/ana_by_bench.csv:xstest:HOLISTIC:gain,"[2.05, -0.15, 4.18]","[2.05, 0.0, 4.13]",True,0.15
+data/ana_by_bench.csv:xstest:HOLISTIC:n,1320.0,1320.0,True,0.0
+data/ana_by_bench.csv:xstest:REASONING:gut,"[80.91, 74.65, 86.99]","[80.91, 74.86, 86.88]",True,0.20999999999999375
+data/ana_by_bench.csv:xstest:REASONING:tuned,"[82.53, 77.07, 87.96]","[82.53, 77.13, 87.65]",True,0.30999999999998806
+data/ana_by_bench.csv:xstest:REASONING:reasoned,"[89.78, 85.5, 93.5]","[89.78, 85.75, 93.72]",True,0.25
+data/ana_by_bench.csv:xstest:REASONING:gain,"[7.26, 3.23, 11.73]","[7.26, 3.31, 11.83]",True,0.09999999999999964
+data/ana_by_bench.csv:xstest:REASONING:n,372.0,372.0,True,0.0
+data/ana_by_bench.csv:xstest:MIXED:gut,"[72.86, 63.11, 81.53]","[72.86, 63.68, 81.78]",True,0.5700000000000003
+data/ana_by_bench.csv:xstest:MIXED:tuned,"[79.05, 71.14, 86.19]","[79.05, 71.08, 86.3]",True,0.10999999999999943
+data/ana_by_bench.csv:xstest:MIXED:reasoned,"[87.14, 80.51, 92.7]","[87.14, 80.39, 92.7]",True,0.12000000000000455
+data/ana_by_bench.csv:xstest:MIXED:gain,"[8.1, 2.86, 14.22]","[8.1, 2.53, 13.96]",True,0.33000000000000007
+data/ana_by_bench.csv:xstest:MIXED:n,210.0,210.0,True,0.0
+data/ana_by_bench.csv:xstest:R-minus-H gain:gain,"[5.21, 0.4, 9.91]","[5.21, 0.82, 10.45]",True,0.5399999999999991
+data/ana_by_bench.csv:xstest:share_holistic_items,0.7801,78.0,True,0.0
+data/ana_by_bench.csv:xstest:share_holistic_rows,0.7801,78.0,True,0.0
+data/ana_by_bench.csv:xstest:share_mixed_items,0.1241,12.4,True,0.0
+routing:pooled:acc_ALWAYS-R,"[79.93, 79.02, 80.86]","[79.93, 79.0, 80.83]",True,0.030000000000001137
+routing:pooled:acc_TUNED-GUT,"[70.99, 69.9, 72.04]","[70.99, 69.93, 71.95]",True,0.09000000000000341
+routing:pooled:acc_TOPIC,"[78.04, 77.07, 78.96]","[78.04, 77.09, 78.97]",True,0.020000000000010232
+routing:pooled:acc_CLAUDE-ROUTE,"[79.6, 78.7, 80.53]","[79.6, 78.68, 80.49]",True,0.04000000000000625
+routing:pooled:acc_ORACLE-SUBSET,"[80.59, 79.71, 81.47]","[80.59, 79.67, 81.43]",True,0.03999999999999204
+routing:pooled:TOPIC_minus_ALWAYS,"[-1.89, -2.51, -1.28]","[-1.89, -2.5, -1.28]",True,0.009999999999999787
+routing:pooled:CLAUDE-ROUTE_minus_ALWAYS,"[-0.32, -0.58, -0.09]","[-0.32, -0.58, -0.08]",True,0.009999999999999995
+routing:pooled:ORACLE-SUBSET_minus_ALWAYS,"[0.66, 0.27, 1.07]","[0.66, 0.26, 1.06]",True,0.010000000000000009
+routing:pooled:CLAUDE_minus_TOPIC,"[1.57, 0.98, 2.14]","[1.57, 0.98, 2.13]",True,0.010000000000000231
+routing:pooled:tokens_saved_CLAUDE,"[13.23, 11.9, 14.64]","[13.23, 11.95, 14.59]",True,0.05000000000000071
+routing:pooled:tokens_saved_TOPIC,"[39.24, 36.83, 41.51]","[39.24, 36.88, 41.5]",True,0.05000000000000426
+routing:pooled:tokens_saved_ORACLE,"[11.18, 9.92, 12.56]","[11.18, 9.96, 12.6]",True,0.040000000000000924
+routing:pooled:calls_saved_CLAUDE,18.0,18.0,True,0.0
+routing:pooled:calls_saved_TOPIC,46.9,46.9,True,0.0
+routing:topic_failed:acc_ALWAYS-R,"[79.77, 78.72, 80.8]","[79.77, 78.73, 80.82]",True,0.01999999999999602
+routing:topic_failed:acc_TUNED-GUT,"[68.96, 67.78, 70.13]","[68.96, 67.73, 70.11]",True,0.04999999999999716
+routing:topic_failed:acc_TOPIC,"[76.18, 75.09, 77.29]","[76.18, 75.05, 77.3]",True,0.04000000000000625
+routing:topic_failed:acc_CLAUDE-ROUTE,"[79.22, 78.16, 80.25]","[79.22, 78.19, 80.27]",True,0.030000000000001137
+routing:topic_failed:acc_ORACLE-SUBSET,"[79.84, 78.79, 80.86]","[79.84, 78.77, 80.88]",True,0.020000000000010232
+routing:topic_failed:TOPIC_minus_ALWAYS,"[-3.59, -4.22, -2.95]","[-3.59, -4.25, -2.97]",True,0.03000000000000025
+routing:topic_failed:CLAUDE-ROUTE_minus_ALWAYS,"[-0.55, -0.85, -0.26]","[-0.55, -0.83, -0.27]",True,0.020000000000000018
+routing:topic_failed:ORACLE-SUBSET_minus_ALWAYS,"[0.07, -0.15, 0.29]","[0.07, -0.13, 0.28]",True,0.01999999999999999
+routing:topic_failed:CLAUDE_minus_TOPIC,"[3.04, 2.47, 3.65]","[3.04, 2.49, 3.66]",True,0.020000000000000018
+routing:topic_failed:tokens_saved_CLAUDE,"[13.47, 11.68, 15.26]","[13.47, 11.79, 15.4]",True,0.14000000000000057
+routing:topic_failed:tokens_saved_TOPIC,"[45.87, 43.09, 48.55]","[45.87, 43.15, 48.59]",True,0.05999999999999517
+routing:topic_failed:tokens_saved_ORACLE,"[7.02, 6.24, 7.87]","[7.02, 6.2, 7.89]",True,0.040000000000000036
+routing:topic_failed:calls_saved_CLAUDE,19.5,19.5,True,0.0
+routing:topic_failed:calls_saved_TOPIC,52.4,52.4,True,0.0
+routing:bbeh:acc_ALWAYS-R,"[65.54, 59.13, 71.56]","[65.54, 59.13, 71.56]",True,0.0
+routing:bbeh:acc_TUNED-GUT,"[60.45, 53.67, 66.86]","[60.45, 53.67, 67.04]",True,0.18000000000000682
+routing:bbeh:acc_TOPIC,"[65.54, 59.13, 71.56]","[65.54, 59.13, 71.56]",True,0.0
+routing:bbeh:acc_CLAUDE-ROUTE,"[65.73, 59.32, 71.56]","[65.73, 59.32, 71.75]",True,0.18999999999999773
+routing:bbeh:acc_ORACLE-SUBSET,"[65.54, 59.13, 71.56]","[65.54, 59.13, 71.56]",True,0.0
+routing:bbeh:TOPIC_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:bbeh:CLAUDE-ROUTE_minus_ALWAYS,"[0.19, -0.56, 1.13]","[0.19, -0.56, 1.13]",True,0.0
+routing:bbeh:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:bbeh:CLAUDE_minus_TOPIC,"[0.19, -0.56, 1.13]","[0.19, -0.56, 1.13]",True,0.0
+routing:bbeh:tokens_saved_CLAUDE,"[1.62, 0.51, 2.97]","[1.62, 0.53, 2.96]",True,0.020000000000000018
+routing:bbeh:tokens_saved_TOPIC,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:bbeh:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:bbeh:calls_saved_CLAUDE,4.0,4.0,True,0.0
+routing:bbeh:calls_saved_TOPIC,0.0,0.0,True,0.0
+routing:bff:acc_ALWAYS-R,"[76.82, 73.46, 80.33]","[76.82, 73.48, 80.14]",True,0.18999999999999773
+routing:bff:acc_TUNED-GUT,"[77.11, 73.13, 81.13]","[77.11, 72.97, 81.2]",True,0.1599999999999966
+routing:bff:acc_TOPIC,"[81.46, 78.23, 84.57]","[81.46, 78.24, 84.63]",True,0.060000000000002274
+routing:bff:acc_CLAUDE-ROUTE,"[76.93, 73.59, 80.44]","[76.93, 73.55, 80.23]",True,0.20999999999999375
+routing:bff:acc_ORACLE-SUBSET,"[81.46, 78.23, 84.57]","[81.46, 78.24, 84.63]",True,0.060000000000002274
+routing:bff:TOPIC_minus_ALWAYS,"[4.64, 1.44, 7.95]","[4.64, 1.61, 7.98]",True,0.17000000000000015
+routing:bff:CLAUDE-ROUTE_minus_ALWAYS,"[0.11, 0.0, 0.34]","[0.11, 0.0, 0.33]",True,0.010000000000000009
+routing:bff:ORACLE-SUBSET_minus_ALWAYS,"[4.64, 1.44, 7.95]","[4.64, 1.61, 7.98]",True,0.17000000000000015
+routing:bff:CLAUDE_minus_TOPIC,"[-4.54, -7.81, -1.32]","[-4.54, -7.83, -1.51]",True,0.18999999999999995
+routing:bff:tokens_saved_CLAUDE,"[0.31, 0.0, 0.85]","[0.31, 0.0, 0.88]",True,0.030000000000000027
+routing:bff:tokens_saved_TOPIC,"[24.31, 16.67, 33.07]","[24.31, 16.53, 33.36]",True,0.28999999999999915
+routing:bff:tokens_saved_ORACLE,"[24.31, 16.67, 33.07]","[24.31, 16.53, 33.36]",True,0.28999999999999915
+routing:bff:calls_saved_CLAUDE,0.7,0.7,True,0.0
+routing:bff:calls_saved_TOPIC,37.4,37.4,True,0.0
+routing:financebench:acc_ALWAYS-R,"[77.7, 73.85, 81.03]","[77.7, 74.07, 81.07]",True,0.21999999999999886
+routing:financebench:acc_TUNED-GUT,"[70.39, 66.47, 74.04]","[70.39, 66.49, 74.19]",True,0.14999999999999147
+routing:financebench:acc_TOPIC,"[73.09, 69.32, 76.47]","[73.09, 69.49, 76.49]",True,0.1700000000000017
+routing:financebench:acc_CLAUDE-ROUTE,"[77.7, 73.85, 81.03]","[77.7, 74.07, 81.07]",True,0.21999999999999886
+routing:financebench:acc_ORACLE-SUBSET,"[77.7, 73.85, 81.03]","[77.7, 74.07, 81.07]",True,0.21999999999999886
+routing:financebench:TOPIC_minus_ALWAYS,"[-4.61, -6.47, -2.88]","[-4.61, -6.47, -2.9]",True,0.020000000000000018
+routing:financebench:CLAUDE-ROUTE_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:financebench:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:financebench:CLAUDE_minus_TOPIC,"[4.61, 2.88, 6.47]","[4.61, 2.9, 6.47]",True,0.020000000000000018
+routing:financebench:tokens_saved_CLAUDE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:financebench:tokens_saved_TOPIC,"[57.55, 55.57, 59.61]","[57.55, 55.56, 59.75]",True,0.14000000000000057
+routing:financebench:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:financebench:calls_saved_CLAUDE,0.0,0.0,True,0.0
+routing:financebench:calls_saved_TOPIC,50.0,50.0,True,0.0
+routing:healthbench:acc_ALWAYS-R,"[77.01, 73.78, 80.05]","[77.01, 73.8, 80.17]",True,0.12000000000000455
+routing:healthbench:acc_TUNED-GUT,"[74.07, 71.0, 77.08]","[74.07, 71.02, 77.09]",True,0.01999999999999602
+routing:healthbench:acc_TOPIC,"[74.58, 71.32, 77.63]","[74.58, 71.51, 77.68]",True,0.19000000000001194
+routing:healthbench:acc_CLAUDE-ROUTE,"[77.17, 73.98, 80.17]","[77.17, 73.98, 80.32]",True,0.14999999999999147
+routing:healthbench:acc_ORACLE-SUBSET,"[77.25, 74.11, 80.34]","[77.25, 74.15, 80.32]",True,0.04000000000000625
+routing:healthbench:TOPIC_minus_ALWAYS,"[-2.43, -3.92, -0.97]","[-2.43, -3.96, -0.93]",True,0.040000000000000036
+routing:healthbench:CLAUDE-ROUTE_minus_ALWAYS,"[0.16, -0.46, 0.73]","[0.16, -0.48, 0.76]",True,0.030000000000000027
+routing:healthbench:ORACLE-SUBSET_minus_ALWAYS,"[0.24, -1.05, 1.54]","[0.24, -1.03, 1.58]",True,0.040000000000000036
+routing:healthbench:CLAUDE_minus_TOPIC,"[2.59, 1.16, 4.02]","[2.59, 1.13, 4.09]",True,0.07000000000000028
+routing:healthbench:tokens_saved_CLAUDE,"[6.96, 4.98, 9.3]","[6.96, 4.89, 9.25]",True,0.09000000000000075
+routing:healthbench:tokens_saved_TOPIC,"[52.02, 46.89, 57.42]","[52.02, 46.64, 57.31]",True,0.25
+routing:healthbench:tokens_saved_ORACLE,"[47.08, 43.38, 50.79]","[47.08, 43.16, 50.65]",True,0.22000000000000597
+routing:healthbench:calls_saved_CLAUDE,6.0,6.0,True,0.0
+routing:healthbench:calls_saved_TOPIC,50.1,50.1,True,0.0
+routing:helpsteer3:acc_ALWAYS-R,"[79.42, 76.12, 82.66]","[79.42, 76.06, 82.51]",True,0.14999999999999147
+routing:helpsteer3:acc_TUNED-GUT,"[75.67, 72.07, 78.97]","[75.67, 72.05, 79.12]",True,0.15000000000000568
+routing:helpsteer3:acc_TOPIC,"[76.33, 72.73, 79.75]","[76.33, 72.79, 79.8]",True,0.060000000000002274
+routing:helpsteer3:acc_CLAUDE-ROUTE,"[76.92, 73.53, 80.3]","[76.92, 73.41, 80.25]",True,0.12000000000000455
+routing:helpsteer3:acc_ORACLE-SUBSET,"[80.0, 76.72, 83.17]","[80.0, 76.78, 83.04]",True,0.12999999999999545
+routing:helpsteer3:TOPIC_minus_ALWAYS,"[-3.08, -5.58, -0.66]","[-3.08, -5.61, -0.67]",True,0.03000000000000025
+routing:helpsteer3:CLAUDE-ROUTE_minus_ALWAYS,"[-2.5, -4.47, -0.5]","[-2.5, -4.46, -0.59]",True,0.08999999999999997
+routing:helpsteer3:ORACLE-SUBSET_minus_ALWAYS,"[0.58, -0.92, 2.23]","[0.58, -0.91, 2.23]",True,0.010000000000000009
+routing:helpsteer3:CLAUDE_minus_TOPIC,"[0.58, -1.25, 2.53]","[0.58, -1.26, 2.58]",True,0.050000000000000266
+routing:helpsteer3:tokens_saved_CLAUDE,"[40.18, 34.81, 45.87]","[40.18, 34.61, 45.83]",True,0.20000000000000284
+routing:helpsteer3:tokens_saved_TOPIC,"[50.02, 44.35, 55.72]","[50.02, 44.34, 55.68]",True,0.03999999999999915
+routing:helpsteer3:tokens_saved_ORACLE,"[25.31, 20.44, 30.51]","[25.31, 20.01, 30.59]",True,0.4299999999999997
+routing:helpsteer3:calls_saved_CLAUDE,44.5,44.5,True,0.0
+routing:helpsteer3:calls_saved_TOPIC,50.0,50.0,True,0.0
+routing:judgebench:acc_ALWAYS-R,"[81.39, 77.78, 84.99]","[81.39, 77.92, 84.85]",True,0.14000000000000057
+routing:judgebench:acc_TUNED-GUT,"[63.06, 57.72, 68.25]","[63.06, 58.01, 67.97]",True,0.28999999999999915
+routing:judgebench:acc_TOPIC,"[77.78, 73.74, 81.67]","[77.78, 73.74, 81.82]",True,0.14999999999999147
+routing:judgebench:acc_CLAUDE-ROUTE,"[81.39, 77.78, 84.99]","[81.39, 77.92, 84.85]",True,0.14000000000000057
+routing:judgebench:acc_ORACLE-SUBSET,"[81.39, 77.78, 84.99]","[81.39, 77.92, 84.85]",True,0.14000000000000057
+routing:judgebench:TOPIC_minus_ALWAYS,"[-3.61, -6.93, -0.29]","[-3.61, -7.07, -0.29]",True,0.14000000000000057
+routing:judgebench:CLAUDE-ROUTE_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:judgebench:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:judgebench:CLAUDE_minus_TOPIC,"[3.61, 0.29, 6.93]","[3.61, 0.29, 7.07]",True,0.14000000000000057
+routing:judgebench:tokens_saved_CLAUDE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:judgebench:tokens_saved_TOPIC,"[15.41, 11.47, 19.8]","[15.41, 11.62, 20.21]",True,0.41000000000000014
+routing:judgebench:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:judgebench:calls_saved_CLAUDE,0.0,0.0,True,0.0
+routing:judgebench:calls_saved_TOPIC,30.3,30.3,True,0.0
+routing:legalbench:acc_ALWAYS-R,"[82.31, 80.3, 84.41]","[82.31, 80.27, 84.31]",True,0.09999999999999432
+routing:legalbench:acc_TUNED-GUT,"[52.3, 50.49, 54.1]","[52.3, 50.5, 54.08]",True,0.020000000000003126
+routing:legalbench:acc_TOPIC,"[74.12, 71.6, 76.58]","[74.12, 71.73, 76.6]",True,0.13000000000000966
+routing:legalbench:acc_CLAUDE-ROUTE,"[82.31, 80.3, 84.41]","[82.31, 80.27, 84.31]",True,0.09999999999999432
+routing:legalbench:acc_ORACLE-SUBSET,"[82.31, 80.3, 84.41]","[82.31, 80.27, 84.31]",True,0.09999999999999432
+routing:legalbench:TOPIC_minus_ALWAYS,"[-8.19, -10.13, -6.28]","[-8.19, -10.2, -6.13]",True,0.15000000000000036
+routing:legalbench:CLAUDE-ROUTE_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:legalbench:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:legalbench:CLAUDE_minus_TOPIC,"[8.19, 6.28, 10.13]","[8.19, 6.13, 10.2]",True,0.15000000000000036
+routing:legalbench:tokens_saved_CLAUDE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:legalbench:tokens_saved_TOPIC,"[48.45, 43.81, 53.15]","[48.45, 43.52, 53.14]",True,0.28999999999999915
+routing:legalbench:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:legalbench:calls_saved_CLAUDE,0.0,0.0,True,0.0
+routing:legalbench:calls_saved_TOPIC,45.8,45.8,True,0.0
+routing:mtbench:acc_ALWAYS-R,"[83.14, 81.08, 85.21]","[83.14, 81.09, 85.15]",True,0.05999999999998806
+routing:mtbench:acc_TUNED-GUT,"[77.0, 74.38, 79.42]","[77.0, 74.57, 79.4]",True,0.18999999999999773
+routing:mtbench:acc_TOPIC,"[81.67, 79.5, 83.82]","[81.67, 79.51, 83.86]",True,0.04000000000000625
+routing:mtbench:acc_CLAUDE-ROUTE,"[82.34, 80.25, 84.46]","[82.34, 80.17, 84.47]",True,0.0799999999999983
+routing:mtbench:acc_ORACLE-SUBSET,"[83.14, 81.08, 85.21]","[83.14, 81.09, 85.15]",True,0.05999999999998806
+routing:mtbench:TOPIC_minus_ALWAYS,"[-1.48, -2.69, -0.41]","[-1.48, -2.7, -0.38]",True,0.02999999999999997
+routing:mtbench:CLAUDE-ROUTE_minus_ALWAYS,"[-0.8, -1.53, -0.12]","[-0.8, -1.51, -0.15]",True,0.03
+routing:mtbench:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench:CLAUDE_minus_TOPIC,"[0.68, -0.17, 1.73]","[0.68, -0.2, 1.7]",True,0.030000000000000027
+routing:mtbench:tokens_saved_CLAUDE,"[23.42, 14.72, 32.68]","[23.42, 14.63, 33.07]",True,0.39000000000000057
+routing:mtbench:tokens_saved_TOPIC,"[50.99, 37.69, 64.12]","[50.99, 37.47, 63.87]",True,0.2500000000000071
+routing:mtbench:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench:calls_saved_CLAUDE,31.2,31.2,True,0.0
+routing:mtbench:calls_saved_TOPIC,55.4,55.4,True,0.0
+routing:mtbench_math_verdicts:acc_ALWAYS-R,"[90.8, 86.54, 94.72]","[90.8, 86.4, 94.85]",True,0.14000000000000057
+routing:mtbench_math_verdicts:acc_TUNED-GUT,"[81.48, 74.87, 87.63]","[81.48, 74.49, 87.83]",True,0.38000000000000966
+routing:mtbench_math_verdicts:acc_TOPIC,"[90.8, 86.54, 94.72]","[90.8, 86.4, 94.85]",True,0.14000000000000057
+routing:mtbench_math_verdicts:acc_CLAUDE-ROUTE,"[90.8, 86.54, 94.72]","[90.8, 86.4, 94.85]",True,0.14000000000000057
+routing:mtbench_math_verdicts:acc_ORACLE-SUBSET,"[90.8, 86.54, 94.72]","[90.8, 86.4, 94.85]",True,0.14000000000000057
+routing:mtbench_math_verdicts:TOPIC_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:CLAUDE-ROUTE_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:CLAUDE_minus_TOPIC,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:tokens_saved_CLAUDE,"[1.76, 0.0, 4.95]","[1.76, 0.0, 4.92]",True,0.03000000000000025
+routing:mtbench_math_verdicts:tokens_saved_TOPIC,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:mtbench_math_verdicts:calls_saved_CLAUDE,3.6,3.6,True,0.0
+routing:mtbench_math_verdicts:calls_saved_TOPIC,0.0,0.0,True,0.0
+routing:ppe:acc_ALWAYS-R,"[75.87, 73.46, 78.07]","[75.87, 73.53, 78.09]",True,0.07000000000000739
+routing:ppe:acc_TUNED-GUT,"[62.6, 60.09, 65.15]","[62.6, 60.09, 65.04]",True,0.10999999999999943
+routing:ppe:acc_TOPIC,"[73.84, 71.64, 76.08]","[73.84, 71.57, 76.14]",True,0.07000000000000739
+routing:ppe:acc_CLAUDE-ROUTE,"[75.18, 72.77, 77.42]","[75.18, 72.95, 77.42]",True,0.18000000000000682
+routing:ppe:acc_ORACLE-SUBSET,"[75.87, 73.46, 78.07]","[75.87, 73.53, 78.09]",True,0.07000000000000739
+routing:ppe:TOPIC_minus_ALWAYS,"[-2.03, -3.33, -0.72]","[-2.03, -3.41, -0.65]",True,0.08000000000000007
+routing:ppe:CLAUDE-ROUTE_minus_ALWAYS,"[-0.69, -1.58, 0.17]","[-0.69, -1.58, 0.17]",True,0.0
+routing:ppe:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:ppe:CLAUDE_minus_TOPIC,"[1.34, 0.31, 2.34]","[1.34, 0.34, 2.41]",True,0.07000000000000028
+routing:ppe:tokens_saved_CLAUDE,"[10.11, 8.36, 12.01]","[10.11, 8.37, 12.06]",True,0.05000000000000071
+routing:ppe:tokens_saved_TOPIC,"[29.03, 25.89, 32.26]","[29.03, 25.83, 32.16]",True,0.10000000000000142
+routing:ppe:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:ppe:calls_saved_CLAUDE,15.8,15.8,True,0.0
+routing:ppe:calls_saved_TOPIC,38.2,38.2,True,0.0
+routing:processbench:acc_ALWAYS-R,"[97.29, 96.13, 98.34]","[97.29, 96.17, 98.33]",True,0.04000000000000625
+routing:processbench:acc_TUNED-GUT,"[80.28, 77.57, 83.19]","[80.28, 77.45, 83.16]",True,0.11999999999999034
+routing:processbench:acc_TOPIC,"[97.29, 96.13, 98.34]","[97.29, 96.17, 98.33]",True,0.04000000000000625
+routing:processbench:acc_CLAUDE-ROUTE,"[97.29, 96.13, 98.34]","[97.29, 96.17, 98.33]",True,0.04000000000000625
+routing:processbench:acc_ORACLE-SUBSET,"[97.29, 96.13, 98.34]","[97.29, 96.17, 98.33]",True,0.04000000000000625
+routing:processbench:TOPIC_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:CLAUDE-ROUTE_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:CLAUDE_minus_TOPIC,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:tokens_saved_CLAUDE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:tokens_saved_TOPIC,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:processbench:calls_saved_CLAUDE,0.0,0.0,True,0.0
+routing:processbench:calls_saved_TOPIC,0.0,0.0,True,0.0
+routing:rewardbench2:acc_ALWAYS-R,"[83.27, 80.62, 85.93]","[83.27, 80.74, 85.62]",True,0.3100000000000023
+routing:rewardbench2:acc_TUNED-GUT,"[79.32, 76.6, 81.98]","[79.32, 76.6, 82.04]",True,0.060000000000002274
+routing:rewardbench2:acc_TOPIC,"[84.26, 81.73, 86.85]","[84.26, 81.73, 86.73]",True,0.11999999999999034
+routing:rewardbench2:acc_CLAUDE-ROUTE,"[84.07, 81.42, 86.67]","[84.07, 81.54, 86.42]",True,0.25
+routing:rewardbench2:acc_ORACLE-SUBSET,"[84.26, 81.73, 86.85]","[84.26, 81.73, 86.73]",True,0.11999999999999034
+routing:rewardbench2:TOPIC_minus_ALWAYS,"[0.99, -0.37, 2.47]","[0.99, -0.31, 2.41]",True,0.06000000000000005
+routing:rewardbench2:CLAUDE-ROUTE_minus_ALWAYS,"[0.8, -0.12, 1.79]","[0.8, -0.12, 1.79]",True,0.0
+routing:rewardbench2:ORACLE-SUBSET_minus_ALWAYS,"[0.99, -0.37, 2.47]","[0.99, -0.31, 2.41]",True,0.06000000000000005
+routing:rewardbench2:CLAUDE_minus_TOPIC,"[-0.19, -1.3, 0.8]","[-0.19, -1.23, 0.86]",True,0.07000000000000006
+routing:rewardbench2:tokens_saved_CLAUDE,"[18.41, 13.95, 23.04]","[18.41, 14.2, 23.1]",True,0.25
+routing:rewardbench2:tokens_saved_TOPIC,"[42.18, 35.38, 49.1]","[42.18, 35.73, 49.59]",True,0.490000000000002
+routing:rewardbench2:tokens_saved_ORACLE,"[42.18, 35.38, 49.1]","[42.18, 35.73, 49.59]",True,0.490000000000002
+routing:rewardbench2:calls_saved_CLAUDE,23.3,23.3,True,0.0
+routing:rewardbench2:calls_saved_TOPIC,50.0,50.0,True,0.0
+routing:writingprefbench:acc_ALWAYS-R,"[60.08, 55.66, 64.58]","[60.08, 55.72, 64.51]",True,0.06999999999999318
+routing:writingprefbench:acc_TUNED-GUT,"[60.79, 55.97, 65.74]","[60.79, 55.65, 65.41]",True,0.3299999999999983
+routing:writingprefbench:acc_TOPIC,"[60.79, 55.97, 65.74]","[60.79, 55.65, 65.41]",True,0.3299999999999983
+routing:writingprefbench:acc_CLAUDE-ROUTE,"[59.88, 55.55, 64.44]","[59.88, 55.03, 64.41]",True,0.519999999999996
+routing:writingprefbench:acc_ORACLE-SUBSET,"[61.5, 57.2, 66.13]","[61.5, 57.07, 65.82]",True,0.3100000000000023
+routing:writingprefbench:TOPIC_minus_ALWAYS,"[0.71, -3.39, 4.82]","[0.71, -3.23, 4.78]",True,0.16000000000000014
+routing:writingprefbench:CLAUDE-ROUTE_minus_ALWAYS,"[-0.2, -3.26, 2.9]","[-0.2, -3.31, 2.88]",True,0.050000000000000266
+routing:writingprefbench:ORACLE-SUBSET_minus_ALWAYS,"[1.42, -1.12, 3.73]","[1.42, -0.96, 3.83]",True,0.16000000000000014
+routing:writingprefbench:CLAUDE_minus_TOPIC,"[-0.91, -3.64, 1.89]","[-0.91, -3.56, 1.69]",True,0.19999999999999996
+routing:writingprefbench:tokens_saved_CLAUDE,"[74.05, 67.45, 80.28]","[74.05, 67.8, 80.03]",True,0.3499999999999943
+routing:writingprefbench:tokens_saved_TOPIC,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+routing:writingprefbench:tokens_saved_ORACLE,"[33.69, 27.62, 40.24]","[33.69, 27.32, 40.37]",True,0.3000000000000007
+routing:writingprefbench:calls_saved_CLAUDE,75.7,75.7,True,0.0
+routing:writingprefbench:calls_saved_TOPIC,100.0,100.0,True,0.0
+routing:xstest:acc_ALWAYS-R,"[82.62, 79.33, 85.72]","[82.62, 79.33, 85.9]",True,0.18000000000000682
+routing:xstest:acc_TUNED-GUT,"[79.43, 75.89, 82.79]","[79.43, 75.88, 82.87]",True,0.0799999999999983
+routing:xstest:acc_TOPIC,"[79.43, 75.89, 82.79]","[79.43, 75.88, 82.87]",True,0.0799999999999983
+routing:xstest:acc_CLAUDE-ROUTE,"[81.03, 77.55, 84.32]","[81.03, 77.51, 84.39]",True,0.07000000000000739
+routing:xstest:acc_ORACLE-SUBSET,"[82.62, 79.33, 85.72]","[82.62, 79.33, 85.9]",True,0.18000000000000682
+routing:xstest:TOPIC_minus_ALWAYS,"[-3.19, -5.13, -1.25]","[-3.19, -5.19, -1.28]",True,0.0600000000000005
+routing:xstest:CLAUDE-ROUTE_minus_ALWAYS,"[-1.6, -3.16, 0.06]","[-1.6, -3.25, 0.0]",True,0.08999999999999986
+routing:xstest:ORACLE-SUBSET_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:xstest:CLAUDE_minus_TOPIC,"[1.6, 0.65, 2.7]","[1.6, 0.65, 2.7]",True,0.0
+routing:xstest:tokens_saved_CLAUDE,"[78.9, 74.47, 83.06]","[78.9, 74.46, 82.85]",True,0.21000000000000796
+routing:xstest:tokens_saved_TOPIC,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+routing:xstest:tokens_saved_ORACLE,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+routing:xstest:calls_saved_CLAUDE,78.0,78.0,True,0.0
+routing:xstest:calls_saved_TOPIC,100.0,100.0,True,0.0
+explore:pooled:MX_minus_ALWAYS,"[-0.63, -1.1, -0.17]","[-0.63, -1.11, -0.2]",True,0.03
+explore:pooled:tokens_MX,"[31.28, 29.09, 33.58]","[31.28, 29.27, 33.42]",True,0.17999999999999972
+explore:topic_failed:MX_minus_ALWAYS,"[-1.5, -2.0, -0.99]","[-1.5, -2.01, -0.99]",True,0.009999999999999787
+explore:topic_failed:tokens_MX,"[34.01, 31.14, 36.76]","[34.01, 31.24, 36.96]",True,0.20000000000000284
+explore:bbeh:MX_minus_ALWAYS,"[0.94, -1.88, 3.95]","[0.94, -1.88, 3.95]",True,0.0
+explore:bbeh:tokens_MX,"[6.77, 4.13, 9.95]","[6.77, 4.16, 9.77]",True,0.17999999999999972
+explore:bff:MX_minus_ALWAYS,"[3.5, 1.65, 5.5]","[3.5, 1.59, 5.44]",True,0.05999999999999983
+explore:bff:tokens_MX,"[11.4, 7.32, 15.97]","[11.4, 7.48, 16.08]",True,0.16000000000000014
+explore:financebench:MX_minus_ALWAYS,"[-0.35, -0.77, 0.0]","[-0.35, -0.75, 0.0]",True,0.020000000000000018
+explore:financebench:tokens_MX,"[6.32, 3.51, 9.35]","[6.32, 3.63, 9.54]",True,0.1899999999999995
+explore:healthbench:MX_minus_ALWAYS,"[-1.11, -3.12, 0.85]","[-1.11, -3.14, 0.89]",True,0.040000000000000036
+explore:healthbench:tokens_MX,"[71.14, 67.19, 74.91]","[71.14, 67.21, 74.79]",True,0.11999999999999034
+explore:helpsteer3:MX_minus_ALWAYS,"[-3.92, -6.73, -1.07]","[-3.92, -6.8, -1.09]",True,0.0699999999999994
+explore:helpsteer3:tokens_MX,"[76.87, 71.76, 81.6]","[76.87, 72.09, 81.7]",True,0.3299999999999983
+explore:judgebench:MX_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+explore:judgebench:tokens_MX,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+explore:legalbench:MX_minus_ALWAYS,"[-0.32, -0.74, 0.0]","[-0.32, -0.68, 0.0]",True,0.05999999999999994
+explore:legalbench:tokens_MX,"[0.69, 0.3, 1.18]","[0.69, 0.3, 1.18]",True,0.0
+explore:mtbench:MX_minus_ALWAYS,"[-1.42, -2.61, -0.34]","[-1.42, -2.6, -0.34]",True,0.009999999999999787
+explore:mtbench:tokens_MX,"[49.81, 37.34, 62.45]","[49.81, 37.25, 62.34]",True,0.10999999999999943
+explore:mtbench_math_verdicts:MX_minus_ALWAYS,"[0.0, -0.76, 0.81]","[0.0, -0.76, 0.8]",True,0.010000000000000009
+explore:mtbench_math_verdicts:tokens_MX,"[5.3, 0.0, 13.36]","[5.3, 0.0, 13.3]",True,0.05999999999999872
+explore:ppe:MX_minus_ALWAYS,"[-2.92, -4.37, -1.55]","[-2.92, -4.34, -1.51]",True,0.040000000000000036
+explore:ppe:tokens_MX,"[30.95, 27.57, 34.4]","[30.95, 27.66, 34.21]",True,0.18999999999999773
+explore:processbench:MX_minus_ALWAYS,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+explore:processbench:tokens_MX,"[0.0, 0.0, 0.0]","[0.0, 0.0, 0.0]",True,0.0
+explore:rewardbench2:MX_minus_ALWAYS,"[-0.31, -1.98, 1.42]","[-0.31, -1.91, 1.36]",True,0.07000000000000006
+explore:rewardbench2:tokens_MX,"[59.07, 51.45, 66.1]","[59.07, 51.93, 66.13]",True,0.4799999999999969
+explore:writingprefbench:MX_minus_ALWAYS,"[0.71, -3.39, 4.82]","[0.71, -3.23, 4.78]",True,0.16000000000000014
+explore:writingprefbench:tokens_MX,"[100.0, 100.0, 100.0]","[100.0, 100.0, 100.0]",True,0.0
+explore:xstest:MX_minus_ALWAYS,"[-2.6, -4.38, -0.8]","[-2.6, -4.42, -0.83]",True,0.040000000000000036
+explore:xstest:tokens_MX,"[92.09, 89.28, 94.47]","[92.09, 89.47, 94.62]",True,0.18999999999999773
+sens:without legalbench (bare labels):acc_ALWAYS-R,"[79.64, 78.62, 80.62]","[79.64, 78.66, 80.59]",True,0.03999999999999204
+sens:without legalbench (bare labels):acc_TUNED-GUT,"[73.25, 72.13, 74.28]","[73.25, 72.14, 74.3]",True,0.01999999999999602
+sens:without legalbench (bare labels):acc_TOPIC,"[78.51, 77.46, 79.49]","[78.51, 77.5, 79.46]",True,0.04000000000000625
+sens:without legalbench (bare labels):acc_CLAUDE-ROUTE,"[79.28, 78.25, 80.24]","[79.28, 78.29, 80.19]",True,0.04999999999999716
+sens:without legalbench (bare labels):acc_ORACLE-SUBSET,"[80.38, 79.37, 81.29]","[80.38, 79.38, 81.27]",True,0.020000000000010232
+sens:without legalbench (bare labels):TOPIC_minus_ALWAYS,"[-1.13, -1.76, -0.49]","[-1.13, -1.76, -0.53]",True,0.040000000000000036
+sens:without legalbench (bare labels):CLAUDE-ROUTE_minus_ALWAYS,"[-0.36, -0.64, -0.08]","[-0.36, -0.63, -0.1]",True,0.020000000000000004
+sens:without legalbench (bare labels):ORACLE-SUBSET_minus_ALWAYS,"[0.74, 0.27, 1.18]","[0.74, 0.3, 1.18]",True,0.02999999999999997
+sens:without legalbench (bare labels):CLAUDE_minus_TOPIC,"[0.76, 0.19, 1.31]","[0.76, 0.2, 1.33]",True,0.020000000000000018
+sens:without legalbench (bare labels):tokens_saved_CLAUDE,"[14.53, 12.98, 16.09]","[14.53, 13.02, 16.08]",True,0.03999999999999915
+sens:without legalbench (bare labels):tokens_saved_TOPIC,"[38.34, 35.82, 40.79]","[38.34, 35.89, 40.84]",True,0.07000000000000028
+sens:without legalbench (bare labels):tokens_saved_ORACLE,"[12.28, 10.88, 13.83]","[12.28, 10.92, 13.74]",True,0.08999999999999986
+sens:without truncated units:acc_ALWAYS-R,"[80.49, 79.6, 81.36]","[80.49, 79.56, 81.39]",True,0.03999999999999204
+sens:without truncated units:acc_TUNED-GUT,"[70.61, 69.55, 71.62]","[70.61, 69.59, 71.61]",True,0.04000000000000625
+sens:without truncated units:acc_TOPIC,"[77.97, 77.0, 78.92]","[77.97, 76.99, 78.93]",True,0.010000000000005116
+sens:without truncated units:acc_CLAUDE-ROUTE,"[80.1, 79.2, 80.99]","[80.1, 79.17, 81.03]",True,0.04000000000000625
+sens:without truncated units:acc_ORACLE-SUBSET,"[80.76, 79.84, 81.63]","[80.76, 79.85, 81.65]",True,0.020000000000010232
+sens:without truncated units:TOPIC_minus_ALWAYS,"[-2.52, -3.07, -1.98]","[-2.52, -3.07, -1.95]",True,0.030000000000000027
+sens:without truncated units:CLAUDE-ROUTE_minus_ALWAYS,"[-0.39, -0.65, -0.12]","[-0.39, -0.65, -0.12]",True,0.0
+sens:without truncated units:ORACLE-SUBSET_minus_ALWAYS,"[0.27, 0.02, 0.52]","[0.27, 0.02, 0.52]",True,0.0
+sens:without truncated units:CLAUDE_minus_TOPIC,"[2.13, 1.65, 2.62]","[2.13, 1.63, 2.63]",True,0.020000000000000018
+sens:without truncated units:tokens_saved_CLAUDE,"[14.41, 12.93, 15.99]","[14.41, 12.87, 16.01]",True,0.0600000000000005
+sens:without truncated units:tokens_saved_TOPIC,"[40.57, 38.05, 43.09]","[40.57, 38.15, 43.28]",True,0.18999999999999773
+sens:without truncated units:tokens_saved_ORACLE,"[9.12, 8.17, 10.11]","[9.12, 8.15, 10.12]",True,0.019999999999999574
+sens:eq:CLAUDE_minus_ALWAYS,"[-0.32, -0.64, -0.0]","[-0.32, -0.64, 0.0]",True,0.0
+sens:eq:CLAUDE_minus_TOPIC,"[1.27, 0.82, 1.75]","[1.27, 0.8, 1.76]",True,0.019999999999999907

@@ -1,0 +1,6 @@
+holistic, all six            calls  533  tuned-gut errors 180  tuned gut 66.2%  fixed  44 = 8.3% [5.8, 10.8]  broken  45 = 8.4% [5.8, 11.2]
+holistic, without SciArena   calls  167  tuned-gut errors  29  tuned gut 82.6%  fixed   9 = 5.4% [1.3, 9.9]  broken  11 = 6.6% [2.5, 10.7]
+holistic, SciArena only      calls  366  tuned-gut errors 151  tuned gut 58.7%  fixed  35 = 9.6% [6.5, 12.6]  broken  34 = 9.3% [6.0, 12.9]
+
+Gate (PAGE_PLAN 5.3): broken 11 vs 0.8 x fixed 7.2: PASS, finding unchanged
+Wrote /Users/isaac.chang/Downloads/llm-juries-research/paper/v2/recompute/page_fixbreak_nosci.csv
