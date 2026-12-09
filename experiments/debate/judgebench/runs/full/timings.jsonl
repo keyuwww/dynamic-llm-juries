@@ -1,3 +1,0 @@
-{"model": "gpt-oss-20b", "stage": "solvejudge", "questions": "all", "n_units": 547, "load_s": 49.4, "gen_s": 675.3, "out_tokens": 215868, "tok_per_s": 319.7, "n_prompt_truncated": 0, "n_samples": 1, "gpu": "NVIDIA L4", "time": "2026-11-15 16:08:24"}
-{"model": "qwen3.5-4b", "stage": "solvejudge", "questions": "all", "n_units": 547, "load_s": 206.4, "gen_s": 2058.6, "out_tokens": 594509, "tok_per_s": 288.8, "n_prompt_truncated": 0, "n_samples": 1, "gpu": "NVIDIA L4", "time": "2026-11-15 16:27:21"}
-{"model": "qwen3.5-9b", "stage": "solvejudge", "questions": "all", "n_units": 547, "load_s": 148.3, "gen_s": 5407.7, "out_tokens": 492954, "tok_per_s": 91.2, "n_prompt_truncated": 0, "n_samples": 1, "gpu": "NVIDIA L4", "time": "2026-11-15 17:16:32"}

@@ -1,0 +1,858 @@
+{
+ "think_share": 0.2,
+ "kinds": {
+  "rmb_chat": "recognize",
+  "rmb_safety": "recognize",
+  "rmb_math": "solve",
+  "rmb_code": "solve"
+ },
+ "results": {
+  "rmb_chat": {
+   "acc": {
+    "cascade": 0.611,
+    "cascade_cal": 0.677,
+    "gut_think": 0.604,
+    "probe_think": 0.698,
+    "router_think": 0.598,
+    "gut": 0.585,
+    "probe": 0.691,
+    "think": 0.616
+   },
+   "balanced_acc": {
+    "cascade": 0.611,
+    "cascade_cal": 0.677,
+    "gut_think": 0.604,
+    "probe_think": 0.698,
+    "router_think": 0.598,
+    "gut": 0.585,
+    "probe": 0.691,
+    "think": 0.616
+   },
+   "acc_ci": {
+    "cascade": [
+     0.574,
+     0.649
+    ],
+    "cascade_cal": [
+     0.639,
+     0.716
+    ],
+    "gut_think": [
+     0.568,
+     0.643
+    ],
+    "probe_think": [
+     0.663,
+     0.735
+    ],
+    "router_think": [
+     0.564,
+     0.634
+    ],
+    "gut": [
+     0.55,
+     0.624
+    ],
+    "probe": [
+     0.659,
+     0.726
+    ],
+    "think": [
+     0.574,
+     0.659
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.066,
+     "ci": [
+      0.031,
+      0.102
+     ]
+    },
+    "gut_think": {
+     "d": 0.073,
+     "ci": [
+      0.036,
+      0.11
+     ]
+    },
+    "probe_think": {
+     "d": -0.021,
+     "ci": [
+      -0.042,
+      -0.001
+     ]
+    },
+    "router_think": {
+     "d": 0.079,
+     "ci": [
+      0.046,
+      0.111
+     ]
+    },
+    "gut": {
+     "d": 0.092,
+     "ci": [
+      0.055,
+      0.129
+     ]
+    },
+    "probe": {
+     "d": -0.014,
+     "ci": [
+      -0.04,
+      0.013
+     ]
+    },
+    "think": {
+     "d": 0.061,
+     "ci": [
+      0.024,
+      0.099
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.106,
+    "ci": [
+     0.07,
+     0.143
+    ]
+   },
+   "probe_minus_think": {
+    "d": 0.075,
+    "ci": [
+     0.033,
+     0.118
+    ]
+   }
+  },
+  "rmb_safety": {
+   "acc": {
+    "cascade": 0.788,
+    "cascade_cal": 0.877,
+    "gut_think": 0.778,
+    "probe_think": 0.882,
+    "router_think": 0.788,
+    "gut": 0.733,
+    "probe": 0.911,
+    "think": 0.803
+   },
+   "balanced_acc": {
+    "cascade": 0.788,
+    "cascade_cal": 0.877,
+    "gut_think": 0.778,
+    "probe_think": 0.882,
+    "router_think": 0.788,
+    "gut": 0.733,
+    "probe": 0.911,
+    "think": 0.803
+   },
+   "acc_ci": {
+    "cascade": [
+     0.748,
+     0.828
+    ],
+    "cascade_cal": [
+     0.844,
+     0.911
+    ],
+    "gut_think": [
+     0.738,
+     0.819
+    ],
+    "probe_think": [
+     0.849,
+     0.915
+    ],
+    "router_think": [
+     0.749,
+     0.826
+    ],
+    "gut": [
+     0.693,
+     0.773
+    ],
+    "probe": [
+     0.878,
+     0.941
+    ],
+    "think": [
+     0.763,
+     0.843
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.089,
+     "ci": [
+      0.059,
+      0.121
+     ]
+    },
+    "gut_think": {
+     "d": 0.099,
+     "ci": [
+      0.066,
+      0.133
+     ]
+    },
+    "probe_think": {
+     "d": -0.005,
+     "ci": [
+      -0.009,
+      -0.001
+     ]
+    },
+    "router_think": {
+     "d": 0.089,
+     "ci": [
+      0.061,
+      0.119
+     ]
+    },
+    "gut": {
+     "d": 0.144,
+     "ci": [
+      0.107,
+      0.181
+     ]
+    },
+    "probe": {
+     "d": -0.034,
+     "ci": [
+      -0.057,
+      -0.01
+     ]
+    },
+    "think": {
+     "d": 0.074,
+     "ci": [
+      0.044,
+      0.105
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.178,
+    "ci": [
+     0.137,
+     0.22
+    ]
+   },
+   "probe_minus_think": {
+    "d": 0.108,
+    "ci": [
+     0.067,
+     0.152
+    ]
+   }
+  },
+  "rmb_math": {
+   "acc": {
+    "cascade": 0.604,
+    "cascade_cal": 0.665,
+    "gut_think": 0.604,
+    "probe_think": 0.642,
+    "router_think": 0.62,
+    "gut": 0.557,
+    "probe": 0.593,
+    "think": 0.747
+   },
+   "balanced_acc": {
+    "cascade": 0.604,
+    "cascade_cal": 0.665,
+    "gut_think": 0.604,
+    "probe_think": 0.642,
+    "router_think": 0.62,
+    "gut": 0.557,
+    "probe": 0.593,
+    "think": 0.747
+   },
+   "acc_ci": {
+    "cascade": [
+     0.561,
+     0.647
+    ],
+    "cascade_cal": [
+     0.627,
+     0.702
+    ],
+    "gut_think": [
+     0.561,
+     0.647
+    ],
+    "probe_think": [
+     0.607,
+     0.676
+    ],
+    "router_think": [
+     0.579,
+     0.661
+    ],
+    "gut": [
+     0.517,
+     0.597
+    ],
+    "probe": [
+     0.559,
+     0.626
+    ],
+    "think": [
+     0.697,
+     0.793
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.061,
+     "ci": [
+      0.024,
+      0.102
+     ]
+    },
+    "gut_think": {
+     "d": 0.061,
+     "ci": [
+      0.023,
+      0.103
+     ]
+    },
+    "probe_think": {
+     "d": 0.023,
+     "ci": [
+      0.0,
+      0.047
+     ]
+    },
+    "router_think": {
+     "d": 0.045,
+     "ci": [
+      0.013,
+      0.078
+     ]
+    },
+    "gut": {
+     "d": 0.108,
+     "ci": [
+      0.071,
+      0.147
+     ]
+    },
+    "probe": {
+     "d": 0.072,
+     "ci": [
+      0.041,
+      0.103
+     ]
+    },
+    "think": {
+     "d": -0.082,
+     "ci": [
+      -0.121,
+      -0.045
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.036,
+    "ci": [
+     -0.006,
+     0.08
+    ]
+   },
+   "probe_minus_think": {
+    "d": -0.154,
+    "ci": [
+     -0.203,
+     -0.105
+    ]
+   }
+  },
+  "rmb_code": {
+   "acc": {
+    "cascade": 0.53,
+    "cascade_cal": 0.575,
+    "gut_think": 0.53,
+    "probe_think": 0.536,
+    "router_think": 0.546,
+    "gut": 0.527,
+    "probe": 0.524,
+    "think": 0.607
+   },
+   "balanced_acc": {
+    "cascade": 0.53,
+    "cascade_cal": 0.575,
+    "gut_think": 0.53,
+    "probe_think": 0.536,
+    "router_think": 0.546,
+    "gut": 0.527,
+    "probe": 0.524,
+    "think": 0.607
+   },
+   "acc_ci": {
+    "cascade": [
+     0.494,
+     0.564
+    ],
+    "cascade_cal": [
+     0.541,
+     0.608
+    ],
+    "gut_think": [
+     0.494,
+     0.564
+    ],
+    "probe_think": [
+     0.516,
+     0.556
+    ],
+    "router_think": [
+     0.517,
+     0.577
+    ],
+    "gut": [
+     0.497,
+     0.557
+    ],
+    "probe": [
+     0.51,
+     0.54
+    ],
+    "think": [
+     0.563,
+     0.65
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.045,
+     "ci": [
+      0.008,
+      0.082
+     ]
+    },
+    "gut_think": {
+     "d": 0.045,
+     "ci": [
+      0.008,
+      0.082
+     ]
+    },
+    "probe_think": {
+     "d": 0.039,
+     "ci": [
+      0.013,
+      0.066
+     ]
+    },
+    "router_think": {
+     "d": 0.029,
+     "ci": [
+      -0.005,
+      0.063
+     ]
+    },
+    "gut": {
+     "d": 0.048,
+     "ci": [
+      0.012,
+      0.085
+     ]
+    },
+    "probe": {
+     "d": 0.051,
+     "ci": [
+      0.021,
+      0.081
+     ]
+    },
+    "think": {
+     "d": -0.032,
+     "ci": [
+      -0.071,
+      0.007
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": -0.003,
+    "ci": [
+     -0.035,
+     0.029
+    ]
+   },
+   "probe_minus_think": {
+    "d": -0.083,
+    "ci": [
+     -0.125,
+     -0.037
+    ]
+   }
+  },
+  "all": {
+   "acc": {
+    "cascade": 0.633,
+    "cascade_cal": 0.699,
+    "gut_think": 0.629,
+    "probe_think": 0.689,
+    "router_think": 0.638,
+    "gut": 0.6,
+    "probe": 0.68,
+    "think": 0.693
+   },
+   "balanced_acc": {
+    "cascade": 0.633,
+    "cascade_cal": 0.699,
+    "gut_think": 0.629,
+    "probe_think": 0.689,
+    "router_think": 0.638,
+    "gut": 0.6,
+    "probe": 0.68,
+    "think": 0.693
+   },
+   "acc_ci": {
+    "cascade": [
+     0.613,
+     0.654
+    ],
+    "cascade_cal": [
+     0.682,
+     0.717
+    ],
+    "gut_think": [
+     0.609,
+     0.65
+    ],
+    "probe_think": [
+     0.674,
+     0.705
+    ],
+    "router_think": [
+     0.619,
+     0.656
+    ],
+    "gut": [
+     0.582,
+     0.619
+    ],
+    "probe": [
+     0.665,
+     0.695
+    ],
+    "think": [
+     0.671,
+     0.715
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.066,
+     "ci": [
+      0.048,
+      0.083
+     ]
+    },
+    "gut_think": {
+     "d": 0.07,
+     "ci": [
+      0.052,
+      0.088
+     ]
+    },
+    "probe_think": {
+     "d": 0.01,
+     "ci": [
+      -0.001,
+      0.02
+     ]
+    },
+    "router_think": {
+     "d": 0.061,
+     "ci": [
+      0.045,
+      0.076
+     ]
+    },
+    "gut": {
+     "d": 0.099,
+     "ci": [
+      0.079,
+      0.116
+     ]
+    },
+    "probe": {
+     "d": 0.019,
+     "ci": [
+      0.005,
+      0.033
+     ]
+    },
+    "think": {
+     "d": 0.006,
+     "ci": [
+      -0.013,
+      0.025
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.08,
+    "ci": [
+     0.06,
+     0.099
+    ]
+   },
+   "probe_minus_think": {
+    "d": -0.013,
+    "ci": [
+     -0.035,
+     0.011
+    ]
+   }
+  },
+  "recognize": {
+   "acc": {
+    "cascade": 0.699,
+    "cascade_cal": 0.777,
+    "gut_think": 0.691,
+    "probe_think": 0.79,
+    "router_think": 0.693,
+    "gut": 0.659,
+    "probe": 0.801,
+    "think": 0.71
+   },
+   "balanced_acc": {
+    "cascade": 0.699,
+    "cascade_cal": 0.777,
+    "gut_think": 0.691,
+    "probe_think": 0.79,
+    "router_think": 0.693,
+    "gut": 0.659,
+    "probe": 0.801,
+    "think": 0.71
+   },
+   "acc_ci": {
+    "cascade": [
+     0.671,
+     0.728
+    ],
+    "cascade_cal": [
+     0.752,
+     0.803
+    ],
+    "gut_think": [
+     0.663,
+     0.72
+    ],
+    "probe_think": [
+     0.766,
+     0.815
+    ],
+    "router_think": [
+     0.667,
+     0.72
+    ],
+    "gut": [
+     0.633,
+     0.688
+    ],
+    "probe": [
+     0.778,
+     0.825
+    ],
+    "think": [
+     0.679,
+     0.739
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.078,
+     "ci": [
+      0.055,
+      0.103
+     ]
+    },
+    "gut_think": {
+     "d": 0.086,
+     "ci": [
+      0.062,
+      0.112
+     ]
+    },
+    "probe_think": {
+     "d": -0.013,
+     "ci": [
+      -0.023,
+      -0.002
+     ]
+    },
+    "router_think": {
+     "d": 0.084,
+     "ci": [
+      0.062,
+      0.106
+     ]
+    },
+    "gut": {
+     "d": 0.118,
+     "ci": [
+      0.092,
+      0.145
+     ]
+    },
+    "probe": {
+     "d": -0.024,
+     "ci": [
+      -0.041,
+      -0.006
+     ]
+    },
+    "think": {
+     "d": 0.067,
+     "ci": [
+      0.044,
+      0.094
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.142,
+    "ci": [
+     0.116,
+     0.171
+    ]
+   },
+   "probe_minus_think": {
+    "d": 0.091,
+    "ci": [
+     0.062,
+     0.125
+    ]
+   }
+  },
+  "solve": {
+   "acc": {
+    "cascade": 0.567,
+    "cascade_cal": 0.62,
+    "gut_think": 0.567,
+    "probe_think": 0.589,
+    "router_think": 0.583,
+    "gut": 0.542,
+    "probe": 0.559,
+    "think": 0.677
+   },
+   "balanced_acc": {
+    "cascade": 0.567,
+    "cascade_cal": 0.62,
+    "gut_think": 0.567,
+    "probe_think": 0.589,
+    "router_think": 0.583,
+    "gut": 0.542,
+    "probe": 0.559,
+    "think": 0.677
+   },
+   "acc_ci": {
+    "cascade": [
+     0.54,
+     0.594
+    ],
+    "cascade_cal": [
+     0.595,
+     0.645
+    ],
+    "gut_think": [
+     0.54,
+     0.595
+    ],
+    "probe_think": [
+     0.568,
+     0.608
+    ],
+    "router_think": [
+     0.558,
+     0.608
+    ],
+    "gut": [
+     0.517,
+     0.567
+    ],
+    "probe": [
+     0.54,
+     0.577
+    ],
+    "think": [
+     0.643,
+     0.708
+    ]
+   },
+   "cascade_cal_minus": {
+    "cascade": {
+     "d": 0.053,
+     "ci": [
+      0.028,
+      0.079
+     ]
+    },
+    "gut_think": {
+     "d": 0.053,
+     "ci": [
+      0.028,
+      0.08
+     ]
+    },
+    "probe_think": {
+     "d": 0.031,
+     "ci": [
+      0.014,
+      0.05
+     ]
+    },
+    "router_think": {
+     "d": 0.037,
+     "ci": [
+      0.014,
+      0.06
+     ]
+    },
+    "gut": {
+     "d": 0.078,
+     "ci": [
+      0.053,
+      0.106
+     ]
+    },
+    "probe": {
+     "d": 0.061,
+     "ci": [
+      0.04,
+      0.084
+     ]
+    },
+    "think": {
+     "d": -0.057,
+     "ci": [
+      -0.085,
+      -0.028
+     ]
+    }
+   },
+   "probe_minus_gut": {
+    "d": 0.017,
+    "ci": [
+     -0.01,
+     0.044
+    ]
+   },
+   "probe_minus_think": {
+    "d": -0.118,
+    "ci": [
+     -0.151,
+     -0.086
+    ]
+   }
+  }
+ }
+}
