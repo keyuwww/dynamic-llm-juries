@@ -303,3 +303,103 @@ def belief_solve_run(model: str, limit: int = 0) -> str:
 @app.local_entrypoint()
 def beliefsolve(model: str, limit: int = 0):
     print(f"done -> {belief_solve_run.remote(model, limit)}")
+
+
+@app.function(image=vllm_image, gpu="H100", timeout=2 * 3600, volumes=VOLS)
+def regrade_run(model: str, limit: int = 0) -> str:
+    """regrade.py: own solve + re-grade with the own answer shown, only on BFF answers whose grade contradicts the judge's own answer. Writes /out/regrade_<model>[_limitN]/."""
+    out_vol.reload(); name = f"regrade_{model.split('/')[-1]}" + (f"_limit{limit}" if limit else "")
+    cmd = [sys.executable, "regrade.py", "--model", model, "--jobs", "regrade_jobs.json", "--data", "/root/data/bff_judgments.jsonl", "--out", f"/out/{name}"] + (["--limit", str(limit)] if limit else [])
+    subprocess.run(cmd, check=True, cwd="/root/cj", env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"}); hf_cache.commit(); out_vol.commit()
+    return name
+
+
+@app.local_entrypoint()
+def regrade(model: str, limit: int = 0):
+    print(f"done -> {regrade_run.remote(model, limit)}")
+
+
+ppe_image = with_code_and_data(base.pip_install("vllm", "pandas", "pyarrow", "numpy", "flash-linear-attention", "datasets"))
+
+
+def _ppe(model, n, k, limit, tp, no_solve, extra=()):
+    out_vol.reload(); name = f"ppe_{model.split('/')[-1]}" + ("_think" if "--think" in extra else "") + (f"_limit{limit}" if limit else "")
+    cmd = [sys.executable, "ppe_belief.py", "--model", model, "--n", str(n), "--k", str(k), "--tp", str(tp), "--out", f"/out/{name}"] + (["--limit", str(limit)] if limit else []) + (["--no-solve"] if no_solve else []) + list(extra)
+    subprocess.run(cmd, check=True, cwd="/root/cj", env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"}); hf_cache.commit(); out_vol.commit()
+    return name
+
+
+@app.function(image=ppe_image, gpu="H100", timeout=4 * 3600, volumes=VOLS)
+def ppe_run(model: str, n: int = 300, k: int = 4, limit: int = 0, no_solve: bool = False) -> str:
+    """ppe_belief.py on one H100 (cheap judges). Writes /out/ppe_<model>[_limitN]/."""
+    return _ppe(model, n, k, limit, 1, no_solve)
+
+
+@app.function(image=ppe_image, gpu="H100:2", timeout=4 * 3600, volumes=VOLS)
+def ppe_run2(model: str, n: int = 300, k: int = 4, limit: int = 0, no_solve: bool = False) -> str:
+    """ppe_belief.py on two H100s, tensor parallel (the 35B stronger judge)."""
+    return _ppe(model, n, k, limit, 2, no_solve)
+
+
+@app.function(image=ppe_image, gpu="H200", timeout=4 * 3600, volumes=VOLS)
+def ppe_run_h200(model: str, n: int = 300, k: int = 4, limit: int = 0, no_solve: bool = False) -> str:
+    """ppe_belief.py on one H200 (141 GB): the 35B fits on one GPU, so no multi-GPU communication kernels are needed."""
+    return _ppe(model, n, k, limit, 1, no_solve)
+
+
+@app.local_entrypoint()
+def ppe(model: str, n: int = 300, k: int = 4, limit: int = 0, big: bool = False, h200: bool = False, no_solve: bool = False):
+    fn = ppe_run_h200 if h200 else (ppe_run2 if big else ppe_run)
+    print(f"done -> {fn.remote(model, n, k, limit, no_solve)}")
+
+
+def _nb(args):
+    out_vol.reload(); subprocess.run([sys.executable, "newbench.py"] + args, check=True, cwd="/root/cj", env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"}); hf_cache.commit(); out_vol.commit()
+
+
+@app.function(image=ppe_image, gpu="H100", timeout=4 * 3600, volumes=VOLS)
+def nb_h100(args: list) -> str:
+    """newbench.py on one H100 (candidate generation; 4B / 9B judges)."""
+    _nb(args); return " ".join(args)
+
+
+@app.function(image=ppe_image, gpu="H200", timeout=4 * 3600, volumes=VOLS)
+def nb_h200(args: list) -> str:
+    """newbench.py on one H200 (the 35B stronger judge)."""
+    _nb(args); return " ".join(args)
+
+
+@app.local_entrypoint()
+def newbench(stage: str, model: str = "", n: int = 300, limit: int = 0, test: bool = False, h200: bool = False, no_solve: bool = False, benches: str = "finqa,bbeh,olympiad", tag: str = ""):
+    out = "/out/newbench" + (f"_{tag}" if tag else "") + ("_test" if test else "")
+    args = ["--stage", stage, "--n", str(n), "--out", out, "--benches", benches] + (["--model", model] if model else []) + (["--limit", str(limit)] if limit else []) + (["--no-solve"] if no_solve else [])
+    print(f"done -> {(nb_h200 if h200 else nb_h100).remote(args)}")
+
+
+
+@app.function(image=ppe_image, gpu="H100", timeout=2 * 3600, volumes=VOLS)
+def jbx_h100(args: list) -> str:
+    out_vol.reload(); subprocess.run([sys.executable, "jbext_run.py"] + args, check=True, cwd="/root/cj", env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"}); hf_cache.commit(); out_vol.commit(); return " ".join(args)
+
+
+@app.function(image=ppe_image, gpu="H200", timeout=2 * 3600, volumes=VOLS)
+def jbx_h200(args: list) -> str:
+    out_vol.reload(); subprocess.run([sys.executable, "jbext_run.py"] + args, check=True, cwd="/root/cj", env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"}); hf_cache.commit(); out_vol.commit(); return " ".join(args)
+
+
+@app.local_entrypoint()
+def jbext(model: str, n: int = 600, h200: bool = False, no_solve: bool = False):
+    args = ["--model", model, "--n", str(n), "--out", "/out/jbext"] + (["--no-solve"] if no_solve else [])
+    print(f"done -> {(jbx_h200 if h200 else jbx_h100).remote(args)}")
+
+
+
+@app.function(image=ppe_image, gpu="H200", timeout=4 * 3600, volumes=VOLS)
+def ppe_think_h200(model: str, ds: str, limit: int = 0) -> str:
+    """35B with thinking on one PPE set, grading only (no solves)."""
+    return _ppe(model, 300, 4, limit, 1, True, ("--think", "--ds", ds))
+
+
+@app.local_entrypoint()
+def ppethink(model: str = "Qwen/Qwen3.6-35B-A3B", ds: str = "mmlupro", limit: int = 0):
+    print(f"done -> {ppe_think_h200.remote(model, ds, limit)}")

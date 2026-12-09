@@ -12,6 +12,7 @@ The full report with plots is `escalation_signals.html` (download it and open in
 - **Belief rule:** the judge answers the question itself; a grade that contradicts the judge's own answer is escalated first. No training, no labels, no activations. On RB2 Math it beats the judge's own confidence by 8.3 and 10.6 points (significant), and Qwen 9B with the rule (escalating 20%) beats the 35B judge grading everything (92.3 vs 90.9). On BFF it scores above every cheap signal, including the all-layer probe.
 - **Works on a new benchmark without its labels:** the belief rule needs no human marks, and a trained belief model moved from one benchmark to the other loses nothing (3 of 4 settings significant). The probe trained on other benchmarks gets worse, and on Safety falls below the "correct"-first rule.
 - **Flip on math:** reversing the grades that contradict the judge's own answer reaches 92.5 and 93.9 on RB2 Math with no stronger judge. It does not work on BFF.
+- **Cost:** sending every contradiction to Qwen3.6-35B with thinking matches its accuracy at about half the cost on BFF, RB2 Math and MMLU-Pro (section 7).
 - **Limits:** the belief rule only helps when the question has a checkable answer (finance, math). No gain on JudgeBench or Safety.
 
 ## Terms
@@ -193,6 +194,18 @@ Own answers for these were generated here (`belief_solve.py`). No gain in 0 of 4
 | Juries of judges with different mistakes; other systems' answers as references | No gain; judges share blind spots (error correlation 0.36–0.46) |
 | Stricter grading on hard questions (Project 6) | 0 of 9 settings |
 
+## 7. Cost: escalate every contradiction to an expensive judge
+
+Final setting (paper §6.4, poster card 3). Qwen3.5-4B grades and solves; every grade that contradicts its own answer (plus unfinished grades) goes to Qwen3.6-35B with thinking. No fixed budget. Cost uses real per-call API prices from the 8-judge pool; the thinking 35B costs about $3.1–3.6 per 1,000 grades (about 5× the 4B).
+
+| Benchmark | Ours | 35B (thinking) on everything | Difference [95% CI] | Cheaper | Sent |
+|---|---|---|---|---|---|
+| BFF | 83.2% at $1.74 | 81.7% at $3.63 | +1.5 [−0.9, 4.0] | 52% | 22% |
+| RB2 Math | 94.3% at $1.72 | 93.3% at $3.14 | +1.0 [−0.2, 2.3] | 45% | 26% |
+| MMLU-Pro | 89.1% at $1.54 | 89.5% at $3.07 | −0.4 [−2.2, 1.4] | 50% | 22% |
+
+Same accuracy as the stronger judge at about half the cost; no difference is significant. With Qwen3.5-9B on BFF: +2.4 [0.5, 4.4] at 26% lower cost. With a cheap stronger judge (non-thinking 35B, or a 3-judge vote) the saving holds only on finance. No gain on RM-Bench or the extended JudgeBench set (pairwise).
+
 ---
 
 # Replication of the paper's probe
@@ -358,6 +371,14 @@ Generation uses vLLM and the activations come from a separate full pass. Against
 | `flip_check.py`, `flip_rule.py`, `verdict_confound.py` | flip tests; verdict-confound check |
 | `strong_probe.py`, `gain_probe.py`, `early_probe.py`, `dayone_check.py` | bigger judges; predicting where the stronger judge helps; early reads |
 | `peers_eval.py`, `err_eval.py`, `err_control.py`, `project6_bar.py` | other systems' answers as references; error-question wording; Project 6 |
+| `balance_cost.py` | shared loader for the cost study: per-benchmark grades, own answers, contradictions, real prices; balanced accuracy |
+| `cost_curve.py`, `cost_curve_think.py` | accuracy-vs-cost curves (cheap and thinking stronger judge) |
+| `think_big.py` | section 7 table: escalation to the thinking 35B, with bootstrap CIs |
+| `ppe_belief.py`, `ppe_eval.py` | MMLU-Pro / GPQA (PPE) runs: grades, own answers, thinking mode; their evaluation |
+| `prod_curves.py`, `prod_ci.py` | production version of the rule (each grade decided on its own, no fixed budget) and its CIs |
+| `regrade.py`, `regrade_eval.py`, `jury_gate.py`, `jb_recheck.py` | re-grade, dynamic-jury and JudgeBench re-check variants |
+| `newbench.py`, `nb_eval.py`, `jbext_run.py`, `jbext_eval.py` | extra benchmarks: FinQA, BBEH, OlympiadBench, extended JudgeBench (FinQA labels unreliable; `jbext_run.py` needs a `__main__` guard before rerunning) |
+| `figures_src/` | poster plot script, slide and poster diagrams (HTML; put Inter / IBM Plex TTFs in `figures_src/fonts/`), poster card 3 LaTeX |
 | `make_figures.py`, `figures/` | the replication plots |
 | `check_equivalence.py`, `check_greedy.py` | the equivalence checks |
 
