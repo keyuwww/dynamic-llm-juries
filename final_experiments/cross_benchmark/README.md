@@ -2,6 +2,8 @@
 
 *Scripts for the older qualitative, difficulty, confident-error and escalation side studies described below moved to [`../../exploratory/cross_benchmark_extra/`](../../exploratory/cross_benchmark_extra/).*
 
+**Error overlap.** Oracle, majority vote and best single judge per benchmark (`results/<bench>/analysis.json`): `analyze_xb.py`. Error correlation and effective number of independent judges: `agreement_patterns.py`. Shared-error figure: `build_error_overlap_figure.py`.
+
 **Confidence results (weak judges flag a strong judge's errors).** Collect verdicts and stated confidence: `run_confidence.py`, `compare_confidence_correctness.py`. Transfer across judges: `analyze_confidence_panel.py`, `analyze_confidence_panel_size.py`. Combining signals and the 20% review budget: `analyze_weighted_disagreement.py`, `analyze_confidence_review.py`. Overconfidence: `build_own_confidence_calibration.py`, `calibration_points.py`. Figures: `build_paper_confidence_figures.py`.
 
 Repeats the BFF-Bench qualitative and judge-level analyses on every benchmark in
